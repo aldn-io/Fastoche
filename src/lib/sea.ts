@@ -1,5 +1,6 @@
 import { blend, type Light, toCss, toLight } from "./color";
 import { isCalm } from "./motion";
+import { soak } from "./soak";
 
 /** What is in the glass: it springs to the height `to`, or falls out through the bottom. */
 interface Liquid {
@@ -23,6 +24,8 @@ class Sea {
   private liquid: Liquid | null = null;
   private waves = [1, 2, 3, 4, 5].map((n) => ({ n, a: 0, v: 0 }));
   private bubbles = Array.from({ length: 10 }, (_, i) => ({ x: 0.5, y: 0, r: 2 + i / 2 }));
+  /** How much the surface leans, springing to what the phone's tilt asks for. */
+  private tilt = { now: 0, v: 0, to: 0 };
   private frame = 0;
   private last = 0;
   private time = 0;
@@ -57,7 +60,7 @@ class Sea {
   /** Brings the liquid to the height `y` while it turns to this colour. */
   pour(color: string, y: number) {
     const tint = toLight(color);
-    const m = (this.liquid ??= { color: tint, tint, y: this.height + 20, v: 0, to: y, gone: false });
+    const m = (this.liquid ??= { color: tint, tint, y: this.height + 20 + Math.abs(this.tilt.now * this.width) / 2, v: 0, to: y, gone: false });
     if (m.gone) {
       m.gone = false;
       m.v = 0;
@@ -78,7 +81,7 @@ class Sea {
   /** Comes in front of the screen and drowns everything, until `settle`. */
   flood(color: string) {
     this.canvas?.classList.add("over");
-    this.pour(color, -90);
+    this.pour(color, -120);
   }
 
   settle() {
@@ -91,6 +94,11 @@ class Sea {
     for (const w of this.waves) w.v += (force * Math.cos(w.n * Math.PI * x)) / w.n;
   }
 
+  /** Leans the surface: the slope it has on the screen, positive when the right side is down. */
+  lean(slope: number) {
+    this.tilt.to = slope;
+  }
+
   surface() {
     return Math.min(this.height, this.liquid?.y ?? this.height);
   }
@@ -98,7 +106,8 @@ class Sea {
   private ripple(x: number) {
     const t = this.time;
     const swell = 6 * Math.sin(x * 2 * Math.PI + t * 1.3) + 2 * Math.sin(x * 5 * Math.PI - t * 2);
-    return this.waves.reduce((h, w) => h + w.a * Math.cos(w.n * Math.PI * x), swell);
+    const flat = swell - this.tilt.now * (x - 0.5) * this.width;
+    return this.waves.reduce((h, w) => h + w.a * Math.cos(w.n * Math.PI * x), flat);
   }
 
   private step(dt: number) {
@@ -107,12 +116,15 @@ class Sea {
       w.v -= (34 * w.n * w.a + 4 * Math.sqrt(w.n) * w.v) * dt;
       w.a += w.v * dt;
     }
+    const t = this.tilt;
+    t.v += (70 * (t.to - t.now) - 7 * t.v) * dt;
+    t.now += t.v * dt;
     const m = this.liquid;
     if (!m) return;
     m.v += (m.gone ? 3500 : 90 * (m.to - m.y) - 16 * m.v) * dt;
     m.y += m.v * dt;
     m.color = blend(m.color, m.tint, 1 - Math.exp(-7 * dt));
-    if (m.gone && m.y > this.height + 40) {
+    if (m.gone && m.y > this.height + 140) {
       this.liquid = null;
       return;
     }
@@ -130,12 +142,14 @@ class Sea {
     const { c, width, height, liquid } = this;
     if (!c) return;
     c.clearRect(0, 0, width, height);
+    const top = this.canvas!.getBoundingClientRect().top;
+    soak((x) => top + (liquid ? liquid.y + this.ripple(x / width) : height + 1));
     if (!liquid) return;
     c.fillStyle = toCss(liquid.color);
     c.beginPath();
-    c.moveTo(0, height);
+    c.moveTo(0, height + 200);
     for (let x = 0; x <= width + 8; x += 8) c.lineTo(x, liquid.y + this.ripple(x / width));
-    c.lineTo(width + 8, height);
+    c.lineTo(width + 8, height + 200);
     c.fill();
     if (isCalm()) return;
     c.fillStyle = "rgba(255,255,255,.2)";

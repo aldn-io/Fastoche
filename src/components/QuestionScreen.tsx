@@ -9,7 +9,7 @@ import { later } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { capitalize, tidy } from "@/lib/text";
 import { Flag } from "./Flag";
-import { FitTitle, Screen, Ticks, vars } from "./ui";
+import { FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
 /** The two texts the surface passes between, for each stake. */
 const GAPS: Record<number, [string, string]> = {
@@ -27,6 +27,8 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
   const t = COPY[lang];
   const words = wording(question, lang);
   const { color, ink } = LEVEL[question.level];
+  /** The level's colour as a text on the night blue; cassis is too dark for that. */
+  const bright = ink === CREME ? CREME : color;
   const other = lang === "fr" ? "en" : "fr";
   const sips = stake(state);
   const answered = state.picked !== null;
@@ -57,11 +59,22 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
 
   return (
     <Screen ref={screen} id="play" lang={lang} className={`s${sips}`} inert={answered}>
-      <Ticks color={(n) => (n === sips ? null : n < sips ? ink : MUTE)} />
+      <Ticks dry={MUTE} wet={ink} without={sips} />
       <div className="col">
         <div className="top">
-          <span>{t.progress(state.turn + 1, state.turns.length)}</span>
-          <button className="link" type="button" onClick={() => dispatch({ type: "stop" })}>
+          <span>
+            <Wet dry={CREME} wet={ink}>
+              {t.progress(state.turn + 1, state.turns.length)}
+            </Wet>
+          </span>
+          <button
+            className="link"
+            type="button"
+            data-flat
+            data-dry={CREME}
+            data-wet={ink}
+            onClick={() => dispatch({ type: "stop" })}
+          >
             {t.stop}
           </button>
           {/* Last, against the edge: it stays put whatever the length of the words. */}
@@ -76,15 +89,24 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
             <Flag lang={other} />
           </button>
         </div>
-        <FitTitle id="who" style={{ color: sips === 5 || ink === CREME ? ink : color }}>
-          {currentPlayer(state).name}
+        <FitTitle id="who">
+          <Wet dry={bright} wet={ink}>
+            {currentPlayer(state).name}
+          </Wet>
         </FitTitle>
-        <div className="ask" id="ask" style={{ color: sips >= 4 ? ink : CREME }}>
+        <div className="ask" id="ask">
           <p id="cat">
-            <b>{t.levels[question.level]}</b>, {t.category(question.category)}
+            <b>
+              <Wet dry={CREME} wet={ink}>
+                {t.levels[question.level]}
+              </Wet>
+            </b>
+            <Wet dry={CREME} wet={ink}>{`, ${t.category(question.category)}`}</Wet>
           </p>
           <h2 id="qtext" className={words.text.length > 52 ? "long" : undefined}>
-            {tidy(words.text)}
+            <Wet dry={CREME} wet={ink}>
+              {tidy(words.text)}
+            </Wet>
           </h2>
         </div>
         <div className="answers" id="answers">
@@ -102,8 +124,10 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
             </button>
           ))}
         </div>
-        <div id="stake" style={{ color: ink }}>
-          {sips}
+        <div id="stake">
+          <Wet dry={bright} wet={ink}>
+            {String(sips)}
+          </Wet>
         </div>
       </div>
     </Screen>

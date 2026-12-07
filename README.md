@@ -20,6 +20,8 @@ The screen fills up with what is at stake, so everyone sees it before reading th
 - 2 to 16 players, who answer in turn.
 - Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. No question comes up twice in a game, and a replay starts with the ones not asked yet.
 - 80 questions with four shuffled answers, across geography, history, science, film, food, sport and more.
+- On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
+- On a computer, the home page shows a QR code that opens the game on a phone; it can be played there too.
 - The flag on a question switches the game to English, and back.
 - The totals stay hidden until the end: what each player took and, in Balèze, what they handed out.
 
@@ -40,7 +42,7 @@ Checks, as CI runs them: `npm run lint`, `npm run typecheck`, `npm test`, `npm r
 
 - `src/game`: the rules, the questions and the game's state, with no interface code. Tested.
 - `src/components`: one component per screen.
-- `src/lib/sea.ts`: the animated liquid, drawn on a canvas.
+- `src/lib/sea.ts`: the animated liquid, drawn on a canvas. `tilt.ts` leans it with the phone, `soak.ts` keeps the texts readable in and out of it.
 - `src/app`: the page, the stylesheet, the manifest and `/version`.
 
 ## Add questions
