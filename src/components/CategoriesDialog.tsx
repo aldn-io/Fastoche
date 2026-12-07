@@ -1,7 +1,7 @@
 "use client";
 
-import type { Dispatch, RefObject } from "react";
-import { CATEGORIES, type Category } from "@/game/rules";
+import { type Dispatch, Fragment, type RefObject } from "react";
+import { CATEGORIES, type Category, SOURCES } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { later } from "@/lib/motion";
 import { plural } from "@/lib/text";
@@ -79,6 +79,19 @@ export function CategoriesDialog({
         <button className="cta" type="button" onClick={close}>
           C&apos;est bon
         </button>
+        <p className="credits">
+          Questions de Fastoche, ou traduites et adaptées de{" "}
+          {Object.values(SOURCES).map(({ name, licence, url }, i) => (
+            <Fragment key={url}>
+              {i > 0 && ", "}
+              <a href={url} target="_blank" rel="noreferrer">
+                {name}
+              </a>{" "}
+              ({licence})
+            </Fragment>
+          ))}
+          .
+        </p>
       </div>
     </dialog>
   );

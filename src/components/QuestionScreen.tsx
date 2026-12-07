@@ -11,14 +11,16 @@ import { capitalize, tidy } from "@/lib/text";
 import { Flag } from "./Flag";
 import { FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
-/** The two texts the surface passes between, for each stake. */
-const GAPS: Record<number, [string, string]> = {
+const nth = (n: number) => `.answers button:nth-child(${n})`;
+
+/** The two elements the surface passes between, for each stake. */
+const gaps = (answers: number): Record<number, [string, string]> => ({
   5: [".top", "#who"],
   4: ["#who", "#cat"],
-  3: ["#qtext", ".answers button:nth-child(1)"],
-  2: [".answers button:nth-child(2)", ".answers button:nth-child(3)"],
-  1: [".answers button:nth-child(4)", "#stake"],
-};
+  3: ["#qtext", nth(1)],
+  2: [nth(Math.floor(answers / 2)), nth(Math.floor(answers / 2) + 1)],
+  1: [nth(answers), "#stake"],
+});
 
 export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Dispatch<Action> }) {
   const screen = useRef<HTMLElement>(null);
@@ -37,7 +39,7 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
     // Once answered, the liquid is already on its way to the next screen.
     if (answered) return;
     const node = screen.current!;
-    const [above, below] = GAPS[sips].map((s) => node.querySelector<HTMLElement>(s)!);
+    const [above, below] = gaps(choices.length)[sips].map((s) => node.querySelector<HTMLElement>(s)!);
     sea.pour(color, between(node, mark(node, sips), above, below));
   });
 
@@ -120,7 +122,7 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
               style={vars({ "--i": i })}
               onClick={() => answer(choice)}
             >
-              {capitalize(choiceText(words, choice))}
+              {tidy(capitalize(choiceText(words, choice)))}
             </button>
           ))}
         </div>

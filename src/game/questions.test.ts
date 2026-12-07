@@ -1,17 +1,25 @@
 import { expect, test } from "vitest";
 import { QUESTIONS } from "./questions";
-import { CATEGORIES, COUNTS, LEVELS } from "./rules";
+import { CATEGORIES, COUNTS, LEVELS, SOURCES } from "./rules";
 
-test("every question has a known level and category, and four different answers", () => {
+test("every question has a known level and category, and different answers, as many in each language", () => {
   for (const q of QUESTIONS) {
     const label = q.fr?.text ?? JSON.stringify(q);
     expect(LEVELS, label).toContain(q.level);
     expect(CATEGORIES, label).toContain(q.category);
+    if (q.source) expect(Object.keys(SOURCES), label).toContain(q.source);
+    if (q.category === "Société") expect(q.study, label).toBeDefined();
+    if (q.study) {
+      expect(q.study.by, label).toMatch(/\S/);
+      expect(q.study.year, label).toBeGreaterThan(2000);
+      expect(q.study.url, label).toMatch(/^https:\/\//);
+    }
     for (const w of q.en ? [q.fr, q.en] : [q.fr]) {
       expect(w, label).toBeDefined();
-      expect(w.wrong, label).toHaveLength(3);
+      expect(w.wrong.length, label).toBeGreaterThan(0);
+      expect(w.wrong, label).toHaveLength(q.fr.wrong.length);
       for (const s of [w.text, w.answer, ...w.wrong]) expect(s, label).toMatch(/\S/);
-      expect(new Set([w.answer, ...w.wrong]).size, label).toBe(4);
+      expect(new Set([w.answer, ...w.wrong]).size, label).toBe(w.wrong.length + 1);
     }
   }
 });

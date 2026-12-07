@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useReducer } from "react";
+import { COPY } from "@/game/copy";
 import { QUESTIONS } from "@/game/questions";
-import { choose, deal, playableCount } from "@/game/rules";
+import { choose, deal, NUIT, playableCount } from "@/game/rules";
 import { INITIAL, reducer } from "@/game/state";
 import { loadNames, saveNames } from "@/lib/names";
 import { followTilt } from "@/lib/tilt";
@@ -10,6 +11,7 @@ import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
 import { QuestionScreen } from "./QuestionScreen";
 import { SetupScreen } from "./SetupScreen";
+import { Glass } from "./ui";
 import { MissScreen, WinScreen } from "./VerdictScreens";
 
 export function Game() {
@@ -30,6 +32,8 @@ export function Game() {
     dispatch({ type: "start", turns: deal(pool, count, state.seen) });
   };
   const next = () => dispatch({ type: "next" });
+
+  const t = COPY[state.lang];
 
   return (
     <>
@@ -60,6 +64,14 @@ export function Game() {
       {screen === "end" && (
         <EndScreen state={state} onAgain={start} onEdit={() => dispatch({ type: "edit" })} />
       )}
+      {/* Browsers do not let a page lock its orientation: on its side, a phone shows this instead. */}
+      <div id="upright" lang={state.lang}>
+        <Glass full={0.6} color={NUIT} height={150} />
+        <div>
+          <p className="big">{t.upright}</p>
+          <p>{t.turnPhone}</p>
+        </div>
+      </div>
     </>
   );
 }
