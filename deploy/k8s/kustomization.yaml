@@ -1,0 +1,8 @@
+# The game in Kubernetes (namespace.yaml is applied apart, by the set-up commands). Applied by
+# `npm run k8s:deploy`, which sets the image tag (README.md).
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: fastoche
+resources:
+  - deployment.yaml
+  - service.yaml
