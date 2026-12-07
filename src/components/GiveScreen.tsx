@@ -8,6 +8,8 @@ import { between, mark, useMeasure } from "@/lib/layout";
 import { drip } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { reveal, squeeze } from "@/lib/squeeze";
+import { tidy } from "@/lib/text";
+import { Source } from "./Source";
 import { Cta, FitName, FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
 /** Handing sips out: the glass empties as they go. */
@@ -70,13 +72,14 @@ export function GiveScreen({
           </Wet>
           <b>
             <Wet dry={CREME} wet={ink}>
-              {wording(question, state.lang).answer}
+              {tidy(wording(question, state.lang).answer)}
             </Wet>
           </b>
           .{"\n"}
           <Wet dry={CREME} wet={ink}>
             {t.whoDrinks}
           </Wet>
+          <Source question={question} lang={state.lang} dry={CREME} wet={ink} />
         </p>
         <ul
           ref={list}

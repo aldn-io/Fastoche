@@ -7,34 +7,72 @@ export const CATEGORIES = [
   "Gastronomie",
   "Géographie",
   "Histoire",
+  "Jeux",
   "Littérature",
   "Musique",
   "Sciences",
-  "Sport et jeux",
+  "Société",
+  "Sport",
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
+
+/** Quiz APIs some questions come from, with the credit each one's licence asks for. `short` goes under the answer. */
+export const SOURCES = {
+  opentdb: {
+    name: "Open Trivia DB",
+    short: "Open Trivia DB",
+    licence: "CC BY-SA 4.0",
+    url: "https://opentdb.com/",
+  },
+  "the-trivia-api": {
+    name: "The Trivia API",
+    short: "The Trivia API",
+    licence: "CC BY-NC 4.0",
+    url: "https://the-trivia-api.com/",
+  },
+  quizapi: {
+    name: "Quiz API v2 - Jonathan Moreschi",
+    short: "Quiz API",
+    licence: "usage non commercial",
+    url: "https://quizzapi.jomoreschi.fr/",
+  },
+} as const;
 
 /** A question in one language. Answers are written as they read after « C'était » or "It was". */
 export interface Wording {
   text: string;
   answer: string;
-  wrong: readonly [string, string, string];
+  /** At least one. */
+  wrong: readonly [string, ...string[]];
+}
+
+export interface Study {
+  /** Who ran it, and the year of the figures: what the players see. */
+  by: string;
+  year: number;
+  /** The full reference: for whom, how many people, when. */
+  details: string;
+  /** Where the figure can be read. */
+  url: string;
 }
 
 export interface Question {
   level: Level;
   category: Category;
+  /** The quiz API it comes from (credits in README.md). Without it, written for the game. */
+  source?: keyof typeof SOURCES;
+  /** For a figure or an opinion: the study it was read in, linked under the answer. */
+  study?: Study;
   fr: Wording;
-  /** Wrong answers in the same order as in French. Without it, the question stays in French. */
+  /** As many wrong answers as in French, in the same order. Without it, the question stays in French. */
   en?: Wording;
 }
 
-/** An answer, whatever the language: 0 is the right one, 1 to 3 the wrong ones. */
-export type Choice = 0 | 1 | 2 | 3;
+/** An answer, whatever the language: 0 is the right one, the wrong ones follow. */
+export type Choice = number;
 export const RIGHT: Choice = 0;
-const CHOICES: readonly Choice[] = [0, 1, 2, 3];
 
-/** A question as it is asked: its four answers in the order shown. */
+/** A question as it is asked: its answers in the order shown. */
 export interface Turn {
   question: Question;
   choices: readonly Choice[];
@@ -122,6 +160,6 @@ export function deal(
     picked.push(...piles.flatMap((pile) => pile.slice(i, i + 1)));
   return shuffle(picked.slice(0, count)).map((question) => ({
     question,
-    choices: shuffle(CHOICES),
+    choices: shuffle([RIGHT, ...question.fr.wrong.map((_, i) => i + 1)]),
   }));
 }

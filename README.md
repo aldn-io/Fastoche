@@ -19,8 +19,9 @@ The screen fills up with what is at stake, so everyone sees it before reading th
 
 - 2 to 16 players, who answer in turn.
 - Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. No question comes up twice in a game, and a replay starts with the ones not asked yet.
-- 80 questions with four shuffled answers, across geography, history, science, film, food, sport and more.
+- About 1500 questions with shuffled answers, across geography, history, science, film, food, sport and more.
 - On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
+- The game is played upright: a phone held sideways is asked to turn back.
 - On a computer, the home page shows a QR code that opens the game on a phone; it can be played there too.
 - The flag on a question switches the game to English, and back.
 - The totals stay hidden until the end: what each player took and, in Balèze, what they handed out.
@@ -57,11 +58,31 @@ Questions are in `src/game/questions.json`:
 }
 ```
 
-`en` is optional: without it the question stays in French. Its wrong answers go in the same order as the French ones.
+`en` is optional: without it the question stays in French. It has as many wrong answers as the French, in the same order. A question takes any number of them from one up: a true or false has a single wrong answer.
 
 Categories are listed in `src/game/rules.ts`. Level goes from 1 (Bébé Cadum) to 5 (Impossible). Write answers the way they read after "C'était": `le Mali`, `blanc`, `1789`. The buttons add the capital letter.
 
-`npm test` checks that every question has a known level and category and four different answers, that none is there twice, and that each level has enough for the longest game.
+`Société` questions are about what people do and think, in France above all. Put the year in the question, so that it stays true. Each one needs a `study`, shown as a link under the answer ("Source : Ifop, 2019"):
+
+```json
+"study": { "by": "Ifop", "year": 2019, "details": "for whom, how many people, when", "url": "https://where-the-figure-can-be-read" }
+```
+
+The ones from Eurostat, at the end of the file, are written by a script, so don't edit them there: the sentences are in `scripts/eurostat-subjects.mjs`, and `node scripts/eurostat.mjs` fills in the latest figures. Add your own questions before them.
+
+`source` is only there for a question taken from a quiz API (see [Credits](#credits)). Its name is shown under the answer.
+
+`npm test` checks that every question has a known level and category and different answers, as many in each language, that none is there twice, and that each level has enough for the longest game.
+
+## Credits
+
+Questions with a `source` in `src/game/questions.json` were translated, sorted and sometimes reworded from these, with the help of an AI model. Each keeps its source's terms:
+
+- `opentdb`: [Open Trivia DB](https://opentdb.com/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and so are the adapted versions here.
+- `the-trivia-api`: [The Trivia API](https://the-trivia-api.com/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- `quizapi`: Quiz API v2 - Jonathan Moreschi (https://quizzapi.jomoreschi.fr/), under its [terms of use](https://github.com/Eromnoj/quizzAPIv2/blob/HEAD/TERMS.md), for non-commercial use.
+
+Fastoche is free and without ads. The last two do not allow commercial use.
 
 ## Deploying
 

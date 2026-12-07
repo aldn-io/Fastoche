@@ -5,6 +5,8 @@ import { choiceText, COPY, wording } from "@/game/copy";
 import { CREME, LEVEL, NUIT } from "@/game/rules";
 import { currentPlayer, currentQuestion, stake, type State } from "@/game/state";
 import { sea } from "@/lib/sea";
+import { tidy } from "@/lib/text";
+import { Source } from "./Source";
 import { Cta, FitTitle, Glass, Logo, Screen } from "./ui";
 
 function nextLabel({ turn, turns, players, lang }: State) {
@@ -32,8 +34,9 @@ export function MissScreen({ state, onNext }: Props) {
         <FitTitle>{t.missed(currentPlayer(state).name)}</FitTitle>
         <p className="sub">
           {t.itWas}
-          <b>{words.answer}</b>
+          <b>{tidy(words.answer)}</b>
           {t.not(choiceText(words, state.picked!))}
+          <Source question={question} lang={lang} dry={ink} wet={ink} />
         </p>
         <div className="mid">
           <span className="big" id="missN">
@@ -66,8 +69,9 @@ export function WinScreen({ state, onNext }: Props) {
         <Logo />
         <p className="sub">
           {t.itWasIndeed}
-          <b>{words.answer}</b>.{"\n"}
+          <b>{tidy(words.answer)}</b>.{"\n"}
           {t.spared(currentPlayer(state).name)}
+          <Source question={question} lang={lang} dry={CREME} wet={CREME} />
         </p>
         <div className="mid">
           <Glass full={0.02} from={stake(state) / 5} color={LEVEL[question.level].color} height={312} />

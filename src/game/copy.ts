@@ -14,6 +14,7 @@ interface Copy {
   not: (answer: string) => string;
   sips: (n: number) => string;
   itWasIndeed: string;
+  source: string;
   spared: (name: string) => string;
   turnOf: (name: string) => string;
   results: string;
@@ -22,6 +23,8 @@ interface Copy {
   less: (name: string) => string;
   more: (name: string) => string;
   left: (n: number) => string;
+  upright: string;
+  turnPhone: string;
   cheers: string;
   nobody: string;
   thirstiest: (people: number) => string;
@@ -43,7 +46,9 @@ const ENGLISH_CATEGORY: Record<Category, string> = {
   Littérature: "literature",
   Musique: "music",
   Sciences: "science",
-  "Sport et jeux": "sport and games",
+  Jeux: "games",
+  Société: "society",
+  Sport: "sport",
 };
 
 export const COPY: Record<Lang, Copy> = {
@@ -57,6 +62,7 @@ export const COPY: Record<Lang, Copy> = {
     not: (answer) => `, pas ${answer}.`,
     sips: (n) => (n > 1 ? "gorgées" : "gorgée"),
     itWasIndeed: "C'était bien ",
+    source: "Source\u00a0: ",
     spared: (name) => `${name} ne boit pas.`,
     turnOf: (name) => `Au tour de ${name}`,
     results: "Voir le bilan",
@@ -65,6 +71,8 @@ export const COPY: Record<Lang, Copy> = {
     less: (name) => `Une gorgée de moins pour ${name}`,
     more: (name) => `Une gorgée de plus pour ${name}`,
     left: (n) => `Encore ${n}`,
+    upright: "Redresse ton verre",
+    turnPhone: "Le jeu se joue téléphone debout.",
     cheers: "Santé",
     nobody: "Personne n'a bu.",
     thirstiest: (people) =>
@@ -86,6 +94,7 @@ export const COPY: Record<Lang, Copy> = {
     not: (answer) => `, not ${answer}.`,
     sips: (n) => (n > 1 ? "sips" : "sip"),
     itWasIndeed: "It was indeed ",
+    source: "Source: ",
     spared: (name) => `${name} doesn't drink.`,
     turnOf: (name) => `${name}'s turn`,
     results: "See the results",
@@ -94,6 +103,8 @@ export const COPY: Record<Lang, Copy> = {
     less: (name) => `One sip less for ${name}`,
     more: (name) => `One sip more for ${name}`,
     left: (n) => `${n} left`,
+    upright: "Hold your glass upright",
+    turnPhone: "The game is played with the phone upright.",
     cheers: "Cheers",
     nobody: "Nobody drank.",
     thirstiest: (people) => (people > 1 ? "The biggest thirsts of the game:" : "The biggest thirst of the game:"),
