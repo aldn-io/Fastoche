@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useReducer, useRef } from "react";
+import { useEffect, useReducer } from "react";
 import { QUESTIONS } from "@/game/questions";
 import { choose, deal, playableCount } from "@/game/rules";
 import { INITIAL, reducer } from "@/game/state";
 import { loadNames, saveNames } from "@/lib/names";
-import { sea } from "@/lib/sea";
+import { followTilt } from "@/lib/tilt";
 import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
 import { QuestionScreen } from "./QuestionScreen";
@@ -25,13 +25,14 @@ export function Game() {
 
   const pool = choose(QUESTIONS, state.levels, state.categories);
   const count = playableCount(pool.length, state.count);
-  const start = () => dispatch({ type: "start", turns: deal(pool, count, state.seen) });
+  const start = () => {
+    followTilt();
+    dispatch({ type: "start", turns: deal(pool, count, state.seen) });
+  };
   const next = () => dispatch({ type: "next" });
 
   return (
     <>
-      {/* First, so that the liquid is ready when a screen measures itself. */}
-      <SeaCanvas />
       <svg aria-hidden width="0" height="0" style={{ position: "absolute" }}>
         <clipPath id="inside">
           <path d="M6 4 L14 96 H66 L74 4 Z" />
@@ -61,18 +62,4 @@ export function Game() {
       )}
     </>
   );
-}
-
-function SeaCanvas() {
-  const canvas = useRef<HTMLCanvasElement>(null);
-  useLayoutEffect(() => {
-    const detach = sea.attach(canvas.current!);
-    const touch = (e: PointerEvent) => sea.kick(e.clientX / innerWidth, 25);
-    addEventListener("pointerdown", touch);
-    return () => {
-      removeEventListener("pointerdown", touch);
-      detach();
-    };
-  }, []);
-  return <canvas ref={canvas} id="sea" aria-hidden />;
 }

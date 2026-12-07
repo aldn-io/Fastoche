@@ -8,7 +8,7 @@ import { between, mark, useMeasure } from "@/lib/layout";
 import { drip } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { reveal, squeeze } from "@/lib/squeeze";
-import { Cta, FitName, FitTitle, Screen, Ticks, vars } from "./ui";
+import { Cta, FitName, FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
 /** Handing sips out: the glass empties as they go. */
 export function GiveScreen({
@@ -57,13 +57,26 @@ export function GiveScreen({
 
   return (
     <Screen ref={screen} id="give" lang={state.lang}>
-      <Ticks color={(n) => (n === left ? null : n < left ? ink : MUTE)} />
+      <Ticks dry={MUTE} wet={ink} without={left} />
       <div className="col">
-        <FitTitle id="giveT">{t.gives(currentPlayer(state).name)}</FitTitle>
+        <FitTitle id="giveT">
+          <Wet dry={CREME} wet={ink}>
+            {t.gives(currentPlayer(state).name)}
+          </Wet>
+        </FitTitle>
         <p className="sub" id="giveA">
-          {t.itWasIndeed}
-          <b>{wording(question, state.lang).answer}</b>.{"\n"}
-          {t.whoDrinks}
+          <Wet dry={CREME} wet={ink}>
+            {t.itWasIndeed}
+          </Wet>
+          <b>
+            <Wet dry={CREME} wet={ink}>
+              {wording(question, state.lang).answer}
+            </Wet>
+          </b>
+          .{"\n"}
+          <Wet dry={CREME} wet={ink}>
+            {t.whoDrinks}
+          </Wet>
         </p>
         <ul
           ref={list}

@@ -1,7 +1,7 @@
 "use client";
 
-import { type ComponentProps, type CSSProperties, type Ref, useEffect, useRef } from "react";
-import { CREME, NUIT } from "@/game/rules";
+import { type ComponentProps, type CSSProperties, Fragment, type Ref, useEffect, useRef } from "react";
+import { CREME, NUIT, PASTIS } from "@/game/rules";
 import { fit, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 
@@ -57,13 +57,29 @@ export function Cta({ className = "", ...props }: ComponentProps<"button">) {
   return <button ref={ref} type="button" className={`cta ${className}`} {...props} />;
 }
 
+/** A text that stays readable in and out of the liquid (soak.ts), word by word. */
+export function Wet({ dry, wet, children }: { dry: string; wet: string; children: string }) {
+  return children.split(" ").map((word, i) => (
+    <Fragment key={i}>
+      {i > 0 && " "}
+      {word && (
+        <span className="wet" data-dry={dry} data-wet={wet}>
+          {word}
+        </span>
+      )}
+    </Fragment>
+  ));
+}
+
 /** The game's name, its letters falling in one by one. */
-export function Logo() {
+export function Logo({ dry = PASTIS, wet = PASTIS }: { dry?: string; wet?: string }) {
   return (
     <h1 className="big letters" tabIndex={-1} aria-label="Fastoche">
       {[..."Fastoche"].map((letter, i) => (
         <span key={i} aria-hidden style={vars({ "--i": i })}>
-          {letter}
+          <Wet dry={dry} wet={wet}>
+            {letter}
+          </Wet>
         </span>
       ))}
     </h1>
@@ -112,20 +128,18 @@ export function Glass({
   );
 }
 
-/** The marks on the side of the screen, 1 to 5; `color` gives null to leave one out. */
-export function Ticks({ color }: { color: (n: number) => string | null }) {
+/** The marks on the side of the screen, 1 to 5, but for the one the surface stands at. */
+export function Ticks({ dry, wet, without }: { dry: string; wet: string; without: number }) {
   return (
     <div className="ticks" aria-hidden>
-      {[1, 2, 3, 4, 5].map((n) => {
-        const c = color(n);
-        return (
-          c && (
-            <span key={n} style={{ top: `${100 - n * 18}%`, color: c }}>
+      {[1, 2, 3, 4, 5].map(
+        (n) =>
+          n !== without && (
+            <span key={n} data-flat data-dry={dry} data-wet={wet} style={{ top: `${100 - n * 18}%` }}>
               {n}
             </span>
-          )
-        );
-      })}
+          ),
+      )}
     </div>
   );
 }
