@@ -1,0 +1,194 @@
+/* L'écran est le verre : plus il est rempli, plus la question coûte cher. */
+:root{--nuit:#0E1F47;--creme:#F6F3EA;--pastis:#FFC83D;--mute:#A4B5DE;--line:#4A66AB;--panel:#22396F;
+--display:var(--font-display),"Arial Black",sans-serif;--body:var(--font-body),system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{position:relative;background:var(--nuit);color:var(--creme);font:400 17px/1.35 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,p,ol,ul{margin:0;padding:0;font-weight:400}
+button,input{font:inherit;color:inherit}
+button{-webkit-tap-highlight-color:transparent;cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+button:active:not(:disabled){transform:scale(.95)}
+:focus-visible{outline:3px solid var(--pastis);outline-offset:3px}
+[tabindex="-1"]{outline:none}
+section{position:relative;z-index:1;min-height:100vh;min-height:100dvh;overflow:hidden}
+.col{position:relative;display:flex;flex-direction:column;max-width:480px;min-height:100vh;min-height:100dvh;margin:0 auto;padding:40px 24px calc(24px + env(safe-area-inset-bottom))}
+.big{font-family:var(--display);line-height:1}
+.fit{white-space:nowrap}
+.cta{flex:none;width:100%;height:62px;padding:0 16px;border-radius:18px;background:var(--pastis);color:var(--nuit);font:400 26px/1 var(--display);white-space:nowrap;overflow:hidden}
+.cta:disabled{background:var(--panel);color:var(--creme);cursor:default}
+.link{height:44px;text-decoration:underline;text-underline-offset:4px}
+.push{margin-top:auto}
+
+/* Accueil */
+#setup .col{gap:22px;padding-top:28px}
+#setup h1{font-size:min(74px,19vw);letter-spacing:-.02em;color:var(--pastis);margin-bottom:8px}
+#setup .lead{font-size:18px;white-space:pre-line}
+.levels{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:0 -8px;text-align:center;font-size:min(13px,3.4vw);font-weight:700;line-height:1.15}
+.levels button{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;gap:4px;transition:opacity .3s}
+.levels button[aria-pressed="false"]{opacity:.4}
+.levels button[aria-pressed="false"] span{text-decoration:line-through}
+.levels b{font:400 28px/1 var(--display)}
+.block{display:flex;flex-direction:column;gap:10px}
+.lab{font-weight:700}
+.add{display:flex;gap:8px}
+.add input{flex:1;min-width:0;height:48px;padding:0 16px;border:2px solid var(--line);border-radius:14px;background:transparent}
+.add input::placeholder{color:var(--mute);opacity:1}
+.add button{height:48px;padding:0 18px;border-radius:14px;background:var(--creme);color:var(--nuit);font-weight:700}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;min-height:44px}
+.chips button{height:44px;padding:0 14px;display:flex;align-items:center;gap:8px;border-radius:22px;background:var(--panel);font-size:16px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.seg button{height:46px;border:2px solid var(--line);border-radius:14px;font-weight:700}
+.seg button:disabled{opacity:.35;cursor:default}
+.seg button[aria-pressed="true"]{border-color:var(--creme);background:var(--creme);color:var(--nuit)}
+.open{display:flex;justify-content:space-between;align-items:center;height:46px;padding:0 16px;border:2px solid var(--line);border-radius:14px;font-weight:700}
+.open span{font-weight:400;color:var(--mute)}
+/* Sur un petit téléphone l'accueil défile : le bouton reste en bas de l'écran. */
+#setup{overflow:clip}
+#go{position:sticky;bottom:calc(14px + env(safe-area-inset-bottom));z-index:1;box-shadow:0 14px 0 14px var(--nuit)}
+#go:active:not(:disabled){transform:none}
+
+/* Catégories */
+dialog{width:100%;max-width:480px;max-height:90dvh;margin:auto auto 0;padding:0;border:0;border-radius:28px 28px 0 0;background:var(--creme);color:var(--nuit);overflow-y:auto}
+dialog::backdrop{background:rgba(5,12,32,.7)}
+dialog[open]{animation:sheet .18s ease-out}
+dialog[open]::backdrop{animation:appear .18s}
+dialog.closing{animation:unsheet .15s ease-in forwards;pointer-events:none}
+dialog.closing::backdrop{animation:vanish .15s forwards}
+@keyframes sheet{from{transform:translateY(100%)}}
+@keyframes unsheet{to{transform:translateY(100%)}}
+@keyframes vanish{to{opacity:0}}
+.sheet{display:flex;flex-direction:column;gap:18px;padding:24px 24px calc(24px + env(safe-area-inset-bottom))}
+.sheet h2{font-size:32px}
+.sheet .cta{background:var(--nuit);color:var(--creme)}
+.cats{display:flex;flex-wrap:wrap;gap:8px}
+.cats button{height:46px;padding:0 16px;border:2px solid var(--nuit);border-radius:23px;font-weight:700;transition:background .15s,color .15s}
+.cats button[aria-pressed="true"]{background:var(--pastis)}
+.cats button[aria-pressed="false"]{border-color:#A9AEBB;color:#5C6480;text-decoration:line-through}
+
+/* Le liquide et ses graduations */
+#sea{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#sea.over{z-index:2}
+.drip{position:fixed;left:-11px;top:-11px;z-index:3;width:22px;height:22px;border-radius:50%;pointer-events:none}
+.ticks{position:absolute;top:0;bottom:0;left:50%;width:min(100%,480px);transform:translateX(-50%);pointer-events:none}
+.ticks span{position:absolute;right:0;display:flex;align-items:center;gap:6px;transform:translateY(-50%);font-size:14px;font-weight:700;line-height:1}
+.ticks span::after{content:"";width:16px;height:3px;background:currentColor}
+
+/* Question */
+#play .col{padding-top:16px;padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:16px}
+.top .link{margin-left:auto}
+.flag{width:44px;height:44px;margin:0 -6px 0 10px;display:grid;place-items:center}
+.flag svg{display:block}
+#play .col>:not(.top){margin-right:28px}
+#who{margin-top:clamp(26px,6vh,52px);font-size:50px}
+.ask{padding-top:14px}
+.ask p{font-size:18px;margin-bottom:6px}
+.ask h2{font-size:30px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.ask h2.long{font-size:25px}
+.answers{margin-top:auto;padding-top:26px;display:grid;gap:10px}
+.answers button{min-height:60px;padding:8px 20px;border-radius:18px;background:var(--creme);color:var(--nuit);font-size:19px;font-weight:700;line-height:1.2;text-align:left}
+#play.s4 .ask{margin-top:auto;padding-top:36px}
+#play.s4 .answers{margin-top:0}
+#stake{margin-top:clamp(22px,4vh,36px);font:400 130px/.8 var(--display)}
+
+/* Raté, gagné */
+#miss h1{font-size:50px;margin-bottom:10px}
+#miss .sub,#win .sub,#give .sub{font-size:20px;white-space:pre-line}
+#miss .mid,#win .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
+#missN{font-size:min(360px,42vh,88vw);line-height:.8;margin-left:-.03em}
+#missW{font-size:50px;margin-top:24px}
+#win h1{font-size:min(72px,18.5vw);letter-spacing:-.02em;color:var(--pastis);margin-bottom:10px}
+#win .mid{align-items:center}
+#win .mid svg{height:min(312px,42vh);width:auto}
+
+/* Distribuer */
+#give .col{height:100vh;height:100dvh}
+#give .col>*{margin-right:28px}
+#give h1{font-size:44px;margin-top:min(72px,6vh);margin-bottom:14px}
+.rows{list-style:none;flex:1;min-height:0;overflow-y:auto;display:grid;align-content:start;gap:10px;margin:32px 0 20px;padding-top:8px}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) 48px 48px 48px;align-items:center;padding:6px 6px 6px 18px;border-radius:18px;background:var(--creme);color:var(--nuit)}
+.rows .nm{font:400 28px/1.2 var(--display);padding-right:10px;overflow:hidden;text-overflow:ellipsis}
+.rows .ct{font:400 36px/1 var(--display);text-align:center}
+.rows button{width:48px;height:48px;border-radius:14px;background:var(--nuit);display:grid;place-items:center}
+.rows button:disabled{opacity:.25;cursor:default}
+#give .cta{width:auto}
+
+/* Bilan */
+#end h1{font-size:92px;letter-spacing:-.02em;color:var(--pastis);margin:10px 0 30px;overflow-wrap:anywhere}
+#end h1.many{font-size:40px}
+#end .lead{font-size:20px}
+#end table{width:100%;border-collapse:collapse;table-layout:fixed;margin-bottom:24px}
+#end th,#end td{padding:0;text-align:right;font-weight:400}
+#end thead{font-size:15px}
+#end tbody td:first-child{height:96px}
+#end tbody svg{display:block}
+#end tbody th{text-align:left;overflow-wrap:anywhere;line-height:1.2;padding-right:4px}
+#end tbody th b{display:block;font-size:22px}
+#end tbody th b.long{font-size:17px}
+#end tbody th small{font-size:14px;color:var(--mute);white-space:nowrap}
+#end tbody .num{font:400 42px/1 var(--display)}
+#end tbody .drunk{color:var(--pastis)}
+#end.solo .given{display:none}
+#edit{width:100%;font-weight:700;margin-top:8px}
+
+@media (max-height:700px){
+#who{font-size:40px}
+.ask p{font-size:16px;margin-bottom:2px}
+.ask h2{font-size:25px}
+.ask h2.long{font-size:21px}
+.answers{gap:8px;padding-top:22px}
+.answers button{min-height:50px;font-size:18px}
+#stake{font-size:80px;margin-top:22px}
+#setup .col{gap:14px;padding-top:16px}
+}
+@media (max-height:600px){
+#play .col{padding-top:6px;padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+#who{font-size:34px;margin-top:24px}
+.ask{padding-top:6px}
+#play.s4 .ask{padding-top:28px}
+.ask h2{font-size:22px}
+.ask h2.long{font-size:19px}
+.answers{gap:6px}
+.answers button{min-height:44px;padding:6px 18px;border-radius:14px;font-size:17px}
+#stake{font-size:60px;margin-top:20px}
+}
+
+/* Mouvements d'entrée. « backwards » seulement : une fois finis, ils rendent la main à :active. */
+@keyframes appear{from{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.5)}60%{opacity:1;transform:scale(1.08)}}
+@keyframes float{from{opacity:0;transform:translateY(48px)}60%{opacity:1;transform:translateY(-6px)}}
+@keyframes letter{from{opacity:0;transform:translateY(-70%)}50%{opacity:1;transform:translateY(8%) scale(1.08,.86)}75%{transform:translateY(-6%) scale(.97,1.04)}}
+@keyframes slam{from{opacity:0;transform:scale(2.4)}45%{opacity:1;transform:scale(1.06,.84)}70%{transform:scale(.97,1.05)}}
+@keyframes thud{from,40%,to{transform:none}50%{transform:translateY(9px)}70%{transform:translateY(-4px)}}
+@keyframes shake{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+@keyframes hop{35%{transform:translateY(-14px) scale(1.03)}70%{transform:translateY(3px) scale(1.02,.94)}}
+@keyframes cheers{30%{transform:rotate(-9deg)}60%{transform:rotate(6deg)}80%{transform:rotate(-3deg)}}
+@keyframes bump{from{transform:scale(var(--size,1.6))}}
+@keyframes fill{from{transform:translateY(var(--from,100px))}}
+.letters span{display:inline-block;transform-origin:50% 90%;animation:letter .5s ease-out calc(var(--i)*45ms) backwards}
+.lvl{transition:transform .6s cubic-bezier(.3,1.5,.5,1);animation:fill .7s cubic-bezier(.3,1.3,.5,1) var(--d,0s) backwards}
+.bump{animation:bump .26s ease-out}
+.levels .bump{display:block;--size:1.35}
+.cta.bump{--size:1.07}
+.ticks{animation:appear .4s .3s backwards}
+.chips .new{animation:pop .3s ease-out}
+#who,#giveT{transform-origin:0 70%;animation:pop .35s ease-out .1s backwards}
+#ask{animation:appear .25s .2s backwards}
+.answers button,.rows li{animation:float .4s ease-out calc(.15s + var(--i)*50ms) backwards}
+#stake{transform-origin:40px 60%;animation:pop .4s ease-out .4s backwards}
+#play[inert] .answers button{opacity:.35;transition:opacity .15s}
+#play[inert] .answers .pick{opacity:1}
+.answers .good{animation:hop .3s ease-out}
+.answers .bad{animation:shake .3s linear}
+#miss .col{animation:thud .5s ease-out}
+#missN{transform-origin:30% 100%;animation:slam .5s ease-in backwards}
+#missW{animation:appear .2s .3s backwards}
+#missGo,#winGo{animation:float .35s ease-out .35s backwards}
+#win .mid svg{transform-origin:50% 100%;animation:cheers .6s ease-in-out .6s}
+#end tbody tr{animation:appear .25s var(--d) backwards}
+/* Avec les premiers chiffres. */
+#end thead th{animation:pop .4s ease-out .45s backwards}
+#end tbody .num{animation:pop .4s ease-out calc(var(--d) + .25s) backwards}
+#endName{transform-origin:20% 80%;animation:slam .5s ease-in var(--d,0s) backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
