@@ -13,7 +13,7 @@ test("every question has a known level and category, and different answers, as m
     if (q.category === "Société") expect(q.study, label).toBeDefined();
     if (q.study) {
       expect(q.study.by, label).toMatch(/\S/);
-      expect(q.study.year, label).toBeGreaterThan(2000);
+      expect(q.study.year, label).toBeGreaterThan(1800);
       expect(q.study.url, label).toMatch(/^https:\/\//);
     }
     for (const w of q.en ? [q.fr, q.en] : [q.fr]) {

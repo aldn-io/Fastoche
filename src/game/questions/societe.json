@@ -211,6 +211,690 @@
   },
   {
     "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des couples français se disputait en voiture au moins parfois, sur les longs trajets ?", "answer": "54 %", "wrong": ["12 %", "31 %", "83 %"]},
+    "en": {"text": "In 2021, what percentage of French couples ever argued in the car on long trips?", "answer": "54%", "wrong": ["12%", "31%", "83%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, quelle était la première cause de dispute des couples en voiture ?", "answer": "le style de conduite", "wrong": ["la direction à prendre", "les bouchons", "la musique"]},
+    "en": {"text": "In 2021, what did French couples argue about most in the car?", "answer": "driving style", "wrong": ["which way to go", "traffic jams", "the music"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, lequel de ces sujets causait le moins de disputes de couple en voiture ?", "answer": "la musique", "wrong": ["la vitesse", "la direction à prendre", "le style de conduite"]},
+    "en": {"text": "In 2021, which of these caused the fewest arguments between French couples in the car?", "answer": "the music", "wrong": ["speed", "which way to go", "driving style"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des femmes en couple avait parfois peur quand leur conjoint conduisait ?", "answer": "43 %", "wrong": ["8 %", "24 %", "71 %"]},
+    "en": {"text": "In 2021, what percentage of French women in a couple were sometimes scared when their partner drove?", "answer": "43%", "wrong": ["8%", "24%", "71%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, qui avait le plus souvent peur quand l'autre conduisait, dans les couples ?", "answer": "les femmes", "wrong": ["les hommes"]},
+    "en": {"text": "In 2021, in French couples, who was more often scared when the other one drove?", "answer": "women", "wrong": ["men"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des hommes en couple disait être le principal conducteur sur les longs trajets ?", "answer": "81 %", "wrong": ["25 %", "44 %", "62 %"]},
+    "en": {"text": "In 2021, what percentage of French men in a couple said they did most of the driving on long trips?", "answer": "81%", "wrong": ["25%", "44%", "62%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Caroom, 1 012 adultes, 22-23 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/07/118282_rapport_ifop_caroom.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des femmes en couple disait être la principale conductrice sur les longs trajets ?", "answer": "14 %", "wrong": ["33 %", "52 %", "70 %"]},
+    "en": {"text": "In 2021, what percentage of French women in a couple said they did most of the driving on long trips?", "answer": "14%", "wrong": ["33%", "52%", "70%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, laquelle de ces superstitions faisait le moins peur aux Français ?", "answer": "croiser un chat noir la nuit", "wrong": ["passer sous une échelle", "casser un miroir", "mettre le pain à l'envers"]},
+    "en": {"text": "In 2022, which of these superstitions scared French people the least?", "answer": "a black cat crossing your path at night", "wrong": ["walking under a ladder", "breaking a mirror", "putting bread upside down"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait que casser un miroir porte malheur ?", "answer": "33 %", "wrong": ["4 %", "56 %", "78 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed breaking a mirror brings bad luck?", "answer": "33%", "wrong": ["4%", "56%", "78%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait que croiser un chat noir la nuit porte malheur ?", "answer": "14 %", "wrong": ["35 %", "52 %", "71 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed that a black cat crossing your path at night brings bad luck?", "answer": "14%", "wrong": ["35%", "52%", "71%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait qu'être 13 à table porte malheur ?", "answer": "22 %", "wrong": ["3 %", "45 %", "64 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed having 13 people at the table brings bad luck?", "answer": "22%", "wrong": ["3%", "45%", "64%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français se disait superstitieux ?", "answer": "30 %", "wrong": ["7 %", "53 %", "75 %"]},
+    "en": {"text": "In 2022, what percentage of French people called themselves superstitious?", "answer": "30%", "wrong": ["7%", "53%", "75%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait au mauvais œil ?", "answer": "33 %", "wrong": ["5 %", "58 %", "76 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed in the evil eye?", "answer": "33%", "wrong": ["5%", "58%", "76%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait à sa bonne étoile ?", "answer": "56 %", "wrong": ["11 %", "32 %", "84 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed in their lucky star?", "answer": "56%", "wrong": ["11%", "32%", "84%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel porte-bonheur arrivait en tête chez les Français ?", "answer": "trouver un trèfle à quatre feuilles", "wrong": ["le vendredi 13", "le muguet du 1er mai", "un baiser sous le gui"]},
+    "en": {"text": "In 2022, which of these did the most French people believe brings good luck?", "answer": "finding a four-leaf clover", "wrong": ["Friday the 13th", "lily of the valley on May Day", "a kiss under the mistletoe"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait que toucher du bois porte bonheur ?", "answer": "49 %", "wrong": ["6 %", "27 %", "81 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed that touching wood brings good luck?", "answer": "49%", "wrong": ["6%", "27%", "81%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage de Français croyait que le vendredi 13 porte bonheur ?", "answer": "31 %", "wrong": ["4 %", "56 %", "78 %"]},
+    "en": {"text": "In 2022, what percentage of French people believed Friday the 13th brings good luck?", "answer": "31%", "wrong": ["4%", "56%", "78%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage des lecteurs d'horoscope changeait parfois ses projets après l'avoir lu ?", "answer": "5 %", "wrong": ["23 %", "41 %", "62 %"]},
+    "en": {"text": "In 2022, what percentage of French horoscope readers sometimes changed their plans after reading it?", "answer": "5%", "wrong": ["23%", "41%", "62%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage des Français de 18 à 24 ans demandait parfois leur signe astrologique aux gens ?", "answer": "51 %", "wrong": ["9 %", "30 %", "79 %"]},
+    "en": {"text": "In 2022, what percentage of French people aged 18 to 24 sometimes asked people their star sign?", "answer": "51%", "wrong": ["9%", "30%", "79%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En 2022, qui croyait le plus à l'astrologie en France ?", "answer": "les femmes", "wrong": ["les hommes"]},
+    "en": {"text": "In 2022, who believed in astrology more in France?", "answer": "women", "wrong": ["men"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel était l'endroit préféré des Français chez eux ?", "answer": "le canapé ou un fauteuil", "wrong": ["la cuisine", "la douche ou la baignoire", "le balcon ou la terrasse"]},
+    "en": {"text": "In 2021, what was French people's favourite spot at home?", "answer": "the sofa or an armchair", "wrong": ["the kitchen", "the shower or bath", "the balcony or terrace"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français avait pour endroit préféré, chez lui, les toilettes ?", "answer": "1 %", "wrong": ["9 %", "17 %", "25 %"]},
+    "en": {"text": "In 2021, for what percentage of French people was the toilet their favourite spot at home?", "answer": "1%", "wrong": ["9%", "17%", "25%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français regardait son téléphone au lit tous les jours ou presque ?", "answer": "55 %", "wrong": ["13 %", "34 %", "87 %"]},
+    "en": {"text": "In 2021, what percentage of French people looked at their phone in bed almost every day?", "answer": "55%", "wrong": ["13%", "34%", "87%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des Français de 18 à 24 ans regardait son téléphone au lit tous les jours ou presque ?", "answer": "85 %", "wrong": ["24 %", "43 %", "64 %"]},
+    "en": {"text": "In 2021, what percentage of French people aged 18 to 24 looked at their phone in bed almost every day?", "answer": "85%", "wrong": ["24%", "43%", "64%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français préférait dormir seul ?", "answer": "37 %", "wrong": ["9 %", "61 %", "82 %"]},
+    "en": {"text": "In 2021, what percentage of French people preferred to sleep alone?", "answer": "37%", "wrong": ["9%", "61%", "82%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, les Français préféraient-ils dormir sur un lit dur ou un lit mou ?", "answer": "un lit dur", "wrong": ["un lit mou"]},
+    "en": {"text": "In 2021, did French people prefer a firm bed or a soft bed?", "answer": "a firm bed", "wrong": ["a soft bed"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français préférait dormir avec une lumière ou une veilleuse allumée ?", "answer": "18 %", "wrong": ["2 %", "39 %", "58 %"]},
+    "en": {"text": "In 2021, what percentage of French people preferred to sleep with a light or night light on?", "answer": "18%", "wrong": ["2%", "39%", "58%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français préférait dormir avec un bruit de fond ?", "answer": "16 %", "wrong": ["36 %", "54 %", "73 %"]},
+    "en": {"text": "In 2021, what percentage of French people preferred to sleep with background noise?", "answer": "16%", "wrong": ["36%", "54%", "73%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français prenait parfois son petit-déjeuner au lit ?", "answer": "29 %", "wrong": ["4 %", "52 %", "77 %"]},
+    "en": {"text": "In 2021, what percentage of French people sometimes had breakfast in bed?", "answer": "29%", "wrong": ["4%", "52%", "77%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français s'était déjà disputé avec son partenaire à cause de ses ronflements ?", "answer": "44 %", "wrong": ["6 %", "24 %", "79 %"]},
+    "en": {"text": "In 2021, what percentage of French people had already argued with a partner about the partner's snoring?", "answer": "44%", "wrong": ["6%", "24%", "79%"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français s'était déjà disputé avec son partenaire parce que l'un des deux mangeait au lit ?", "answer": "10 %", "wrong": ["29 %", "47 %", "66 %"]},
+    "en": {"text": "In 2021, what percentage of French people had already argued with a partner about eating in bed?", "answer": "10%", "wrong": ["29%", "47%", "66%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français avait déjà fait semblant d'aimer un cadeau de Noël ?", "answer": "62 %", "wrong": ["9 %", "27 %", "93 %"]},
+    "en": {"text": "In 2021, what percentage of French people had already pretended to like a Christmas present?", "answer": "62%", "wrong": ["9%", "27%", "93%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français avait déjà dit à quelqu'un que son cadeau de Noël ne lui plaisait pas ?", "answer": "21 %", "wrong": ["2 %", "46 %", "68 %"]},
+    "en": {"text": "In 2021, what percentage of French people had already told someone they didn't like their Christmas present?", "answer": "21%", "wrong": ["2%", "46%", "68%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français avait déjà eu honte d'un cadeau qu'il offrait à Noël ?", "answer": "52 %", "wrong": ["8 %", "29 %", "81 %"]},
+    "en": {"text": "In 2021, what percentage of French people had already been ashamed of a Christmas present they gave?", "answer": "52%", "wrong": ["8%", "29%", "81%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français avait déjà eu honte de passer pour un radin à Noël ?", "answer": "30 %", "wrong": ["5 %", "54 %", "77 %"]},
+    "en": {"text": "In 2021, what percentage of French people had already been ashamed of looking stingy at Christmas?", "answer": "30%", "wrong": ["5%", "54%", "77%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quand les Français achetaient-ils le plus souvent leurs cadeaux de Noël ?", "answer": "début décembre", "wrong": ["au Black Friday", "la dernière semaine avant Noël", "avant novembre"]},
+    "en": {"text": "In 2021, when did most French people buy their Christmas presents?", "answer": "in early December", "wrong": ["on Black Friday", "in the last week before Christmas", "before November"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des Français prévoyait d'acheter l'essentiel de ses cadeaux de Noël après Noël ?", "answer": "1 %", "wrong": ["9 %", "16 %", "24 %"]},
+    "en": {"text": "In 2021, what percentage of French people planned to buy most of their Christmas presents after Christmas?", "answer": "1%", "wrong": ["9%", "16%", "24%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français était gêné qu'on lui offre un cadeau d'anniversaire ?", "answer": "45 %", "wrong": ["5 %", "23 %", "78 %"]},
+    "en": {"text": "In 2021, what percentage of French people felt awkward getting a birthday present?", "answer": "45%", "wrong": ["5%", "23%", "78%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage de Français comptait offrir un cadeau de Noël à un collègue ?", "answer": "16 %", "wrong": ["37 %", "55 %", "74 %"]},
+    "en": {"text": "In 2021, what percentage of French people planned to give a colleague a Christmas present?", "answer": "16%", "wrong": ["37%", "55%", "74%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Cam4 et Hot Vidéo, 7-20 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/10/118063_rapport_ifop_cam4_2021.28.07.pdf"},
+    "fr": {"text": "En 2021, où les Français en couple s'étaient-ils le plus souvent rencontrés ?", "answer": "au travail", "wrong": ["dans un bar ou un restaurant", "en boîte de nuit", "sur une appli de rencontre"]},
+    "en": {"text": "In 2021, where had most French couples met?", "answer": "at work", "wrong": ["in a bar or restaurant", "in a nightclub", "on a dating app"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Cam4 et Hot Vidéo, 7-20 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/10/118063_rapport_ifop_cam4_2021.28.07.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des Français en couple s'était rencontré sur un site ou une appli de rencontre ?", "answer": "5 %", "wrong": ["24 %", "42 %", "61 %"]},
+    "en": {"text": "In 2021, what percentage of French people in a couple had met on a dating site or app?", "answer": "5%", "wrong": ["24%", "42%", "61%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Cam4 et Hot Vidéo, 7-20 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/10/118063_rapport_ifop_cam4_2021.28.07.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des Français en couple s'était rencontré en boîte de nuit ?", "answer": "4 %", "wrong": ["18 %", "31 %", "45 %"]},
+    "en": {"text": "In 2021, what percentage of French people in a couple had met in a nightclub?", "answer": "4%", "wrong": ["18%", "31%", "45%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Cam4 et Hot Vidéo, 7-20 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/10/118063_rapport_ifop_cam4_2021.28.07.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des Français de 18 à 69 ans s'était déjà inscrit sur un site ou une appli de rencontre ?", "answer": "30 %", "wrong": ["7 %", "54 %", "78 %"]},
+    "en": {"text": "In 2021, what percentage of French people aged 18 to 69 had already joined a dating site or app?", "answer": "30%", "wrong": ["7%", "54%", "78%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Cam4 et Hot Vidéo, 7-20 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/10/118063_rapport_ifop_cam4_2021.28.07.pdf"},
+    "fr": {"text": "En 2021, qui s'était le plus souvent déjà inscrit sur un site ou une appli de rencontre en France ?", "answer": "les hommes", "wrong": ["les femmes"]},
+    "en": {"text": "In 2021, who was more likely to have already joined a dating site or app in France?", "answer": "men", "wrong": ["women"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Cam4 et Hot Vidéo, 7-20 juin 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/10/118063_rapport_ifop_cam4_2021.28.07.pdf"},
+    "fr": {"text": "En 2021, quel pourcentage des Français en couple s'était rencontré à un mariage ou à des fiançailles ?", "answer": "2 %", "wrong": ["13 %", "25 %", "37 %"]},
+    "en": {"text": "In 2021, what percentage of French people in a couple had met at a wedding or engagement party?", "answer": "2%", "wrong": ["13%", "25%", "37%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français allait parfois seul au restaurant ?", "answer": "38 %", "wrong": ["6 %", "62 %", "84 %"]},
+    "en": {"text": "In 2024, what percentage of French people sometimes went to a restaurant alone?", "answer": "38%", "wrong": ["6%", "62%", "84%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français allait parfois seul au cinéma ?", "answer": "33 %", "wrong": ["4 %", "56 %", "79 %"]},
+    "en": {"text": "In 2024, what percentage of French people sometimes went to the cinema alone?", "answer": "33%", "wrong": ["4%", "56%", "79%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français allait parfois seul au bar ?", "answer": "17 %", "wrong": ["38 %", "57 %", "76 %"]},
+    "en": {"text": "In 2024, what percentage of French people sometimes went to a bar alone?", "answer": "17%", "wrong": ["38%", "57%", "76%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, laquelle de ces sorties les Français faisaient-ils le moins seuls ?", "answer": "aller au bar", "wrong": ["aller au cinéma", "aller au restaurant", "se promener"]},
+    "en": {"text": "In 2024, which of these were French people least likely to do alone?", "answer": "go to a bar", "wrong": ["go to the cinema", "go to a restaurant", "go for a walk"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français ne passait jamais de temps avec ses voisins ?", "answer": "26 %", "wrong": ["3 %", "49 %", "71 %"]},
+    "en": {"text": "In 2024, what percentage of French people never spent time with their neighbours?", "answer": "26%", "wrong": ["3%", "49%", "71%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français ne voyait jamais ses collègues en dehors du travail ?", "answer": "39 %", "wrong": ["7 %", "62 %", "84 %"]},
+    "en": {"text": "In 2024, what percentage of French people never saw their colleagues outside work?", "answer": "39%", "wrong": ["7%", "62%", "84%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français voyait ses amis tous les jours ou presque ?", "answer": "7 %", "wrong": ["26 %", "45 %", "64 %"]},
+    "en": {"text": "In 2024, what percentage of French people saw their friends almost every day?", "answer": "7%", "wrong": ["26%", "45%", "64%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2024, "details": "Ifop pour Goodflair, janvier 2024", "url": "https://www.ifop.com/wp-content/uploads/2024/01/120549-presentation30012024.pdf"},
+    "fr": {"text": "En 2024, quel pourcentage de Français disait ne jamais se sentir seul ?", "answer": "23 %", "wrong": ["3 %", "46 %", "69 %"]},
+    "en": {"text": "In 2024, what percentage of French people said they never felt lonely?", "answer": "23%", "wrong": ["3%", "46%", "69%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour VieHealthy.com, 5 026 femmes dans cinq pays, 11-15 avril 2019, et des adultes en France, 9-11 juillet 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/07/116605_result_ifop_topless_2019.07.23.pdf"},
+    "fr": {"text": "En 2019, dans lequel de ces pays les femmes faisaient-elles le plus de topless à la plage ?", "answer": "l'Espagne", "wrong": ["la France", "l'Italie", "le Royaume-Uni"]},
+    "en": {"text": "In 2019, in which of these countries did women go topless on the beach the most?", "answer": "Spain", "wrong": ["France", "Italy", "the United Kingdom"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour VieHealthy.com, 5 026 femmes dans cinq pays, 11-15 avril 2019, et des adultes en France, 9-11 juillet 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/07/116605_result_ifop_topless_2019.07.23.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage des Françaises se mettait parfois seins nus à la plage ?", "answer": "22 %", "wrong": ["2 %", "47 %", "68 %"]},
+    "en": {"text": "In 2019, what percentage of French women sometimes went topless on the beach?", "answer": "22%", "wrong": ["2%", "47%", "68%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour VieHealthy.com, 5 026 femmes dans cinq pays, 11-15 avril 2019, et des adultes en France, 9-11 juillet 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/07/116605_result_ifop_topless_2019.07.23.pdf"},
+    "fr": {"text": "En 2019, dans lequel de ces pays les femmes avaient-elles le moins essayé le naturisme ?", "answer": "l'Italie", "wrong": ["l'Allemagne", "l'Espagne", "le Royaume-Uni"]},
+    "en": {"text": "In 2019, in which of these countries had the fewest women tried naturism?", "answer": "Italy", "wrong": ["Germany", "Spain", "the United Kingdom"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour VieHealthy.com, 5 026 femmes dans cinq pays, 11-15 avril 2019, et des adultes en France, 9-11 juillet 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/07/116605_result_ifop_topless_2019.07.23.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage de Français était dérangé par un homme torse nu dans la rue ?", "answer": "53 %", "wrong": ["7 %", "28 %", "82 %"]},
+    "en": {"text": "In 2019, what percentage of French people were bothered by a shirtless man in the street?", "answer": "53%", "wrong": ["7%", "28%", "82%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour VieHealthy.com, 5 026 femmes dans cinq pays, 11-15 avril 2019, et des adultes en France, 9-11 juillet 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/07/116605_result_ifop_topless_2019.07.23.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage de Français était dérangé par un homme en slip de bain moulant à la piscine ?", "answer": "34 %", "wrong": ["6 %", "57 %", "81 %"]},
+    "en": {"text": "In 2019, what percentage of French people were bothered by a man in tight swimming briefs at the pool?", "answer": "34%", "wrong": ["6%", "57%", "81%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2025, "details": "Ifop pour Gleeden, 2 mars-4 avril 2025", "url": "https://www.ifop.com/wp-content/uploads/2025/04/121491_observatoire_ifop_gleeden_2025france-paris_2025.04.24-1-1.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage des Français ayant déjà été en couple avait déjà été infidèle ?", "answer": "31 %", "wrong": ["6 %", "55 %", "78 %"]},
+    "en": {"text": "In 2025, what percentage of French people who had been in a couple had ever cheated?", "answer": "31%", "wrong": ["6%", "55%", "78%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2025, "details": "Ifop pour Gleeden, 2 mars-4 avril 2025", "url": "https://www.ifop.com/wp-content/uploads/2025/04/121491_observatoire_ifop_gleeden_2025france-paris_2025.04.24-1-1.pdf"},
+    "fr": {"text": "En 2025, qui avouait le plus souvent avoir déjà été infidèle en France ?", "answer": "les hommes", "wrong": ["les femmes"]},
+    "en": {"text": "In 2025, who admitted more often to having cheated in France?", "answer": "men", "wrong": ["women"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2016, "details": "Ifop pour Gleeden, 2 003 adultes, mars 2016", "url": "https://www.ifop.com/wp-content/uploads/2018/03/3368-1-study_file.pdf"},
+    "fr": {"text": "En 1970, quel pourcentage des Françaises mariées disait avoir déjà été infidèle ?", "answer": "10 %", "wrong": ["29 %", "47 %", "66 %"]},
+    "en": {"text": "In 1970, what percentage of married French women said they had ever cheated?", "answer": "10%", "wrong": ["29%", "47%", "66%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2016, "details": "Ifop pour Gleeden, 2 003 adultes, mars 2016", "url": "https://www.ifop.com/wp-content/uploads/2018/03/3368-1-study_file.pdf"},
+    "fr": {"text": "En 2016, quel pourcentage des Français ayant été en couple avait déjà rêvé de faire l'amour avec quelqu'un d'autre ?", "answer": "60 %", "wrong": ["11 %", "34 %", "88 %"]},
+    "en": {"text": "In 2016, what percentage of French people who had been in a couple had already dreamt of making love with someone else?", "answer": "60%", "wrong": ["11%", "34%", "88%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2025, "details": "Ifop pour Gleeden, 2 mars-4 avril 2025", "url": "https://www.ifop.com/wp-content/uploads/2025/04/121491_observatoire_ifop_gleeden_2025france-paris_2025.04.24-1-1.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage des Français ayant déjà été en couple avait déjà vécu une relation libre ?", "answer": "15 %", "wrong": ["36 %", "54 %", "73 %"]},
+    "en": {"text": "In 2025, what percentage of French people who had been in a couple had ever been in an open relationship?", "answer": "15%", "wrong": ["36%", "54%", "73%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2025, "details": "Ifop pour Gleeden, 2 mars-4 avril 2025", "url": "https://www.ifop.com/wp-content/uploads/2025/04/121491_observatoire_ifop_gleeden_2025france-paris_2025.04.24-1-1.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français avait déjà vécu une « situationship », une relation sans être officiellement en couple ?", "answer": "36 %", "wrong": ["5 %", "59 %", "82 %"]},
+    "en": {"text": "In 2025, what percentage of French people had ever been in a situationship?", "answer": "36%", "wrong": ["5%", "59%", "82%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Boursin, 1 005 adultes, 12-15 juin 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/07/les-francais-et-laperitif.pdf"},
+    "fr": {"text": "Début 2020, quel pourcentage de Français prenait l'apéro au moins une fois par semaine ?", "answer": "51 %", "wrong": ["8 %", "28 %", "87 %"]},
+    "en": {"text": "In early 2020, what percentage of French people had an apéritif at least once a week?", "answer": "51%", "wrong": ["8%", "28%", "87%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Boursin, 1 005 adultes, 12-15 juin 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/07/les-francais-et-laperitif.pdf"},
+    "fr": {"text": "Début 2020, quel pourcentage de Français prenait l'apéro tous les jours ou presque ?", "answer": "6 %", "wrong": ["24 %", "43 %", "62 %"]},
+    "en": {"text": "In early 2020, what percentage of French people had an apéritif almost every day?", "answer": "6%", "wrong": ["24%", "43%", "62%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Boursin, 1 005 adultes, 12-15 juin 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/07/les-francais-et-laperitif.pdf"},
+    "fr": {"text": "En juin 2020, quel loisir les Français étaient-ils le plus impatients de retrouver après le confinement ?", "answer": "l'apéro entre amis", "wrong": ["les voyages", "les cinémas et les théâtres", "les concerts et les matchs"]},
+    "en": {"text": "In June 2020, which of these could French people least wait to get back to after lockdown?", "answer": "drinks with friends", "wrong": ["travelling", "cinemas and theatres", "concerts and matches"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Boursin, 1 005 adultes, 12-15 juin 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/07/les-francais-et-laperitif.pdf"},
+    "fr": {"text": "En 2020, quel apéro les Français préféraient-ils, entre le salé et le sucré ?", "answer": "le salé", "wrong": ["le sucré"]},
+    "en": {"text": "In 2020, did French people prefer savoury or sweet apéritif snacks?", "answer": "savoury", "wrong": ["sweet"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Boursin, 1 005 adultes, 12-15 juin 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/07/les-francais-et-laperitif.pdf"},
+    "fr": {"text": "En 2020, quel pourcentage de Français avait pris un apéro virtuel pendant le confinement ?", "answer": "30 %", "wrong": ["6 %", "54 %", "79 %"]},
+    "en": {"text": "In 2020, what percentage of French people had had virtual drinks during lockdown?", "answer": "30%", "wrong": ["6%", "54%", "79%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2013, "details": "Ifop pour Wonderful Pistachios, 988 adultes, 29-30 mai 2013", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2297-1-study_file.pdf"},
+    "fr": {"text": "En 2013, de quoi les Français aimaient-ils le plus parler à l'apéro ?", "answer": "l'actualité", "wrong": ["le sport", "la politique", "les ragots sur les absents"]},
+    "en": {"text": "In 2013, what did French people most like to talk about over an apéritif?", "answer": "the news", "wrong": ["sport", "politics", "gossip about people who aren't there"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2013, "details": "Ifop pour Wonderful Pistachios, 988 adultes, 29-30 mai 2013", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2297-1-study_file.pdf"},
+    "fr": {"text": "En 2013, quel pourcentage des moins de 25 ans aimait parler des absents à l'apéro ?", "answer": "40 %", "wrong": ["3 %", "20 %", "79 %"]},
+    "en": {"text": "In 2013, what percentage of French people under 25 liked gossiping about absent people over an apéritif?", "answer": "40%", "wrong": ["3%", "20%", "79%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2013, "details": "Ifop pour Wonderful Pistachios, 988 adultes, 29-30 mai 2013", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2297-1-study_file.pdf"},
+    "fr": {"text": "En 2013, quel pourcentage de Français voyait l'apéro comme une tradition vraiment française ?", "answer": "41 %", "wrong": ["5 %", "66 %", "89 %"]},
+    "en": {"text": "In 2013, what percentage of French people saw the apéritif as a truly French tradition?", "answer": "41%", "wrong": ["5%", "66%", "89%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Critiquejeu.info, 1 015 adultes, 12-13 septembre 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/09/120267_presentation_ifop-reves.pdf"},
+    "fr": {"text": "En 2023, les Français préféraient-ils être très riches, très intelligents ou très beaux ?", "answer": "très riches", "wrong": ["très intelligents", "très beaux"]},
+    "en": {"text": "In 2023, would French people rather be very rich, very clever or very good-looking?", "answer": "very rich", "wrong": ["very clever", "very good-looking"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Critiquejeu.info, 1 015 adultes, 12-13 septembre 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/09/120267_presentation_ifop-reves.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français préférait être très beau plutôt que très riche ou très intelligent ?", "answer": "5 %", "wrong": ["23 %", "41 %", "60 %"]},
+    "en": {"text": "In 2023, what percentage of French people would rather be very good-looking than very rich or very clever?", "answer": "5%", "wrong": ["23%", "41%", "60%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Critiquejeu.info, 1 015 adultes, 12-13 septembre 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/09/120267_presentation_ifop-reves.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français ne dirait à personne avoir gagné la somme de ses rêves ?", "answer": "65 %", "wrong": ["12 %", "38 %", "91 %"]},
+    "en": {"text": "In 2023, what percentage of French people would tell nobody if they won the money of their dreams?", "answer": "65%", "wrong": ["12%", "38%", "91%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Critiquejeu.info, 1 015 adultes, 12-13 septembre 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/09/120267_presentation_ifop-reves.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français quitterait sa famille en gagnant la somme de ses rêves ?", "answer": "7 %", "wrong": ["25 %", "43 %", "61 %"]},
+    "en": {"text": "In 2023, what percentage of French people would leave their family if they won the money of their dreams?", "answer": "7%", "wrong": ["25%", "43%", "61%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Critiquejeu.info, 1 015 adultes, 12-13 septembre 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/09/120267_presentation_ifop-reves.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage des travailleurs français arrêterait de travailler en gagnant la somme de ses rêves ?", "answer": "56 %", "wrong": ["13 %", "34 %", "89 %"]},
+    "en": {"text": "In 2023, what percentage of French workers would stop working if they won the money of their dreams?", "answer": "56%", "wrong": ["13%", "34%", "89%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Critiquejeu.info, 1 015 adultes, 12-13 septembre 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/09/120267_presentation_ifop-reves.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français achèterait une voiture de luxe en gagnant la somme de ses rêves ?", "answer": "21 %", "wrong": ["2 %", "48 %", "74 %"]},
+    "en": {"text": "In 2023, what percentage of French people would buy a luxury car if they won the money of their dreams?", "answer": "21%", "wrong": ["2%", "48%", "74%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Darwin Nutrition, hommes adultes, 2022", "url": "https://www.ifop.com/wp-content/uploads/2022/10/rapport_ifop_darwin_2022.09.20_compressed.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage des hommes en couple s'occupait plus souvent du barbecue que l'autre ?", "answer": "78 %", "wrong": ["17 %", "36 %", "57 %"]},
+    "en": {"text": "In 2022, what percentage of French men in a couple did the barbecue more often than their partner?", "answer": "78%", "wrong": ["17%", "36%", "57%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Darwin Nutrition, hommes adultes, 2022", "url": "https://www.ifop.com/wp-content/uploads/2022/10/rapport_ifop_darwin_2022.09.20_compressed.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage des hommes français pensait que les hommes s'occupent mieux du barbecue que les femmes ?", "answer": "46 %", "wrong": ["7 %", "26 %", "81 %"]},
+    "en": {"text": "In 2022, what percentage of French men thought men were better than women at the barbecue?", "answer": "46%", "wrong": ["7%", "26%", "81%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Darwin Nutrition, hommes adultes, 2022", "url": "https://www.ifop.com/wp-content/uploads/2022/10/rapport_ifop_darwin_2022.09.20_compressed.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage des hommes français ne mangeait jamais de viande ?", "answer": "2 %", "wrong": ["13 %", "25 %", "37 %"]},
+    "en": {"text": "In 2022, what percentage of French men never ate meat?", "answer": "2%", "wrong": ["13%", "25%", "37%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Darwin Nutrition, hommes adultes, 2022", "url": "https://www.ifop.com/wp-content/uploads/2022/10/rapport_ifop_darwin_2022.09.20_compressed.pdf"},
+    "fr": {"text": "En 2022, quelle viande les hommes français étaient-ils les plus nombreux à manger chaque semaine ?", "answer": "la volaille", "wrong": ["le bœuf", "le porc", "le veau"]},
+    "en": {"text": "In 2022, which meat did the most French men eat every week?", "answer": "poultry", "wrong": ["beef", "pork", "veal"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour Consolab, 5 026 femmes dans cinq pays, 11-15 avril 2019, et 1 013 adultes en France, 25-26 septembre 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/10/116751_result_ifop_consolab_2019.10.20.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage des Françaises en couple disait en faire plus que leur conjoint à la maison ?", "answer": "73 %", "wrong": ["16 %", "35 %", "54 %"]},
+    "en": {"text": "In 2019, what percentage of French women in a couple said they did more housework than their partner?", "answer": "73%", "wrong": ["16%", "35%", "54%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour Consolab, 5 026 femmes dans cinq pays, 11-15 avril 2019, et 1 013 adultes en France, 25-26 septembre 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/10/116751_result_ifop_consolab_2019.10.20.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage des hommes français en couple disait en faire plus que leur moitié à la maison ?", "answer": "16 %", "wrong": ["37 %", "55 %", "73 %"]},
+    "en": {"text": "In 2019, what percentage of French men in a couple said they did more housework than their partner?", "answer": "16%", "wrong": ["37%", "55%", "73%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour Consolab, 5 026 femmes dans cinq pays, 11-15 avril 2019, et 1 013 adultes en France, 25-26 septembre 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/10/116751_result_ifop_consolab_2019.10.20.pdf"},
+    "fr": {"text": "En 2019, dans lequel de ces pays les femmes en faisaient-elles le plus souvent plus que leur conjoint à la maison ?", "answer": "l'Italie", "wrong": ["la France", "l'Espagne", "l'Allemagne"]},
+    "en": {"text": "In 2019, in which of these countries did women most often do more housework than their partner?", "answer": "Italy", "wrong": ["France", "Spain", "Germany"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour Consolab, 5 026 femmes dans cinq pays, 11-15 avril 2019, et 1 013 adultes en France, 25-26 septembre 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/10/116751_result_ifop_consolab_2019.10.20.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage des Françaises en couple se disputait avec leur conjoint à propos du ménage ?", "answer": "48 %", "wrong": ["7 %", "27 %", "81 %"]},
+    "en": {"text": "In 2019, what percentage of French women in a couple argued with their partner about housework?", "answer": "48%", "wrong": ["7%", "27%", "81%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ministère de la Culture", "year": 2018, "details": "Cinquante ans de pratiques culturelles en France, enquête de 2018", "url": "https://www.culture.gouv.fr/Media/medias-creation-rapide/CE-2020-2_Cinquante-ans-de-pratiques-culturelles-en-France.pdf"},
+    "fr": {"text": "En 2018, quel pourcentage des Français de 15 ans et plus avait joué à des jeux vidéo dans l'année ?", "answer": "44 %", "wrong": ["6 %", "23 %", "78 %"]},
+    "en": {"text": "In 2018, what percentage of French people aged 15 and over had played video games that year?", "answer": "44%", "wrong": ["6%", "23%", "78%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Crédoc", "year": 2025, "details": "Baromètre du numérique 2026, Crédoc pour l'Arcep, l'Arcom, le CGE et l'ANCT, juin 2025", "url": "https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_RAPPORT.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français de 12 ans et plus avait un smartphone ?", "answer": "91 %", "wrong": ["34 %", "53 %", "72 %"]},
+    "en": {"text": "In 2025, what percentage of French people aged 12 and over had a smartphone?", "answer": "91%", "wrong": ["34%", "53%", "72%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Crédoc", "year": 2025, "details": "Baromètre du numérique 2026, Crédoc pour l'Arcep, l'Arcom, le CGE et l'ANCT, juin 2025", "url": "https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_RAPPORT.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français de 12 ans et plus payait pour utiliser une IA générative ?", "answer": "9 %", "wrong": ["28 %", "46 %", "65 %"]},
+    "en": {"text": "In 2025, what percentage of French people aged 12 and over paid to use generative AI?", "answer": "9%", "wrong": ["28%", "46%", "65%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Inserm", "year": 2023, "details": "Contexte des sexualités en France 2023, Inserm et ANRS-MIE", "url": "https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf"},
+    "fr": {"text": "En 2023, combien de partenaires sexuels les hommes français de 18 à 69 ans disaient-ils avoir eus en moyenne ?", "answer": "16", "wrong": ["4", "28", "41"]},
+    "en": {"text": "In 2023, how many sexual partners did French men aged 18 to 69 say they had had on average?", "answer": "16", "wrong": ["4", "28", "41"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Inserm", "year": 2023, "details": "Contexte des sexualités en France 2023, Inserm et ANRS-MIE", "url": "https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf"},
+    "fr": {"text": "En 2023, combien de partenaires sexuels les Françaises de 18 à 69 ans disaient-elles avoir eus en moyenne ?", "answer": "8", "wrong": ["2", "15", "23"]},
+    "en": {"text": "In 2023, how many sexual partners did French women aged 18 to 69 say they had had on average?", "answer": "8", "wrong": ["2", "15", "23"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Inserm", "year": 2023, "details": "Contexte des sexualités en France 2023, Inserm et ANRS-MIE", "url": "https://anrs.fr/wp-content/uploads/2024/11/rapp-csf-web.pdf"},
+    "fr": {"text": "En 2023, l'âge du premier rapport sexuel montait-il ou baissait-il en France ?", "answer": "il montait", "wrong": ["il baissait"]},
+    "en": {"text": "In 2023, was the age people first had sex going up or down in France?", "answer": "going up", "wrong": ["going down"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Insee", "year": 2010, "details": "Insee Première n° 1378, enquête Emploi du temps 2010", "url": "https://www.insee.fr/fr/statistiques/1280974"},
+    "fr": {"text": "En 2010, quels moments les Français trouvaient-ils les moins agréables de leur journée ?", "answer": "le travail et les études", "wrong": ["les transports", "les tâches ménagères", "les repas et le sommeil"]},
+    "en": {"text": "In 2010, which part of the day did French people enjoy least?", "answer": "work and studies", "wrong": ["transport", "housework", "meals and sleep"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Émile Durkheim", "year": 1897, "details": "Wikipédia, Le Suicide", "url": "https://fr.wikipedia.org/wiki/Le_Suicide"},
+    "fr": {"text": "Sur quel sujet Émile Durkheim a-t-il publié une grande étude de sociologie en 1897 ?", "answer": "le suicide", "wrong": ["le mariage", "l'argent", "la mode"]},
+    "en": {"text": "What was Émile Durkheim's great sociological study of 1897 about?", "answer": "suicide", "wrong": ["marriage", "money", "fashion"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Pierre Bourdieu", "year": 1979, "details": "Wikipédia, La Distinction", "url": "https://fr.wikipedia.org/wiki/La_Distinction._Critique_sociale_du_jugement"},
+    "fr": {"text": "Dans « La Distinction », qu'est-ce qui dépend surtout du milieu social, selon Pierre Bourdieu ?", "answer": "les goûts", "wrong": ["l'humour", "la mémoire", "le courage"]},
+    "en": {"text": "In \"Distinction\", what depends mostly on social background, according to Pierre Bourdieu?", "answer": "taste", "wrong": ["humour", "memory", "courage"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Stanley Milgram", "year": 1963, "details": "Wikipédia, Expérience de Milgram", "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Milgram"},
+    "fr": {"text": "Dans l'expérience de Milgram, que croyaient envoyer les participants à un inconnu ?", "answer": "des décharges électriques", "wrong": ["des lettres anonymes", "de l'argent", "des insultes"]},
+    "en": {"text": "In Milgram's experiment, what did the participants think they were giving a stranger?", "answer": "electric shocks", "wrong": ["anonymous letters", "money", "insults"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Stanley Milgram", "year": 1963, "details": "Wikipédia, Expérience de Milgram", "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Milgram"},
+    "fr": {"text": "Dans la version la plus connue de l'expérience de Milgram, quel pourcentage des participants est allé jusqu'à 450 volts ?", "answer": "65 %", "wrong": ["5 %", "24 %", "43 %"]},
+    "en": {"text": "In the best-known version of Milgram's experiment, what percentage of participants went all the way to 450 volts?", "answer": "65%", "wrong": ["5%", "24%", "43%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Philip Zimbardo", "year": 1971, "details": "Wikipédia, Expérience de Stanford", "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Stanford"},
+    "fr": {"text": "En 1971, quel lieu des étudiants jouaient-ils à recréer dans l'expérience de Stanford ?", "answer": "une prison", "wrong": ["un hôpital", "une école", "une caserne"]},
+    "en": {"text": "In 1971, what place did students recreate in the Stanford experiment?", "answer": "a prison", "wrong": ["a hospital", "a school", "a barracks"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Solomon Asch", "year": 1951, "details": "Wikipédia, Expérience de Asch", "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_Asch"},
+    "fr": {"text": "Dans l'expérience d'Asch sur le conformisme, que devaient comparer les participants ?", "answer": "des longueurs de lignes", "wrong": ["des visages", "des couleurs", "des odeurs"]},
+    "en": {"text": "In Asch's conformity experiment, what did the participants have to compare?", "answer": "the lengths of lines", "wrong": ["faces", "colours", "smells"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Stanley Milgram", "year": 1967, "details": "Wikipédia, Étude du petit monde", "url": "https://fr.wikipedia.org/wiki/%C3%89tude_du_petit_monde"},
+    "fr": {"text": "Selon l'idée du « petit monde », combien de poignées de main séparent deux inconnus ?", "answer": "6", "wrong": ["2", "15", "40"]},
+    "en": {"text": "According to the \"small world\" idea, how many degrees of separation are there between two strangers?", "answer": "6", "wrong": ["2", "15", "40"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Robin Dunbar", "year": 1992, "details": "Wikipédia, Nombre de Dunbar", "url": "https://fr.wikipedia.org/wiki/Nombre_de_Dunbar"},
+    "fr": {"text": "Selon Robin Dunbar, avec combien de personnes peut-on entretenir une vraie relation ?", "answer": "150", "wrong": ["20", "600", "1500"]},
+    "en": {"text": "According to Robin Dunbar, how many people can we have a real relationship with?", "answer": "150", "wrong": ["20", "600", "1500"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Max Weber", "year": 1905, "details": "Wikipédia, L'Éthique protestante et l'esprit du capitalisme", "url": "https://fr.wikipedia.org/wiki/L%27%C3%89thique_protestante_et_l%27esprit_du_capitalisme"},
+    "fr": {"text": "Quelle religion Max Weber a-t-il liée à l'essor du capitalisme ?", "answer": "le protestantisme", "wrong": ["le catholicisme", "le judaïsme", "le bouddhisme"]},
+    "en": {"text": "Which religion did Max Weber link to the rise of capitalism?", "answer": "Protestantism", "wrong": ["Catholicism", "Judaism", "Buddhism"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Marcel Mauss", "year": 1925, "details": "Wikipédia, Essai sur le don", "url": "https://fr.wikipedia.org/wiki/Essai_sur_le_don"},
+    "fr": {"text": "Selon Marcel Mauss, qu'est-ce qui oblige toujours à rendre quelque chose ?", "answer": "un cadeau", "wrong": ["un compliment", "un secret", "une insulte"]},
+    "en": {"text": "According to Marcel Mauss, what always makes us give something back?", "answer": "a gift", "wrong": ["a compliment", "a secret", "an insult"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Scott Feld", "year": 1991, "details": "Wikipédia, Paradoxe de l'amitié", "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_l%27amiti%C3%A9"},
+    "fr": {"text": "Selon le « paradoxe de l'amitié », qu'est-ce que nos amis ont en moyenne plus que nous ?", "answer": "des amis", "wrong": ["de l'argent", "des ennemis", "du temps libre"]},
+    "en": {"text": "According to the \"friendship paradox\", what do our friends have more of than we do, on average?", "answer": "friends", "wrong": ["money", "enemies", "free time"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Auguste Comte", "year": 1839, "details": "Wikipédia, Auguste Comte", "url": "https://fr.wikipedia.org/wiki/Auguste_Comte"},
+    "fr": {"text": "Quel philosophe français a rendu célèbre le mot « sociologie » au 19e siècle ?", "answer": "Auguste Comte", "wrong": ["Voltaire", "Jean-Paul Sartre", "René Descartes"]},
+    "en": {"text": "Which French philosopher made the word \"sociology\" famous in the 19th century?", "answer": "Auguste Comte", "wrong": ["Voltaire", "Jean-Paul Sartre", "René Descartes"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Robert Rosenthal", "year": 1968, "details": "Wikipédia, Effet Pygmalion", "url": "https://fr.wikipedia.org/wiki/Effet_Pygmalion"},
+    "fr": {"text": "Dans l'étude sur l'effet Pygmalion, qu'est-ce qui a fait progresser des élèves pris au hasard ?", "answer": "leur prof les croyait doués", "wrong": ["ils dormaient plus", "ils étaient payés", "ils changeaient d'école"]},
+    "en": {"text": "In the Pygmalion effect study, what made randomly chosen pupils improve?", "answer": "their teacher thought they were gifted", "wrong": ["they slept more", "they were paid", "they changed schools"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "John Darley et Bibb Latané", "year": 1968, "details": "Wikipédia, Effet du témoin", "url": "https://fr.wikipedia.org/wiki/Effet_du_t%C3%A9moin"},
+    "fr": {"text": "Selon « l'effet du témoin », quand aide-t-on le moins une personne en danger ?", "answer": "quand il y a du monde", "wrong": ["quand on est seul", "quand il pleut", "quand on est en retard"]},
+    "en": {"text": "According to the \"bystander effect\", when are we least likely to help someone in danger?", "answer": "when there are other people around", "wrong": ["when we are alone", "when it rains", "when we are late"]}
+  },
+  {
+    "level": 1,
+    "study": {"by": "Walter Mischel", "year": 1972, "details": "Wikipédia, Test du marshmallow", "url": "https://fr.wikipedia.org/wiki/Test_du_marshmallow"},
+    "fr": {"text": "Dans une expérience célèbre, quelle friandise des enfants devaient-ils attendre avant de manger ?", "answer": "un marshmallow", "wrong": ["un chou de Bruxelles", "une huître", "un oignon"]},
+    "en": {"text": "In a famous experiment, which sweet did children have to wait before eating?", "answer": "a marshmallow", "wrong": ["a Brussels sprout", "an oyster", "an onion"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Michel Foucault", "year": 1975, "details": "Wikipédia, Surveiller et punir", "url": "https://fr.wikipedia.org/wiki/Surveiller_et_punir"},
+    "fr": {"text": "Dans « Surveiller et punir », de quel lieu Michel Foucault raconte-t-il la naissance ?", "answer": "la prison", "wrong": ["l'hôpital", "l'usine", "le supermarché"]},
+    "en": {"text": "In \"Discipline and Punish\", which place's birth does Michel Foucault describe?", "answer": "the prison", "wrong": ["the hospital", "the factory", "the supermarket"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Simone de Beauvoir", "year": 1949, "details": "Wikipédia, Le Deuxième Sexe", "url": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe"},
+    "fr": {"text": "Qui a écrit « On ne naît pas femme : on le devient » ?", "answer": "Simone de Beauvoir", "wrong": ["Colette", "George Sand", "Simone Veil"]},
+    "en": {"text": "Who wrote \"One is not born, but rather becomes, a woman\"?", "answer": "Simone de Beauvoir", "wrong": ["Colette", "George Sand", "Simone Veil"]}
+  },
+  {
+    "level": 1,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Tousaulit.com, 1 014 adultes, 20-21 avril 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/05/118071-presentation-v3.pdf"},
+    "fr": {"text": "En 2021, qu'est-ce que plus de la moitié des Français regardaient au lit presque tous les jours ?", "answer": "leur téléphone", "wrong": ["leur grille-pain", "leur avis d'impôt", "leur vélo"]},
+    "en": {"text": "In 2021, what did more than half of French people look at in bed almost every day?", "answer": "their phone", "wrong": ["their toaster", "their tax bill", "their bike"]}
+  },
+  {
+    "level": 1,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "En France, quelle couleur de chat est censée porter malheur ?", "answer": "noir", "wrong": ["blanc", "roux", "gris"]},
+    "en": {"text": "In France, what colour of cat is said to bring bad luck?", "answer": "black", "wrong": ["white", "ginger", "grey"]}
+  },
+  {
+    "level": 1,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour Esteban Frederic, 1 012 adultes, 28-29 avril 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/rapport_ifop_astrologie_2022.03.28.pdf"},
+    "fr": {"text": "Combien de feuilles a le trèfle qui porte bonheur ?", "answer": "quatre", "wrong": ["une", "douze", "cinquante"]},
+    "en": {"text": "How many leaves does a lucky clover have?", "answer": "four", "wrong": ["one", "twelve", "fifty"]}
+  },
+  {
+    "level": 1,
+    "study": {"by": "Ifop", "year": 2021, "details": "Ifop pour Les Dénicheurs, 1 012 adultes, 23-24 novembre 2021", "url": "https://www.ifop.com/wp-content/uploads/2021/12/118584_ppt_Noel_2021.pdf"},
+    "fr": {"text": "En 2021, que 9 Français sur 10 comptaient-ils offrir en décembre ?", "answer": "des cadeaux de Noël", "wrong": ["des œufs de Pâques", "du muguet", "des citrouilles"]},
+    "en": {"text": "In 2021, what did 9 out of 10 French people plan to give in December?", "answer": "Christmas presents", "wrong": ["Easter eggs", "lily of the valley", "pumpkins"]}
+  },
+  {
+    "level": 3,
     "study": {"by": "Eurostat", "year": 2025, "details": "Age moyen estimé des jeunes quand ils quittent le domicile parental, yth_demo_030?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table?lang=fr"},
     "fr": {"text": "En France, en 2025, à quel âge en moyenne quittait-on le domicile de ses parents ?", "answer": "24 ans", "wrong": ["21 ans", "27 ans", "30 ans"]},
     "en": {"text": "In France in 2025, at what age did people leave their parents' home on average?", "answer": "24", "wrong": ["21", "27", "30"]}
