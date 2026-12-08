@@ -30,11 +30,7 @@ export function TopBar({
   return (
     <div className={locked ? "top locked" : "top"}>
       <span className="progress">
-        {mixed && (
-          <span className="icon" data-flat data-dry={CREME} data-wet={ink}>
-            <GameIcon game={game} />
-          </span>
-        )}
+        {mixed && <GameIcon game={game} dry={CREME} wet={ink} />}
         <span>
           <Wet dry={CREME} wet={ink}>
             {progress(state.turn + 1, state.turns.length)}
