@@ -150,6 +150,22 @@ dialog::backdrop{display:none}
 .top.locked button{visibility:hidden}
 .ask .rule{margin:12px 0 0}
 .ask .rule.alone{margin:0;font-size:25px;font-weight:700;line-height:1.2}
+#play.race.s4 .ask{margin-top:0;padding-top:26px}
+#play .say{margin:0;font-size:26px;font-weight:700;line-height:1.2}
+#pass{margin-top:auto;padding-top:14px;font-size:15px}
+#play.race #pass+.answers{margin-top:0;padding-top:10px}
+.racing{list-style:none;margin:4px 0 8px;font:400 40px/1.15 var(--display)}
+.racing.many{font-size:31px}
+.racing .nm{display:block}
+#play.asking .ask{padding-top:clamp(20px,4vh,36px)}
+#play.asking #who{margin-top:clamp(18px,3vh,28px)}
+#play.asking .pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+#play.asking .nm{display:block}
+@media (min-height:701px){#play.asking #stake{font-size:94px}}
+#play.asking .pairs button{padding:6px 12px}
+#play.asking .pairs button:last-child:nth-child(odd){grid-column:span 2}
+#play.asking .answers button{transition:opacity .15s}
+#play.asking .answers button:disabled{opacity:.35;cursor:default}
 .ask h2.theme{font-size:40px}
 .answers.acts{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
 .acts button{font:400 26px/1 var(--display);text-align:center;transition:opacity .15s}
@@ -231,6 +247,11 @@ a.source{padding:11px 0}
 #win .sub:is(.long,:has(.source))+.mid svg{height:32vh}
 }
 @media (max-height:600px){
+#play .say{font-size:20px}
+#pass{font-size:14px;padding-top:8px}
+#play.race #pass+.answers{padding-top:6px}
+.racing{font-size:30px}
+.racing.many{font-size:20px}
 #play .col{padding-top:6px;padding-bottom:calc(14px + env(safe-area-inset-bottom))}
 #who{font-size:34px;margin-top:24px}
 .ask{padding-top:6px}

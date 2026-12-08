@@ -5,6 +5,7 @@ import { COPY } from "@/game/copy";
 import {
   CATEGORIES,
   type Category,
+  countCards,
   COUNTS,
   type Deck,
   type GameId,
@@ -17,6 +18,7 @@ import {
   MODE_IDS,
   MODES,
   type ModeId,
+  SORTED,
 } from "@/game/rules";
 import { type Action, canAdd } from "@/game/state";
 import { shake } from "@/lib/motion";
@@ -58,9 +60,9 @@ export function SetupScreen({
   const gamesDialog = useRef<HTMLDialogElement>(null);
   const [added, setAdded] = useState("");
   const missing = MIN_PLAYERS - names.length;
-  const quiz = decks.find((d) => d.game === "quiz");
+  const sorted = decks.filter((d) => SORTED.includes(d.game));
   /** A round of the quiz alone is a question. */
-  const unit = quiz && games.length === 1 ? "question" : "tour";
+  const unit = games.length === 1 && games[0] === "quiz" ? "question" : "tour";
   const all = categories.length === CATEGORIES.length;
   const full = names.length >= MAX_PLAYERS;
 
@@ -200,7 +202,7 @@ export function SetupScreen({
                     : COPY.fr.games[games[0]].name.toLowerCase()}
                 </span>
               </button>
-              {quiz && (
+              {sorted.length > 0 && (
                 <button
                   className="open"
                   id="openCats"
@@ -227,7 +229,7 @@ export function SetupScreen({
       <CategoriesDialog
         ref={categoriesDialog}
         categories={categories}
-        available={quiz?.cards.length ?? 0}
+        available={countCards(sorted)}
         dispatch={dispatch}
       />
       <GamesDialog ref={gamesDialog} games={games} decks={decks} dispatch={dispatch} />

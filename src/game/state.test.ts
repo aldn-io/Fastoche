@@ -9,6 +9,7 @@ import {
   type GameId,
   GAMES,
   isFigure,
+  isOpen,
   LEVELS,
   MODES,
   type ModeId,
@@ -16,7 +17,7 @@ import {
   type Question,
   RIGHT,
 } from "./rules";
-import { type Action, currentTurn, INITIAL, reducer, stake, type State } from "./state";
+import { type Action, currentTurn, INITIAL, reducer, rivals, stake, type State } from "./state";
 import { THEMES } from "./themes";
 
 const play = (s: State, ...actions: Action[]) => actions.reduce(reducer, s);
@@ -121,9 +122,9 @@ test("names: no duplicate, 16 at most", () => {
 });
 
 test("the games switched on share the rounds, and no card comes up twice", () => {
-  const turns = deal(all(...GAMES), 50);
+  const turns = deal(all(...GAMES), 60);
   for (const game of GAMES) expect(turns.filter((t) => t.game === game)).toHaveLength(10);
-  expect(new Set(turns.map((t) => t.card)).size).toBe(50);
+  expect(new Set(turns.map((t) => t.card)).size).toBe(60);
 });
 
 test("every game alone is enough for the longest game, and mixes can use all their cards", () => {
@@ -181,4 +182,47 @@ test("a round for everyone takes nobody's turn", () => {
   const turns = [quizzed, figure, quizzed];
   const s = play(start("fastoche"), { type: "start", turns }, right, { type: "reveal" }, { type: "next" });
   expect(play(s, { type: "losers", players: [0] })).toMatchObject({ turn: 2, player: 1 });
+});
+
+test("the first to answer hands out the stake, even in Fastoche, and nobody drinks without a winner", () => {
+  const s = start("fastoche", undefined, "first");
+  const n = stake(s);
+  expect(play(s, { type: "first", player: null })).toMatchObject({ screen: "play", turn: 1, player: 0 });
+  const [winner, other] = rivals(s, 0);
+  const giving = play(s, { type: "first", player: winner });
+  expect(giving).toMatchObject({ screen: "give", player: winner });
+  const given = s.players.map((_, i) => (i === other ? n : 0));
+  const after = play(giving, { type: "give", given });
+  expect(after).toMatchObject({ screen: "play", turn: 1, player: 0, picked: null });
+  expect(after.players.map((p) => p.drunk)).toEqual(given);
+  expect(after.players[winner].given).toBe(n);
+});
+
+test("two to seven players race, everyone as often, with one left to read", () => {
+  for (const size of [3, 4, 5, 8, 16]) {
+    const s = start("fastoche", Array.from({ length: size }, (_, i) => `J${i}`), "first");
+    const races = s.players.map(() => 0);
+    s.turns.forEach((_, turn) => {
+      const drawn = rivals(s, turn);
+      expect(new Set(drawn).size).toBe(drawn.length);
+      expect(drawn.length).toBeGreaterThanOrEqual(2);
+      expect(drawn.length).toBeLessThanOrEqual(Math.min(7, size - 1));
+      for (const i of drawn) races[i]++;
+    });
+    expect(Math.max(...races) - Math.min(...races)).toBeLessThanOrEqual(1);
+    const out = s.players.findIndex((_, i) => !rivals(s, 0).includes(i));
+    expect(play(s, { type: "first", player: out })).toBe(s);
+  }
+  expect(countCards(decks(["first"], QUESTIONS, THEMES, LEVELS, CATEGORIES, 2))).toBe(0);
+});
+
+test("whoever has just played reads the next race", () => {
+  const turns = deal(all("quiz", "first"), 2).toSorted((a) => (a.game === "quiz" ? -1 : 1));
+  expect(rivals(play(start("fastoche"), { type: "start", turns }), 1).toSorted()).toEqual([1, 2]);
+});
+
+test("a question to race on makes sense without its choices", () => {
+  const open = QUESTIONS.filter(isOpen);
+  expect(open.length).toBeGreaterThan(300);
+  for (const q of open) expect(q.fr.text).not.toMatch(/ ces |parmi|lequel|laquelle|vrai ou faux|-t-il/i);
 });

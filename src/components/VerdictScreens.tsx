@@ -13,6 +13,7 @@ function nextLabel(state: State) {
   const t = COPY[state.lang];
   const next = state.turn + 1;
   if (next >= state.turns.length) return t.results;
+  if (state.turns[next].game === "first") return t.games.first.name;
   if (isShared(state.turns[next])) return t.everyonesTurn;
   return t.turnOf(state.players[playerAt(state, next)].name);
 }

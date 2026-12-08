@@ -15,7 +15,7 @@ export function CategoriesDialog({
 }: {
   ref: RefObject<HTMLDialogElement | null>;
   categories: readonly Category[];
-  /** Quiz questions left with the levels and categories chosen. */
+  /** Questions left with the levels and categories chosen. */
   available: number;
   dispatch: Dispatch<Action>;
 }) {

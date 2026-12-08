@@ -81,7 +81,9 @@ export function GiveScreen({
           <Wet dry={CREME} wet={ink}>
             {t.whoDrinks}
           </Wet>
-          {game === "quiz" && <Source question={card} lang={state.lang} dry={CREME} wet={ink} />}
+          {(game === "quiz" || game === "first") && (
+            <Source question={card} lang={state.lang} dry={CREME} wet={ink} />
+          )}
         </p>
         <ul
           ref={list}

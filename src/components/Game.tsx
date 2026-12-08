@@ -12,6 +12,7 @@ import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
 import { PartyScreen } from "./PartyScreen";
 import { QuestionScreen } from "./QuestionScreen";
+import { RaceScreen } from "./RaceScreen";
 import { SetupScreen } from "./SetupScreen";
 import { Glass } from "./ui";
 import { MissScreen, WinScreen } from "./VerdictScreens";
@@ -27,7 +28,7 @@ export function Game() {
     if (names !== INITIAL.names) saveNames(names);
   }, [names]);
 
-  const chosen = decks(state.games, QUESTIONS, THEMES, state.levels, state.categories);
+  const chosen = decks(state.games, QUESTIONS, THEMES, state.levels, state.categories, names.length);
   const available = countCards(chosen);
   const count = playableCount(available, state.count);
   const turn = screen === "play" ? currentTurn(state) : null;
@@ -62,7 +63,10 @@ export function Game() {
         />
       )}
       {turn?.game === "quiz" && <QuestionScreen state={state} turn={turn} dispatch={dispatch} />}
-      {turn && turn.game !== "quiz" && (
+      {turn?.game === "first" && (
+        <RaceScreen key={state.turn} state={state} turn={turn} dispatch={dispatch} />
+      )}
+      {turn && turn.game !== "quiz" && turn.game !== "first" && (
         <PartyScreen key={state.turn} state={state} turn={turn} dispatch={dispatch} />
       )}
       {screen === "miss" && <MissScreen state={state} onNext={next} />}

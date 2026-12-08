@@ -82,28 +82,38 @@ export interface Theme {
 }
 
 /** What a round can be. */
-export const GAMES = ["quiz", "seconds", "potato", "figure", "bid"] as const;
+export const GAMES = ["quiz", "seconds", "potato", "figure", "bid", "first"] as const;
 export type GameId = (typeof GAMES)[number];
 
 /** How long the clock runs, in seconds, for the games that show one. */
 export const CLOCK = { seconds: 7, bid: 30 } as const;
 
-/** A round as it is played. A quiz question comes with its answers in the order shown. */
+/** How many can race each other in « Qui le premier »: from 2 up to this, or to all but the reader. */
+export const MAX_RIVALS = 7;
+
+/**
+ * A round as it is played. A quiz question comes with its answers in the order shown, a race with an
+ * order of players (from 0 to MAX_PLAYERS - 1) to draw the rivals from and, from 0 to 1, how many of
+ * the ones possible to draw.
+ */
 export type Turn =
   | { game: "quiz"; card: Question; choices: readonly Choice[] }
   | { game: "figure"; card: Question }
+  | { game: "first"; card: Question; order: readonly number[]; crowd: number }
   | { game: "seconds"; card: Theme }
   | { game: "potato"; card: Theme }
   | { game: "bid"; card: Theme };
 export type Card = Question | Theme;
 
-/** Whether a round is for everyone at once: it is then nobody's turn. */
-export const isShared = ({ game }: Turn) => game === "figure" || game === "bid";
+/** Whether a round is for several players at once: it is then nobody's turn. */
+export const isShared = ({ game }: Turn) =>
+  game === "figure" || game === "bid" || game === "first";
 
 /** A game, and what it can be played with. */
 export type Deck =
   | { game: "quiz"; cards: readonly Question[] }
   | { game: "figure"; cards: readonly Question[] }
+  | { game: "first"; cards: readonly Question[] }
   | { game: "seconds" | "potato" | "bid"; cards: readonly Theme[] };
 
 export const NUIT = "#0E1F47";
@@ -172,16 +182,49 @@ export const isFigure = ({ study, fr }: Question) =>
   [fr.answer, ...fr.wrong].every((a) => NUMBER.test(a)) &&
   (study !== undefined || /^(En quelle année|Quand) /.test(fr.text));
 
-/** What each game switched on is played with. The categories only sort the quiz. */
+/** « Lequel de ces pays… », « Quel pays n'a pas… ». */
+const NEEDS_CHOICES =
+  /(?<!\p{L})(ces|parmi|lequel|laquelle|lesquels|lesquelles|suivante?s?|ne|n['’]\p{L}+)(?!\p{L})|vrai ou faux|following|of these/iu;
+
+/** What can follow « peut me dire… »: the question word comes first, and no « a-t-il ». */
+const FOLLOWS =
+  /^(qui|que|quel(le)?s?|comment|combien|où|((à|de|dans|en|sur|sous|par|avec|pour|contre|chez|vers) (qui|quoi|quel(le)?s?|combien)))(?!\p{L})(?!.*-(t-)?(ils?|elles?|on)(?!\p{L}))/iu;
+
+/**
+ * Whether it can be read out loud as the end of a sentence and answered without seeing the choices:
+ * a short question and answer, no exact figure, and nothing only a specialist knows, or most races would have no
+ * winner.
+ */
+export const isOpen = ({ level, study, fr, en }: Question) =>
+  level < 5 &&
+  study === undefined &&
+  fr.wrong.length > 1 &&
+  fr.answer.length <= 30 &&
+  Math.max(fr.text.length, en?.text.length ?? 0) <= 110 &&
+  !/\d{3}|%/.test(fr.answer) &&
+  FOLLOWS.test(fr.text) &&
+  !NEEDS_CHOICES.test(fr.text) &&
+  !NEEDS_CHOICES.test(en?.text ?? "");
+
+/** The games the categories sort. */
+export const SORTED: readonly GameId[] = ["quiz", "first"];
+
+/** What each game switched on is played with. A race takes two rivals and a reader. */
 export const decks = (
   games: readonly GameId[],
   questions: readonly Question[],
   themes: readonly Theme[],
   levels: readonly Level[],
   categories: readonly Category[],
+  players = MAX_PLAYERS,
 ): Deck[] =>
   games.map((game) => {
     if (game === "quiz") return { game, cards: choose(questions, levels, categories) };
+    if (game === "first")
+      return {
+        game,
+        cards: players === MIN_PLAYERS ? [] : choose(questions, levels, categories).filter(isOpen),
+      };
     if (game === "figure")
       return { game, cards: choose(questions, levels, CATEGORIES).filter(isFigure) };
     return { game, cards: themes.filter((t) => levels.includes(t.level)) };
@@ -215,6 +258,13 @@ const toTurns = (deck: Deck, seen: ReadonlySet<Card>): Turn[] => {
       game: "quiz",
       card,
       choices: shuffle([RIGHT, ...card.fr.wrong.map((_, i) => i + 1)]),
+    }));
+  if (deck.game === "first")
+    return pile(deck.cards, seen).map((card) => ({
+      game: "first",
+      card,
+      order: shuffle(Array.from({ length: MAX_PLAYERS }, (_, i) => i)),
+      crowd: Math.random(),
     }));
   if (deck.game === "figure")
     return pile(deck.cards, seen).map((card) => ({ game: "figure", card }));

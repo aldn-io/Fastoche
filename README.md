@@ -15,7 +15,7 @@ There are five levels of question and two modes, which set what a question is wo
 - **Fastoche**: the easier the question, the more it costs to get it wrong. A right answer costs nothing.
 - **Balèze**: the harder the question, the more a miss costs, but a right answer lets you hand out that amount to the other players.
 
-A game is a quiz by default. Under Jeux on the home screen, four other games can be mixed in or replace it; the ones switched on share the rounds equally:
+A game is a quiz by default. Under Jeux on the home screen, five other games can be mixed in or replace it; the ones switched on share the rounds equally:
 
 | Game | How it goes |
 | --- | --- |
@@ -23,13 +23,14 @@ A game is a quiz by default. Under Jeux on the home screen, four other games can
 | Patate chaude | Name something that fits the theme and pass the phone, which blows up after 15 to 40 seconds. Whoever holds it loses the round. |
 | Juste chiffre | Everyone calls out a number or a year. The furthest off loses the round. |
 | Enchères | Bet on how many things you can name in 30 seconds. The highest bid plays, and a bet won always hands out the stake. |
+| Qui le premier | The game draws two to seven players. Someone else holds the phone, reads them the question and sees the answer. The first one right hands out the stake. From 3 players. |
 
 They use the same levels and stakes.
 
 The screen fills up with what is at stake, so everyone sees it before reading the question.
 
 - 2 to 16 players, who answer in turn.
-- Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz. No question or theme comes up twice in a game, and a replay starts with the ones not asked yet.
+- Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz and Qui le premier. No question or theme comes up twice in a game, and a replay starts with the ones not asked yet.
 - About 1500 questions with shuffled answers, across geography, history, science, film, food, sport and more.
 - On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
 - The game is played upright: a phone held sideways is asked to turn back.
@@ -95,7 +96,7 @@ The themes of 7 secondes, Patate chaude and Enchères are in `src/game/themes.js
 
 `n` is how many to name in 7 seconds. Write them to read after a number ("Cite 3 fromages qui puent"), and choose ones with plenty of answers: Patate chaude goes round the whole group.
 
-Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`).
+Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`). Qui le premier takes the ones that can follow « peut me dire… » and make sense without their choices, up to Difficile (`isOpen`).
 
 ## Credits
 
