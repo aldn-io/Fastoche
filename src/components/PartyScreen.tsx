@@ -2,7 +2,7 @@
 
 import { type Dispatch, useEffect, useRef, useState } from "react";
 import { COPY, type PartyId } from "@/game/copy";
-import { CLOCK, CREME, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
+import { CLOCK, CREME, isShared, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
 import { type Action, currentPlayer, stake, type State } from "@/game/state";
 import { useAwake, useClock } from "@/lib/clock";
 import { between, mark, useMeasure } from "@/lib/layout";
@@ -84,6 +84,9 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
   const { color, ink } = LEVEL[card.level];
   const bright = ink === CREME ? CREME : color;
   const sips = stake(state);
+  let who = currentPlayer(state).name;
+  if (isShared(turn)) who = t.everyone;
+  if (game === "potato") who = t.starts(who);
   let title = "";
   if (game === "figure") title = (card[state.lang] ?? card.fr).text;
   if (game === "bid") title = capitalize(card[state.lang]);
@@ -101,7 +104,7 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
         <TopBar state={state} ink={ink} dispatch={dispatch} />
         <FitTitle id="who">
           <Wet dry={bright} wet={ink}>
-            {currentPlayer(state).name}
+            {who}
           </Wet>
         </FitTitle>
         <div className="ask" id="ask">

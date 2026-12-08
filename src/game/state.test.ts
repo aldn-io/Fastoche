@@ -150,13 +150,13 @@ test("a figure to guess is a number, and not one everybody knows", () => {
   }
 });
 
-test("the losers of a round drink the stake, once, and the next player is up", () => {
+test("the losers of a round drink the stake, once, and the next round comes", () => {
   for (const game of ["potato", "figure"] as const) {
     const s = start("fastoche", undefined, game);
     const n = stake(s);
     expect(play(s, { type: "losers", players: [] })).toBe(s);
     const after = play(s, { type: "losers", players: [0, 2] });
-    expect(after).toMatchObject({ screen: "play", turn: 1, player: 1 });
+    expect(after).toMatchObject({ screen: "play", turn: 1, player: game === "potato" ? 1 : 0 });
     expect(after.players.map((p) => p.drunk)).toEqual([n, 0, n]);
   }
   const quizzed = start("fastoche");
@@ -170,7 +170,15 @@ test("the highest bidder plays, and hands out what they win even in Fastoche", (
   const giving = play(s, right, { type: "reveal" });
   expect(giving.screen).toBe("give");
   const after = play(giving, { type: "give", given: [n, 0, 0] });
-  expect(after).toMatchObject({ turn: 1, player: 1 });
+  expect(after).toMatchObject({ turn: 1, player: 0 });
   expect(after.players.map((p) => [p.drunk, p.given])).toEqual([[n, 0], [0, 0], [0, n]]);
   expect(currentTurn(after).game).toBe("bid");
+});
+
+test("a round for everyone takes nobody's turn", () => {
+  const [quizzed] = deal(all("quiz"), 1);
+  const [figure] = deal(all("figure"), 1);
+  const turns = [quizzed, figure, quizzed];
+  const s = play(start("fastoche"), { type: "start", turns }, right, { type: "reveal" }, { type: "next" });
+  expect(play(s, { type: "losers", players: [0] })).toMatchObject({ turn: 2, player: 1 });
 });

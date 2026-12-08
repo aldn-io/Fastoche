@@ -97,6 +97,9 @@ export type Turn =
   | { game: "bid"; card: Theme };
 export type Card = Question | Theme;
 
+/** Whether a round is for everyone at once: it is then nobody's turn. */
+export const isShared = ({ game }: Turn) => game === "figure" || game === "bid";
+
 /** A game, and what it can be played with. */
 export type Deck =
   | { game: "quiz"; cards: readonly Question[] }
