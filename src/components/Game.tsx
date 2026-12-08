@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useReducer } from "react";
+import { useEffect, useMemo, useReducer } from "react";
 import { COPY } from "@/game/copy";
-import { QUESTIONS } from "@/game/questions";
-import { countCards, deal, decks, NUIT, playableCount } from "@/game/rules";
+import { ASKING, countCards, deal, decks, NUIT, playableCount } from "@/game/rules";
 import { currentTurn, INITIAL, reducer } from "@/game/state";
 import { THEMES } from "@/game/themes";
 import { loadNames, saveNames } from "@/lib/names";
+import { useQuestions } from "@/lib/questions";
 import { followTilt } from "@/lib/tilt";
 import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
@@ -19,7 +19,8 @@ import { MissScreen, WinScreen } from "./VerdictScreens";
 
 export function Game() {
   const [state, dispatch] = useReducer(reducer, INITIAL);
-  const { screen, names } = state;
+  const { screen, names, games, levels, categories } = state;
+  const questions = useQuestions();
 
   useEffect(() => {
     dispatch({ type: "restore", names: loadNames() });
@@ -28,9 +29,14 @@ export function Game() {
     if (names !== INITIAL.names) saveNames(names);
   }, [names]);
 
-  const chosen = decks(state.games, QUESTIONS, THEMES, state.levels, state.categories, names.length);
-  const available = countCards(chosen);
-  const count = playableCount(available, state.count);
+  // Thousands of questions to go through: only when a choice changes, not at every round.
+  const chosen = useMemo(
+    () => decks(games, questions ?? [], THEMES, levels, categories, names.length),
+    [games, questions, levels, categories, names.length],
+  );
+  const available = useMemo(() => countCards(chosen), [chosen]);
+  const loading = !questions && games.some((g) => ASKING.includes(g));
+  const count = loading ? state.count : playableCount(available, state.count);
   const turn = screen === "play" ? currentTurn(state) : null;
   const start = () => {
     followTilt();
@@ -57,6 +63,7 @@ export function Game() {
           count={count}
           categories={state.categories}
           available={available}
+          loading={loading}
           focus={state.players.length > 0}
           dispatch={dispatch}
           onStart={start}

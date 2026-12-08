@@ -1,6 +1,8 @@
 import { expect, test } from "vitest";
-import { QUESTIONS } from "./questions";
+import { loadQuestions } from "./questions";
 import { CATEGORIES, COUNTS, LEVELS, SOURCES } from "./rules";
+
+const QUESTIONS = await loadQuestions();
 
 test("every question has a known level and category, and different answers, as many in each language", () => {
   for (const q of QUESTIONS) {

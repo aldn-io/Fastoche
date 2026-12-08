@@ -1,0 +1,800 @@
+[
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour la Fédération des entreprises de boulangerie, 1 009 adultes, 28 février-1er mars 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/03/116250-Rapport.pdf"},
+    "fr": {"text": "En 2019, quel pourcentage de Français disait « pain au chocolat » plutôt que « chocolatine » ?", "answer": "84 %", "wrong": ["51 %", "66 %", "97 %"]},
+    "en": {"text": "In 2019, what percentage of French people said “pain au chocolat” rather than “chocolatine”?", "answer": "84%", "wrong": ["51%", "66%", "97%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour la Fédération des entreprises de boulangerie, 1 009 adultes, 28 février-1er mars 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/03/116250-Rapport.pdf"},
+    "fr": {"text": "Dans quelle région une majorité d'habitants dit-elle « chocolatine » ?", "answer": "la Nouvelle-Aquitaine", "wrong": ["la Bretagne", "le Grand Est", "la Normandie"]},
+    "en": {"text": "In which French region do most people say “chocolatine” for a pain au chocolat?", "answer": "Nouvelle-Aquitaine", "wrong": ["Brittany", "Grand Est", "Normandy"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2018, "details": "Ifop pour la Fédération des entreprises de boulangerie, avril 2018", "url": "https://www.ifop.com/wp-content/uploads/2018/06/115400-rapport.pdf"},
+    "fr": {"text": "En 2018, quelle pâtisserie les Français citaient-ils en premier comme leur préférée ?", "answer": "le gâteau au chocolat", "wrong": ["le mille-feuille", "le Paris-Brest", "le baba au rhum"]},
+    "en": {"text": "In 2018, which pastry did French people name first as their favourite?", "answer": "chocolate cake", "wrong": ["mille-feuille", "Paris-Brest", "rum baba"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2019, "details": "Ifop pour la Fédération des entreprises de boulangerie, 1 007 adultes, 10-12 avril 2019", "url": "https://www.ifop.com/wp-content/uploads/2019/05/feb-le-croissant-et-les-francais-rapport-ifop-2105.pdf"},
+    "fr": {"text": "En 2019, quelle viennoiserie les Français étaient-ils les plus nombreux à manger ?", "answer": "le croissant", "wrong": ["le pain au chocolat", "la brioche", "le pain aux raisins"]},
+    "en": {"text": "In 2019, which pastry did the most French people eat?", "answer": "the croissant", "wrong": ["the pain au chocolat", "brioche", "the pain aux raisins"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour le Journal du Dimanche, 1 002 adultes, janvier 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/01/119698-Rapport.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français était prêt à payer une baguette 1,50 € ?", "answer": "31 %", "wrong": ["9 %", "53 %", "74 %"]},
+    "en": {"text": "In 2023, what percentage of French people were ready to pay €1.50 for a baguette?", "answer": "31%", "wrong": ["9%", "53%", "74%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour XloveCam, 5 039 adultes dans cinq pays, 21-27 juin 2022", "url": "https://www.ifop.com/wp-content/uploads/2022/09/Infographie_Ifop_Hygiene_04.07.2022.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage d'hommes français disait changer de caleçon tous les jours ?", "answer": "73 %", "wrong": ["38 %", "55 %", "94 %"]},
+    "en": {"text": "In 2022, what percentage of French men said they changed their underpants every day?", "answer": "73%", "wrong": ["38%", "55%", "94%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Diogène-France.fr, 2 005 adultes, 31 janvier-3 février 2020 (1951 : Ifop pour Elle)", "url": "https://www.ifop.com/wp-content/uploads/2020/02/Rapport_Ifop_Diogene_2020.02.25c.pdf"},
+    "fr": {"text": "En 1951, quel pourcentage de Françaises disait changer de culotte tous les jours ?", "answer": "17 %", "wrong": ["39 %", "61 %", "83 %"]},
+    "en": {"text": "In 1951, what percentage of French women said they changed their knickers every day?", "answer": "17%", "wrong": ["39%", "61%", "83%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop pour XloveCam, 5 039 adultes dans cinq pays, 21-27 juin 2022", "url": "https://www.ifop.com/wp-content/uploads/2022/09/Infographie_Ifop_Hygiene_04.07.2022.pdf"},
+    "fr": {"text": "En 2022, dans lequel de ces pays disait-on le moins se laver tous les jours ?", "answer": "l'Italie", "wrong": ["la France", "l'Allemagne", "l'Espagne"]},
+    "en": {"text": "In 2022, in which of these countries did the fewest people say they washed every day?", "answer": "Italy", "wrong": ["France", "Germany", "Spain"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Diogène-France.fr, 2 005 adultes, 31 janvier-3 février 2020 (1951 : Ifop pour Elle)", "url": "https://www.ifop.com/wp-content/uploads/2020/02/Rapport_Ifop_Diogene_2020.02.25c.pdf"},
+    "fr": {"text": "En 2020, quel pourcentage de Français disait toujours se laver les mains après les toilettes ?", "answer": "71 %", "wrong": ["34 %", "52 %", "93 %"]},
+    "en": {"text": "In 2020, what percentage of French people said they always washed their hands after using the toilet?", "answer": "71%", "wrong": ["34%", "52%", "93%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Diogène-France.fr, 2 005 adultes, 31 janvier-3 février 2020 (1951 : Ifop pour Elle)", "url": "https://www.ifop.com/wp-content/uploads/2020/02/Rapport_Ifop_Diogene_2020.02.25c.pdf"},
+    "fr": {"text": "En février 2020, quel pourcentage de Français disait se laver entièrement chaque jour ?", "answer": "76 %", "wrong": ["41 %", "58 %", "95 %"]},
+    "en": {"text": "In February 2020, what percentage of French people said they washed their whole body every day?", "answer": "76%", "wrong": ["41%", "58%", "95%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour AMB-USA.fr, 1 018 adultes en France, 26-27 janvier 2023, et 1 113 aux États-Unis, 18-20 janvier 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/06/119728-Presentation-Volet-Croyances.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français disait croire aux fantômes ?", "answer": "24 %", "wrong": ["6 %", "43 %", "62 %"]},
+    "en": {"text": "In 2023, what percentage of French people said they believed in ghosts?", "answer": "24%", "wrong": ["6%", "43%", "62%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour AMB-USA.fr, 1 018 adultes en France, 26-27 janvier 2023, et 1 113 aux États-Unis, 18-20 janvier 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/06/119728-Presentation-Volet-Croyances.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage d'Américains disait croire aux fantômes ?", "answer": "46 %", "wrong": ["11 %", "28 %", "71 %"]},
+    "en": {"text": "In 2023, what percentage of Americans said they believed in ghosts?", "answer": "46%", "wrong": ["11%", "28%", "71%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour AMB-USA.fr, 1 018 adultes en France, 26-27 janvier 2023, et 1 113 aux États-Unis, 18-20 janvier 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/06/119728-Presentation-Volet-Croyances.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français disait croire à la transmission de pensée ?", "answer": "40 %", "wrong": ["7 %", "21 %", "68 %"]},
+    "en": {"text": "In 2023, what percentage of French people said they believed in telepathy?", "answer": "40%", "wrong": ["7%", "21%", "68%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour AMB-USA.fr, 1 018 adultes en France, 26-27 janvier 2023, et 1 113 aux États-Unis, 18-20 janvier 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/06/119728-Presentation-Volet-Croyances.pdf"},
+    "fr": {"text": "En 2023, quel pourcentage de Français disait croire aux sorcières ?", "answer": "18 %", "wrong": ["2 %", "35 %", "52 %"]},
+    "en": {"text": "In 2023, what percentage of French people said they believed in witches?", "answer": "18%", "wrong": ["2%", "35%", "52%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Femme actuelle, 1 007 adultes, 10-12 novembre 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/12/117725_Ifop_FA_2020.11.27.pdf"},
+    "fr": {"text": "En 2020, quel pourcentage de Français croyait que le signe astrologique explique le caractère ?", "answer": "41 %", "wrong": ["8 %", "23 %", "66 %"]},
+    "en": {"text": "In 2020, what percentage of French people believed that star signs explain personality?", "answer": "41%", "wrong": ["8%", "23%", "66%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2020, "details": "Ifop pour Femme actuelle, 1 007 adultes, 10-12 novembre 2020", "url": "https://www.ifop.com/wp-content/uploads/2020/12/117725_Ifop_FA_2020.11.27.pdf"},
+    "fr": {"text": "En 2020, quel pourcentage de Français disait croire aux prédictions des voyants ?", "answer": "26 %", "wrong": ["5 %", "47 %", "64 %"]},
+    "en": {"text": "In 2020, what percentage of French people said they believed in fortune tellers' predictions?", "answer": "26%", "wrong": ["5%", "47%", "64%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2014, "details": "Ifop pour Femme actuelle, 1 003 adultes, 5-8 décembre 2014", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2903-1-study_file.pdf"},
+    "fr": {"text": "En 2014, quel pourcentage des couples vivant ensemble faisait chambre à part ?", "answer": "8 %", "wrong": ["21 %", "34 %", "47 %"]},
+    "en": {"text": "In 2014, what percentage of French people living with a partner slept in separate rooms?", "answer": "8%", "wrong": ["21%", "34%", "47%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Ifop", "year": 2014, "details": "Ifop pour Femme actuelle, 1 003 adultes, 5-8 décembre 2014", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2903-1-study_file.pdf"},
+    "fr": {"text": "En 2014, qu'est-ce qui énervait le plus les Français au lit avec leur conjoint ?", "answer": "les ronflements", "wrong": ["la couette volée", "le manque de place", "les gigotements"]},
+    "en": {"text": "In 2014, what annoyed French people most about sharing a bed with their partner?", "answer": "snoring", "wrong": ["stealing the duvet", "taking up space", "fidgeting"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2014, "details": "Ifop pour Femme actuelle, 1 003 adultes, 5-8 décembre 2014", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2903-1-study_file.pdf"},
+    "fr": {"text": "En 2014, pour quel pourcentage des Français en couple les derniers mots du soir étaient-ils « je t'aime » ?", "answer": "10 %", "wrong": ["27 %", "44 %", "61 %"]},
+    "en": {"text": "In 2014, for what percentage of French people in a couple were the last words at night “I love you”?", "answer": "10%", "wrong": ["27%", "44%", "61%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2014, "details": "Ifop pour Femme actuelle, 1 003 adultes, 5-8 décembre 2014", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2903-1-study_file.pdf"},
+    "fr": {"text": "En 2014, quel pourcentage de Français disait travailler parfois dans son lit ?", "answer": "29 %", "wrong": ["4 %", "51 %", "70 %"]},
+    "en": {"text": "In 2014, what percentage of French people said they sometimes worked in bed?", "answer": "29%", "wrong": ["4%", "51%", "70%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ifop", "year": 2014, "details": "Ifop pour Femme actuelle, 1 003 adultes, 5-8 décembre 2014", "url": "https://www.ifop.com/wp-content/uploads/2018/03/2903-1-study_file.pdf"},
+    "fr": {"text": "En 2014, quel pourcentage de Français disait déjeuner ou dîner parfois dans son lit ?", "answer": "21 %", "wrong": ["3 %", "42 %", "63 %"]},
+    "en": {"text": "In 2014, what percentage of French people said they sometimes had lunch or dinner in bed?", "answer": "21%", "wrong": ["3%", "42%", "63%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Paris Première, 24-27 février 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/03/119830-Rapport.pdf"},
+    "fr": {"text": "En 2023, pour les Français, le travail était-il avant tout une contrainte ou un épanouissement ?", "answer": "une contrainte", "wrong": ["un épanouissement"]},
+    "en": {"text": "In 2023, did French people see work above all as a constraint or as a way to thrive?", "answer": "a constraint", "wrong": ["a way to thrive"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2023, "details": "Ifop pour Paris Première, 24-27 février 2023", "url": "https://www.ifop.com/wp-content/uploads/2023/03/119830-Rapport.pdf"},
+    "fr": {"text": "En 2023, qu'est-ce qui comptait le plus pour s'épanouir au travail, selon les actifs français ?", "answer": "le salaire", "wrong": ["l'ambiance", "l'intérêt des missions", "la reconnaissance du chef"]},
+    "en": {"text": "In 2023, what did French workers say mattered most for being happy at work?", "answer": "the pay", "wrong": ["the atmosphere", "interesting tasks", "the boss's recognition"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Ifop", "year": 2022, "details": "Ifop, 2 015 adultes dont 1 109 actifs occupés, 11-13 octobre 2022", "url": "https://www.ifop.com/wp-content/uploads/2023/01/PPT_Ifop_Paresse_2022.10.18.pdf"},
+    "fr": {"text": "En 2022, quel pourcentage des Français en activité se disait « très travailleur » ?", "answer": "78 %", "wrong": ["22 %", "41 %", "59 %"]},
+    "en": {"text": "In 2022, what percentage of French workers called themselves “very hard-working”?", "answer": "78%", "wrong": ["22%", "41%", "59%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Facco-Odoxa", "year": 2025, "details": "Baromètre Facco-Odoxa 2025", "url": "https://www.facco.fr/wp-content/uploads/2025/06/2025-06-facco-chiffres-odoxa.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français avait au moins un animal de compagnie ?", "answer": "60 %", "wrong": ["22 %", "41 %", "83 %"]},
+    "en": {"text": "In 2025, what percentage of French people had at least one pet?", "answer": "60%", "wrong": ["22%", "41%", "83%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Facco-Odoxa", "year": 2025, "details": "Baromètre Facco-Odoxa 2025", "url": "https://www.facco.fr/wp-content/uploads/2025/06/2025-06-facco-chiffres-odoxa.pdf"},
+    "fr": {"text": "En 2025, les Français étaient-ils plus nombreux à avoir un chat ou un chien ?", "answer": "un chat", "wrong": ["un chien"]},
+    "en": {"text": "In 2025, did more French people have a cat or a dog?", "answer": "a cat", "wrong": ["a dog"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Crédoc", "year": 2025, "details": "Baromètre du numérique 2026, Crédoc pour l'Arcep, l'Arcom, le CGE et l'ANCT, 4 145 personnes de 12 ans et plus, 5-21 juin 2025", "url": "https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_INFOGRAPHIE.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français utilisait une IA générative comme ChatGPT ?", "answer": "48 %", "wrong": ["12 %", "29 %", "81 %"]},
+    "en": {"text": "In 2025, what percentage of French people used a generative AI such as ChatGPT?", "answer": "48%", "wrong": ["12%", "29%", "81%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Crédoc", "year": 2025, "details": "Baromètre du numérique 2026, Crédoc pour l'Arcep, l'Arcom, le CGE et l'ANCT, 4 145 personnes de 12 ans et plus, 5-21 juin 2025", "url": "https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_INFOGRAPHIE.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français avait encore un téléphone fixe ?", "answer": "72 %", "wrong": ["14 %", "33 %", "52 %"]},
+    "en": {"text": "In 2025, what percentage of French people still had a landline phone?", "answer": "72%", "wrong": ["14%", "33%", "52%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Crédoc", "year": 2025, "details": "Baromètre du numérique 2026, Crédoc pour l'Arcep, l'Arcom, le CGE et l'ANCT, 4 145 personnes de 12 ans et plus, 5-21 juin 2025", "url": "https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_INFOGRAPHIE.pdf"},
+    "fr": {"text": "En 2025, quelle messagerie était la plus utilisée en France ?", "answer": "WhatsApp", "wrong": ["Messenger", "Instagram", "Snapchat"]},
+    "en": {"text": "In 2025, which messaging app was the most used in France?", "answer": "WhatsApp", "wrong": ["Messenger", "Instagram", "Snapchat"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Crédoc", "year": 2025, "details": "Baromètre du numérique 2026, Crédoc pour l'Arcep, l'Arcom, le CGE et l'ANCT, 4 145 personnes de 12 ans et plus, 5-21 juin 2025", "url": "https://www.arcep.fr/uploads/tx_gspublication/barometre-du-numerique-edition-2026_INFOGRAPHIE.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage des Français équipés avait un smartphone d'occasion ?", "answer": "20 %", "wrong": ["3 %", "41 %", "62 %"]},
+    "en": {"text": "In 2025, what percentage of French smartphone owners had a second-hand one?", "answer": "20%", "wrong": ["3%", "41%", "62%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ipsos", "year": 2025, "details": "Les Français et la lecture, Ipsos pour le Centre national du livre, 2025", "url": "https://centrenationaldulivre.fr/sites/default/files/2025-04/Barom%C3%A8tre%20Les%20Fran%C3%A7ais%20et%20la%20lecture%20Synth%C3%A8se%202025-04-08.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français disait lire tous les jours ou presque ?", "answer": "45 %", "wrong": ["9 %", "24 %", "73 %"]},
+    "en": {"text": "In 2025, what percentage of French people said they read every day or nearly?", "answer": "45%", "wrong": ["9%", "24%", "73%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Ipsos", "year": 2025, "details": "Les Français et la lecture, Ipsos pour le Centre national du livre, 2025", "url": "https://centrenationaldulivre.fr/sites/default/files/2025-04/Barom%C3%A8tre%20Les%20Fran%C3%A7ais%20et%20la%20lecture%20Synth%C3%A8se%202025-04-08.pdf"},
+    "fr": {"text": "En 2025, quel pourcentage de Français avait déjà écouté un livre audio ?", "answer": "32 %", "wrong": ["5 %", "54 %", "76 %"]},
+    "en": {"text": "In 2025, what percentage of French people had ever listened to an audiobook?", "answer": "32%", "wrong": ["5%", "54%", "76%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Insee", "year": 2022, "details": "Insee, recensement de 2022", "url": "https://www.insee.fr/fr/statistiques/8612510"},
+    "fr": {"text": "En 2022, en France, quel pourcentage des logements occupés l'était par une personne seule ?", "answer": "39 %", "wrong": ["8 %", "23 %", "61 %"]},
+    "en": {"text": "In 2022, what percentage of occupied homes in France had just one person living in them?", "answer": "39%", "wrong": ["8%", "23%", "61%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Insee", "year": 2024, "details": "Insee Première n° 2090, début 2024", "url": "https://www.insee.fr/fr/statistiques/8727513"},
+    "fr": {"text": "Début 2024, quel pourcentage des ménages français était propriétaire de son logement ?", "answer": "57 %", "wrong": ["22 %", "38 %", "79 %"]},
+    "en": {"text": "In early 2024, what percentage of French households owned their home?", "answer": "57%", "wrong": ["22%", "38%", "79%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Insee", "year": 2024, "details": "Insee, état civil, 2024", "url": "https://www.insee.fr/fr/statistiques/2381394"},
+    "fr": {"text": "En 2024, quel pourcentage des bébés nés en France avait des parents non mariés ?", "answer": "60 %", "wrong": ["19 %", "38 %", "83 %"]},
+    "en": {"text": "In 2024, what percentage of babies born in France had unmarried parents?", "answer": "60%", "wrong": ["19%", "38%", "83%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Age moyen estimé des jeunes quand ils quittent le domicile parental, yth_demo_030?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, à quel âge en moyenne quittait-on le domicile de ses parents ?", "answer": "24 ans", "wrong": ["21 ans", "27 ans", "30 ans"]},
+    "en": {"text": "In France in 2025, at what age did people leave their parents' home on average?", "answer": "24", "wrong": ["21", "27", "30"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Age moyen estimé des jeunes quand ils quittent le domicile parental, yth_demo_030?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays partait-on le plus tard de chez ses parents ?", "answer": "la Croatie", "wrong": ["l'Irlande", "la Pologne", "l'Allemagne"]},
+    "en": {"text": "In 2025, in which of these countries did people leave their parents' home the latest?", "answer": "Croatia", "wrong": ["Ireland", "Poland", "Germany"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Age moyen estimé des jeunes quand ils quittent le domicile parental, yth_demo_030?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/yth_demo_030/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays partait-on le plus tôt de chez ses parents ?", "answer": "la Finlande", "wrong": ["l'Autriche", "la Roumanie", "l'Italie"]},
+    "en": {"text": "In 2025, in which of these countries did people leave their parents' home the earliest?", "answer": "Finland", "wrong": ["Austria", "Romania", "Italy"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Personnes vivant avec leurs parents ou contribuant/bénéficiant du revenu du ménage (population âgée de 18 à 34 ans), ilc_lvps08?sex=T&age=Y25-34", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvps08/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 25-34 ans vivait chez ses parents ?", "answer": "15 %", "wrong": ["34 %", "50 %", "62 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 25 to 34 lived with their parents?", "answer": "15%", "wrong": ["34%", "50%", "62%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de nuptialité, demo_nind?indic_de=FAGEMAR1", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays les femmes se mariaient-elles le plus tard ?", "answer": "l'Espagne", "wrong": ["la Grèce", "la Roumanie", "la Pologne"]},
+    "en": {"text": "In 2024, in which of these countries did women first get married the latest?", "answer": "Spain", "wrong": ["Greece", "Romania", "Poland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de nuptialité, demo_nind?indic_de=FAGEMAR1", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays les femmes se mariaient-elles le plus tôt ?", "answer": "la Roumanie", "wrong": ["la Finlande", "la Suède", "le Portugal"]},
+    "en": {"text": "In 2024, in which of these countries did women first get married the earliest?", "answer": "Romania", "wrong": ["Finland", "Sweden", "Portugal"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=AGEMOTH1", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2024, à quel âge en moyenne les femmes avaient-elles leur premier enfant ?", "answer": "29 ans", "wrong": ["27 ans", "31 ans", "32 ans"]},
+    "en": {"text": "In France in 2024, at what age did women have their first child on average?", "answer": "29", "wrong": ["27", "31", "32"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=AGEMOTH1", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays les femmes avaient-elles leur premier enfant le plus tard ?", "answer": "l'Italie", "wrong": ["l'Autriche", "la Roumanie", "la Bulgarie"]},
+    "en": {"text": "In 2024, in which of these countries did women have their first child the latest?", "answer": "Italy", "wrong": ["Austria", "Romania", "Bulgaria"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=AGEMOTH1", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays les femmes avaient-elles leur premier enfant le plus tôt ?", "answer": "la Bulgarie", "wrong": ["la Grèce", "l'Autriche", "la Suède"]},
+    "en": {"text": "In 2024, in which of these countries did women have their first child the earliest?", "answer": "Bulgaria", "wrong": ["Greece", "Austria", "Sweden"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=NMARPCT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays y avait-il la plus grande part de bébés nés hors mariage ?", "answer": "la Norvège", "wrong": ["l'Autriche", "l'Espagne", "la Finlande"]},
+    "en": {"text": "In 2024, which of these countries had the largest share of babies born outside marriage?", "answer": "Norway", "wrong": ["Austria", "Spain", "Finland"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=NMARPCT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays y avait-il la plus petite part de bébés nés hors mariage ?", "answer": "la Grèce", "wrong": ["la Pologne", "la Roumanie", "l'Allemagne"]},
+    "en": {"text": "In 2024, which of these countries had the smallest share of babies born outside marriage?", "answer": "Greece", "wrong": ["Poland", "Romania", "Germany"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=TOTFERRT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays les femmes avaient-elles le plus d'enfants ?", "answer": "la France", "wrong": ["l'Autriche", "la Grèce", "la Finlande"]},
+    "en": {"text": "In 2024, in which of these countries did women have the most children?", "answer": "France", "wrong": ["Austria", "Greece", "Finland"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de fécondité, demo_find?indic_de=TOTFERRT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays les femmes avaient-elles le moins d'enfants ?", "answer": "la Pologne", "wrong": ["la Suède", "la Roumanie", "la Hongrie"]},
+    "en": {"text": "In 2024, in which of these countries did women have the fewest children?", "answer": "Poland", "wrong": ["Sweden", "Romania", "Hungary"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2016, "details": "Indicateurs de divortialité, demo_ndivind?indic_de=DIVMARPCT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_ndivind/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2016, combien y avait-il de divorces pour 100 mariages ?", "answer": "55", "wrong": ["14", "33", "69"]},
+    "en": {"text": "In France in 2016, how many divorces were there for every 100 marriages?", "answer": "55", "wrong": ["14", "33", "69"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de divortialité, demo_ndivind?indic_de=DIVMARPCT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_ndivind/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays y avait-il le plus de divorces pour 100 mariages ?", "answer": "la Suède", "wrong": ["la Croatie", "la Roumanie", "la Hongrie"]},
+    "en": {"text": "In 2024, which of these countries had the most divorces for every 100 marriages?", "answer": "Sweden", "wrong": ["Croatia", "Romania", "Hungary"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Indicateurs de divortialité, demo_ndivind?indic_de=DIVMARPCT", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_ndivind/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays y avait-il le moins de divorces pour 100 mariages ?", "answer": "l'Autriche", "wrong": ["la Suède", "l'Espagne", "la Finlande"]},
+    "en": {"text": "In 2024, which of these countries had the fewest divorces for every 100 marriages?", "answer": "Austria", "wrong": ["Sweden", "Spain", "Finland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Distribution de la population par statut d'occupation du logement, par type de ménage et par groupe de revenu, ilc_lvho02?rskpovth=TOTAL&hhcomp=TOTAL&tenure=OWN", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho02/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays était-on le plus souvent propriétaire de son logement ?", "answer": "la Hongrie", "wrong": ["la Suède", "l'Espagne", "la Grèce"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to own their home?", "answer": "Hungary", "wrong": ["Sweden", "Spain", "Greece"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Distribution de la population par statut d'occupation du logement, par type de ménage et par groupe de revenu, ilc_lvho02?rskpovth=TOTAL&hhcomp=TOTAL&tenure=OWN", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho02/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays était-on le moins souvent propriétaire de son logement ?", "answer": "l'Allemagne", "wrong": ["la Bulgarie", "la France", "le Danemark"]},
+    "en": {"text": "In 2025, in which of these countries were people least likely to own their home?", "answer": "Germany", "wrong": ["Bulgaria", "France", "Denmark"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Distribution des ménages par type de ménage depuis 2003, ilc_lvph02?hhcomp=A1", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvph02/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays y avait-il la plus grande part de logements occupés par une seule personne ?", "answer": "le Danemark", "wrong": ["la Hongrie", "le Portugal", "l'Espagne"]},
+    "en": {"text": "In 2025, which of these countries had the largest share of one-person households?", "answer": "Denmark", "wrong": ["Hungary", "Portugal", "Spain"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Distribution de la population par degré d'urbanisation, type de logement et par groupe de revenu, ilc_lvho01?rskpovth=TOTAL&deg_urb=TOTAL&building=FLAT", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho01/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage de la population vivait en appartement ?", "answer": "37 %", "wrong": ["10 %", "50 %", "65 %"]},
+    "en": {"text": "In France in 2025, what percentage of the population lived in a flat?", "answer": "37%", "wrong": ["10%", "50%", "65%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Distribution de la population par degré d'urbanisation, type de logement et par groupe de revenu, ilc_lvho01?rskpovth=TOTAL&deg_urb=TOTAL&building=FLAT", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho01/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays vivait-on le plus souvent en appartement ?", "answer": "le Portugal", "wrong": ["la Finlande", "la Hongrie", "la Croatie"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to live in a flat?", "answer": "Portugal", "wrong": ["Finland", "Hungary", "Croatia"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Distribution de la population par degré d'urbanisation, type de logement et par groupe de revenu, ilc_lvho01?rskpovth=TOTAL&deg_urb=TOTAL&building=FLAT", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho01/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays vivait-on le moins souvent en appartement ?", "answer": "l'Irlande", "wrong": ["la Norvège", "l'Espagne", "la Belgique"]},
+    "en": {"text": "In 2025, in which of these countries were people least likely to live in a flat?", "answer": "Ireland", "wrong": ["Norway", "Spain", "Belgium"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Indicateurs de structure de la population au niveau national, demo_pjanind?indic_de=MEDAGEPOP", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=fr"},
+    "fr": {"text": "En 2025, la moitié des habitants de la France avait plus de… quel âge ?", "answer": "43 ans", "wrong": ["40 ans", "46 ans", "49 ans"]},
+    "en": {"text": "In 2025, half of the people in France were older than what age?", "answer": "43", "wrong": ["40", "46", "49"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Indicateurs de structure de la population au niveau national, demo_pjanind?indic_de=MEDAGEPOP", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=fr"},
+    "fr": {"text": "En 2025, lequel de ces pays avait la population la plus âgée ?", "answer": "l'Italie", "wrong": ["la Pologne", "la Finlande", "la Hongrie"]},
+    "en": {"text": "In 2025, which of these countries had the oldest population?", "answer": "Italy", "wrong": ["Poland", "Finland", "Hungary"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Indicateurs de structure de la population au niveau national, demo_pjanind?indic_de=MEDAGEPOP", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=fr"},
+    "fr": {"text": "En 2025, lequel de ces pays avait la population la plus jeune ?", "answer": "la Belgique", "wrong": ["l'Italie", "le Portugal", "la Croatie"]},
+    "en": {"text": "In 2025, which of these countries had the youngest population?", "answer": "Belgium", "wrong": ["Italy", "Portugal", "Croatia"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Espérance de vie par âge et sexe, demo_mlexpec?age=Y_LT1&sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays vivait-on le plus longtemps ?", "answer": "l'Espagne", "wrong": ["la Finlande", "la Bulgarie", "la Belgique"]},
+    "en": {"text": "In 2024, in which of these countries did people live the longest?", "answer": "Spain", "wrong": ["Finland", "Bulgaria", "Belgium"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Espérance de vie par âge et sexe, demo_mlexpec?age=Y_LT1&sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays vivait-on le moins longtemps ?", "answer": "la Bulgarie", "wrong": ["l'Allemagne", "les Pays-Bas", "la Finlande"]},
+    "en": {"text": "In 2024, in which of these countries did people live the shortest lives?", "answer": "Bulgaria", "wrong": ["Germany", "the Netherlands", "Finland"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUSNET", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays utilisait-on le plus les réseaux sociaux ?", "answer": "les Pays-Bas", "wrong": ["l'Italie", "la France", "l'Allemagne"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to use social media?", "answer": "the Netherlands", "wrong": ["Italy", "France", "Germany"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUSNET", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays utilisait-on le moins les réseaux sociaux ?", "answer": "l'Allemagne", "wrong": ["la Bulgarie", "la Roumanie", "la Finlande"]},
+    "en": {"text": "In 2025, in which of these countries were people least likely to use social media?", "answer": "Germany", "wrong": ["Bulgaria", "Romania", "Finland"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUBK", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans consultait sa banque sur internet ?", "answer": "78 %", "wrong": ["31 %", "56 %", "66 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 used online banking?", "answer": "78%", "wrong": ["31%", "56%", "66%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUBK", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays consultait-on le moins sa banque sur internet ?", "answer": "la Roumanie", "wrong": ["la Belgique", "l'Espagne", "l'Irlande"]},
+    "en": {"text": "In 2025, in which of these countries were people least likely to use online banking?", "answer": "Romania", "wrong": ["Belgium", "Spain", "Ireland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUSELL", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans avait vendu quelque chose sur internet en trois mois ?", "answer": "26 %", "wrong": ["7 %", "35 %", "43 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 had sold something online in the last three months?", "answer": "26%", "wrong": ["7%", "35%", "43%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUSELL", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays vendait-on le plus ses affaires sur internet ?", "answer": "les Pays-Bas", "wrong": ["l'Italie", "l'Allemagne", "la Bulgarie"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to sell things online?", "answer": "the Netherlands", "wrong": ["Italy", "Germany", "Bulgaria"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUJOB", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans avait cherché du travail sur internet en trois mois ?", "answer": "20 %", "wrong": ["7 %", "28 %", "38 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 had looked for a job online in the last three months?", "answer": "20%", "wrong": ["7%", "28%", "38%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - activités sur l'internet, isoc_ci_ac_i?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUNW1", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans lisait les nouvelles sur internet ?", "answer": "56 %", "wrong": ["69 %", "80 %", "92 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 read the news online?", "answer": "56%", "wrong": ["69%", "80%", "92%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Achats sur l'internet - biens ou services achetés (à partir de 2020), isoc_ec_ibgs?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BFLMS2", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans payait un abonnement de films, de séries ou de sport en streaming ?", "answer": "28 %", "wrong": ["37 %", "53 %", "64 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 paid for a film, series or sports streaming service?", "answer": "28%", "wrong": ["37%", "53%", "64%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Achats sur l'internet - biens ou services achetés (à partir de 2020), isoc_ec_ibgs?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BFLMS2", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays payait-on le plus souvent un abonnement de films ou de séries en streaming ?", "answer": "l'Irlande", "wrong": ["le Portugal", "la Pologne", "la Grèce"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to pay for film or series streaming?", "answer": "Ireland", "wrong": ["Portugal", "Poland", "Greece"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Achats sur l'internet - biens ou services achetés (à partir de 2020), isoc_ec_ibgs?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BMUSS2", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans payait un abonnement de musique en streaming ?", "answer": "17 %", "wrong": ["6 %", "30 %", "49 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 paid for music streaming?", "answer": "17%", "wrong": ["6%", "30%", "49%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Achats sur l'internet - biens ou services achetés (à partir de 2020), isoc_ec_ibgs?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BMUSS2", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays payait-on le plus souvent un abonnement de musique en streaming ?", "answer": "la Norvège", "wrong": ["la Pologne", "l'Allemagne", "la Croatie"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to pay for music streaming?", "answer": "Norway", "wrong": ["Poland", "Germany", "Croatia"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Achats sur l'internet - biens ou services achetés (à partir de 2020), isoc_ec_ibgs?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BBOOKNLS2", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays payait-on le plus souvent un abonnement à un journal en ligne ?", "answer": "la Suède", "wrong": ["l'Italie", "la Hongrie", "la France"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to pay for an online newspaper?", "answer": "Sweden", "wrong": ["Italy", "Hungary", "France"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Achats sur l'internet - biens ou services achetés (à partir de 2020), isoc_ec_ibgs?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BTICK2", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibgs/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans avait acheté un billet de spectacle, de cinéma ou de match sur internet en trois mois ?", "answer": "27 %", "wrong": ["11 %", "39 %", "51 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 had bought event tickets online in the last three months?", "answer": "27%", "wrong": ["11%", "39%", "51%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - utilisation d’outils d’IA générative, isoc_ai_iaiu?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUAI", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays utilisait-on le plus les IA comme ChatGPT ?", "answer": "le Danemark", "wrong": ["la Hongrie", "l'Italie", "la Bulgarie"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to use AI tools like ChatGPT?", "answer": "Denmark", "wrong": ["Hungary", "Italy", "Bulgaria"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - utilisation d’outils d’IA générative, isoc_ai_iaiu?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUAI", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays utilisait-on le moins les IA comme ChatGPT ?", "answer": "la Pologne", "wrong": ["la France", "la Norvège", "la Belgique"]},
+    "en": {"text": "In 2025, in which of these countries were people least likely to use AI tools like ChatGPT?", "answer": "Poland", "wrong": ["France", "Norway", "Belgium"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Particuliers - utilisation d’outils d’IA générative, isoc_ai_iaiu?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IUAIWP", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 16-74 ans utilisait une IA comme ChatGPT pour son travail ?", "answer": "18 %", "wrong": ["5 %", "27 %", "35 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 16 to 74 used an AI tool like ChatGPT for work?", "answer": "18%", "wrong": ["5%", "27%", "35%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Internet des objets - utilisation, isoc_iiot_use?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IOT_DCS", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_iiot_use/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2022, quel pourcentage des 16-74 ans portait une montre, un bracelet ou un autre accessoire connecté ?", "answer": "22 %", "wrong": ["13 %", "36 %", "46 %"]},
+    "en": {"text": "In France in 2022, what percentage of people aged 16 to 74 wore a smart watch, fitness band or other connected accessory?", "answer": "22%", "wrong": ["13%", "36%", "46%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Internet des objets - utilisation, isoc_iiot_use?ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IOT_DCS", "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_iiot_use/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays portait-on le plus souvent une montre ou un bracelet connecté ?", "answer": "la Finlande", "wrong": ["le Danemark", "l'Autriche", "la Roumanie"]},
+    "en": {"text": "In 2022, in which of these countries were people most likely to wear a smart watch or fitness band?", "answer": "Finland", "wrong": ["Denmark", "Austria", "Romania"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2023, "details": "Prévalence du tabagisme par sexe, sdg_03_30?sex=T&age=Y_GE15", "url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_03_30/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2023, quel pourcentage des 15 ans et plus fumait ?", "answer": "27 %", "wrong": ["8 %", "16 %", "35 %"]},
+    "en": {"text": "In France in 2023, what percentage of people aged 15 and over smoked?", "answer": "27%", "wrong": ["8%", "16%", "35%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2023, "details": "Prévalence du tabagisme par sexe, sdg_03_30?sex=T&age=Y_GE15", "url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_03_30/default/table?lang=fr"},
+    "fr": {"text": "En 2023, dans lequel de ces pays y avait-il la plus grande part de fumeurs ?", "answer": "la Grèce", "wrong": ["le Portugal", "l'Irlande", "la Pologne"]},
+    "en": {"text": "In 2023, which of these countries had the largest share of smokers?", "answer": "Greece", "wrong": ["Portugal", "Ireland", "Poland"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Eurostat", "year": 2023, "details": "Prévalence du tabagisme par sexe, sdg_03_30?sex=T&age=Y_GE15", "url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_03_30/default/table?lang=fr"},
+    "fr": {"text": "En 2023, dans lequel de ces pays y avait-il la plus petite part de fumeurs ?", "answer": "la Suède", "wrong": ["l'Espagne", "la Pologne", "la Grèce"]},
+    "en": {"text": "In 2023, which of these countries had the smallest share of smokers?", "answer": "Sweden", "wrong": ["Spain", "Poland", "Greece"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Fréquence de consommation d'alcool par sexe, âge et niveau d'éducation atteint, hlth_ehis_al1e?frequenc=DAY&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_al1e/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2019, quel pourcentage des 15 ans et plus buvait de l'alcool tous les jours ?", "answer": "10 %", "wrong": ["1 %", "6 %", "21 %"]},
+    "en": {"text": "In France in 2019, what percentage of people aged 15 and over drank alcohol every day?", "answer": "10%", "wrong": ["1%", "6%", "21%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Fréquence de consommation d'alcool par sexe, âge et niveau d'éducation atteint, hlth_ehis_al1e?frequenc=DAY&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_al1e/default/table?lang=fr"},
+    "fr": {"text": "En 2019, dans lequel de ces pays buvait-on le plus souvent de l'alcool tous les jours ?", "answer": "le Portugal", "wrong": ["le Danemark", "l'Italie", "l'Irlande"]},
+    "en": {"text": "In 2019, in which of these countries were people most likely to drink alcohol every day?", "answer": "Portugal", "wrong": ["Denmark", "Italy", "Ireland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Fréquence de consommation d'alcool par sexe, âge et niveau d'éducation atteint, hlth_ehis_al1e?frequenc=NVR_NM12&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_al1e/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2019, quel pourcentage des 15 ans et plus n'avait pas bu une goutte d'alcool en un an ?", "answer": "23 %", "wrong": ["9 %", "31 %", "38 %"]},
+    "en": {"text": "In France in 2019, what percentage of people aged 15 and over had not drunk any alcohol in a year?", "answer": "23%", "wrong": ["9%", "31%", "38%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Consommation quotidienne de fruits et de légumes par sexe, âge et niveau d'éducation atteint, hlth_ehis_fv3e?n_portion=GE5&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_fv3e/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2019, quel pourcentage des 15 ans et plus mangeait vraiment cinq fruits et légumes par jour ?", "answer": "20 %", "wrong": ["2 %", "11 %", "30 %"]},
+    "en": {"text": "In France in 2019, what percentage of people aged 15 and over really ate five fruit and vegetables a day?", "answer": "20%", "wrong": ["2%", "11%", "30%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Consommation quotidienne de fruits et de légumes par sexe, âge et niveau d'éducation atteint, hlth_ehis_fv3e?n_portion=GE5&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_fv3e/default/table?lang=fr"},
+    "fr": {"text": "En 2019, dans lequel de ces pays mangeait-on le plus souvent cinq fruits et légumes par jour ?", "answer": "la France", "wrong": ["la Roumanie", "l'Italie", "l'Autriche"]},
+    "en": {"text": "In 2019, in which of these countries were people most likely to eat five fruit and vegetables a day?", "answer": "France", "wrong": ["Romania", "Italy", "Austria"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Consommation quotidienne de fruits et de légumes par sexe, âge et niveau d'éducation atteint, hlth_ehis_fv3e?n_portion=GE5&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_fv3e/default/table?lang=fr"},
+    "fr": {"text": "En 2019, dans lequel de ces pays mangeait-on le moins souvent cinq fruits et légumes par jour ?", "answer": "l'Autriche", "wrong": ["le Portugal", "la France", "le Danemark"]},
+    "en": {"text": "In 2019, in which of these countries were people least likely to eat five fruit and vegetables a day?", "answer": "Austria", "wrong": ["Portugal", "France", "Denmark"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Fréquence de consommation de boissons gazeuses sucrées par sexe, âge et niveau d'éducation atteint, hlth_ehis_fv7e?frequenc=GE1D&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_fv7e/default/table?lang=fr"},
+    "fr": {"text": "En 2019, dans lequel de ces pays buvait-on le plus souvent du soda tous les jours ?", "answer": "la Belgique", "wrong": ["le Danemark", "la Hongrie", "la Grèce"]},
+    "en": {"text": "In 2019, in which of these countries were people most likely to drink sugary soft drinks every day?", "answer": "Belgium", "wrong": ["Denmark", "Hungary", "Greece"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Practique d'activités physiques (non liée au travail) par sexe, âge et niveau d'éducation atteint, hlth_ehis_pe3e?physact=MV_CYCL_GET&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pe3e/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2019, quel pourcentage des 15 ans et plus se déplaçait à vélo au moins une fois par semaine ?", "answer": "15 %", "wrong": ["30 %", "48 %", "61 %"]},
+    "en": {"text": "In France in 2019, what percentage of people aged 15 and over cycled to get around at least once a week?", "answer": "15%", "wrong": ["30%", "48%", "61%"]}
+  },
+  {
+    "level": 1,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Practique d'activités physiques (non liée au travail) par sexe, âge et niveau d'éducation atteint, hlth_ehis_pe3e?physact=MV_CYCL_GET&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pe3e/default/table?lang=fr"},
+    "fr": {"text": "En 2019, dans lequel de ces pays se déplaçait-on le plus à vélo ?", "answer": "les Pays-Bas", "wrong": ["la Norvège", "la Pologne", "l'Espagne"]},
+    "en": {"text": "In 2019, in which of these countries were people most likely to cycle to get around?", "answer": "the Netherlands", "wrong": ["Norway", "Poland", "Spain"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2019, "details": "Practique d'activités physiques (non liée au travail) par sexe, âge et niveau d'éducation atteint, hlth_ehis_pe3e?physact=MV_CYCL_GET&isced11=TOTAL&sex=T&age=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pe3e/default/table?lang=fr"},
+    "fr": {"text": "En 2019, dans lequel de ces pays se déplaçait-on le moins à vélo ?", "answer": "le Portugal", "wrong": ["la Finlande", "la Croatie", "la Pologne"]},
+    "en": {"text": "In 2019, in which of these countries were people least likely to cycle to get around?", "answer": "Portugal", "wrong": ["Finland", "Croatia", "Poland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Santé perçue par soi-même, par sexe, âge et quintile de revenu, hlth_silc_10?levels=VG_G&quant_inc=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_10/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays se disait-on le plus souvent en bonne santé ?", "answer": "l'Irlande", "wrong": ["le Portugal", "la Bulgarie", "l'Allemagne"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to say they were in good health?", "answer": "Ireland", "wrong": ["Portugal", "Bulgaria", "Germany"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Satisfaction globale de la vie par sexe, âge et niveau d'éducation atteint, ilc_pw01?isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_pw01/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays était-on le plus content de sa vie ?", "answer": "la Roumanie", "wrong": ["la Bulgarie", "la Grèce", "l'Italie"]},
+    "en": {"text": "In 2025, in which of these countries were people the most satisfied with their life?", "answer": "Romania", "wrong": ["Bulgaria", "Greece", "Italy"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Satisfaction globale de la vie par sexe, âge et niveau d'éducation atteint, ilc_pw01?isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_pw01/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays était-on le moins content de sa vie ?", "answer": "la Bulgarie", "wrong": ["la Finlande", "le Danemark", "la Roumanie"]},
+    "en": {"text": "In 2025, in which of these countries were people the least satisfied with their life?", "answer": "Bulgaria", "wrong": ["Finland", "Denmark", "Romania"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Personnes participant au tourisme pour des motifs personnels par durée du voyage et destination, tour_dem_totot?duration=N_GE1&c_dest=WORLD&unit=PC_POP", "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_totot/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 15 ans et plus était parti en voyage au moins une nuit ?", "answer": "78 %", "wrong": ["28 %", "40 %", "88 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 15 and over took a trip of at least one night?", "answer": "78%", "wrong": ["28%", "40%", "88%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Personnes participant au tourisme pour des motifs personnels par durée du voyage et destination, tour_dem_totot?duration=N_GE1&c_dest=WORLD&unit=PC_POP", "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_totot/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays partait-on le moins en voyage ?", "answer": "l'Italie", "wrong": ["la Croatie", "la Pologne", "l'Espagne"]},
+    "en": {"text": "In 2025, in which of these countries were people least likely to take a trip?", "answer": "Italy", "wrong": ["Croatia", "Poland", "Spain"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Incapacité à se payer une semaine de vacances annuelles loin du domicile, ilc_mdes02?hhcomp=TOTAL&rskpovth=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes02/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage de la population ne pouvait pas se payer une semaine de vacances ?", "answer": "23 %", "wrong": ["9 %", "39 %", "61 %"]},
+    "en": {"text": "In France in 2025, what percentage of the population could not afford a week's holiday?", "answer": "23%", "wrong": ["9%", "39%", "61%"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Incapacité à se payer une semaine de vacances annuelles loin du domicile, ilc_mdes02?hhcomp=TOTAL&rskpovth=TOTAL", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdes02/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays avait-on le plus de mal à se payer une semaine de vacances ?", "answer": "la Hongrie", "wrong": ["l'Irlande", "l'Autriche", "la Pologne"]},
+    "en": {"text": "In 2025, in which of these countries were people least able to afford a week's holiday?", "answer": "Hungary", "wrong": ["Ireland", "Austria", "Poland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant participé à des activités culturelles ou sportives au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint, type et fréquence d’activité, ilc_scp03?frequenc=GE1&acl00=AC521&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp03/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2022, quel pourcentage des 16 ans et plus était allé au cinéma dans l'année ?", "answer": "41 %", "wrong": ["13 %", "26 %", "52 %"]},
+    "en": {"text": "In France in 2022, what percentage of people aged 16 and over had been to the cinema in the last year?", "answer": "41%", "wrong": ["13%", "26%", "52%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant participé à des activités culturelles ou sportives au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint, type et fréquence d’activité, ilc_scp03?frequenc=GE1&acl00=AC521&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp03/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays allait-on le plus souvent au cinéma au moins une fois par an ?", "answer": "le Danemark", "wrong": ["la Hongrie", "la Belgique", "le Portugal"]},
+    "en": {"text": "In 2022, in which of these countries were people most likely to go to the cinema at least once a year?", "answer": "Denmark", "wrong": ["Hungary", "Belgium", "Portugal"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant participé à des activités culturelles ou sportives au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint, type et fréquence d’activité, ilc_scp03?frequenc=GE1&acl00=AC525&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp03/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2022, quel pourcentage des 16 ans et plus était allé voir du sport sur place dans l'année ?", "answer": "20 %", "wrong": ["7 %", "30 %", "40 %"]},
+    "en": {"text": "In France in 2022, what percentage of people aged 16 and over had been to a live sports event in the last year?", "answer": "20%", "wrong": ["7%", "30%", "40%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant participé à des activités culturelles ou sportives au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint, type et fréquence d’activité, ilc_scp03?frequenc=GE1&acl00=AC525&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp03/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays allait-on le plus voir du sport sur place ?", "answer": "la Norvège", "wrong": ["la Roumanie", "la France", "l'Espagne"]},
+    "en": {"text": "In 2022, in which of these countries were people most likely to go to a live sports event?", "answer": "Norway", "wrong": ["Romania", "France", "Spain"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes pratiquant des activités artistiques par sexe, âge, niveau d'éducation atteint et fréquence d’activité, ilc_scp07?frequenc=NM12&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp07/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2022, quel pourcentage des 16 ans et plus n'avait pratiqué aucune activité artistique dans l'année ?", "answer": "81 %", "wrong": ["34 %", "52 %", "62 %"]},
+    "en": {"text": "In France in 2022, what percentage of people aged 16 and over had done no artistic activity in the last year?", "answer": "81%", "wrong": ["34%", "52%", "62%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant lu des livres au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint et nombre de livres, ilc_scp27?n_book=0&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp27/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2022, quel pourcentage des 16 ans et plus n'avait lu aucun livre dans l'année ?", "answer": "38 %", "wrong": ["28 %", "57 %", "71 %"]},
+    "en": {"text": "In France in 2022, what percentage of people aged 16 and over had not read a single book in the last year?", "answer": "38%", "wrong": ["28%", "57%", "71%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant lu des livres au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint et nombre de livres, ilc_scp27?n_book=0&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp27/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays y avait-il la plus grande part de gens qui ne lisaient aucun livre ?", "answer": "la Croatie", "wrong": ["la Pologne", "la Norvège", "la Suède"]},
+    "en": {"text": "In 2022, which of these countries had the largest share of people who read no books?", "answer": "Croatia", "wrong": ["Poland", "Norway", "Sweden"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes ayant lu des livres au cours des 12 derniers mois par sexe, âge, niveau d'éducation atteint et nombre de livres, ilc_scp27?n_book=0&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp27/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays y avait-il la plus petite part de gens qui ne lisaient aucun livre ?", "answer": "la Finlande", "wrong": ["la Grèce", "la France", "l'Italie"]},
+    "en": {"text": "In 2022, which of these countries had the smallest share of people who read no books?", "answer": "Finland", "wrong": ["Greece", "France", "Italy"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes se réunissant avec leur famille (parents) ou leurs amis par sexe, âge, niveau d'éducation atteint et fréquence de réunion, ilc_scp09?frequenc=DAY&pers_cat=FRD&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp09/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays voyait-on le plus souvent ses amis tous les jours ?", "answer": "la Croatie", "wrong": ["la Hongrie", "l'Italie", "la Finlande"]},
+    "en": {"text": "In 2022, in which of these countries were people most likely to get together with friends every day?", "answer": "Croatia", "wrong": ["Hungary", "Italy", "Finland"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes participant à des activités citoyennes ou à des activités bénévoles formelles/informelles par sexe, âge et niveau d'éducation atteint, ilc_scp19?acl00=AC41A&isced11=TOTAL&sex=T&age=Y_GE16", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_scp19/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2022, quel pourcentage des 16 ans et plus était bénévole dans une association ou un autre organisme ?", "answer": "16 %", "wrong": ["3 %", "36 %", "51 %"]},
+    "en": {"text": "In France in 2022, what percentage of people aged 16 and over volunteered for a charity or other organisation?", "answer": "16%", "wrong": ["3%", "36%", "51%"]}
+  },
+  {
+    "level": 2,
+    "study": {"by": "Eurostat", "year": 2010, "details": "Temps passé, temps de participation et taux de participation dans l'activité principale par sexe et groupe d'âge (2000 et 2010), tus_00age?unit=TIME_SP&sex=T&age=TOTAL&acl00=AC02", "url": "https://ec.europa.eu/eurostat/databrowser/view/tus_00age/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2010, combien de temps par jour passait-on à manger et à boire ?", "answer": "2 h 12", "wrong": ["1 h 23", "1 h 42", "1 h 57"]},
+    "en": {"text": "In France in 2010, how long did people spend eating and drinking each day?", "answer": "2h 12m", "wrong": ["1h 23m", "1h 42m", "1h 57m"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2010, "details": "Temps passé, temps de participation et taux de participation dans l'activité principale par sexe et groupe d'âge (2000 et 2010), tus_00age?unit=TIME_SP&sex=T&age=TOTAL&acl00=AC02", "url": "https://ec.europa.eu/eurostat/databrowser/view/tus_00age/default/table?lang=fr"},
+    "fr": {"text": "Vers 2010, dans lequel de ces pays passait-on le plus de temps à manger et à boire ?", "answer": "la Grèce", "wrong": ["l'Autriche", "la Hongrie", "les Pays-Bas"]},
+    "en": {"text": "Around 2010, in which of these countries did people spend the most time eating and drinking?", "answer": "Greece", "wrong": ["Austria", "Hungary", "the Netherlands"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2010, "details": "Temps passé, temps de participation et taux de participation dans l'activité principale par sexe et groupe d'âge (2000 et 2010), tus_00age?unit=TIME_SP&sex=T&age=TOTAL&acl00=AC82", "url": "https://ec.europa.eu/eurostat/databrowser/view/tus_00age/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2010, combien de temps par jour passait-on devant la télé et les vidéos ?", "answer": "2 h 06", "wrong": ["1 h 53", "2 h 19", "2 h 31"]},
+    "en": {"text": "In France in 2010, how long did people spend watching TV and videos each day?", "answer": "2h 06m", "wrong": ["1h 53m", "2h 19m", "2h 31m"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Population dans les ménages privés par niveau d'éducation atteint, edat_lfse_03?sex=T&age=Y25-34&isced11=ED5-8", "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des 25-34 ans avait un diplôme du supérieur ?", "answer": "56 %", "wrong": ["23 %", "38 %", "67 %"]},
+    "en": {"text": "In France in 2025, what percentage of people aged 25 to 34 had a higher education degree?", "answer": "56%", "wrong": ["23%", "38%", "67%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Population dans les ménages privés par niveau d'éducation atteint, edat_lfse_03?sex=T&age=Y25-34&isced11=ED5-8", "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays les 25-34 ans avaient-ils le plus souvent un diplôme du supérieur ?", "answer": "la France", "wrong": ["la Hongrie", "la Grèce", "l'Italie"]},
+    "en": {"text": "In 2025, in which of these countries were people aged 25 to 34 most likely to have a higher education degree?", "answer": "France", "wrong": ["Hungary", "Greece", "Italy"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Population dans les ménages privés par niveau d'éducation atteint, edat_lfse_03?sex=T&age=Y25-34&isced11=ED5-8", "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays les 25-34 ans avaient-ils le moins souvent un diplôme du supérieur ?", "answer": "la Hongrie", "wrong": ["la Norvège", "l'Autriche", "le Portugal"]},
+    "en": {"text": "In 2025, in which of these countries were people aged 25 to 34 least likely to have a higher education degree?", "answer": "Hungary", "wrong": ["Norway", "Austria", "Portugal"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes connaissant des langues étrangères par nombre de langues étrangères et sexe, edat_aes_l21?age=Y25-64&n_lang=0&sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l21/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays y avait-il la plus grande part de gens ne connaissant aucune langue étrangère ?", "answer": "l'Espagne", "wrong": ["le Portugal", "le Danemark", "la France"]},
+    "en": {"text": "In 2022, which of these countries had the largest share of people who knew no foreign language?", "answer": "Spain", "wrong": ["Portugal", "Denmark", "France"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2022, "details": "Personnes connaissant des langues étrangères par nombre de langues étrangères et sexe, edat_aes_l21?age=Y25-64&n_lang=0&sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_aes_l21/default/table?lang=fr"},
+    "fr": {"text": "En 2022, dans lequel de ces pays y avait-il la plus petite part de gens ne connaissant aucune langue étrangère ?", "answer": "l'Autriche", "wrong": ["la Roumanie", "la Hongrie", "la Grèce"]},
+    "en": {"text": "In 2022, which of these countries had the smallest share of people who knew no foreign language?", "answer": "Austria", "wrong": ["Romania", "Hungary", "Greece"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Durée de vie au travail, lfsi_dwl_a?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_dwl_a/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, combien de temps devait durer en moyenne une vie de travail ?", "answer": "38 ans", "wrong": ["33 ans", "35 ans", "40 ans"]},
+    "en": {"text": "In France in 2025, how long was an average working life expected to last?", "answer": "38 years", "wrong": ["33 years", "35 years", "40 years"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Durée de vie au travail, lfsi_dwl_a?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_dwl_a/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays la vie de travail était-elle la plus longue ?", "answer": "les Pays-Bas", "wrong": ["la Roumanie", "la Bulgarie", "la Finlande"]},
+    "en": {"text": "In 2025, in which of these countries was working life the longest?", "answer": "the Netherlands", "wrong": ["Romania", "Bulgaria", "Finland"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Durée de vie au travail, lfsi_dwl_a?sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_dwl_a/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays la vie de travail était-elle la plus courte ?", "answer": "la Roumanie", "wrong": ["le Portugal", "la France", "la Grèce"]},
+    "en": {"text": "In 2025, in which of these countries was working life the shortest?", "answer": "Romania", "wrong": ["Portugal", "France", "Greece"]}
+  },
+  {
+    "level": 3,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Moyenne d'heures de travail habituellement prestées par semaine dans l'activité principale par statut professionnel, emploi à temps plein/temps partiel et activité économique (NACE Rév. 2) (2008-2026), lfsa_ewhun2?nace_r2=TOTAL&wstatus=EMP&worktime=TOTAL&age=Y20-64&sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhun2/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays travaillait-on le plus d'heures par semaine ?", "answer": "la Pologne", "wrong": ["la Belgique", "les Pays-Bas", "la Norvège"]},
+    "en": {"text": "In 2025, in which of these countries did people work the most hours a week?", "answer": "Poland", "wrong": ["Belgium", "the Netherlands", "Norway"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Moyenne d'heures de travail habituellement prestées par semaine dans l'activité principale par statut professionnel, emploi à temps plein/temps partiel et activité économique (NACE Rév. 2) (2008-2026), lfsa_ewhun2?nace_r2=TOTAL&wstatus=EMP&worktime=TOTAL&age=Y20-64&sex=T", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhun2/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays travaillait-on le moins d'heures par semaine ?", "answer": "l'Allemagne", "wrong": ["la Pologne", "l'Espagne", "la Suède"]},
+    "en": {"text": "In 2025, in which of these countries did people work the fewest hours a week?", "answer": "Germany", "wrong": ["Poland", "Spain", "Sweden"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Emploi à temps partiel et contrats à durée limitée - données annuelles, lfsi_pt_a?wstatus=EMP_PT&sex=T&age=Y20-64&unit=PC_EMP", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_a/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, quel pourcentage des travailleurs de 20 à 64 ans était à temps partiel ?", "answer": "17 %", "wrong": ["2 %", "29 %", "39 %"]},
+    "en": {"text": "In France in 2025, what percentage of workers aged 20 to 64 were part-time?", "answer": "17%", "wrong": ["2%", "29%", "39%"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Emploi à temps partiel et contrats à durée limitée - données annuelles, lfsi_pt_a?wstatus=EMP_PT&sex=T&age=Y20-64&unit=PC_EMP", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_a/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays travaillait-on le plus souvent à temps partiel ?", "answer": "la Belgique", "wrong": ["l'Espagne", "la Hongrie", "l'Italie"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to work part-time?", "answer": "Belgium", "wrong": ["Spain", "Hungary", "Italy"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Personnes en emploi travaillant à domicile par statut professionnel - % de l'emploi total, lfsa_ehomp?sex=T&frequenc=USU&age=Y20-64&wstatus=EMP", "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ehomp/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays travaillait-on le plus souvent à la maison ?", "answer": "la Finlande", "wrong": ["le Danemark", "la Croatie", "l'Italie"]},
+    "en": {"text": "In 2025, in which of these countries were people most likely to work from home?", "answer": "Finland", "wrong": ["Denmark", "Croatia", "Italy"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Ecart de rémunération entre hommes et femmes, non ajusté, par activité de la NACE Rév. 2 - méthodologie : enquête sur la structure des salaires, earn_gr_gpgr2?nace_r2=B-S_X_O", "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_gr_gpgr2/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2024, de quel pourcentage le salaire horaire moyen des femmes était-il plus bas que celui des hommes ?", "answer": "12 %", "wrong": ["1 %", "7 %", "18 %"]},
+    "en": {"text": "In France in 2024, by what percentage was women's average hourly pay lower than men's?", "answer": "12%", "wrong": ["1%", "7%", "18%"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Ecart de rémunération entre hommes et femmes, non ajusté, par activité de la NACE Rév. 2 - méthodologie : enquête sur la structure des salaires, earn_gr_gpgr2?nace_r2=B-S_X_O", "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_gr_gpgr2/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays l'écart de salaire entre femmes et hommes était-il le plus petit ?", "answer": "la Belgique", "wrong": ["l'Allemagne", "l'Autriche", "les Pays-Bas"]},
+    "en": {"text": "In 2024, in which of these countries was the pay gap between women and men the smallest?", "answer": "Belgium", "wrong": ["Germany", "Austria", "the Netherlands"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Voitures particulières pour 1 000 habitants, road_eqs_carhab?unit=NR", "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carhab/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2025, combien y avait-il de voitures pour 1000 habitants ?", "answer": "578", "wrong": ["461", "639", "709"]},
+    "en": {"text": "In France in 2025, how many cars were there for every 1,000 people?", "answer": "578", "wrong": ["461", "639", "709"]}
+  },
+  {
+    "level": 4,
+    "study": {"by": "Eurostat", "year": 2025, "details": "Voitures particulières pour 1 000 habitants, road_eqs_carhab?unit=NR", "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carhab/default/table?lang=fr"},
+    "fr": {"text": "En 2025, dans lequel de ces pays y avait-il le plus de voitures par habitant ?", "answer": "l'Italie", "wrong": ["le Portugal", "la Norvège", "l'Espagne"]},
+    "en": {"text": "In 2025, which of these countries had the most cars per person?", "answer": "Italy", "wrong": ["Portugal", "Norway", "Spain"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Déchets municipaux par opérations de gestion des déchets, env_wasmun?wst_oper=GEN&unit=KG_HAB", "url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table?lang=fr"},
+    "fr": {"text": "En France, en 2024, quel poids de déchets ménagers y avait-il par habitant ?", "answer": "501 kilos", "wrong": ["616 kilos", "699 kilos", "775 kilos"]},
+    "en": {"text": "In France in 2024, how much household waste was there per person?", "answer": "501 kilos", "wrong": ["616 kilos", "699 kilos", "775 kilos"]}
+  },
+  {
+    "level": 5,
+    "study": {"by": "Eurostat", "year": 2024, "details": "Déchets municipaux par opérations de gestion des déchets, env_wasmun?wst_oper=GEN&unit=KG_HAB", "url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table?lang=fr"},
+    "fr": {"text": "En 2024, dans lequel de ces pays y avait-il le plus de déchets ménagers par habitant ?", "answer": "l'Autriche", "wrong": ["le Portugal", "l'Espagne", "la Finlande"]},
+    "en": {"text": "In 2024, which of these countries had the most household waste per person?", "answer": "Austria", "wrong": ["Portugal", "Spain", "Finland"]}
+  }
+]

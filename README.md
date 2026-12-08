@@ -30,11 +30,12 @@ They use the same levels and stakes.
 The screen fills up with what is at stake, so everyone sees it before reading the question.
 
 - 2 to 16 players, who answer in turn.
-- Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz and Qui le premier. No question or theme comes up twice in a game, and a replay starts with the ones not asked yet.
-- About 1500 questions with shuffled answers, across geography, history, science, film, food, sport and more.
+- Games of 10, 20, 30 or 50 questions, spread evenly over the levels and the categories. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz and Qui le premier. No question or theme comes up twice in a game, and a replay starts with the ones not asked yet.
+- About 10,000 questions with shuffled answers, across geography, history, science, film, food, sport and more.
 - On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
 - The game is played upright: a phone held sideways is asked to turn back.
 - On a computer, the home page shows a QR code that opens the game on a phone; it can be played there too.
+- The questions load in the background once the home screen shows. After that, a game needs no network.
 - The flag on a question switches the game to English, and back.
 - The totals stay hidden until the end: what each player took and, in Balèze, what they handed out.
 
@@ -60,11 +61,11 @@ Checks, as CI runs them: `npm run lint`, `npm run typecheck`, `npm test`, `npm r
 
 ## Add questions
 
-Questions are in `src/game/questions.json`:
+Questions are in `src/game/questions`, one file per category:
 
 ```json
 {
-  "level": 1, "category": "Culture",
+  "level": 1,
   "fr": { "text": "Question ?", "answer": "right answer", "wrong": ["wrong", "wrong", "wrong"] },
   "en": { "text": "Question?", "answer": "right answer", "wrong": ["wrong", "wrong", "wrong"] }
 }
@@ -72,7 +73,7 @@ Questions are in `src/game/questions.json`:
 
 `en` is optional: without it the question stays in French. It has as many wrong answers as the French, in the same order. A question takes any number of them from one up: a true or false has a single wrong answer.
 
-Categories are listed in `src/game/rules.ts`. Level goes from 1 (Bébé Cadum) to 5 (Impossible). Write answers the way they read after "C'était": `le Mali`, `blanc`, `1789`. The buttons add the capital letter.
+A new category goes in `src/game/rules.ts`, `src/game/copy.ts` and `src/game/questions/index.ts`. Level goes from 1 (Bébé Cadum) to 5 (Impossible). Write answers the way they read after "C'était": `le Mali`, `blanc`, `1789`. The buttons add the capital letter.
 
 `Société` questions are about what people do and think, in France above all. Put the year in the question, so that it stays true. Each one needs a `study`, shown as a link under the answer ("Source : Ifop, 2019"):
 
@@ -80,11 +81,11 @@ Categories are listed in `src/game/rules.ts`. Level goes from 1 (Bébé Cadum) t
 "study": { "by": "Ifop", "year": 2019, "details": "for whom, how many people, when", "url": "https://where-the-figure-can-be-read" }
 ```
 
-The ones from Eurostat, at the end of the file, are written by a script, so don't edit them there: the sentences are in `scripts/eurostat-subjects.mjs`, and `node scripts/eurostat.mjs` fills in the latest figures. Add your own questions before them.
+The ones from Eurostat, at the end of `societe.json`, are written by a script, so don't edit them there: the sentences are in `scripts/eurostat-subjects.mjs`, and `node scripts/eurostat.mjs` fills in the latest figures. Add your own questions before them.
 
 `source` is only there for a question taken from a quiz API (see [Credits](#credits)). Its name is shown under the answer.
 
-`npm test` checks that every question has a known level and category and different answers, as many in each language, that none is there twice, and that each level has enough for the longest game.
+`npm test` checks that every question has a known level and different answers, as many in each language, that none is there twice, and that each level has enough for the longest game.
 
 ## Add themes
 
@@ -100,7 +101,7 @@ Juste chiffre has no list of its own: it takes the questions whose answers are a
 
 ## Credits
 
-Questions with a `source` in `src/game/questions.json` were translated, sorted and sometimes reworded from these, with the help of an AI model. Each keeps its source's terms:
+Questions with a `source` in `src/game/questions` were translated, sorted and sometimes reworded from these, with the help of an AI model. Each keeps its source's terms:
 
 - `opentdb`: [Open Trivia DB](https://opentdb.com/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and so are the adapted versions here.
 - `the-trivia-api`: [The Trivia API](https://the-trivia-api.com/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).

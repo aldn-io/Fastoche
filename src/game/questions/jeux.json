@@ -1,0 +1,1727 @@
+[
+  {
+    "level": 3,
+    "fr": { "text": "Combien y a-t-il de cases sur un échiquier ?", "answer": "64", "wrong": ["81", "49", "100"] },
+    "en": { "text": "How many squares are there on a chessboard?", "answer": "64", "wrong": ["81", "49", "100"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": {"text": "Quel jeu de puzzle, créé en URSS par Alexeï Pajitnov, fait s'empiler des pièces composées de quatre carrés ?", "answer": "Tetris", "wrong": ["Arkanoid", "Lemmings", "Pang"]},
+    "en": {"text": "Which puzzle game, created in the USSR by Alexey Pajitnov, involves stacking pieces made of four squares?", "answer": "Tetris", "wrong": ["Arkanoid", "Lemmings", "Pang"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Quelle est la forme du jouet inventé par le professeur hongrois Ernő Rubik ?", "answer": "un cube", "wrong": ["une sphère", "un cylindre", "une pyramide"]},
+    "en": {"text": "What is the shape of the toy invented by Hungarian professor Ernő Rubik?", "answer": "Cube", "wrong": ["Sphere", "Cylinder", "Pyramid"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "De quelle couleur est le personnage d'arcade Q*Bert ?", "answer": "orange", "wrong": ["bleu", "vert", "marron"]},
+    "en": {"text": "What color is the iconic arcade character Q*Bert?", "answer": "Orange", "wrong": ["Blue", "Green", "Brown"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "De quelle franchise vient la créature Ramoloss ?", "answer": "Pokémon", "wrong": ["Dragon Ball", "Sonic le hérisson", "Yu-Gi-Oh!"]},
+    "en": {"text": "Which franchise does the creature \"Slowpoke\" originate from?", "answer": "Pokemon", "wrong": ["Dragon Ball", "Sonic The Hedgehog", "Yugioh"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Lequel de ces monstres existe dans Minecraft ?", "answer": "un squelette", "wrong": ["un loup-garou", "un vampire", "un minotaure"]},
+    "en": {"text": "Which of these is a type of monster found in Minecraft?", "answer": "Skeleton", "wrong": ["Werewolf", "Vampire", "Minotaur"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Quel jeu contient la phrase « Ne passez pas par la case Départ, ne touchez pas 200 dollars » ?", "answer": "Monopoly", "wrong": ["Pay Day", "Cluedo", "Coppit"]},
+    "en": {"text": "Which of these games includes the phrase \"Do not pass Go, do not collect $200\"?", "answer": "Monopoly", "wrong": ["Pay Day", "Cluedo", "Coppit"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Aux échecs, comment s'appelle le seul coup où le roi et la tour se déplacent en même temps ?", "answer": "le roque", "wrong": ["la prise en passant", "la promotion", "le pat"]},
+    "en": {"text": "In chess, what is the only move in which the king and a rook move at the same time?", "answer": "castling", "wrong": ["en passant", "promotion", "stalemate"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Dans GTA V, combien de personnages principaux peut-on incarner ?", "answer": "trois", "wrong": ["un", "deux", "quatre"]},
+    "en": {"text": "In GTA V, how many main characters can the player control?", "answer": "three", "wrong": ["one", "two", "four"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Lequel de ces jeux de rythme a été créé par Harmonix ?", "answer": "Rock Band", "wrong": ["Meat Beat Mania", "Guitar Hero Live", "Dance Dance Revolution"]},
+    "en": {"text": "Which one of the following rhythm games was made by Harmonix?", "answer": "Rock Band", "wrong": ["Meat Beat Mania", "Guitar Hero Live", "Dance Dance Revolution"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Qui a créé la série Metal Gear ?", "answer": "Hideo Kojima", "wrong": ["Hiroshi Yamauchi", "Shigeru Miyamoto", "Gunpei Yokoi"]},
+    "en": {"text": "Who created the \"Metal Gear\" Series?", "answer": "Hideo Kojima", "wrong": ["Hiroshi Yamauchi", "Shigeru Miyamoto", "Gunpei Yokoi"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Laquelle de ces franchises de jeux a été créée par Namco ?", "answer": "Tekken", "wrong": ["Street Fighter", "Mortal Kombat", "Dragon Quest"]},
+    "en": {"text": "Which of these game franchises were made by Namco?", "answer": "Tekken", "wrong": ["Street Fighter", "Mortal Kombat", "Dragon Quest"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Dans la franchise Street Fighter, quel est le nom de famille de Ken ?", "answer": "Masters", "wrong": ["Mitchell", "Michaels", "Morrison"]},
+    "en": {"text": "In the Street Fighter franchise, what's Ken's surname?", "answer": "Masters", "wrong": ["Mitchell", "Michaels", "Morrison"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Qui a créé la plateforme de distribution numérique Steam ?", "answer": "Valve", "wrong": ["Pixeltail Games", "Ubisoft", "Electronic Arts"]},
+    "en": {"text": "Who created the digital distribution platform Steam?", "answer": "Valve", "wrong": ["Pixeltail Games", "Ubisoft", "Electronic Arts"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Dans Super Mario Bros., qui informe Mario que la princesse se trouve dans un autre château ?", "answer": "Toad", "wrong": ["Luigi", "Yoshi", "Bowser"]},
+    "en": {"text": "In Super Mario Bros., who informs Mario that the princess is in another castle?", "answer": "Toad", "wrong": ["Luigi", "Yoshi", "Bowser"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Dans la série Hitman, comment s'appelle le personnage principal ?", "answer": "Agent 47", "wrong": ["Agent 27", "Agent Smith", "Agent 67"]},
+    "en": {"text": "In the \"Hitman\" series, what is the name of the main character?", "answer": "Agent 47", "wrong": ["Agent 27", "Agent Smith", "Agent 67"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelle pièce des échecs est la plus courante ?", "answer": "les pions", "wrong": ["les fous", "les cavaliers", "les tours"]},
+    "en": {"text": "Which chess piece is the most common?", "answer": "Pawns", "wrong": ["Bishops", "Knights", "Rooks"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quel est le premier champion d'arène à affronter dans « Pokémon » sur Game Boy ?", "answer": "Pierre", "wrong": ["Vince", "Erika", "Commandant Cole"]},
+    "en": {"text": "Who is the first gym leader you fight in 'Pokémon' for the Game Boy?", "answer": "Brock", "wrong": ["Vince", "Erika", "Commander Cole"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Comment appelle-t-on les cartes d'un jeu qui portent un valet, une dame ou un roi ?", "answer": "les cartes figures", "wrong": ["les cartes numérotées", "les cartes seigneurs", "les cartes icônes"]},
+    "en": {"text": "What term is used to describe the cards in a deck that have either a Jack, Queen, or King on the card?", "answer": "Face cards", "wrong": ["Number cards", "Lord cards", "Icon cards"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Dans le jeu vidéo, que signifie l'abréviation RPG ?", "answer": "Role Playing Game", "wrong": ["Real Professional Game", "Remote Party Game", "Random Progress Game"]},
+    "en": {"text": "In gaming, what is the meaning of the abbreviation RPG?", "answer": "Role Playing Game", "wrong": ["Real Professional Game", "Remote Party Game", "Random Progress Game"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "En quelle année les jeux FIFA ont-ils commencé à être édités ?", "answer": "1993", "wrong": ["1994", "1998", "2000"]},
+    "en": {"text": "In which year did the FIFA video game series first come out?", "answer": "1993", "wrong": ["1994", "1998", "2000"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quel concepteur japonais de jeux vidéo, inspiré par sa passion enfantine pour la collection d'insectes, a créé la licence Pokémon ?", "answer": "Satoshi Tajiri", "wrong": ["Shigeru Miyamoto", "Hideo Kojima", "Hironobu Sakaguchi"]},
+    "en": {"text": "Which Japanese video game designer, inspired by his childhood passion for collecting insects, created the Pokémon franchise?", "answer": "Satoshi Tajiri", "wrong": ["Shigeru Miyamoto", "Hideo Kojima", "Hironobu Sakaguchi"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quel compositeur a écrit la majorité des musiques de la saga Final Fantasy ?", "answer": "Nobuo Uematsu", "wrong": ["Joe Hisaishi", "Yoko Shimomura", "Koji Kondo"]},
+    "en": {"text": "Which composer wrote most of the music for the Final Fantasy series?", "answer": "Nobuo Uematsu", "wrong": ["Joe Hisaishi", "Yoko Shimomura", "Koji Kondo"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Dans un jeu de cartes traditionnel français, quel est le prénom du roi de carreau ?", "answer": "César", "wrong": ["Alexandre", "David", "Charles"]},
+    "en": {"text": "In a traditional French deck of cards, what is the first name of the king of diamonds?", "answer": "Caesar", "wrong": ["Alexander", "David", "Charles"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quand Pong est-il sorti ?", "answer": "le 29 novembre 1972", "wrong": ["le 29 mars 2017", "le 29 novembre 1970", "le 14 décembre 1974"]},
+    "en": {"text": "When was Pong released?", "answer": "November 29, 1972", "wrong": ["March 29, 2017", "November 29, 1970", "December 14, 1974"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quel est le nom du vaisseau principal du commandant Shepard dans la saga Mass Effect ?", "answer": "le Normandy", "wrong": ["l'Osiris", "l'Infinity", "l'Endeavour"]},
+    "en": {"text": "What is the main ship used by Commander Shepard in the Mass Effect Franchise called?", "answer": "Normandy", "wrong": ["Osiris", "Infinity", "Endeavour"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quel Pokémon starter de type eau a été introduit à la 4e génération de la série ?", "answer": "Tiplouf", "wrong": ["Kaiminus", "Moustillon", "Gobou"]},
+    "en": {"text": "Which water-type Pokémon starter was introduced in the 4th generation of the series?", "answer": "Piplup", "wrong": ["Totodile", "Oshawott", "Mudkip"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Dans « Warhammer: End Times - Vermintide », comment s'appelle la faction de rats contre laquelle on combat ?", "answer": "les Skavens", "wrong": ["les Hommes-rats", "La Horde", "le Chaos"]},
+    "en": {"text": "In \"Warhammer: End Times - Vermintide\", what is the name of the rat faction you fight in the game?", "answer": "Skaven", "wrong": ["Ratmen", "The Horde", "Chaos"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quel jeu vidéo a fait polémique à cause de son mini-jeu caché « Hot Coffee » ?", "answer": "Grand Theft Auto: San Andreas", "wrong": ["Grand Theft Auto: Vice City", "Hitman: Blood Money", "Cooking Mama"]},
+    "en": {"text": "What video game sparked controversy because of its hidden \"Hot Coffee\" minigame?", "answer": "Grand Theft Auto: San Andreas", "wrong": ["Grand Theft Auto: Vice City", "Hitman: Blood Money", "Cooking Mama"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Combien d'étoiles peut-on récupérer dans Super Mario 64 ?", "answer": "120", "wrong": ["60", "80", "100"]},
+    "en": {"text": "How many stars are there to collect in Super Mario 64?", "answer": "120", "wrong": ["60", "80", "100"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quelle entreprise a créé et développé le jeu « Overwatch » ?", "answer": "Blizzard Entertainment", "wrong": ["Valve", "Hi-Rez Studios", "Gearbox Software"]},
+    "en": {"text": "What company created and developed the game \"Overwatch\"?", "answer": "Blizzard Entertainment", "wrong": ["Valve", "Hi-Rez Studios", "Gearbox Software"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quelle entreprise développe la série de jeux de rythme Rock Band ?", "answer": "Harmonix", "wrong": ["Activision", "Konami", "Electronic Arts"]},
+    "en": {"text": "What company develops the Rock Band series of rhythm games?", "answer": "Harmonix", "wrong": ["Activision", "Konami", "Electronic Arts"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Sans enchantement, quelle pioche de Minecraft mine les blocs le plus vite ?", "answer": "la pioche en or", "wrong": ["la pioche en diamant", "la pioche en fer", "la pioche en obsidienne"]},
+    "en": {"text": "Without enchantments, which pickaxe in minecraft mines blocks the quickest.", "answer": "Golden", "wrong": ["Diamond", "Iron", "Obsidian"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Qui a créé à l'origine la série Ratchet & Clank ?", "answer": "Insomniac Games", "wrong": ["PixelTail Games", "Rare", "Bethesda"]},
+    "en": {"text": "Who are the original creators of Rachet & Clank?", "answer": "Insomniac Games", "wrong": ["PixelTail Games", "Rare", "Bethesda"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Aux échecs, quelle est une caractéristique du gambit du roi ?", "answer": "sacrifier un pion", "wrong": ["sacrifier son roi pour une dame", "roquer côté roi", "déplacer le roi au deuxième coup"]},
+    "en": {"text": "In chess, which is a characteristic of the King's Gambit?", "answer": "Sacrificing a pawn", "wrong": ["Sacrificing the king for a queen", "Castling kingside", "Moving the king on the 2nd move"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Combien de points vaut la lettre Z au Scrabble ?", "answer": "10", "wrong": ["8", "5", "6"]},
+    "en": {"text": "How many points is the Z tile worth in Scrabble?", "answer": "10", "wrong": ["8", "5", "6"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Lequel de ces jeux n'existe pas dans la série « Donjons & Dragons » ?", "answer": "Extreme Donjons & Dragons", "wrong": ["Advanced Donjons & Dragons", "Donjons & Dragons, 3.5e édition", "Advanced Donjons & Dragons, 2e édition"]},
+    "en": {"text": "Which one of these is not a real game in the Dungeons & Dragons series?", "answer": "Extreme Dungeons & Dragons", "wrong": ["Advanced Dungeons & Dragons", "Dungeons & Dragons 3.5th edition", "Advanced Dungeons & Dragons 2nd edition"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Dans Call of Duty: Zombies, quel est le nom de l'arbalète améliorée au Pack-a-Punch ?", "answer": "Awful Lawton", "wrong": ["Longinus", "V-R11", "Predator"]},
+    "en": {"text": "In \"Call Of Duty: Zombies\", what is the name of the Pack-A-Punched Crossbow?", "answer": "Awful Lawton", "wrong": ["Longinus", "V-R11", "Predator"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Sur quel moteur de jeu tourne le jeu vidéo Quake 2 ?", "answer": "iD Tech 2", "wrong": ["iD Tech 3", "iD Tech 1", "Unreal Engine"]},
+    "en": {"text": "What video game engine does the videogame Quake 2 run in?", "answer": "iD Tech 2", "wrong": ["iD Tech 3", "iD Tech 1", "Unreal Engine"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Dans Fallout: New Vegas, lequel de ces casinos est inaccessible au jeu ?", "answer": "le Lucky 38", "wrong": ["The Tops", "Gammorah", "Ultra-Luxe"]},
+    "en": {"text": "In Fallout: New Vegas, which one of these casinos can you not play in?", "answer": "Lucky 38", "wrong": ["The Tops", "Gammorah", "Ultra-Luxe"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Quel était le nom original de Mario, dans Super Mario Bros. ?", "answer": "Ossan", "wrong": ["Jumpman", "Mr. Video", "Mario"]},
+    "en": {"text": "What name did \"Mario\", from \"Super Mario Brothers\", originally have?", "answer": "Ossan", "wrong": ["Jumpman", "Mr. Video", "Mario"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Lequel de ces objets de Mario Kart 8 Deluxe ne rend PAS invincible ?", "answer": "le Champignon doré", "wrong": ["l'Étoile", "Bill le Boulet", "Boo"]},
+    "en": {"text": "Which of the following Mario Kart 8 Deluxe items will NOT make you invincible?", "answer": "Golden Mushroom", "wrong": ["Star", "Bullet Bill", "Boo"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Quel éditeur et quelle console ont sorti « Eternal Darkness : Sanity's Requiem » en 2002 ?", "answer": "Nintendo | GameCube", "wrong": ["Sony | PlayStation 2", "Microsoft | Xbox", "Sega | Dreamcast"]},
+    "en": {"text": "Psych-Horror \"Eternal Darkness: Sanity's Requiem\", developed by Silicon Knights in 2002, was published by who and on what platform?", "answer": "Nintendo® Co. Ltd. | GameCube™", "wrong": ["Sony® Computer Entertainment™ Inc. | PlayStation® 2", "Microsoft® Game Studios™ | XBox™", "Sega® Enterprises Co. Ltd. | Dreamcast™"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "En quelle année Metal Gear Solid est-il sorti en Amérique du Nord ?", "answer": "1998", "wrong": ["1987", "2001", "2004"]},
+    "en": {"text": "In what year was \"Metal Gear Solid\" released in North America?", "answer": "1998", "wrong": ["1987", "2001", "2004"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Lequel de ces objets n'est pas une relique de Dracula dans le jeu vidéo « Castlevania II: Simon's Quest » ?", "answer": "La dent", "wrong": ["Le clou", "Le globe oculaire", "L'os de côte"]},
+    "en": {"text": "Which of these is not one of Dracula's relics found in the video game \"Castlevania II: Simon's Quest\"?", "answer": "The Tooth", "wrong": ["The Nail", "The Eyeball", "The Rib Bone"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Quel était le titre initial de Final Fantasy XV ?", "answer": "Final Fantasy Versus XIII", "wrong": ["Final Fantasy: Reborn", "Final Fantasy XVI", "Final Fantasy XIII-3"]},
+    "en": {"text": "What is the original name of Final Fantasy XV?", "answer": "Final Fantasy Versus XIII", "wrong": ["Final Fantasy: Reborn", "Final Fantasy XVI", "Final Fantasy XIII-3"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Dans le jeu BattleBlock Theater, quel était le nom de l'acteur doubleur du narrateur ?", "answer": "Will Stamper", "wrong": ["Steve Blum", "Richard Epcar", "Yuri Lowenthal"]},
+    "en": {"text": "In the game Battleblock Theater, what was the name of the voice actor who voiced the narrator?", "answer": "Will Stamper", "wrong": ["Steve Blum", "Richard Epcar", "Yuri Lowenthal"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Dans le jeu Fallout 3, quel abri abrite plusieurs clones nommés Gary ?", "answer": "l'abri 108", "wrong": ["l'abri 101", "l'abri 87", "l'abri 21"]},
+    "en": {"text": "What vault in the video game \"Fallout 3\" is the home of multiple clones named Gary?", "answer": "Vault 108", "wrong": ["Vault 101", "Vault 87", "Vault 21"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Quel est le personnage principal du jeu « The Walking Dead : Saison 1 » ?", "answer": "Lee Everett", "wrong": ["Clementine", "Kenny", "Rick Grimes"]},
+    "en": {"text": "Who is the protagonist in the game \"The Walking Dead: Season One\"?", "answer": "Lee Everett", "wrong": ["Clementine", "Kenny", "Rick Grimes"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Dans le jeu de combat « Skullgirls », quel personnage utilise une chaise pliante appelée « Hurting » comme arme ?", "answer": "Beowulf", "wrong": ["Big Band", "Squigly", "Cerebella"]},
+    "en": {"text": "In the fighting game \"Skullgirls,\" which character utilizes a folding chair called the \"Hurting\" as a weapon?", "answer": "Beowulf", "wrong": ["Big Band", "Squigly", "Cerebella"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Le informaticien néerlandais Mark Overmars est connu pour avoir créé quel moteur de développement de jeux ?", "answer": "Game Maker", "wrong": ["Stencyl", "Construct", "Torque 2D"]},
+    "en": {"text": "Dutch computer scientist Mark Overmars is known for creating which game development engine?", "answer": "Game Maker", "wrong": ["Stencyl", "Construct", "Torque 2D"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Quel type de puce sonore équipe la Super Nintendo (SNES) ?", "answer": "un échantillonneur ADPCM", "wrong": ["un synthétiseur FM", "un générateur sonore programmable (PSG)", "un échantillonneur PCM"]},
+    "en": {"text": "What type of sound chip does the Super Nintendo Entertainment System (SNES) have?", "answer": "ADPCM Sampler", "wrong": ["FM Synthesizer", "Programmable Sound Generator (PSG)", "PCM Sampler"]}
+  },
+  {
+    "level": 1, "source": "the-trivia-api",
+    "fr": { "text": "Quel jouet est un cube multicolore dont il faut réorganiser les faces ?", "answer": "le Rubik's Cube", "wrong": ["le Furby", "le Playmobil", "le Hula Hoop"] },
+    "en": { "text": "Which toy is a multi-colored block you have to reorganize?", "answer": "Rubik's Cube", "wrong": ["Furby", "Playmobil", "Hula Hoop"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans « Pokémon », quel est le nom de la créature emblématique jaune ?", "answer": "Pikachu", "wrong": ["Évoli", "Mewtwo", "Bulbizarre"] },
+    "en": { "text": "In Pokémon, what is the name of the iconic yellow creature?", "answer": "Pikachu", "wrong": ["Eevee", "Mewtwo", "Bulbasaur"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel jeu populaire propose de construire et de miner dans un univers cubique ?", "answer": "Minecraft", "wrong": ["Roblox", "Terraria", "Fortnite"] },
+    "en": { "text": "Which popular game lets you build and mine in a cubic world?", "answer": "Minecraft", "wrong": ["Roblox", "Terraria", "Fortnite"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel jeu d'arcade mythique d'Atari simule une partie de tennis de table ?", "answer": "Pong", "wrong": ["Space Invaders", "Pac-Man", "Tetris"] },
+    "en": { "text": "Which legendary Atari arcade game simulates a game of table tennis?", "answer": "Pong", "wrong": ["Space Invaders", "Pac-Man", "Tetris"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans les jeux Nintendo, comment s'appelle la célèbre boule rose qui aspire ses ennemis ?", "answer": "Kirby", "wrong": ["Yoshi", "Boo", "Toad"] },
+    "en": { "text": "In Nintendo games, what is the famous pink ball that sucks up its enemies called?", "answer": "Kirby", "wrong": ["Yoshi", "Boo", "Toad"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel jeu de course met en scène des karts et des objets piégés ?", "answer": "Mario Kart", "wrong": ["Gran Turismo", "Grand Theft Auto V", "Need for Speed"] },
+    "en": { "text": "Which racing game features karts and item boxes?", "answer": "Mario Kart", "wrong": ["Gran Turismo", "Grand Theft Auto V", "Need for Speed"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle entreprise a créé la console PlayStation ?", "answer": "Sony", "wrong": ["Nintendo", "Sega", "Microsoft"] },
+    "en": { "text": "Which company created the PlayStation console?", "answer": "Sony", "wrong": ["Nintendo", "Sega", "Microsoft"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Combien de cordes compte une guitare classique standard ?", "answer": "6", "wrong": ["4", "7", "5"] },
+    "en": { "text": "How many strings does a standard classical guitar have?", "answer": "6", "wrong": ["4", "7", "5"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans la série « Super Mario » de Nintendo, quelle tortue géante, ennemie jurée du héros, enlève la princesse Peach ?", "answer": "Bowser", "wrong": ["Eggman", "Ganondorf", "Wario"] },
+    "en": { "text": "In Nintendo's \"Super Mario\" series, which giant turtle, the hero's arch-enemy, kidnaps Princess Peach?", "answer": "Bowser", "wrong": ["Eggman", "Ganondorf", "Wario"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Ryu et Ken sont les combattants les plus célèbres de quelle série de jeux de combat éditée par Capcom ?", "answer": "Street Fighter", "wrong": ["Mortal Kombat", "Tekken", "Super Smash Bros."] },
+    "en": { "text": "Ryu and Ken are the most famous fighters in which fighting game series published by Capcom?", "answer": "Street Fighter", "wrong": ["Mortal Kombat", "Tekken", "Super Smash Bros."] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Comment s'appelle le frère de Mario ?", "answer": "Luigi", "wrong": ["Waluigi", "Wario", "Yoshi"] },
+    "en": { "text": "What is Mario's brother called?", "answer": "Luigi", "wrong": ["Waluigi", "Wario", "Yoshi"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Qui a créé le personnage de Mario chez Nintendo ?", "answer": "Shigeru Miyamoto", "wrong": ["Fusajirō Yamauchi", "Shuntaro Furukawa", "Hayao Miyazaki"] },
+    "en": { "text": "Who created the character Mario at Nintendo?", "answer": "Shigeru Miyamoto", "wrong": ["Fusajirō Yamauchi", "Shuntaro Furukawa", "Hayao Miyazaki"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans le jeu vidéo Minecraft, quelle créature explose à l'approche du joueur ?", "answer": "le creeper", "wrong": ["le zombie", "le squelette", "l'araignée"] },
+    "en": { "text": "In the video game Minecraft, which creature explodes when a player gets close?", "answer": "the creeper", "wrong": ["the zombie", "the skeleton", "the spider"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel jeu vidéo populaire les joueurs lancent-ils des oiseaux à la fronde sur des cochons verts ?", "answer": "Angry Birds", "wrong": ["Flappy Bird", "Candy Crush Saga", "Temple Run"] },
+    "en": { "text": "In which popular video game do players fling birds with a slingshot at green pigs?", "answer": "Angry Birds", "wrong": ["Flappy Bird", "Candy Crush Saga", "Temple Run"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel jeu d'arcade de 1980 met en scène un personnage jaune poursuivi par des fantômes ?", "answer": "Pac-Man", "wrong": ["Space Invaders", "Arkanoid", "Galaga"] },
+    "en": { "text": "Which 1980 arcade game features a yellow character chased by ghosts?", "answer": "Pac-Man", "wrong": ["Space Invaders", "Arkanoid", "Galaga"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel animal est Sonic ?", "answer": "un hérisson", "wrong": ["un raton-laveur", "un chien", "un blaireau"] },
+    "en": { "text": "What animal is Sonic?", "answer": "a hedgehog", "wrong": ["a raccoon", "a dog", "a badger"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans les jeux Sonic, comment s'appelle le renard à deux queues, fidèle compagnon du héros ?", "answer": "Tails", "wrong": ["Knuckles", "Amy Rose", "Shadow"] },
+    "en": { "text": "In the Sonic games, what is the name of the two-tailed fox, the hero's loyal companion?", "answer": "Tails", "wrong": ["Knuckles", "Amy Rose", "Shadow"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Dans la série de jeux vidéo Kingdom Hearts, quelle forme a l'arme du personnage principal ?", "answer": "une clé", "wrong": ["une épée", "un stylo", "un téléphone portable"] },
+    "en": { "text": "In the video-game franchise Kingdom Hearts, the main protagonist, carries a weapon with what shape?", "answer": "Key", "wrong": ["Sword", "Pen", "Cellphone"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel jeu de réflexion a été conçu par un programmeur russe ?", "answer": "Tetris", "wrong": ["Jenga", "Boulder Dash", "Puzzled"] },
+    "en": { "text": "Which puzzle game was designed by a Russian programmer, featuring Russian buildings and music?", "answer": "Tetris", "wrong": ["Jenga", "Boulder Dash", "Puzzled"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : dans « Super Mario Bros. », les nuages et les buissons ont le même dessin et ne diffèrent que par leur couleur.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: In \"Super Mario Bros.\", the clouds and bushes have the same artwork and are just different colors.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : dans Pokémon, Arbok évolue en Séviper.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: In Pokémon, Arbok evolves into Seviper.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle entreprise a développé la gamme de consoles Xbox ?", "answer": "Microsoft", "wrong": ["Sony", "Toshiba", "IBM"] },
+    "en": { "text": "What company developed the Xbox line of video game consoles?", "answer": "Microsoft", "wrong": ["Sony", "Toshiba", "IBM"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Dans le jeu « Overwatch », quels sont les noms des deux criminels australiens de la faction des Junkers ?", "answer": "Junkrat et Roadhog", "wrong": ["Roadrat et Junkhog", "Ana et Pharah", "McCree et Deadeye"] },
+    "en": { "text": "In the game \"Overwatch,\" what are the names of the two Australian criminals from the Junkers faction?", "answer": "Junkrat and Roadhog", "wrong": ["Roadrat and Junkhog", "Ana and Pharah", "McCree and Deadeye"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Super Mario Bros. est le premier jeu vidéo jamais créé.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Super Mario Bros. was the first video game ever created.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Dans Rocket League, que conduit-on ?", "answer": "des voitures", "wrong": ["des hélicoptères", "des avions", "des sous-marins"] },
+    "en": { "text": "Rocket League is a game which features..", "answer": "Cars", "wrong": ["Helicopters", "Planes", "Submarines"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Tony Hawk's Pro Skater est sorti en 1999.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Tony Hawk's Pro Skater was released in 1999.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel jeu populaire consiste à poser des blocs et à survivre dans un monde ouvert ?", "answer": "Minecraft", "wrong": ["Unturned", "Roblox", "GTA V"] },
+    "en": { "text": "What is the name of a popular franchise that includes placing blocks down and surviving in an open world?", "answer": "Minecraft", "wrong": ["Unturned", "Roblox", "Grand Theft Auto V"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle console de jeu est développée par Sony ?", "answer": "la PlayStation", "wrong": ["la Xbox", "l'Atari", "la Nintendo Switch"] },
+    "en": { "text": "Which gaming console is developed by Sony?", "answer": "PlayStation", "wrong": ["Xbox", "Atari", "Nintendo Switch"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle poupée mannequin emblématique est sortie aux États-Unis en 1959 ?", "answer": "Barbie", "wrong": ["My Little Pony", "American Girl", "Bratz"] },
+    "en": { "text": "Which iconic dress-up doll was released in the USA in 1959?", "answer": "Barbie", "wrong": ["My Little Pony", "American Girl", "Bratz"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel jouet, toujours très populaire, est sorti en 1959 pour seulement 3 dollars ?", "answer": "Barbie", "wrong": ["G.I. Joe", "Slinky", "Cabbage Patch Kids"] },
+    "en": { "text": "Which toy, still hugely popular today, first went on sale in 1959 for just $3?", "answer": "Barbie", "wrong": ["G.I. Joe", "Slinky", "Cabbage Patch Kids"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu de société consiste à former des mots avec des lettres sur des tuiles ?", "answer": "Scrabble", "wrong": ["Risk", "Les échecs", "Monopoly"] },
+    "en": { "text": "What is the name of the classic board game where players must spell words with tiles?", "answer": "Scrabble", "wrong": ["Risk", "Chess", "Monopoly"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le nom du jeu de société classique où l'on achète des propriétés et construit des maisons et des hôtels ?", "answer": "le Monopoly", "wrong": ["le Jeu de la vie", "le Risk", "les échecs"] },
+    "en": { "text": "What is the name of the classic board game where players must collect properties and build houses and hotels?", "answer": "Monopoly", "wrong": ["Life", "Risk", "Chess"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu comporte les variantes Texas hold'em et Omaha ?", "answer": "le poker", "wrong": ["le blackjack", "la roulette", "le baccarat"] },
+    "en": { "text": "Which game has varieties called Texas hold'em and Omaha?", "answer": "Poker", "wrong": ["Blackjack", "Roulette", "Baccarat"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le nom du jeu de société classique dans lequel les joueurs doivent découvrir les circonstances d'un meurtre ?", "answer": "le Cluedo", "wrong": ["les dames", "le backgammon", "le Scrabble"] },
+    "en": { "text": "What is the name of the classic board game where players must discover the circumstances of a murder?", "answer": "Clue", "wrong": ["Checkers", "Backgammon", "Scrabble"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quelle couleur est Sonic le hérisson ?", "answer": "le bleu", "wrong": ["le jaune", "le violet", "le rouge"] },
+    "en": { "text": "What color is Sonic the Hedgehog?", "answer": "Blue", "wrong": ["Yellow", "Purple", "Red"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce des échecs ne peut se déplacer qu'en diagonale ?", "answer": "le fou", "wrong": ["la tour", "la dame", "le roi"] },
+    "en": { "text": "What chess piece can only move diagonally?", "answer": "Bishop", "wrong": ["Rook", "Queen", "King"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Sur un dé classique à six faces, à quoi les nombres des faces opposées font-ils toujours la somme ?", "answer": "7", "wrong": ["6", "8", "12"] },
+    "en": { "text": "On a standard six-sided die, what do the numbers on opposite faces always add up to?", "answer": "7", "wrong": ["6", "8", "12"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu d'horreur, où l'on survit à des zombies, a été adapté au cinéma avec Milla Jovovich ?", "answer": "Resident Evil", "wrong": ["Left 4 Dead", "Dead Space", "The Last of Us"] },
+    "en": { "text": "What horror video game involves surviving environments infested with zombies, and was later adapted into a movie starring Milla Jovovich?", "answer": "Resident Evil", "wrong": ["Left 4 Dead", "Dead Space", "The Last of Us"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Comment s'appelle l'héroïne des jeux Metroid ?", "answer": "Samus", "wrong": ["Sheamus", "Darius", "Prepus"] },
+    "en": { "text": "What is the name of the heroine of the Metroid games?", "answer": "Samus", "wrong": ["Sheamus", "Darius", "Prepus"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quelle série de jeux vidéo incarne-t-on l'archéologue Lara Croft ?", "answer": "« Tomb Raider »", "wrong": ["« Uncharted »", "« Assassin's Creed »", "« Prince of Persia »"] },
+    "en": { "text": "In which video game series do you play the archaeologist Lara Croft?", "answer": "Tomb Raider", "wrong": ["Uncharted", "Assassin's Creed", "Prince of Persia"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans la série de jeux vidéo « Halo », comment s'appelle le super-soldat Spartan que le joueur incarne ?", "answer": "Master Chief", "wrong": ["Commander Shepard", "Marcus Fenix", "Doom Slayer"] },
+    "en": { "text": "In the video game series 'Halo', what is the name of the Spartan super-soldier the player controls?", "answer": "Master Chief", "wrong": ["Commander Shepard", "Marcus Fenix", "Doom Slayer"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quel jeu incarne-t-on un chasseur de monstres nommé Geralt ?", "answer": "« The Witcher »", "wrong": ["« Skyrim »", "« Dark Souls »", "« Dragon Age »"] },
+    "en": { "text": "In which game do you play as a monster hunter named Geralt?", "answer": "The Witcher", "wrong": ["Skyrim", "Dark Souls", "Dragon Age"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel jeu Atari tiré d'un film, souvent classé parmi les pires, a vu des milliers de ses cartouches enterrées au Nouveau-Mexique en 1983 ?", "answer": "E.T. l'extra-terrestre", "wrong": ["Pac-Man", "Pitfall!", "Missile Command"] },
+    "en": { "text": "Which Atari game based on a film, often ranked among the worst ever, had thousands of its cartridges buried in New Mexico in 1983?", "answer": "E.T. the Extra-Terrestrial", "wrong": ["Pac-Man", "Pitfall!", "Missile Command"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel jeu de Valve met en scène un testeur avec un portail bleu et orange ?", "answer": "Portal", "wrong": ["Half-Life", "Aperture Lab", "Cube Test"] },
+    "en": { "text": "Which Valve game features a test subject with a blue and orange portal?", "answer": "Portal", "wrong": ["Half-Life", "Aperture Lab", "Cube Test"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel est le nom du personnage principal de « Final Fantasy VII » ?", "answer": "Cloud Strife", "wrong": ["Squall Leonhart", "Tidus", "Noctis Lucis Caelum"] },
+    "en": { "text": "What is the name of the main character of Final Fantasy VII?", "answer": "Cloud Strife", "wrong": ["Squall Leonhart", "Tidus", "Noctis Lucis Caelum"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quel jeu trouve-t-on la phrase « War. War never changes. » ?", "answer": "Fallout", "wrong": ["Metro", "BioShock", "Wolfenstein"] },
+    "en": { "text": "In which game does the phrase \"War. War never changes.\" appear?", "answer": "Fallout", "wrong": ["Metro", "BioShock", "Wolfenstein"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel jeu porte le sous-titre « Breath of the Wild » ?", "answer": "The Legend of Zelda", "wrong": ["Elden Ring", "Genshin Impact", "Xenoblade"] },
+    "en": { "text": "Which game has the subtitle 'Breath of the Wild'?", "answer": "The Legend of Zelda", "wrong": ["Elden Ring", "Genshin Impact", "Xenoblade"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel est le nom du héros principal de la série « The Legend of Zelda » ?", "answer": "Link", "wrong": ["Zelda", "Ganondorf", "Sheik"] },
+    "en": { "text": "What is the name of the main character in the series The Legend of Zelda?", "answer": "Link", "wrong": ["Zelda", "Ganondorf", "Sheik"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel jeu vidéo est souvent considéré comme le premier jeu d'arcade à succès ?", "answer": "Pong", "wrong": ["Pac-Man", "Space Invaders", "Donkey Kong"] },
+    "en": { "text": "Which video game is often considered the first successful arcade game?", "answer": "Pong", "wrong": ["Pac-Man", "Space Invaders", "Donkey Kong"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle société japonaise de jeux vidéo a créé Sonic, le hérisson bleu ?", "answer": "Sega", "wrong": ["Nintendo", "Sony", "Namco"] },
+    "en": { "text": "Which Japanese video game company created Sonic, the blue hedgehog?", "answer": "Sega", "wrong": ["Nintendo", "Sony", "Namco"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quelle main de poker comprend un brelan et une paire ?", "answer": "un full", "wrong": ["une couleur", "une quinte", "une carte haute"] },
+    "en": { "text": "What is the name of the poker hand containing three of a kind and a pair?", "answer": "Full House", "wrong": ["Flush", "Straight", "High card"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : les jeux Tony Hawk tournent autour de figures de BMX professionnel.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Tony Hawk's extreme sports videogames revolve around performing professional BMX tricks.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel est le premier jeu vidéo de la série Arkham de Batman ?", "answer": "« Arkham Asylum »", "wrong": ["« Arkham Knight »", "« Arkham City »", "« Arkham Origins »"] },
+    "en": { "text": "What was the first video game in the Batman \"Arkham\" series?", "answer": "Arkham Asylum", "wrong": ["Arkham Knight", "Arkham City", "Arkham Origins"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Qui est le compagnon de Sonic ?", "answer": "Tails", "wrong": ["Shadow", "Amy", "Knuckles"] },
+    "en": { "text": "Who is Sonic's sidekick?", "answer": "Tails", "wrong": ["Shadow", "Amy", "Knuckles"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "À quelle entreprise appartiennent les droits de la série « Rayman » ?", "answer": "Ubisoft", "wrong": ["Nintendo", "EA", "Sony"] },
+    "en": { "text": "The rights to the \"Rayman\" series are owned by which company?", "answer": "Ubisoft", "wrong": ["Nintendo", "EA", "Sony"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "League of Legends, DOTA 2, Smite et Heroes of the Storm appartiennent à quel genre de jeux vidéo ?", "answer": "un MOBA", "wrong": ["un jeu de stratégie en temps réel", "un jeu de tir à la première personne", "un jeu de rôle"] },
+    "en": { "text": "League of Legends, DOTA 2, Smite and Heroes of the Storm are all part of which game genre?", "answer": "Multiplayer Online Battle Arena (MOBA)", "wrong": ["Real Time Strategy (RTS)", "First Person Shooter (FPS)", "Role Playing Game (RPG)"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Lequel de ces personnages n'est pas jouable dans le jeu vidéo Overwatch, sorti en 2016 ?", "answer": "Invoker", "wrong": ["Mercy", "Winston", "Zenyatta"] },
+    "en": { "text": "Which of these is NOT a playable character in the 2016 video game Overwatch?", "answer": "Invoker", "wrong": ["Mercy", "Winston", "Zenyatta"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le jeu « Battlefield 1 » se déroule pendant la Première Guerre mondiale.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: The game \"Battlefield 1\" takes place during World War I.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Qui est le personnage principal de Metal Gear Rising: Revengeance ?", "answer": "Raiden", "wrong": ["Solid Snake", "Otacon", "Revolver Ocelot"] },
+    "en": { "text": "Who is the main character in Metal Gear Rising: Revengeance?", "answer": "Raiden", "wrong": ["Solid Snake", "Otacon", "Revolver Ocelot"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Dans Minecraft, on peut fabriquer une armure avec tous ces matériaux sauf lequel ?", "answer": "l'émeraude", "wrong": ["le diamant", "le fer", "le cuir"] },
+    "en": { "text": "In vanilla Minecraft, you can make armor out of all BUT which of the following?", "answer": "Emeralds", "wrong": ["Diamonds", "Iron", "Leather"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Super Mario Bros. est sorti en 1990.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Super Mario Bros. was released in 1990.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel jeu vidéo rétro est sorti en premier ?", "answer": "Space Invaders", "wrong": ["Galaga", "Pac-Man", "Asteroids"] },
+    "en": { "text": "Which retro video game was released first?", "answer": "Space Invaders", "wrong": ["Galaga", "Pac-Man", "Asteroids"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Dans la plupart des FPS comme Counter-Strike, quelle partie du corps inflige le plus de dégâts ?", "answer": "la tête", "wrong": ["le bras", "la jambe", "la poitrine"] },
+    "en": { "text": "In most FPS video games such as Counter-Strike, shooting which part of the body does the highest damage?", "answer": "Head", "wrong": ["Arm", "Leg", "Chest"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Sur quelle guerre est basé le jeu Call of Duty: Black Ops ?", "answer": "la guerre froide", "wrong": ["la Troisième Guerre mondiale", "la guerre du Viêt Nam", "la Première Guerre mondiale"] },
+    "en": { "text": "What war is Call Of Duty: Black Ops based on?", "answer": "Cold War", "wrong": ["WW3", "Vietnam", "WW1"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel est le prénom de la fille de Joel dans le jeu « The Last of Us » ?", "answer": "Sarah", "wrong": ["Ellie", "Tess", "Marlene"] },
+    "en": { "text": "What is the name of Joel's daughter in the game, \"The Last of Us\"?", "answer": "Sarah", "wrong": ["Ellie", "Tess", "Marlene"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Combien y a-t-il d'Émeraudes du Chaos dans l'univers de « Sonic le hérisson » ?", "answer": "7", "wrong": ["6", "8", "14"] },
+    "en": { "text": "How many Chaos Emeralds are there in the \"Sonic the Hedgehog\" universe?", "answer": "7", "wrong": ["6", "8", "14"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le personnage principal de « The Legend of Zelda » s'appelle Zelda.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: The name of the main character of the video game \"The Legend of Zelda\", is Zelda.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : dans Pokémon, Bulbizarre est le seul starter de type Plante/Poison.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: In Pokémon, Bulbasaur is the only starter pokemon that is a Grass/Poison type.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "De quel genre de jeu vidéo relèvent les premiers « Warcraft » ?", "answer": "RTS (stratégie en temps réel)", "wrong": ["RPG (jeu de rôle)", "STT (stratégie au tour par tour)", "MMO (jeu massivement multijoueur)"] },
+    "en": { "text": "What video game genre were the original Warcraft games?", "answer": "RTS (Real Time Strategy)", "wrong": ["RPG (Role Playing Game)", "TBS (Turn Based Strategy)", "MMO (Massively Multiplayer Online)"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Blinky, Pinky, Inky et Clyde sont les fantômes de quel jeu vidéo classique ?", "answer": "Pac-Man", "wrong": ["Gauntlet", "Space Invaders", "Street Fighter"] },
+    "en": { "text": "Blinky, Pinky, Inky and Clyde are characters from which classic video game?", "answer": "Pac-Man", "wrong": ["Gauntlet", "Space Invaders", "Street Fighter"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel est le nom du héros principal de la saga Zelda ?", "answer": "Link", "wrong": ["Mario", "Zelda", "Pit"] },
+    "en": { "text": "What's the name of the main protagonist in the \"Legend of Zelda\" franchise?", "answer": "Link", "wrong": ["Mario", "Zelda", "Pit"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces consoles n'est pas une console Nintendo ?", "answer": "la Dreamcast", "wrong": ["la SNES", "la Wii", "la Switch"] },
+    "en": { "text": "Which of the following is NOT a Nintendo game console?", "answer": "Dreamcast", "wrong": ["SNES", "Wii", "Switch"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Comment s'appelle une pièce de Tetris ?", "answer": "un tétromino", "wrong": ["un tétratuile", "un Tetris", "un tétrapièce"] },
+    "en": { "text": "What is a Tetris piece called?", "answer": "Tetromino", "wrong": ["Tetratile", "Tetris", "Tetripiece"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Lequel de ces personnages est la mascotte de l'éditeur SEGA ?", "answer": "Sonic le hérisson", "wrong": ["Dynamite Headdy", "Alex Kidd", "Opa-Opa"] },
+    "en": { "text": "Which of these characters is the mascot of the video game company SEGA?", "answer": "Sonic the Hedgehog", "wrong": ["Dynamite Headdy", "Alex Kidd", "Opa-Opa"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti le premier « Half-Life » ?", "answer": "1998", "wrong": ["2004", "1999", "1997"] },
+    "en": { "text": "When was the first \"Half-Life\" released?", "answer": "1998", "wrong": ["2004", "1999", "1997"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Minecraft peut se jouer avec un casque de réalité virtuelle.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Minecraft can be played with a virtual reality headset.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Dans la série « The Legend of Zelda », quel fut le premier jeu en 3D ?", "answer": "Ocarina of Time", "wrong": ["Majora's Mask", "A Link to the Past", "The Wind Waker"] },
+    "en": { "text": "In the game series \"The Legend of Zelda\", what was the first 3D game?", "answer": "Ocarina of Time", "wrong": ["Majora's Mask", "A Link to the Past", "The Wind Waker"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel est le principal méchant de la série Crash Bandicoot ?", "answer": "le docteur Neo Cortex", "wrong": ["le docteur Evo-Cortex", "le docteur Cortox", "sir Cartex"] },
+    "en": { "text": "Who is the main villain of the Crash Bandicoot series?", "answer": "Dr. Neo Cortex", "wrong": ["Dr. Evo-Cortex", "Dr. Cortox", "Sir Cartex"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti Super Mario Bros. ?", "answer": "1985", "wrong": ["1983", "1987", "1986"] },
+    "en": { "text": "What year was Super Mario Bros. released?", "answer": "1985", "wrong": ["1983", "1987", "1986"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Dans une partie standard de Monopoly, de quelle couleur sont les deux propriétés les moins chères ?", "answer": "le brun", "wrong": ["le vert", "le jaune", "le bleu"] },
+    "en": { "text": "In a standard game of Monopoly, what colour are the two cheapest properties?", "answer": "Brown", "wrong": ["Green", "Yellow", "Blue"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Combien de pièces y a-t-il sur l'échiquier au début d'une partie d'échecs ?", "answer": "32", "wrong": ["16", "20", "36"] },
+    "en": { "text": "How many pieces are there on the board at the start of a game of chess?", "answer": "32", "wrong": ["16", "20", "36"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Combien de points y a-t-il au total sur un dé classique à six faces ?", "answer": "21", "wrong": ["24", "15", "18"] },
+    "en": { "text": "How many dots are on a single die?", "answer": "21", "wrong": ["24", "15", "18"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : les meilleurs joueurs humains battent facilement les meilleurs ordinateurs aux échecs.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: The top human players can easily beat the top computers at chess", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Combien de cases compte un plateau de Monopoly standard ?", "answer": "40", "wrong": ["28", "55", "36"] },
+    "en": { "text": "How many spaces are there on a standard Monopoly board?", "answer": "40", "wrong": ["28", "55", "36"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Sur le plateau standard du Monopoly, quelle case est diagonalement opposée à la case Départ ?", "answer": "Parc gratuit", "wrong": ["Allez en prison", "Prison", "Compagnie d'électricité"] },
+    "en": { "text": "On a standard Monopoly board, which square is diagonally opposite 'Go'?", "answer": "Free Parking", "wrong": ["Go to Jail", "Jail", "The Electric Company"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces classes de personnage n'existe pas dans Donjons et Dragons (5e édition) ?", "answer": "un ingénieur", "wrong": ["un guerrier", "un paladin", "un barde"] },
+    "en": { "text": "Which of the following is NOT a class in Dungeons and Dragons 5e?", "answer": "Engineer", "wrong": ["Fighter", "Paladin", "Bard"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Au jeu de société Les Colons de Catane, quel chiffre de dé fait attaquer le voleur ?", "answer": "7", "wrong": ["3", "10", "1"] },
+    "en": { "text": "In the Board Game, Settlers of Catan, a die roll of what number causes the Robber to attack?", "answer": "7", "wrong": ["3", "10", "1"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Combien de carrés colorés un Rubik's Cube possède-t-il ?", "answer": "54", "wrong": ["64", "9", "16"] },
+    "en": { "text": "How many colored squares does a Rubiks Cube have?", "answer": "54", "wrong": ["64", "9", "16"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle série de jeux vidéo est parfois appelée GTA ?", "answer": "Grand Theft Auto", "wrong": ["Gear to Advance", "Grind Them All!", "Go to America"] },
+    "en": { "text": "Which video game series is sometimes referred to as GTA?", "answer": "Grand Theft Auto", "wrong": ["Gear to Advance", "Grind Them All!", "Go to America"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jouet propose des figures comme « walking the dog » et « around the world » ?", "answer": "un yo-yo", "wrong": ["un frisbee", "un hula hoop", "une corde à sauter"] },
+    "en": { "text": "Which toy includes tricks like 'walking the dog' and 'around the world'?", "answer": "a yo-yo", "wrong": ["a frisbee", "a hula hoop", "a skipping rope"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jouet était en rupture de stock pendant Noël 1983 ?", "answer": "les Cabbage Patch Kids", "wrong": ["les cartes Pokémon", "les Hula Hoops", "les yo-yos"] },
+    "en": { "text": "What toy was in short supply for the 1983 Chirstmas season?", "answer": "Cabbage Patch Kids", "wrong": ["Pokemon Cards", "Hula Hoops", "Yo-Yos"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu de société classique consiste à faire tourner une roue et avancer une voiture à travers la carrière, le mariage et la retraite ?", "answer": "le Jeu de la vie", "wrong": ["le Risk", "le Monopoly", "le Cluedo"] },
+    "en": { "text": "Which classic board game has players spin a wheel and move a car through career, marriage and retirement?", "answer": "the Game of Life", "wrong": ["Risk", "Monopoly", "Clue"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la main de poker composée de trois cartes de même valeur et de deux cartes d'une autre valeur ?", "answer": "un full", "wrong": ["une couleur", "une quinte", "un brelan"] },
+    "en": { "text": "What is the name of the poker hand that consists of three cards of one rank and two cards of another rank?", "answer": "a full house", "wrong": ["a flush", "a straight", "Three of a kind"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le jeu où l'on pose à tour de rôle des pierres noires et blanches pour capturer des territoires ?", "answer": "le go", "wrong": ["le Scrabble", "les échecs", "le Cluedo"] },
+    "en": { "text": "What is the name of the classic game where players take turns placing black and white stones in an attempt to capture areas of the board?", "answer": "Go", "wrong": ["Scrabble", "Chess", "Clue"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel jeu de société classique faut-il construire routes, villages et villes pour récolter des ressources ?", "answer": "les Colons de Catane", "wrong": ["le Risk", "le Monopoly", "le Cluedo"] },
+    "en": { "text": "In which classic board game do players build roads, villages and cities to collect resources?", "answer": "Settlers of Catan", "wrong": ["Risk", "Monopoly", "Clue"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "En 1988, Bobby Fischer a inventé un nouveau type de pendule, aujourd’hui très répandu, dans quel jeu de société ?", "answer": "les échecs", "wrong": ["les dames", "le backgammon", "le go"] },
+    "en": { "text": "In 1988, Bobby Fischer invented a new type of clock that has since become widely used in which board game?", "answer": "Chess", "wrong": ["Checkers", "Backgammon", "Go"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie le sigle NES ?", "answer": "Nintendo Entertainment System", "wrong": ["un écran à émission naturelle", "une source d'énergie proche", "une station endocrinienne nébuleuse"] },
+    "en": { "text": "What does the acronym \"NES\" stand for?", "answer": "Nintendo Entertainment System", "wrong": ["Natural Emitting Screen", "Near Energy Source", "Nebulous Endocrine Station"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel champion d'échecs a été battu par la machine Deep Blue en 1997 ?", "answer": "Garry Kasparov", "wrong": ["Magnus Carlsen", "Vladimir Kramnik", "Bobby Fischer"] },
+    "en": { "text": "Which chess champion was beaten by a machine called Deep Blue in 1997?", "answer": "Garry Kasparov", "wrong": ["Magnus Carlsen", "Vladimir Kramnik", "Bobby Fischer"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Combien de cases impaires compte une roulette standard ?", "answer": "18", "wrong": ["20", "14", "16"] },
+    "en": { "text": "How many slots with odd numbers does a standard roulette wheel have?", "answer": "18", "wrong": ["20", "14", "16"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu de société consiste à conquérir le monde en envahissant les territoires des autres joueurs ?", "answer": "Risk", "wrong": ["Monopoly", "Trivial Pursuit", "Le Jeu de la vie"] },
+    "en": { "text": "What is the name of the classic board game where players must conquer the world by building armies and invading other players' territories?", "answer": "Risk", "wrong": ["Monopoly", "Trivial Pursuit", "Life"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Au blackjack, un blackjack naturel (seulement deux cartes) contient forcément quelle carte ?", "answer": "un as", "wrong": ["un roi", "un deux", "un valet"] },
+    "en": { "text": "In the game of blackjack, if you are dealt a natural blackjack with only 2 cards, one of them always has to be what?", "answer": "an ace", "wrong": ["a king", "a two", "a jack"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu de société des années 1980 propose six catégories de questions et des pions en forme de part de tarte à collecter ?", "answer": "Trivial Pursuit", "wrong": ["Kerplunk", "Les Colons de Catane", "Yahtzee !"] },
+    "en": { "text": "What board game, introduced in the eighties, features six categories of questions and little pie shaped pieces you have to collect?", "answer": "Trivial Pursuit", "wrong": ["Kerplunk", "Settlers of Catan", "Yahtzee!"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la seule pièce des échecs qui ne peut jamais reculer ?", "answer": "le pion", "wrong": ["le cavalier", "le fou", "la tour"] },
+    "en": { "text": "Which is the only chess piece that can never move backwards?", "answer": "Pawn", "wrong": ["Knight", "Bishop", "Rook"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la console portable développée par Sony ?", "answer": "la PlayStation Portable", "wrong": ["la Nintendo Switch", "la Xbox One", "la Game Boy Advance"] },
+    "en": { "text": "What is the name of the handheld games console developed by Sony?", "answer": "PlayStation Portable", "wrong": ["Nintendo Switch", "Xbox One", "Game Boy Advance"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "D'après quelle personnalité célèbre l'ours en peluche a-t-il été nommé ?", "answer": "Théodore Roosevelt", "wrong": ["Édouard le Confesseur", "Edward Elgar", "Ted Nugent"] },
+    "en": { "text": "After which famous person in history was the teddy bear named?", "answer": "Theodore Roosevelt", "wrong": ["Edward the Confessor", "Edward Elgar", "Ted Nugent"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jouet Wham-O a-t-il popularisé en 1958, provoquant une mode instantanée chez les enfants ?", "answer": "le hula hoop", "wrong": ["le Rubik's Cube", "le Slinky", "les Pogs"] },
+    "en": { "text": "Which toy did Wham-O popularise in 1958, creating an instant craze among children?", "answer": "the Hula Hoop", "wrong": ["Rubik's Cube", "Slinky", "Pogs"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays le Rubik's Cube a-t-il été inventé ?", "answer": "la Hongrie", "wrong": ["la Pologne", "le Japon", "l'Autriche"] },
+    "en": { "text": "In which country was the Rubik's Cube invented?", "answer": "Hungary", "wrong": ["Poland", "Japan", "Austria"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel studio a créé la série « Halo » ?", "answer": "Bungie", "wrong": ["343 Industries", "Valve", "id Software"] },
+    "en": { "text": "Which studio created the Halo series?", "answer": "Bungie", "wrong": ["343 Industries", "Valve", "id Software"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel est le nom du studio créateur de « League of Legends » ?", "answer": "Riot Games", "wrong": ["Blizzard", "Epic Games", "Valve"] },
+    "en": { "text": "What is the name of the studio behind League of Legends?", "answer": "Riot Games", "wrong": ["Blizzard", "Epic Games", "Valve"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel studio a développé le jeu « Dark Souls », sorti en 2011 ?", "answer": "FromSoftware", "wrong": ["Bandai Namco Entertainment", "Capcom", "Square Enix"] },
+    "en": { "text": "Which studio developed the game \"Dark Souls\", released in 2011?", "answer": "FromSoftware", "wrong": ["Bandai Namco Entertainment", "Capcom", "Square Enix"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Comment s'appelle la figure classique de jonglage à 3 balles ?", "answer": "La cascade", "wrong": ["La tierce", "L'impairiale", "La simple"] },
+    "en": { "text": "What is the classic 3-ball juggling pattern called?", "answer": "The cascade", "wrong": ["The tierce", "The impairiale", "The simple"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Qui a créé la saga Metal Gear ?", "answer": "Hideo Kojima", "wrong": ["Shigeru Miyamoto", "Yoko Taro", "Tetsuya Nomura"] },
+    "en": { "text": "Who created the Metal Gear saga?", "answer": "Hideo Kojima", "wrong": ["Shigeru Miyamoto", "Yoko Taro", "Tetsuya Nomura"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans quelle série de jeux le vaisseau « USG Ishimura » fait-il son apparition ?", "answer": "Dead Space", "wrong": ["Halo", "Gears of War", "Metroid"] },
+    "en": { "text": "In which game series does the USG Ishimura spaceship first appear?", "answer": "Dead Space", "wrong": ["Halo", "Gears of War", "Metroid"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel développeur suédois, connu sous le pseudonyme « Notch », a créé Minecraft, revendu à Microsoft en 2014 ?", "answer": "Markus Persson", "wrong": ["Jens Bergensten", "Gabe Newell", "Tim Sweeney"] },
+    "en": { "text": "Which Swedish developer, known by the pseudonym \"Notch\", created Minecraft, sold to Microsoft in 2014?", "answer": "Markus Persson", "wrong": ["Jens Bergensten", "Gabe Newell", "Tim Sweeney"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans quelle ville danoise le premier parc Legoland a-t-il ouvert en 1968 ?", "answer": "Billund", "wrong": ["Randers", "Aalborg", "Kolding"] },
+    "en": { "text": "In which Danish town did the first Legoland park open in 1968?", "answer": "Billund", "wrong": ["Randers", "Aalborg", "Kolding"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Qui est le premier héros de la série « Assassin's Creed » ?", "answer": "Altaïr", "wrong": ["Connor Kenway", "Ezio Auditore", "John White"] },
+    "en": { "text": "Who is the first hero of the Assassin's Creed series?", "answer": "Altaïr", "wrong": ["Connor Kenway", "Ezio Auditore", "John White"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Sur quelle console la série « Final Fantasy » a-t-elle été lancée ?", "answer": "Nintendo Famicom", "wrong": ["Sony PlayStation", "Microsoft Xbox", "Sega Megadrive"] },
+    "en": { "text": "On which console was the \"Final Fantasy\" series launched?", "answer": "Nintendo Famicom", "wrong": ["Sony PlayStation", "Microsoft Xbox", "Sega Mega Drive"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "À quel développeur est associée la série de jeux vidéo Civilization ?", "answer": "Sid Meier", "wrong": ["Tom Clancy", "Jeff Kaplan", "Markus Persson"] },
+    "en": { "text": "Which developer is associated with the Civilization video game series?", "answer": "Sid Meier", "wrong": ["Tom Clancy", "Jeff Kaplan", "Markus Persson"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel est le métier de Phoenix Wright ?", "answer": "un avocat", "wrong": ["un enquêteur", "un juge", "un procureur"] },
+    "en": { "text": "What is Phoenix Wright's job?", "answer": "a lawyer", "wrong": ["an investigator", "a judge", "a prosecutor"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel est le nom du personnage principal de Final Fantasy VIII ?", "answer": "Squall Leonhart", "wrong": ["Seifer Almasy", "Tidus", "Zidane Tribal"] },
+    "en": { "text": "What is the name of the main character of Final Fantasy VIII?", "answer": "Squall Leonhart", "wrong": ["Seifer Almasy", "Tidus", "Zidane Tribal"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans Genshin Impact, quel personnage accompagne le Voyageur comme guide tout au long de l'aventure ?", "answer": "Paimon", "wrong": ["Amber", "Lisa", "Mona"] },
+    "en": { "text": "In Genshin Impact, which character guides the Traveler throughout the adventure?", "answer": "Paimon", "wrong": ["Amber", "Lisa", "Mona"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans un jeu de cartes traditionnel français, quel est le prénom du roi de trèfle ?", "answer": "Alexandre", "wrong": ["David", "Charles", "César"] },
+    "en": { "text": "In a traditional French deck of cards, what is the first name of the king of clubs?", "answer": "Alexandre", "wrong": ["David", "Charles", "César"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Qui a créé la série de jeux vidéo « Final Fantasy » ?", "answer": "Hironobu Sakaguchi", "wrong": ["Shigeru Miyamoto", "Takashi Tezuka", "Ken Sugimori"] },
+    "en": { "text": "Who created the video game series \"Final Fantasy\"?", "answer": "Hironobu Sakaguchi", "wrong": ["Shigeru Miyamoto", "Takashi Tezuka", "Ken Sugimori"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel jeu de tir multijoueur est développé par Epic Games ?", "answer": "Fortnite", "wrong": ["Overwatch", "Apex Legends", "PUBG"] },
+    "en": { "text": "Which multiplayer shooter is developed by Epic Games?", "answer": "Fortnite", "wrong": ["Overwatch", "Apex Legends", "PUBG"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quelles paires forment la main de poker surnommée « dead man's hand » (« main du mort ») ?", "answer": "les as et les 8", "wrong": ["les rois et les dames", "les valets et les 4", "les 3 et les 2"] },
+    "en": { "text": "Which pairs make up the poker hand nicknamed 'dead man's hand'?", "answer": "aces and eights", "wrong": ["kings and queens", "jacks and fours", "threes and twos"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans un jeu de cartes traditionnel français, quel est le prénom du roi de pique ?", "answer": "David", "wrong": ["Charles", "César", "Alexandre"] },
+    "en": { "text": "In a traditional French deck of cards, what is the first name of the king of spades?", "answer": "David", "wrong": ["Charles", "César", "Alexandre"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Sur une roulette française, quel est le seul numéro vert ?", "answer": "le zéro", "wrong": ["le cinquante", "le quarante", "le treize"] },
+    "en": { "text": "On a French roulette wheel, which is the only green number?", "answer": "zero", "wrong": ["fifty", "forty", "thirteen"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "En quelle année le jeu de société « Carcassonne », créé par Klaus-Jürgen Wrede, est-il sorti pour la première fois ?", "answer": "2000", "wrong": ["1999", "2001", "2002"] },
+    "en": { "text": "In what year was the board game \"Carcassonne\", created by Klaus-Jürgen Wrede, first released?", "answer": "2000", "wrong": ["1999", "2001", "2002"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans quel jeu d'arcade de 1981 le personnage de Mario apparaît-il pour la première fois, sous le nom de « Jumpman » ?", "answer": "Donkey Kong", "wrong": ["Pac-Man", "Space Invaders", "Galaxian"] },
+    "en": { "text": "In which 1981 arcade game does Mario first appear under the name \"Jumpman\"?", "answer": "Donkey Kong", "wrong": ["Pac-Man", "Space Invaders", "Galaxian"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quels sont les trois Pokémon de départ disponibles dans Pokémon Noir et Blanc ?", "answer": "Vipélierre, Gruikui, Moustillon", "wrong": ["Vipélierre, Feunnec, Grenousse", "Marisson, Gruikui, Grenousse", "Marisson, Feunnec, Moustillon"] },
+    "en": { "text": "What are the three starter Pokemon available in Pokemon Black and White?", "answer": "Snivy, Tepig, Oshawott", "wrong": ["Snivy, Fennekin, Froakie", "Chespin, Tepig, Froakie", "Chespin, Fennekin, Oshawott"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans un jeu de cartes classique, quel est le seul roi sans moustache ?", "answer": "le roi de cœur", "wrong": ["le roi de pique", "le roi de carreau", "le roi de trèfle"] },
+    "en": { "text": "In a standard set of playing cards, which is the only king without a moustache?", "answer": "Hearts", "wrong": ["Spades", "Diamonds", "Clubs"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le nom du personnage principal de la série « Dead Space » ?", "answer": "Isaac Clarke", "wrong": ["Ellen Ripley", "Commandant Shepard", "Capitaine Kirk"] },
+    "en": { "text": "What is the name of the main Character from the Series: Dead Space?", "answer": "Isaac Clarke", "wrong": ["Ellen Ripley", "Commander Shepard", "Captain Kirk"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le groupe Lego a été fondé en 1932.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: The Lego Group was founded in 1932.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans Half-Life, comment s'appelle la créature qui s'accroche à la tête de ses victimes ?", "answer": "Headcrab", "wrong": ["Bullsquid", "Vortigaunt", "Facehugger"] },
+    "en": { "text": "In Half-Life, what is the name of the alien that attaches to heads?", "answer": "Headcrab", "wrong": ["Bullsquid", "Vortigaunt", "Facehugger"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui est le créateur de la série Super Smash Bros. ?", "answer": "Masahiro Sakurai", "wrong": ["Reggie Fils-Aimé", "Bill Trinen", "Hideo Kojima"] },
+    "en": { "text": "Who is the creator of the Super Smash Bros. Series?", "answer": "Masahiro Sakurai", "wrong": ["Reggie Fils-Aimé", "Bill Trinen", "Hideo Kojima"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces jeux ne faisait PAS partie de « The Orange Box » de Valve ?", "answer": "Left 4 Dead", "wrong": ["Half-Life 2 : Episode Two", "Portal", "Team Fortress 2"] },
+    "en": { "text": "Which of the following games was NOT included in Valve's \"The Orange Box\"?", "answer": "Left 4 Dead", "wrong": ["Half-Life 2: Episode Two", "Portal", "Team Fortress 2"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Nintendo a commencé comme fabricant de cartes à jouer.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Nintendo started out as a playing card manufacturer.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans la saga « Metal Gear Solid », comment s'appelle le frère de Solid Snake ?", "answer": "Liquid Snake", "wrong": ["Kulus Snake", "Billy Snake", "Gilur Snake"] },
+    "en": { "text": "In the \"Metal Gear Solid\" series, what's the name of Solid Snake's brother?", "answer": "Liquid Snake", "wrong": ["Kulus Snake", "Billy Snake", "Gilur Snake"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel fut le premier jeu de la série « Battlefield » ?", "answer": "Battlefield 1942", "wrong": ["Battlefield Vietnam", "Battlefield 2", "Battlefield 1"] },
+    "en": { "text": "What was the first game in the \"Battlefield\" series?", "answer": "Battlefield 1942", "wrong": ["Battlefield Vietnam", "Battlefield 2", "Battlefield 1"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces personnages n'est PAS un protagoniste principal du mode histoire de « GTA V » ?", "answer": "Tommy Vercetti", "wrong": ["Michael De Santa", "Franklin Clinton", "Trevor Philips"] },
+    "en": { "text": "Which of the following is NOT one of the main characters in Grand Theft Auto V’s story mode?", "answer": "Tommy Vercetti", "wrong": ["Michael de Santa", "Franklin Clinton", "Trevor Phillips"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans Portal, de quelle couleur est le noyau d'intelligence ?", "answer": "bleu", "wrong": ["violet", "rouge", "orange"] },
+    "en": { "text": "In Portal, what color is the Intelligence Core?", "answer": "Blue", "wrong": ["Purple", "Red", "Orange"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le numéro de Pikachu dans le Pokédex national ?", "answer": "#025", "wrong": ["#001", "#031", "#109"] },
+    "en": { "text": "What is Pikachu's National PokéDex Number?", "answer": "#025", "wrong": ["#001", "#031", "#109"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : dans Mario Kart 64, Waluigi est un personnage jouable.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: In \"Mario Kart 64\", Waluigi is a playable character.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : « Metal Gear Solid 3 : Snake Eater » se déroule sur l'île Shadow Moses.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: \"Metal Gear Solid 3: Snake Eater\" takes place on Shadow Moses Island.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le nom de la protagoniste de Portal et Portal 2 ?", "answer": "Chell", "wrong": ["Mel", "Chloe", "Christine"] },
+    "en": { "text": "What was the name of the protagonist in Portal and Portal 2?", "answer": "Chell", "wrong": ["Mel", "Chloe", "Christine"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans Overwatch, à quelle espèce de grand singe appartient le héros Winston ?", "answer": "un gorille", "wrong": ["un orang-outan", "un chimpanzé", "un gibbon"] },
+    "en": { "text": "In Overwatch, which ape species is the hero Winston?", "answer": "Gorilla", "wrong": ["Orangutan", "Chimpanzee", "Gibbon"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le code Konami est haut, haut, bas, bas, gauche, droite, droite, gauche, B, A, Start.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: The Konami Code is known as Up, Up, Down, Down, Left, Right, Right, Left, B, A, Start.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans les jeux Pokémon de deuxième génération, quels trois Pokémon peut-on choisir au départ ?", "answer": "Germignon, Héricendre et Kaiminus", "wrong": ["Bulbizarre, Salamèche et Carapuce", "Arcko, Poussifeu et Gobou", "Herbeux, Brûlant et Aquatique"] },
+    "en": { "text": "In the second-generation Pokémon games, which Pokémon can you start with?", "answer": "Chikorita, Cyndaquil, and Totodile", "wrong": ["Bulbasaur, Charmander, and Squirtle", "Treecko,Torchic, and Mudkip", "Grassy, Firey, and Watery"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : RollerCoaster Tycoon 1 et 2 ont été développés par Chris Sawyer.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Rollercoaster Tycoon 1 and 2 were developed by Chris Sawyer.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans la franchise de jeux vidéo « Halo », comment s'appelle la principale faction ennemie de l'UNSC ?", "answer": "le Covenant", "wrong": ["le Jugement", "les Peuples", "les Massacreurs"] },
+    "en": { "text": "In the video game franchise \"Halo\", what is the UNSC's main opposing faction called?", "answer": "the Covenant", "wrong": ["the Reckoning", "the Peoples", "the Slaughterers"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quand a été fondé l'éditeur de jeux vidéo Ubisoft ?", "answer": "mars 1986", "wrong": ["avril 1990", "juin 2001", "août 1956"] },
+    "en": { "text": "When was the video game publisher \"Ubisoft\" founded ?", "answer": "March 1986", "wrong": ["April 1990", "June 2001", "August 1956"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quand est sortie la Virtual Boy, la console de Nintendo ?", "answer": "1995", "wrong": ["1989", "1997", "1992"] },
+    "en": { "text": "When was Nintendo's Virtual Boy released?", "answer": "1995", "wrong": ["1989", "1997", "1992"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces jeux n'est pas sorti en 2016 ?", "answer": "Metal Gear Solid V", "wrong": ["Tom Clancy's The Division", "Killing Floor 2", "Hitman"] },
+    "en": { "text": "Which one of these games wasn't released in 2016?", "answer": "Metal Gear Solid V", "wrong": ["Tom Clancy's The Division", "Killing Floor 2", "Hitman"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces personnages n'est pas un personnage principal jouable dans « GTA V » ?", "answer": "Lamar", "wrong": ["Trevor", "Michael", "Franklin"] },
+    "en": { "text": "Which of these is NOT a main playable character in \"Grand Theft Auto V\"?", "answer": "Lamar", "wrong": ["Trevor", "Michael", "Franklin"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le nom du personnage principal de Life Is Strange ?", "answer": "Max Caulfield", "wrong": ["Frank Bowers", "Rachel Amber", "Kate Marsh"] },
+    "en": { "text": "What is the name of the protagonist of Life Is Strange?", "answer": "Max Caulfield", "wrong": ["Frank Bowers", "Rachel Amber", "Kate Marsh"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans la série originale Mega Man, qui est l'ennemi juré du héros ?", "answer": "le docteur Wily", "wrong": ["le docteur Light", "le docteur Bad", "M. Z"] },
+    "en": { "text": "In the original Mega Man series, who is Mega Man's arch nemesis?", "answer": "Dr. Wily", "wrong": ["Dr. Light", "Dr. Bad", "Mr. Z"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti le premier Sonic ?", "answer": "1991", "wrong": ["1989", "1993", "1995"] },
+    "en": { "text": "In what year was the original Sonic the Hedgehog game released?", "answer": "1991", "wrong": ["1989", "1993", "1995"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel studio a développé le jeu battle royale gratuit Fortnite ?", "answer": "Epic Games", "wrong": ["Valve", "Ubisoft", "Square Enix"] },
+    "en": { "text": "Which company developed the free battle royale game Fortnite?", "answer": "Epic Games", "wrong": ["Valve", "Ubisoft", "Square Enix"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans le jeu « Life is Strange », quel pouvoir possède Max Caulfield ?", "answer": "le pouvoir de remonter le temps", "wrong": ["l'invisibilité", "la télépathie", "la force surhumaine"] },
+    "en": { "text": "What power does Max Caulfield from \"Life is Strange\" have?", "answer": "Rewinding Time", "wrong": ["Invisibility", "Telepathy", "Super Strength"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "La série de jeux de football « Pro Evolution Soccer » est développée par quelle entreprise ?", "answer": "Konami", "wrong": ["Square Enix", "Electronic Arts", "THQ"] },
+    "en": { "text": "The football video game series \"Pro Evolution Soccer\" is developed by which company?", "answer": "Konami", "wrong": ["Square Enix", "Electronic Arts", "THQ"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Les Khajiits, peuple félin, viennent de quelle saga de jeux de rôle se déroulant à Tamriel ?", "answer": "The Elder Scrolls", "wrong": ["Le Seigneur des anneaux", "The Witcher", "Neverwinter Nights"] },
+    "en": { "text": "The Khajiit are a race of cat-like creatures from which epic series of role-playing games, set across the land of Tamriel?", "answer": "The Elder Scrolls", "wrong": ["Lord of the Rings", "The Witcher", "Neverwinter Nights"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti League of Legends ?", "answer": "2009", "wrong": ["2010", "2003", "2001"] },
+    "en": { "text": "In which year was League of Legends released?", "answer": "2009", "wrong": ["2010", "2003", "2001"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quand Pokémon GO est-il sorti en Amérique du Nord ?", "answer": "le 6 juillet 2016", "wrong": ["le 5 juin 2016", "le 24 mai 2016", "le 2 janvier 2017"] },
+    "en": { "text": "When was Pokemon GO released in North America?", "answer": "July 6th, 2016", "wrong": ["June 5th, 2016", "May 24th, 2016", "January 2nd, 2017"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui a créé la série Final Fantasy, développée par Square Enix ?", "answer": "Hironobu Sakaguchi", "wrong": ["Yuji Horii", "Akira Toriyama", "Tetsuya Nomura"] },
+    "en": { "text": "Who created the Final Fantasy series developed by Square Enix?", "answer": "Hironobu Sakaguchi", "wrong": ["Yuji Horii", "Akira Toriyama", "Tetsuya Nomura"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : chaque pièce de Tetris s'appelle un tetris.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Each piece in Tetris is called a tetris.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le personnage principal de la série de jeux « Ace Attorney » ?", "answer": "Phoenix Wright", "wrong": ["Winston Payne", "Dahlia Hawthorne", "Ash Ketchum"] },
+    "en": { "text": "Who is the main character of the game series \"Ace Attorney\" ?", "answer": "Phoenix Wright", "wrong": ["Winston Payne", "Dahlia Hawthorne", "Ash Ketchum"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces jeux n'a pas été développé par Bethesda ?", "answer": "« Fallout: New Vegas »", "wrong": ["« Fallout 3 »", "« The Elder Scrolls V: Skyrim »", "« Fallout 4 »"] },
+    "en": { "text": "Which of the following was not developed by Bethesda?", "answer": "Fallout: New Vegas", "wrong": ["Fallout 3", "The Elder Scrolls V: Skyrim", "Fallout 4"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : « Half-Life 2 » tourne sur le moteur Source.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: \"Half-Life 2\" runs on the Source Engine.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Comment s'appellent les ennemis armés et communs de la série de jeux vidéo « Oddworld » ?", "answer": "les Sligs", "wrong": ["les Scrabs", "les Slogs", "les Glukkons"] },
+    "en": { "text": "What is the name of the common, gun-toting enemies of the \"Oddworld\" video game series?", "answer": "Sligs", "wrong": ["Scrabs", "Slogs", "Glukkons"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Niko Bellic est le héros de GTA IV.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Niko Bellic is the protagonist of Grand Theft Auto IV.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel studio de jeu vidéo a créé le mode « Call of Duty: Zombies » ?", "answer": "Treyarch", "wrong": ["Sledgehammer Games", "Infinity Ward", "Naughty Dog"] },
+    "en": { "text": "What is the name of the game developer who created \"Call Of Duty: Zombies\"?", "answer": "Treyarch", "wrong": ["Sledgehammer Games", "Infinity Ward", "Naughty Dog"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel studio a développé le jeu de stratégie Stellaris ?", "answer": "Paradox Development Studio", "wrong": ["Overkill Software", "Tripwire Interactive LLC", "Ensemble Studios"] },
+    "en": { "text": "Which company is the one responsible for creating the strategy videogame Stellaris?", "answer": "Paradox Development Studio", "wrong": ["Overkill Software", "Tripwire Interactive LLC", "Ensemble Studios"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui est le personnage principal du jeu vidéo « Just Cause 3 » ?", "answer": "Rico Rodriguez", "wrong": ["Tom Sheldon", "Marcus Holloway", "Mario Frigo"] },
+    "en": { "text": "Who is the main character in the video game \"Just Cause 3\"?", "answer": "Rico Rodriguez", "wrong": ["Tom Sheldon", "Marcus Holloway", "Mario Frigo"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel bloc de Minecraft a la plus haute résistance à l'explosion ?", "answer": "barrière", "wrong": ["obsidienne", "bedrock", "bloc de diamant"] },
+    "en": { "text": "What block in Minecraft has the highest blast resistance?", "answer": "Barrier", "wrong": ["Obsidian", "Bedrock", "Block of Diamond"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Comment s'appelle la prison dans « Half-Life 2 » ?", "answer": "Nova Prospekt", "wrong": ["Great Prospekt", "New Prospect", "Lesser Prospekt"] },
+    "en": { "text": "What is the name of the prison in \"Half Life 2\"?", "answer": "Nova Prospekt", "wrong": ["Great Prospekt", "New Prospect", "Lesser Prospekt"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui a créé Tetris ?", "answer": "Alexey Pajitnov", "wrong": ["Toru Iwatani", "Allan Alcorn", "William Higinbotham"] },
+    "en": { "text": "Who was Tetris created by?", "answer": "Alexey Pajitnov", "wrong": ["Toru Iwatani", "Allan Alcorn", "William Higinbotham"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Comment s'appelle le héros du jeu Half-Life 2 ?", "answer": "Gordon Freeman", "wrong": ["Alyx Vance", "Isaac Kleiner", "Wallace Breen"] },
+    "en": { "text": "The protagonist of the hit game, Half-Life 2 is called:", "answer": "Gordon Freeman", "wrong": ["Alyx Vance", "Isaac Kleiner", "Wallace Breen"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Watch Dogs 2 est une préquelle.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Watch_Dogs 2 is a prequel.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Phil Fish était le concepteur de quel jeu ?", "answer": "Fez", "wrong": ["Super Meat Boy", "Hotline Miami", "FTL"] },
+    "en": { "text": "Phil Fish was the designer of which game?", "answer": "Fez", "wrong": ["Super Meat Boy", "Hotline Miami", "FTL"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Activision a créé Battlefield 1.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Activision created Battlefield 1.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Codemasters est le développeur de la série Gran Turismo.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Codemasters is the developer of the Gran Turismo series.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti le premier jeu « Les Sims » ?", "answer": "2000", "wrong": ["2001", "1999", "1998"] },
+    "en": { "text": "In which year did the orignal Sims game release?", "answer": "2000", "wrong": ["2001", "1999", "1998"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Pour quelle entreprise Gabe Newell travaillait-il avant de fonder Valve Corporation ?", "answer": "Microsoft", "wrong": ["Apple", "Google", "Yahoo"] },
+    "en": { "text": "Which company did Gabe Newell work at before founding Valve Corporation?", "answer": "Microsoft", "wrong": ["Apple", "Google", "Yahoo"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans le jeu « Dead Rising », quel est le métier du personnage principal, Frank West ?", "answer": "un photojournaliste", "wrong": ["un cascadeur à moto", "un barman", "un mécanicien"] },
+    "en": { "text": "In the game \"Dead Rising\", what is the profession of the main character Frank West?", "answer": "Photojournalist", "wrong": ["Motorbike Performer", "Bartender", "Mechanic"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans la console Nintendo 64, que désigne le « 64 » ?", "answer": "les bits de l'architecture du processeur", "wrong": ["le nombre de mégaoctets de RAM", "la taille des cartouches en mégaoctets", "la vitesse du processeur en hertz"] },
+    "en": { "text": "The '64' in the Nintendo-64 console refers to what?", "answer": "the bits in the CPU architecture", "wrong": ["the number of megabytes of RAM", "Capacity of the ROM Cartridges in megabytes", "Clock speed of the CPU in Hertz"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Portal et Half-Life se déroulent dans le même univers de jeu.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Valve's \"Portal\" and \"Half-Life\" franchises exist within the same in-game universe.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année le jeu Roblox est-il sorti ?", "answer": "2006", "wrong": ["2003", "2002", "2007"] },
+    "en": { "text": "When was the game \"Roblox\" released?", "answer": "2006", "wrong": ["2003", "2002", "2007"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle entreprise a développé et édité Pokémon Go, jeu de réalité augmentée géolocalisé ?", "answer": "Niantic", "wrong": ["Rovio", "Zynga", "Supercell"] },
+    "en": { "text": "Pokémon Go is a location-based augmented reality game developed and published by which company?", "answer": "Niantic", "wrong": ["Rovio", "Zynga", "Supercell"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel personnage ne fait pas partie de la série GTA ?", "answer": "Michael Cardenas", "wrong": ["Packie McReary", "Tommy Vercetti", "Lester Crest"] },
+    "en": { "text": "What character is NOT apart of the Grand Theft Auto series?", "answer": "Michael Cardenas", "wrong": ["Packie McReary", "Tommy Vercetti", "Lester Crest"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans Silent Hill 2, comment s'appelait la femme décédée de James Sunderland ?", "answer": "Mary", "wrong": ["Maria", "Angela", "Laura"] },
+    "en": { "text": "In the game Silent Hill 2, who was James Sunderland's late wife?", "answer": "Mary", "wrong": ["Maria", "Angela", "Laura"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Parmi ces champions du MOBA League of Legends, lequel n'est PAS un Yordle ?", "answer": "Annie", "wrong": ["Veigar", "Tristana", "Lulu"] },
+    "en": { "text": "Which of these champions from the MOBA 'League of Legends' is NOT a Yordle?", "answer": "Annie", "wrong": ["Veigar", "Tristana", "Lulu"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel studio de jeu vidéo a créé No Man's Sky ?", "answer": "Hello Games", "wrong": ["Dovetail Games", "Valve", "Blizzard Entertainment"] },
+    "en": { "text": "Which Game Development company made No Man's Sky?", "answer": "Hello Games", "wrong": ["Dovetail Games", "Valve", "Blizzard Entertainment"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces jeux Pokémon est sorti en premier ?", "answer": "Pokémon Cristal", "wrong": ["Pokémon Platine", "Pokémon Rouge Feu", "Pokémon Noir"] },
+    "en": { "text": "Which of the following Pokémon games released first?", "answer": "Pokémon Crystal", "wrong": ["Pokémon Platinum", "Pokémon FireRed", "Pokémon Black"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : « Undertale » est un RPG créé par Toby Fox et sorti en 2015.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: \"Undertale\" is an RPG created by Toby Fox and released in 2015.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle lettre grecque figure sur le logo de Half-Life ?", "answer": "lambda", "wrong": ["oméga", "alpha", "sigma"] },
+    "en": { "text": "Which Greek letter represents the \"Half-Life\" logo?", "answer": "Lambda", "wrong": ["Omega", "Alpha", "Sigma"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année Microsoft a-t-il sorti la première Xbox en Amérique du Nord ?", "answer": "2001", "wrong": ["1998", "2003", "1996"] },
+    "en": { "text": "In what year did Microsoft release the original Xbox console in North America?", "answer": "2001", "wrong": ["1998", "2003", "1996"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces noms n'est pas un vrai Pokémon ?", "answer": "Luminid", "wrong": ["Dragalge", "Mandibuzz", "Araquanid"] },
+    "en": { "text": "Which of the following is not a real Pokémon?", "answer": "Luminid", "wrong": ["Dragalge", "Mandibuzz", "Araquanid"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans Undertale, quel personnage vous prévient que vous allez passer un mauvais moment ?", "answer": "Sans", "wrong": ["Undyne", "Asgore", "Asriel Dreemurr"] },
+    "en": { "text": "Which character in Undertale tells you that you're \"gonna have a bad time\"?", "answer": "Sans", "wrong": ["Undyne", "Asgore", "Asriel Dreemurr"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans le RPG « Undertale » (2015), quel personnage rencontre-t-on en premier après être tombé sous terre ?", "answer": "Flowey", "wrong": ["Toriel", "Sans", "Papyrus"] },
+    "en": { "text": "In the 2015 RPG \"Undertale\", which character do you first encounter after falling down into the underground?", "answer": "Flowey", "wrong": ["Toriel", "Sans", "Papyrus"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Les jeux Cry of Fear, Natural Selection et Counter-Strike étaient à l'origine des mods de quel jeu vidéo ?", "answer": "Half-Life", "wrong": ["Warcraft III", "Arma 2", "Doom"] },
+    "en": { "text": "The games Cry of Fear, Natural Selection and Counter-Strike were originally mods for what video game?", "answer": "Half-Life", "wrong": ["Warcraft III", "Arma 2", "Doom"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces moteurs de jeu vidéo a été créé par Epic Games ?", "answer": "Unreal Engine", "wrong": ["Unity", "GameMaker Studio", "CryEngine"] },
+    "en": { "text": "Which of these video game engines was made by the company Epic Games?", "answer": "Unreal", "wrong": ["Unity", "Game Maker: Studio", "Cry Engine"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Combien de manettes une Nintendo GameCube pouvait-elle brancher en même temps ?", "answer": "4", "wrong": ["8", "6", "2"] },
+    "en": { "text": "How many controllers could a Nintendo GameCube have plugged in at one time?", "answer": "4", "wrong": ["8", "6", "2"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans quelle organisation secrète travaille Sam Fisher, héros de « Splinter Cell » ?", "answer": "la Troisième Échelon", "wrong": ["Voron", "Black Arrow", "The Engineers"] },
+    "en": { "text": "Which of these covert groups employs Sam Fisher to work as a Splinter Cell?", "answer": "Third Echelon", "wrong": ["Voron", "Black Arrow", "The Engineers"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle série de jeux comprend « The Diabolical Box » et « The Curious Village » ?", "answer": "Professeur Layton", "wrong": ["Persona", "Etrian Odyssey", "Sam & Max"] },
+    "en": { "text": "Which gaming series includes \"The Diabolical Box\" and \"The Curious Village\"?", "answer": "Professor Layton", "wrong": ["Persona", "Etrian Odyssey", "Sam & Max"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces types de Pokémon existait dans les jeux originaux, Pokémon Rouge et Bleu ?", "answer": "la Glace", "wrong": ["l'Acier", "les Ténèbres", "la Fée"] },
+    "en": { "text": "Which of the following Pokemon Types was present in the original games, Red and Blue?", "answer": "Ice", "wrong": ["Steel", "Dark", "Fairy"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces personnages apparaît dans le jeu « Destiny » ?", "answer": "Cayde-6", "wrong": ["Ostrava de Boletaria", "Mordecai le chasseur", "Leon S. Kennedy"] },
+    "en": { "text": "Which of the following is a character in the video game Destiny?", "answer": "Cayde-6", "wrong": ["Ostrava of Boletaria", "Mordecai the Hunter", "Leon S. Kennedy"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti Hearthstone ?", "answer": "2014", "wrong": ["2011", "2013", "2012"] },
+    "en": { "text": "In what year was Hearthstone released?", "answer": "2014", "wrong": ["2011", "2013", "2012"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le personnage principal de la saga de jeux « Half-Life » s'appelle Morgan Freeman.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: The main character in the \"Half-Life\" franchise is named Morgan Freeman.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces équipes n'est pas disponible dans le jeu Pokémon Go ?", "answer": "Team Rocket", "wrong": ["Team Instinct", "Team Valor", "Team Mystic"] },
+    "en": { "text": "Which of these is NOT a team available in the game Pokémon Go?", "answer": "Team Rocket", "wrong": ["Team Instinct", "Team Valor", "Team Mystic"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Parmi ces jeux de tir spatial, lequel est sorti en premier ?", "answer": "« Space Invaders »", "wrong": ["« Galaxian »", "« Galaga »", "« Sinistar »"] },
+    "en": { "text": "Of the following space shooter games, which came out first?", "answer": "Space Invaders", "wrong": ["Galaxian", "Galaga", "Sinistar"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti le jeu « Portal 2 » ?", "answer": "2011", "wrong": ["2014", "2009", "2007"] },
+    "en": { "text": "When was the game 'Portal 2' released?", "answer": "2011", "wrong": ["2014", "2009", "2007"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Comment s'appelle le chat parlant de Persona 5 ?", "answer": "Morgana", "wrong": ["Teddie", "Marie", "Ryuji"] },
+    "en": { "text": "What is the name of the talking cat in Persona 5?", "answer": "Morgana", "wrong": ["Teddie", "Marie", "Ryuji"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans quel jeu le personnage de Mario est-il apparu pour la première fois ?", "answer": "« Donkey Kong »", "wrong": ["« Super Mario Bros. »", "« Super Mario Land »", "« Mario Bros. »"] },
+    "en": { "text": "In which game did the character \"Mario\" make his first appearance?", "answer": "Donkey Kong", "wrong": ["Super Mario Bros.", "Super Mario Land", "Mario Bros."] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle était la mascotte de SEGA avant Sonic ?", "answer": "Alex Kidd", "wrong": ["Opa-Opa", "NiGHTS", "Ristar"] },
+    "en": { "text": "Who was the mascot of SEGA before \"Sonic the Hedgehog\"?", "answer": "Alex Kidd", "wrong": ["Opa Opa", "NiGHTS", "Ristar"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Combien existe-t-il de formes de pièces différentes dans Tetris ?", "answer": "7", "wrong": ["5", "6", "8"] },
+    "en": { "text": "How many differently shaped Tetris pieces are there?", "answer": "7", "wrong": ["5", "6", "8"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans le jeu Overwatch, lequel de ces 4 héros est originaire du Brésil ?", "answer": "Lúcio", "wrong": ["Sombra", "McCree", "Symmetra"] },
+    "en": { "text": "In the game Overwatch, which hero out of the following 4 is from Brazil?", "answer": "Lúcio", "wrong": ["Sombra", "McCree", "Symmetra"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le nom du protagoniste de Metal Gear Solid V : The Phantom Pain ?", "answer": "Punished \"Venom\" Snake", "wrong": ["Miller", "Solid Snake", "Ocelot"] },
+    "en": { "text": "What was the name of the protagonist of Metal Gear Solid V: The Phantom Pain?", "answer": "Punished \"Venom\" Snake", "wrong": ["Miller", "Solid Snake", "Ocelot"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Aux jeux de société, une règle ajoutée ou modifiée pour un groupe ou un lieu s'appelle informellement une règle « quoi » ?", "answer": "maison", "wrong": ["coutume", "supplémentaire", "changement"] },
+    "en": { "text": "In board games, an additional or ammended rule that applies to a certain group or place is informally known as a \"what\" rule?", "answer": "House", "wrong": ["Custom", "Extra", "Change"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Les noms des rues du Monopoly viennent d'une vraie ville américaine : laquelle ?", "answer": "Atlantic City (New Jersey)", "wrong": ["Las Vegas (Nevada)", "Duluth (Minnesota)", "Charleston (Caroline du Sud)"] },
+    "en": { "text": "The board game Monopoly takes its street names from which real American city?", "answer": "Atlantic City, New Jersey", "wrong": ["Las Vegas, Nevada", "Duluth, Minnesota", "Charleston, South Carolina"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année le jeu de cartes Magic : The Gathering est-il sorti pour la première fois ?", "answer": "1993", "wrong": ["1987", "1998", "2003"] },
+    "en": { "text": "In what year was the card game Magic: the Gathering first introduced?", "answer": "1993", "wrong": ["1987", "1998", "2003"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans Donjons et Dragons (5e édition), quelle classe tire ses pouvoirs d'un pacte avec une entité supérieure ?", "answer": "l'occultiste", "wrong": ["le magicien", "l'ensorceleur", "le clerc"] },
+    "en": { "text": "Which character class in Dungeons and Dragons 5th edition gains it's powers from making a pact with a being of higher power?", "answer": "Warlock", "wrong": ["Wizard", "Sorceror", "Cleric"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Aux échecs, la dame combine les mouvements de quelles deux pièces ?", "answer": "le fou et la tour", "wrong": ["la tour et le roi", "le cavalier et le fou", "le roi et le cavalier"] },
+    "en": { "text": "In Chess, the Queen has the combined movement of which two pieces?", "answer": "Bishop and Rook", "wrong": ["Rook and King", "Knight and Bishop", "King and Knight"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces couleurs n'existe pas dans Magic : The Gathering ?", "answer": "le jaune", "wrong": ["le blanc", "le vert", "le bleu"] },
+    "en": { "text": "Which of the following is not a color of mana in Magic: The Gathering?", "answer": "Yellow", "wrong": ["White", "Green", "Blue"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le jeu de cartes « Munchkin » a remporté l'Origins Award 2001 du meilleur jeu de cartes traditionnel.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: The card game \"Munchkin\" won the 2001 Origins Award for Best Traditional Card Game.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces jeux de société n'utilise pas de dés classiques à six faces ?", "answer": "Le Jeu de la vie", "wrong": ["Monopoly", "Risk", "Serpents et échelles"] },
+    "en": { "text": "Which of these board games do NOT utilize standard 6-sided dice?", "answer": "The Game of Life", "wrong": ["Monopoly", "Risk", "Snakes and Ladders"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le jeu des serpents et échelles a été créé en Inde.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Snakes and Ladders was originally created in India?", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le niveau maximal qu'on peut atteindre dans une seule classe à Donjons et Dragons (5e édition) ?", "answer": "20", "wrong": ["30", "15", "25"] },
+    "en": { "text": "What is the maximum level you can have in a single class in Dungeons and Dragons (5e)?", "answer": "20", "wrong": ["30", "15", "25"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel Pokémon porte le numéro 39 du Pokédex national ?", "answer": "Rondoudou", "wrong": ["Pikachu", "Psykokwak", "Piafabec"] },
+    "en": { "text": "Which Pokemon is #39 in the National Pokedex?", "answer": "Jigglypuff", "wrong": ["Pikachu", "Psyduck", "Fearow"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans le jeu de société Cluedo, combien de pièces compte le plateau, sans les couloirs ni l'escalier ?", "answer": "9", "wrong": ["1", "6", "10"] },
+    "en": { "text": "How many rooms are there, not including the hallways and the set of stairs, in the board game \"Clue\"?", "answer": "9", "wrong": ["1", "6", "10"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel langage de programmation principal utilise Unreal Engine 4 ?", "answer": "C++", "wrong": ["Assembleur", "C#", "ECMAScript"] },
+    "en": { "text": "What major programming language does Unreal Engine 4 use?", "answer": "C++", "wrong": ["Assembly", "C#", "ECMAScript"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces langages sert de langage de script au moteur de jeu Unity 3D ?", "answer": "C#", "wrong": ["Java", "C++", "Objective-C"] },
+    "en": { "text": "Which of the following languages is used as a scripting language in the Unity 3D game engine?", "answer": "C#", "wrong": ["Java", "C++", "Objective-C"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année a eu lieu le krach du jeu vidéo nord-américain ?", "answer": "1983", "wrong": ["1982", "1993", "1970"] },
+    "en": { "text": "In what year did the North American Video Game Crash occur?", "answer": "1983", "wrong": ["1982", "1993", "1970"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année a été fondé l'éditeur de jeux vidéo Electronic Arts ?", "answer": "1982", "wrong": ["1999", "1981", "2005"] },
+    "en": { "text": "In what year was the video game company Electronic Arts founded?", "answer": "1982", "wrong": ["1999", "1981", "2005"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel jeu a été élu jeu de l'année en 2018 ?", "answer": "« God of War »", "wrong": ["« Detroit : Become Human »", "« Red Dead Redemption 2 »", "« A Way Out »"] },
+    "en": { "text": "Which game was the Game of the Year in 2018?", "answer": "God of War", "wrong": ["Detroit: Become Human", "Red Dead Redemption 2", "A Way Out"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel jouet serait né comme arme de chasse aux Philippines ?", "answer": "le yo-yo", "wrong": ["le boomerang", "la toupie", "le cerf-volant"] },
+    "en": { "text": "Which toy is said to have originated as a hunting weapon in the Philippines?", "answer": "Yo-yo", "wrong": ["Boomerang", "Spinning top", "Kite"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le nom de Xavier Roberts est associé à quel jouet des années 80 ?", "answer": "Cabbage Patch Kids", "wrong": ["Stretch Armstrong", "Slinky", "Bisounours"] },
+    "en": { "text": "Xavier Roberts was the name associated with which eighties toy?", "answer": "Cabbage Patch Kids", "wrong": ["Stretch Armstrong", "Slinky", "Care Bear"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel prodige norvégien des échecs est devenu champion du monde en 2013 ?", "answer": "Magnus Carlsen", "wrong": ["Viswanathan Anand", "Fabiano Caruana", "Vladimir Kramnik"] },
+    "en": { "text": "Which Norwegian chess prodigy became world champion in 2013?", "answer": "Magnus Carlsen", "wrong": ["Viswanathan Anand", "Fabiano Caruana", "Vladimir Kramnik"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel game designer japonais a créé le jeu d'arcade Pac-Man chez Namco ?", "answer": "Toru Iwatani", "wrong": ["Shigeru Miyamoto", "Hideo Kojima", "Masahiro Sakurai"] },
+    "en": { "text": "Which Japanese game designer created the arcade game Pac-Man at Namco?", "answer": "Toru Iwatani", "wrong": ["Shigeru Miyamoto", "Hideo Kojima", "Masahiro Sakurai"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel concepteur de jeux vidéo a créé la série Super Mario pour Nintendo ?", "answer": "Shigeru Miyamoto", "wrong": ["Yu Suzuki", "Satoru Iwata", "Gunpei Yokoi"] },
+    "en": { "text": "Which legendary games designer/producer created the Super Mario Brothers franchise for Nintendo?", "answer": "Shigeru Miyamoto", "wrong": ["Yu Suzuki", "Satoru Iwata", "Gunpei Yokoi"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu de 2007 de MTV Games permet de former un groupe et de partir en tournée avec des instruments en plastique ?", "answer": "Rock Band", "wrong": ["Guitar Hero", "Dance Dance Revolution", "SingStar"] },
+    "en": { "text": "Which 2007 video game by MTV Games lets players form their own band and tour the world, using a number of plastic instruments as controllers?", "answer": "Rock Band", "wrong": ["Guitar Hero", "Dance Dance Revolution", "SingStar"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle console portable Nintendo a-t-elle sortie en 1998 ?", "answer": "la Game Boy Color", "wrong": ["la Game Boy Advance", "la Nintendo 64", "la Virtual Boy"] },
+    "en": { "text": "Which handheld console did Nintendo release in 1998?", "answer": "Game Boy Color", "wrong": ["Game Boy Advance", "Nintendo 64", "Virtual Boy"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelait le Rubik's Cube à l'origine, quand Ernő Rubik l'a inventé en 1974 ?", "answer": "le cube magique", "wrong": ["le cube merveilleux", "la boîte hongroise", "le bloc de couleurs"] },
+    "en": { "text": "What was Rubik's Cube originally called when Ernő Rubik invented it in 1974?", "answer": "Magic Cube", "wrong": ["Wonder Cube", "Hungarian Box", "Colour Block"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Quel ingénieur de Nintendo a créé la console portable Game Boy, lancée en 1989 ?", "answer": "Gunpei Yokoi", "wrong": ["Shigeru Miyamoto", "Hiroshi Yamauchi", "Satoru Iwata"] },
+    "en": { "text": "Which Nintendo engineer created the Game Boy handheld console, launched in 1989?", "answer": "Gunpei Yokoi", "wrong": ["Shigeru Miyamoto", "Hiroshi Yamauchi", "Satoru Iwata"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "À l'origine, quel était le genre de jeu du prototype de GTA ?", "answer": "une course-poursuite", "wrong": ["une gestion de ville", "une simulation de circulation", "un jeu de combat"] },
+    "en": { "text": "Originally, what genre of game was the prototype of GTA?", "answer": "a racing-chase game", "wrong": ["a city management game", "a traffic simulation", "a fighting game"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Quel était le nom de la princesse Peach avant « Super Mario 64 » (1996) ?", "answer": "la princesse Champignon", "wrong": ["la princesse Daisy", "la princesse Rosalina", "la princesse Alice"] },
+    "en": { "text": "What was Princess Peach's name before Super Mario 64 (1996)?", "answer": "Princess Toadstool", "wrong": ["Princess Daisy", "Princess Rosalina", "Princess Alice"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Dans quel jeu Nintendo Waluigi apparaît-il pour la première fois ?", "answer": "Mario Tennis 64", "wrong": ["Mario Party 2", "Mario Kart 64", "Super Smash Bros"] },
+    "en": { "text": "In which Nintendo game does Waluigi first appear?", "answer": "Mario Tennis 64", "wrong": ["Mario Party 2", "Mario Kart 64", "Super Smash Bros"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle date Nintendo a-t-elle été fondée ?", "answer": "23 septembre 1889", "wrong": ["19 octobre 1891", "4 mars 1887", "27 décembre 1894"] },
+    "en": { "text": "When was Nintendo founded?", "answer": "September 23rd, 1889", "wrong": ["October 19th, 1891", "March 4th, 1887", "December 27th, 1894"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année le robot-jouet RoboSapien est-il sorti ?", "answer": "2004", "wrong": ["2000", "2001", "2006"] },
+    "en": { "text": "What year was the RoboSapien toy robot released?", "answer": "2004", "wrong": ["2000", "2001", "2006"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Avec quelle entreprise Valve a-t-elle coopéré pour créer le casque Vive ?", "answer": "HTC", "wrong": ["Oculus", "Google", "Razer"] },
+    "en": { "text": "Which company did Valve cooperate with in the creation of the Vive?", "answer": "HTC", "wrong": ["Oculus", "Google", "Razer"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Dans « Danganronpa : Trigger Happy Havoc », comment s'appelle le protagoniste ?", "answer": "Makoto Naegi", "wrong": ["Hajime Hinata", "Nagito Komaeda", "Komaru Naegi"] },
+    "en": { "text": "In Danganronpa: Trigger Happy Havoc, what is the protagonist's name?", "answer": "Makoto Naegi", "wrong": ["Hajime Hinata", "Nagito Komaeda", "Komaru Naegi"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle licence n'apparaissait PAS dans le jeu vidéo « Lego Dimensions » (2015) ?", "answer": "« Breaking Bad »", "wrong": ["« Portal »", "« Doctor Who »", "« Retour vers le futur »"] },
+    "en": { "text": "Which franchise was NOT featured in the 2015 video game \"Lego Dimensions\"?", "answer": "Breaking Bad", "wrong": ["Portal", "Doctor Who", "Back to the Future"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "À quelle société Bethesda a-t-elle racheté la série Fallout ?", "answer": "Interplay Entertainment", "wrong": ["Capcom", "Blizzard Entertainment", "Nintendo"] },
+    "en": { "text": "Which company did Bethesda purchase the Fallout Series from?", "answer": "Interplay Entertainment", "wrong": ["Capcom", "Blizzard Entertainment", "Nintendo"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année Pokémon Diamant et Perle est-il sorti au Japon ?", "answer": "2006", "wrong": ["2007", "2008", "2009"] },
+    "en": { "text": "In what year was Pokémon Diamond & Pearl released in Japan?", "answer": "2006", "wrong": ["2009", "2007", "2008"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti le jeu vidéo Fallout ?", "answer": "1997", "wrong": ["1998", "1999", "1996"] },
+    "en": { "text": "In what year was the game \"Fallout\" released?", "answer": "1997", "wrong": ["1998", "1999", "1996"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "« Half-Life », de Valve, utilise le moteur GoldSrc, version très modifiée de quel moteur ?", "answer": "le moteur Quake", "wrong": ["le moteur Doom", "le moteur id Engine", "le moteur Source"] },
+    "en": { "text": "Half-Life by Valve uses the GoldSrc game engine, which is a highly modified version of what engine?", "answer": "Quake Engine", "wrong": ["Doom Engine", "id Engine", "Source Engine"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui a composé la musique du jeu VVVVVV ?", "answer": "Magnus Pålsson", "wrong": ["Terry Cavanagh", "Danny Baranowsky", "Joel Zimmerman"] },
+    "en": { "text": "Who composed the soundtrack for the game VVVVVV?", "answer": "Magnus Pålsson", "wrong": ["Terry Cavanagh", "Danny Baranowsky", "Joel Zimmerman"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti « System Shock » ?", "answer": "1994", "wrong": ["1995", "2000", "1998"] },
+    "en": { "text": "When was \"System Shock\" released?", "answer": "1994", "wrong": ["1995", "2000", "1998"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "La ville de Rockport apparaît dans lequel de ces jeux vidéo ?", "answer": "Need for Speed: Most Wanted (2005)", "wrong": ["Infamous 2", "Saints Row: The Third", "Burnout Revenge"] },
+    "en": { "text": "The city of Rockport is featured in which of the following video games?", "answer": "Need for Speed: Most Wanted (2005)", "wrong": ["Infamous 2", "Saints Row: The Third", "Burnout Revenge"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel studio a développé le jeu de course « Burnout 3 : Takedown », sorti en 2004 ?", "answer": "Criterion Games", "wrong": ["EA Black Box", "Codemasters", "Rockstar Games"] },
+    "en": { "text": "What video game company developed the 2004 racing game \"Burnout 3: Takedown\"?", "answer": "Criterion Games", "wrong": ["EA Black Box", "Codemasters", "Rockstar Games"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle fut la première console portable de jeu ?", "answer": "Mattel Auto Race", "wrong": ["la Game Boy", "Microvision", "Game & Watch"] },
+    "en": { "text": "What was the world's first handheld game device?", "answer": "Mattel Auto Race", "wrong": ["Game Boy", "Microvision", "Game & Watch"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le premier « Metal Gear » est sorti sur PlayStation 1.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: The first \"Metal Gear\" game was released for the PlayStation 1.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui est le développeur du jeu « Rocket League » ?", "answer": "Psyonix", "wrong": ["People Can Fly", "Digital Happiness", "Roll7"] },
+    "en": { "text": "Who is the developer of the game \"Rocket League\"?", "answer": "Psyonix", "wrong": ["People can fly", "Digital Happiness", "Roll7"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel est le personnage principal de Metal Gear Solid 2 ?", "answer": "Raiden", "wrong": ["Solidus Snake", "Big Boss", "Venom Snake"] },
+    "en": { "text": "What is the main character of Metal Gear Solid 2?", "answer": "Raiden", "wrong": ["Solidus Snake", "Big Boss", "Venom Snake"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui a développé le jeu de ferme « Stardew Valley », sorti en 2016 ?", "answer": "Eric Barone", "wrong": ["Daisuke Amaya", "Jasper Byrne", "Lucas Pope"] },
+    "en": { "text": "Who developed the 2016 farming RPG \"Stardew Valley\"?", "answer": "Eric Barone", "wrong": ["Daisuke Amaya", "Jasper Byrne", "Lucas Pope"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quand la société Valve a-t-elle été fondée ?", "answer": "le 24 août 1996", "wrong": ["le 26 décembre 1994", "le 22 mars 1997", "le 13 mars 1997"] },
+    "en": { "text": "When was the Valve Corporation founded?", "answer": "August 24, 1996", "wrong": ["December 26, 1994", "March 22, 1997", "March 13, 1997"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle date est sorti le premier Call of Duty ?", "answer": "29 octobre 2003", "wrong": ["1er décembre 2003", "14 novembre 2002", "18 juillet 2004"] },
+    "en": { "text": "When was the first Call of Duty title released?", "answer": "October 29, 2003", "wrong": ["December 1, 2003", "November 14, 2002", "July 18, 2004"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Combien de consoles Wii ont été vendues dans le monde ?", "answer": "101 630 000", "wrong": ["67 000 000", "148 000 000", "80 000 000"] },
+    "en": { "text": "How many Wii consoles were sold worldwide?", "answer": "101,630,000", "wrong": ["67,000,000", "148,000,000", "80,000,000"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle est la date de la première sortie publique de Minecraft ?", "answer": "17 mai 2009", "wrong": ["17 septembre 2009", "18 novembre 2011", "7 octobre 2011"] },
+    "en": { "text": "When was Minecraft first released to the public?", "answer": "May 17th, 2009", "wrong": ["September 17th, 2009", "November 18th, 2011", "October 7th, 2011"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel est le protagoniste principal de « Danganronpa 2 : Goodbye Despair » ?", "answer": "Hajime Hinata", "wrong": ["Nagito Komaeda", "Makoto Naegi", "Junko Enoshima"] },
+    "en": { "text": "Who is the main protagonist in Danganronpa 2: Goodbye Despair?", "answer": "Hajime Hinata", "wrong": ["Nagito Komaeda", "Makoto Naegi", "Junko Enoshima"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Combien de voix sonores simultanées la Super Nintendo peut-elle gérer ?", "answer": "8", "wrong": ["6", "10", "12"] },
+    "en": { "text": "How many voice channels does the Super Nintendo Entertainment System support?", "answer": "8", "wrong": ["6", "10", "12"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel fut le premier MMORPG à avoir popularisé le genre ?", "answer": "Ultima Online", "wrong": ["World of Warcraft", "Meridian 59", "Guild Wars"] },
+    "en": { "text": "What was the name of the first MMORPG to popularize the genre?", "answer": "Ultima Online", "wrong": ["World of Warcraft", "Meridian 59", "Guild Wars"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel était le nom de code de la Nintendo GameCube ?", "answer": "Dolphin", "wrong": ["Nitro", "Revolution", "Atlantis"] },
+    "en": { "text": "What was the code name for the \"Nintendo Gamecube\"?", "answer": "Dolphin", "wrong": ["Nitro", "Revolution", "Atlantis"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année est sorti le premier « Mass Effect » ?", "answer": "2007", "wrong": ["2008", "2009", "2010"] },
+    "en": { "text": "In what year was the first \"Mass Effect\" game released?", "answer": "2007", "wrong": ["2008", "2009", "2010"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Peter Molyneux a été le fondateur de Bullfrog Productions.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Peter Molyneux was the founder of Bullfrog Productions.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Donkey Kong devait à l'origine être un jeu Popeye.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Donkey Kong was originally set to be a Popeye arcade game.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le jeu « Stellaris » est sorti en 2016.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: The Paradox Interactive game \"Stellaris\" was released in 2016.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel studio a développé le jeu vidéo « Borderlands » ?", "answer": "Gearbox Software", "wrong": ["2K Games", "Activision", "Rockstar Games"] },
+    "en": { "text": "Which company developed the video game \"Borderlands\"?", "answer": "Gearbox Software", "wrong": ["2K Games", "Activision", "Rockstar Games"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Dans quelle ville se trouve Valve, développeur américain de jeux vidéo ?", "answer": "Bellevue (Washington)", "wrong": ["Austin (Texas)", "Seattle (Washington)", "San Francisco (Californie)"] },
+    "en": { "text": "Valve Corporation is an American video game developer located in which city?", "answer": "Bellevue, Washington", "wrong": ["Austin, Texas", "Seattle, Washington", "San Francisco, California"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En 2004, qui a créé Roblox ?", "answer": "David Baszucki et Erik Cassel", "wrong": ["Erik Cassel", "Jonas Alto et Sarah Smith", "James Kolein"] },
+    "en": { "text": "In 2004, which person(s) created \"Roblox\"?", "answer": "David Baszucki and Erik Cassel", "wrong": ["Erik Cassel", "Jonas Alto and Sarah Smith", "James Kolein"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui est crédité d'avoir créé le tout premier œuf de Pâques d'un jeu vidéo ?", "answer": "Warren Robinett", "wrong": ["Julius Smith", "Will Crowther", "Don Woods"] },
+    "en": { "text": "Who is credited with having created the world's first video game Easter Egg?", "answer": "Warren Robinett", "wrong": ["Julius Smith", "Will Crowther", "Don Woods"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui a créé et réalisé la série Katamari Damacy ?", "answer": "Keita Takahashi", "wrong": ["Hideki Kamiya", "Shu Takumi", "Shinji Mikami"] },
+    "en": { "text": "Which of the following created and directed the Katamari Damacy series?", "answer": "Keita Takahashi", "wrong": ["Hideki Kamiya", "Shu Takumi", "Shinji Mikami"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : la première console PlayStation est sortie aux États-Unis le 3 décembre 1994.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: The first PlayStation console was released in the USA on December 3rd, 1994.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quand la Mega Drive est-elle sortie au Japon ?", "answer": "le 29 octobre 1988", "wrong": ["le 14 août 1989", "le 30 novembre 1990", "le 1er septembre 1986"] },
+    "en": { "text": "When was the Sega Genesis released in Japan?", "answer": "October 29, 1988", "wrong": ["August 14, 1989", "November 30, 1990", "September 1, 1986"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui a été champion du monde d'échecs de 1894 à 1921 ?", "answer": "Emanuel Lasker", "wrong": ["José Raúl Capablanca", "Wilhelm Steinitz", "Bobby Fischer"] },
+    "en": { "text": "Who was world chess champion between 1894 and 1921", "answer": "Emanuel Lasker", "wrong": ["José Raúl Capablanca", "Wilhelm Steinitz", "Bobby Fischer"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : un jeu de société Donald Trump est sorti en 1989.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: There is a Donald Trump Board Game, which was made in 1989.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui a conçu le jeu de société « Ra » ?", "answer": "Reiner Knizia", "wrong": ["Bruno Cathala", "Uwe Rosenburg", "Allison Kline"] },
+    "en": { "text": "The board game \"Ra\" was designed by which designer?", "answer": "Reiner Knizia", "wrong": ["Bruno Cathala", "Uwe Rosenburg", "Allison Kline"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui fut le premier champion du monde officiel d'échecs ?", "answer": "Wilhelm Steinitz", "wrong": ["José Raúl Capablanca", "Emanuel Lasker", "Bobby Fischer"] },
+    "en": { "text": "Who was the first official world chess champion?", "answer": "Wilhelm Steinitz", "wrong": ["José Raúl Capablanca", "Emanuel Lasker", "Bobby Fischer"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le jeu de go admet plus de positions légales possibles que d'atomes dans l'univers observable.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: The board game Go has more possible legal positions than the number of atoms in the visible universe.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel est le processeur principal de la Sega Mega Drive (Genesis) ?", "answer": "un Motorola 68000", "wrong": ["un Zilog Z80", "un Yamaha YM2612", "un Intel 8088"] },
+    "en": { "text": "What is the main CPU is the Sega Mega Drive / Sega Genesis?", "answer": "Motorola 68000", "wrong": ["Zilog Z80", "Yamaha YM2612", "Intel 8088"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "La Chine a interdit les consoles de jeux vidéo à partir de 2000. En quelle année cette interdiction a-t-elle été levée ?", "answer": "2015", "wrong": ["2012", "2008", "2017"] },
+    "en": { "text": "Starting from 2000, China banned manufacturing and sales of all video game consoles. On which year was this ban lifted?", "answer": "2015", "wrong": ["2012", "2008", "2017"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle entreprise de jeux vidéo, dont le jeu a échoué, s'est reconvertie dans la messagerie Slack ?", "answer": "Tiny Speck", "wrong": ["Valve", "Epic Games", "Riot Games"] },
+    "en": { "text": "Which failed video-game company later pivoted to create the Slack messaging app?", "answer": "Tiny Speck", "wrong": ["Valve", "Epic Games", "Riot Games"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel jeu suédois de plein air, parfois appelé « échecs vikings », consiste à renverser des blocs de bois en lançant des bâtons ?", "answer": "Kubb", "wrong": ["Mölkky", "Cornhole", "Boules"] },
+    "en": { "text": "Which traditional Swedish lawn game involves knocking over wooden blocks by throwing wooden batons and is sometimes called 'Viking chess'?", "answer": "Kubb", "wrong": ["Mölkky", "Cornhole", "Boules"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Qui a créé « The Landlord's Game », le jeu de société qui a inspiré le Monopoly ?", "answer": "Elizabeth Magie", "wrong": ["Charles Darrow", "Henry George", "Milton Bradley"] },
+    "en": { "text": "Who created The Landlord's Game, the board game that inspired Monopoly?", "answer": "Elizabeth Magie", "wrong": ["Charles Darrow", "Henry George", "Milton Bradley"] }
+  }
+]

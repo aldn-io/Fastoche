@@ -1,13 +1,13 @@
 /**
- * Writes the questions about Eurostat's figures into src/game/questions.json, in place of the ones
- * already there: `node scripts/eurostat.mjs`. Run it again for newer figures, then read the diff.
+ * Writes the questions about Eurostat's figures into src/game/questions/societe.json, in place of
+ * the ones already there: `node scripts/eurostat.mjs`. Run it again for newer figures, then read the diff.
  * The subjects are in eurostat-subjects.mjs.
  */
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 import { SUBJECTS } from "./eurostat-subjects.mjs";
 
-const FILE = new URL("../src/game/questions.json", import.meta.url);
+const FILE = new URL("../src/game/questions/societe.json", import.meta.url);
 const API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/";
 
 const COUNTRIES = {
@@ -145,7 +145,7 @@ for (const subject of SUBJECTS) {
       url: `https://ec.europa.eu/eurostat/databrowser/view/${code}/default/table?lang=fr`,
     };
     console.log(`${level} ${fr.text} ${fr.answer} / ${fr.wrong.join(" / ")}${kind === "figure" ? ` (${values.FR})` : ""}`);
-    made.push({ level, category: "Société", study, fr, en });
+    made.push({ level, study, fr, en });
   }
 }
 
@@ -160,8 +160,8 @@ if (JSON.parse(written).some((q, i) => i >= own.length && q.study?.by !== "Euros
 const line = (value) =>
   JSON.stringify(value, null, 1).replace(/\n\s*/g, " ").replace(/([{[]) /g, "$1").replace(/ ([}\]])/g, "$1");
 const blocks = made.map(
-  ({ level, category, ...rest }) =>
-    `,\n  {\n    "level": ${level}, "category": "${category}",\n` +
+  ({ level, ...rest }) =>
+    `,\n  {\n    "level": ${level},\n` +
     Object.entries(rest).map(([key, value]) => `    "${key}": ${line(value)}`).join(",\n") +
     "\n  }",
 );

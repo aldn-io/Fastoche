@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { QUESTIONS } from "./questions";
+import { loadQuestions } from "./questions";
 import {
   CATEGORIES,
   choose,
@@ -19,6 +19,8 @@ import {
 } from "./rules";
 import { type Action, currentTurn, INITIAL, reducer, rivals, stake, type State } from "./state";
 import { THEMES } from "./themes";
+
+const QUESTIONS = await loadQuestions();
 
 const play = (s: State, ...actions: Action[]) => actions.reduce(reducer, s);
 const quiz = (cards: readonly Question[]) => [{ game: "quiz" as const, cards }];
@@ -132,7 +134,7 @@ test("every game alone is enough for the longest game, and mixes can use all the
   const themed = all("seconds", "potato", "bid");
   expect(countCards(themed)).toBe(THEMES.length);
   expect(deal(themed, 1000)).toHaveLength(THEMES.length);
-  expect(deal(all("quiz", "figure"), 5000)).toHaveLength(QUESTIONS.length);
+  expect(deal(all("quiz", "figure"), 50_000)).toHaveLength(QUESTIONS.length);
 });
 
 test("a game always stays on", () => {
@@ -147,7 +149,7 @@ test("a figure to guess is a number, and not one everybody knows", () => {
   for (const q of figures) {
     expect(q.fr.answer).toMatch(/^\d/);
     expect(q.fr.text).not.toMatch(/de ces|parmi/);
-    expect(q.study !== undefined || q.fr.answer.length === 4, q.fr.text).toBe(true);
+    expect(q.study !== undefined || /^\d{3,4}$/.test(q.fr.answer), q.fr.text).toBe(true);
   }
 });
 
@@ -225,4 +227,11 @@ test("a question to race on makes sense without its choices", () => {
   const open = QUESTIONS.filter(isOpen);
   expect(open.length).toBeGreaterThan(300);
   for (const q of open) expect(q.fr.text).not.toMatch(/ ces |parmi|lequel|laquelle|vrai ou faux|-t-il/i);
+});
+
+test("a small category comes up as often as a big one", () => {
+  const asked = Array.from({ length: 60 }, () => deal(quiz(QUESTIONS), 50)).flat();
+  const share = (c: string) => asked.filter((t) => t.game === "quiz" && t.card.category === c).length / 3000;
+  expect(share("Société")).toBeGreaterThan(0.04);
+  expect(share("Sciences")).toBeLessThan(0.13);
 });

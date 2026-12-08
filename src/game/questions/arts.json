@@ -1,0 +1,1542 @@
+[
+  {
+    "level": 1,
+    "fr": { "text": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?", "answer": "le vert", "wrong": ["le violet", "l'orange", "le marron"] },
+    "en": { "text": "What colour do you get by mixing blue and yellow?", "answer": "green", "wrong": ["purple", "orange", "brown"] }
+  },
+  {
+    "level": 2,
+    "fr": { "text": "Qui a peint la Joconde ?", "answer": "Léonard de Vinci", "wrong": ["Michel-Ange", "Raphaël", "Botticelli"] },
+    "en": { "text": "Who painted the Mona Lisa?", "answer": "Leonardo da Vinci", "wrong": ["Michelangelo", "Raphael", "Botticelli"] }
+  },
+  {
+    "level": 3,
+    "fr": { "text": "Qui a peint « La Nuit étoilée » ?", "answer": "Vincent van Gogh", "wrong": ["Claude Monet", "Pablo Picasso", "Salvador Dalí"] },
+    "en": { "text": "Who painted “The Starry Night”?", "answer": "Vincent van Gogh", "wrong": ["Claude Monet", "Pablo Picasso", "Salvador Dalí"] }
+  },
+  {
+    "level": 5,
+    "fr": { "text": "Qui a peint « Le Jardin des délices » ?", "answer": "Jérôme Bosch", "wrong": ["Pieter Brueghel l'Ancien", "Jan van Eyck", "Albrecht Dürer"] },
+    "en": { "text": "Who painted “The Garden of Earthly Delights”?", "answer": "Hieronymus Bosch", "wrong": ["Pieter Bruegel the Elder", "Jan van Eyck", "Albrecht Dürer"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": {"text": "Qui a peint la fresque de la Chapelle Sixtine ?", "answer": "Michel-Ange", "wrong": ["Raphaël", "Donatello", "Léonard de Vinci"]},
+    "en": {"text": "Who painted the fresco in the Sistine Chapel?", "answer": "Michelangelo", "wrong": ["Raphael", "Donatello", "Leonardo da Vinci"]}
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": {"text": "De quel mouvement artistique Salvador Dalí faisait-il partie ?", "answer": "le surréalisme", "wrong": ["le naturalisme", "l'impressionnisme", "l'expressionnisme"]},
+    "en": {"text": "Which artistic movement was Salvador Dalí part of?", "answer": "Surrealism", "wrong": ["Naturalism", "Impressionism", "Expressionism"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Vrai ou faux : Léonard de Vinci n'est pas l'auteur de la Joconde.", "answer": "faux", "wrong": ["vrai"]},
+    "en": {"text": "True or false: Leonardo da Vinci was not the creator of the Mona Lisa.", "answer": "false", "wrong": ["true"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Vrai ou faux : Pablo Picasso est l'un des pères fondateurs du cubisme.", "answer": "vrai", "wrong": ["faux"]},
+    "en": {"text": "True or false: Pablo Picasso is one of the founding fathers of \"Cubism.\"", "answer": "true", "wrong": ["false"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel artiste a peint « La Cène » ?", "answer": "Léonard de Vinci", "wrong": ["Salvador Dalí", "Sandro Botticelli", "Vincent van Gogh"]},
+    "en": {"text": "Which artist painted \"The Last Supper\"?", "answer": "Leonardo da Vinci", "wrong": ["Salvador Dalí", "Sandro Botticelli", "Vincent van Gogh"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quelle pièce de Shakespeare s'ouvre sur les trois sorcières ?", "answer": "« Macbeth »", "wrong": ["« Hamlet »", "« Othello »", "« Roméo et Juliette »"]},
+    "en": {"text": "Which Shakespeare play opens with the 3 Witches?", "answer": "Macbeth", "wrong": ["Hamlet", "Othello", "Romeo and Juliet"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Dans quel domaine trouve-t-on des arcs-boutants ?", "answer": "l'architecture", "wrong": ["la photographie", "la mode", "la sculpture"]},
+    "en": {"text": "In what field of study would you find a flying buttresses?", "answer": "Architecture", "wrong": ["Photography", "Fashion", "Sculpting"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel monument emblématique a été construit pour l'Exposition universelle de 1889 ?", "answer": "la tour Eiffel", "wrong": ["la statue de la Liberté", "la tour Big Ben", "le Colisée"]},
+    "en": {"text": "Which iconic landmark was originally built for the 1889 World's Fair?", "answer": "the Eiffel Tower", "wrong": ["the Statue of Liberty", "Big Ben", "the Colosseum"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Quel peintre espagnol a peint « Les Ménines », l'un des chefs-d'œuvre du musée du Prado ?", "answer": "Diego Velázquez", "wrong": ["Francisco de Goya", "Le Greco", "Bartolomé Murillo"]},
+    "en": {"text": "Which Spanish painter created “Las Meninas”, one of the masterpieces of the Prado Museum?", "answer": "Diego Velázquez", "wrong": ["Francisco de Goya", "El Greco", "Bartolomé Murillo"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "L'architecte Le Corbusier fut une figure majeure de quel courant architectural ?", "answer": "le modernisme", "wrong": ["le néoclassicisme", "le baroque", "le néogothique"]},
+    "en": {"text": "The architect known as Le Corbusier was an important figure in what style of architecture?", "answer": "Modernism", "wrong": ["Neoclassical", "Baroque", "Gothic Revival"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Quelle pièce de Shakespeare a inspiré la comédie musicale « West Side Story » ?", "answer": "Roméo et Juliette", "wrong": ["Hamlet", "Macbeth", "Othello"]},
+    "en": {"text": "Which Shakespeare play inspired the musical 'West Side Story'?", "answer": "Romeo & Juliet", "wrong": ["Hamlet", "Macbeth", "Othello"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelle comédie musicale de Broadway comprend les personnages Kenickie, Frenchie et Betty Rizzo ?", "answer": "« Grease »", "wrong": ["« Chicago »", "« Cats »", "« Les Misérables »"]},
+    "en": {"text": "Which Broadway musical includes characters named Kenickie, Frenchie, and Betty Rizzo?", "answer": "<i>Grease</i>", "wrong": ["<i>Chicago</i>", "<i>Cats</i>", "<i>Les Misérables</i>"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quel courant pictural s'attache aux impressions fugitives et aux jeux de lumière ?", "answer": "l'impressionnisme", "wrong": ["le cubisme", "le surréalisme", "le romantisme"]},
+    "en": {"text": "Which school of painting focused on transitory visual impressions with an emphasis on the changing effects of light and color?", "answer": "Impressionism", "wrong": ["Cubism", "Surrealism", "Romanticism"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Le tableau « La Nuit étoilée » de Van Gogh appartient à quel mouvement artistique ?", "answer": "le postimpressionnisme", "wrong": ["l'expressionnisme abstrait", "le cubisme", "l'ukiyo-e"]},
+    "en": {"text": "The painting \"Starry Night\" by Vincent van Gogh is a part of which art movement?", "answer": "Post-Impressionism", "wrong": ["Abstract expressionism", "Cubism", "Ukiyo-e"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Qui a peint « L'École d'Athènes » ?", "answer": "Raphaël", "wrong": ["Gustav Klimt", "Eugène Delacroix", "Henri Rousseau"]},
+    "en": {"text": "Which artist painted \"School of Athens\"?", "answer": "Raphael", "wrong": ["Gustav Klimt", "Eugène Delacroix", "Henri Rousseau"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle le théâtre traditionnel japonais où les acteurs portent un maquillage et des costumes élaborés ?", "answer": "le kabuki", "wrong": ["l'origami", "le butō", "l'aïkido"]},
+    "en": {"text": "What is the name of the traditional Japanese theatre where performers wear elaborate makeup and costumes?", "answer": "Kabuki", "wrong": ["Origami", "Butoh", "Aikido"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelle célèbre tapisserie commémore la conquête normande de l'Angleterre ?", "answer": "la tapisserie de Bayeux", "wrong": ["la tapisserie de Hastings", "la tapisserie de Calais", "la tapisserie de Wynton"]},
+    "en": {"text": "Which famous tapestry commemorates the Norman conquest of England?", "answer": "the Bayeux Tapestry", "wrong": ["the Hastings Tapestry", "the Calais Tapestry", "the Wynton Tapestry"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelle cathédrale de la place Rouge à Moscou a été commandée par Ivan le Terrible ?", "answer": "la cathédrale Saint-Basile", "wrong": ["la cathédrale de Kazan", "la cathédrale du Christ-Sauveur", "la cathédrale de l'Assomption"]},
+    "en": {"text": "Which cathedral on Moscow's Red Square was commissioned by Ivan the Terrible?", "answer": "Saint Basil's Cathedral", "wrong": ["Kazan Cathedral", "Cathedral of Christ the Saviour", "Assumption Cathedral"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Dans quelle ville se trouve le musée Mauritshuis, qui abrite « La Jeune Fille à la perle » de Johannes Vermeer ?", "answer": "La Haye", "wrong": ["Amsterdam", "Rotterdam", "Utrecht"]},
+    "en": {"text": "In which city is the Mauritshuis museum, which houses Johannes Vermeer’s “Girl with a Pearl Earring”?", "answer": "The Hague", "wrong": ["Amsterdam", "Rotterdam", "Utrecht"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Dans quel célèbre tableau de René Magritte lit-on la légende « Ceci n'est pas une pipe » ?", "answer": "« La Trahison des images »", "wrong": ["« Le Fils de l'homme »", "« Golconde »", "« L'Empire des lumières »"]},
+    "en": {"text": "In which famous René Magritte painting is the caption 'This is not a pipe' found?", "answer": "The Treachery of Images", "wrong": ["Son of Man", "Golconda", "Empire of Light"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quel sculpteur français a conçu la statue de la Liberté ?", "answer": "Frédéric Auguste Bartholdi", "wrong": ["Jean-Léon Gérôme", "Auguste Rodin", "Henri Matisse"]},
+    "en": {"text": "What French sculptor designed the Statue of Liberty?", "answer": "Frédéric Auguste Bartholdi", "wrong": ["Jean-Léon Gérôme", "Auguste Rodin", "Henri Matisse"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Vrai ou faux : le nom officiel de la Statue de la Liberté est « La Liberté éclairant le monde ».", "answer": "vrai", "wrong": ["faux"]},
+    "en": {"text": "True or false: The Statue of Liberty's official name is “Liberty Enlightening the World”.", "answer": "true", "wrong": ["false"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Qui a peint « American Gothic » ?", "answer": "Grant Wood", "wrong": ["Anita Malfatti", "Pablo Picasso", "Marc Chagall"]},
+    "en": {"text": "Who painted \"American Gothic\"?", "answer": "Grant Wood", "wrong": ["Anita Malfatti", "Pablo Picasso", "Marc Chagall"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "En quelle année est mort Bob Ross ?", "answer": "1995", "wrong": ["1986", "1989", "1997"]},
+    "en": {"text": "In what year did \"Bob Ross\" die?", "answer": "1995", "wrong": ["1986", "1989", "1997"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel artiste a peint « Napoléon franchissant les Alpes » ?", "answer": "Jacques-Louis David", "wrong": ["René Magritte", "Vincent van Gogh", "Pablo Picasso"]},
+    "en": {"text": "Which artist painted \"Napoleon crossing the Alps\"?", "answer": "Jacques-Louis David", "wrong": ["René Magritte", "Vincent van Gogh", "Pablo Picasso"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Qui a peint « Le Triomphe de Galatée » ?", "answer": "Raphaël", "wrong": ["Henri Matisse", "Jan van Eyck", "Diego Rivera"]},
+    "en": {"text": "Which artist painted \"The Triumph of Galatea\"?", "answer": "Raphael", "wrong": ["Henri Matisse", "Jan van Eyck", "Diego Rivera"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel est le nom de la sculpture de Rodin représentant Paolo et Francesca, amants du Moyen Âge ?", "answer": "le Baiser", "wrong": ["l'Étreinte", "les Bourgeois de Calais", "la Séparation"]},
+    "en": {"text": "What is the name of the sculpture by Rodin that portrays Paolo and Francesca, lovers from the Middle Ages?", "answer": "the Kiss", "wrong": ["the Embrace", "the Burghers of Calais", "the Separation"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Qui a peint « Le Portrait des époux Arnolfini » ?", "answer": "Jan van Eyck", "wrong": ["Salvador Dalí", "Cassius Marcellus Coolidge", "Sandro Botticelli"]},
+    "en": {"text": "Which artist painted \"The Arnolfini Portrait\"?", "answer": "Jan van Eyck", "wrong": ["Salvador Dalí", "Cassius Marcellus Coolidge", "Sandro Botticelli"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Qui a écrit « L'Opéra de quat'sous » ?", "answer": "Bertolt Brecht", "wrong": ["Giuseppe Verdi", "Robert Wilson", "Maurice Maeterlinck"]},
+    "en": {"text": "Who wrote the \"Threepenny\" opera?", "answer": "Bertolt Brecht", "wrong": ["Giuseppe Verdi", "Robert Wilson", "Maurice Maeterlinck"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel mouvement artistique se caractérise par des formes géométriques planes sur fonds unis ?", "answer": "le suprématisme", "wrong": ["le cubisme", "le dadaïsme", "l'impressionnisme"]},
+    "en": {"text": "Which art movement is characterized by flat geometric shapes on plain backgrounds?", "answer": "Suprematism", "wrong": ["Cubism", "Dadaism", "Impressionism"]}
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": {"text": "Quel acteur français, lancé au théâtre par Jean Cocteau, a réalisé une sculpture en bronze baptisée « Le Passe-Muraille » ?", "answer": "Jean Marais", "wrong": ["Yves Montand", "Gérard Philipe", "Jean-Louis Barrault"]},
+    "en": {"text": "Which French actor, launched in the theatre by Jean Cocteau, made a bronze sculpture called « Le Passe-Muraille »?", "answer": "Jean Marais", "wrong": ["Yves Montand", "Gérard Philipe", "Jean-Louis Barrault"]}
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": {"text": "Qui a peint « Trois études pour un autoportrait » ?", "answer": "Francis Bacon", "wrong": ["Pablo Picasso", "Salvador Dalí", "René Magritte"]},
+    "en": {"text": "Who painted « Three Studies for a Self-Portrait »?", "answer": "Francis Bacon", "wrong": ["Pablo Picasso", "Salvador Dalí", "René Magritte"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "En quelle année Albrecht Dürer a-t-il peint « Le Jeune Lièvre » ?", "answer": "1502", "wrong": ["1702", "1402", "1602"]},
+    "en": {"text": "What year did Albrecht Dürer create the painting \"The Young Hare\"?", "answer": "1502", "wrong": ["1702", "1402", "1602"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Quel architecte a dessiné la Maison-Blanche ?", "answer": "James Hoban", "wrong": ["Frank Lloyd Wright", "Christopher Wren", "Otto Wagner"]},
+    "en": {"text": "Which architect designed The Whitehouse?", "answer": "James Hoban", "wrong": ["Frank Lloyd Wright", "Christopher Wren", "Otto Wagner"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Le tableau « Les Glaneuses » de Jean-François Millet appartient à quel mouvement artistique ?", "answer": "le réalisme", "wrong": ["la Renaissance néerlandaise et flamande", "le primitivisme", "le fauvisme"]},
+    "en": {"text": "The painting \"The Gleaners\" by Jean-François Millet is a part of which art movement?", "answer": "Realism", "wrong": ["Dutch and Flemish Renaissance", "Primitivism", "Fauvism"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Construit pour les JO de 2008, quel est le nom de la structure de Pékin qui a remporté le prix Lubetkin ?", "answer": "le Nid d'oiseau", "wrong": ["la Bambouseraie", "la Tanière du panda", "la Tombe des ancêtres"]},
+    "en": {"text": "Built for the 2008 Olympics, what is the name of the Beijing city structure that won architecture's Lubetkin Prize?", "answer": "the Bird's Nest", "wrong": ["the Bamboo Grove", "the Panda's Den", "the Ancestor's Grave"]}
+  },
+  {
+    "level": 1, "source": "the-trivia-api",
+    "fr": { "text": "Quelle couleur obtient-on en mélangeant de la peinture jaune et de la peinture rouge ?", "answer": "l'orange", "wrong": ["le bleu", "le violet", "le marron"] },
+    "en": { "text": "What is the result of mixing yellow and red paint?", "answer": "Orange", "wrong": ["Blue", "Violet", "Brown"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel peintre est célèbre pour le tableau « Guernica » ?", "answer": "Pablo Picasso", "wrong": ["Joan Miró", "Salvador Dalí", "Goya"] },
+    "en": { "text": "Which painter is famous for the painting Guernica?", "answer": "Pablo Picasso", "wrong": ["Joan Miró", "Salvador Dalí", "Goya"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel génie italien de la Renaissance a peint en 1512 la fresque intitulée « La Création d'Adam » ?", "answer": "Michel-Ange", "wrong": ["Raphaël", "Bellini", "Botticelli"] },
+    "en": { "text": "Which Italian Renaissance genius painted the fresco “The Creation of Adam” in 1512?", "answer": "Michelangelo", "wrong": ["Raphael", "Bellini", "Botticelli"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel peintre est célèbre pour ses Tournesols ?", "answer": "Vincent van Gogh", "wrong": ["Claude Monet", "Paul Cézanne", "Pablo Picasso"] },
+    "en": { "text": "Which painter is famous for his Sunflowers?", "answer": "Vincent van Gogh", "wrong": ["Claude Monet", "Paul Cézanne", "Pablo Picasso"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle danse est d'origine espagnole ?", "answer": "le flamenco", "wrong": ["le mambo", "le jive", "la valse"] },
+    "en": { "text": "Which dance is of Spanish origin?", "answer": "the flamenco", "wrong": ["the mambo", "the jive", "the waltz"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Combien de présidents américains sont sculptés dans la roche du mont Rushmore ?", "answer": "quatre", "wrong": ["trois", "cinq", "six"] },
+    "en": { "text": "How many U.S. presidents are carved into the rock of Mount Rushmore?", "answer": "four", "wrong": ["three", "five", "six"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel sculpteur a réalisé « Le Penseur » ?", "answer": "Auguste Rodin", "wrong": ["Camille Claudel", "Antoine Bourdelle", "Jean-Baptiste Carpeaux"] },
+    "en": { "text": "Which sculptor created \"The Thinker\"?", "answer": "Auguste Rodin", "wrong": ["Camille Claudel", "Antoine Bourdelle", "Jean-Baptiste Carpeaux"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle peintre mexicaine, épouse du muraliste Diego Rivera, est célèbre pour ses autoportraits ?", "answer": "Frida Kahlo", "wrong": ["Artemisia Gentileschi", "Tamara de Lempicka", "Georgia O'Keeffe"] },
+    "en": { "text": "Which Mexican painter, wife of muralist Diego Rivera, is famous for her self-portraits?", "answer": "Frida Kahlo", "wrong": ["Artemisia Gentileschi", "Tamara de Lempicka", "Georgia O'Keeffe"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel mouvement artistique est associé à Claude Monet ?", "answer": "l'impressionnisme", "wrong": ["le cubisme", "le surréalisme", "l'expressionnisme"] },
+    "en": { "text": "Which art movement is associated with Claude Monet?", "answer": "impressionism", "wrong": ["cubism", "surrealism", "expressionism"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel peintre espagnol est connu pour le cubisme ?", "answer": "Pablo Picasso", "wrong": ["Joan Miró", "Francisco Goya", "Diego Velázquez"] },
+    "en": { "text": "Which Spanish painter is known for cubism?", "answer": "Pablo Picasso", "wrong": ["Joan Miró", "Francisco Goya", "Diego Velázquez"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel artiste est connu pour ses montres molles dans « La Persistance de la mémoire » ?", "answer": "Salvador Dalí", "wrong": ["René Magritte", "Miró", "Picasso"] },
+    "en": { "text": "Which artist is known for the melting clocks in \"The Persistence of Memory\"?", "answer": "Salvador Dalí", "wrong": ["René Magritte", "Miró", "Picasso"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle est la particularité de l'artiste Banksy ?", "answer": "une identité inconnue", "wrong": ["un homme politique", "une drag-queen", "un mineur"] },
+    "en": { "text": "What is special about the artist Banksy?", "answer": "an unknown identity", "wrong": ["a politician", "a drag queen", "a minor"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "De quel pays était originaire Frida Kahlo ?", "answer": "le Mexique", "wrong": ["l'Espagne", "l'Argentine", "le Chili"] },
+    "en": { "text": "Which country was Frida Kahlo from?", "answer": "Mexico", "wrong": ["Spain", "Argentina", "Chile"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel est le mouvement artistique d'Andy Warhol ?", "answer": "le pop art", "wrong": ["le street art", "le land art", "l'art abstrait"] },
+    "en": { "text": "Which art movement is Andy Warhol associated with?", "answer": "pop art", "wrong": ["street art", "land art", "abstract art"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel peintre néerlandais s'est coupé l'oreille en décembre 1888, alors qu'il séjournait à Arles ?", "answer": "Vincent van Gogh", "wrong": ["Paul Gauguin", "Claude Monet", "Paul Cézanne"] },
+    "en": { "text": "Which Dutch painter cut off his ear in December 1888 while staying in Arles?", "answer": "Vincent van Gogh", "wrong": ["Paul Gauguin", "Claude Monet", "Paul Cézanne"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle danse sensuelle est originaire d'Argentine ?", "answer": "le tango", "wrong": ["la salsa", "la samba", "la bachata"] },
+    "en": { "text": "Which sensual dance comes from Argentina?", "answer": "tango", "wrong": ["salsa", "samba", "bachata"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle danse est traditionnelle du carnaval de Rio ?", "answer": "la samba", "wrong": ["la rumba", "la salsa", "le cha-cha-cha"] },
+    "en": { "text": "Which dance is traditional at the Rio carnival?", "answer": "the samba", "wrong": ["the rumba", "the salsa", "the cha-cha-cha"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle pièce de Shakespeare met en scène des familles rivales à Vérone ?", "answer": "« Roméo et Juliette »", "wrong": ["« Hamlet »", "« Macbeth »", "« Othello »"] },
+    "en": { "text": "Which Shakespeare play features rival families in Verona?", "answer": "Romeo and Juliet", "wrong": ["Hamlet", "Macbeth", "Othello"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel célèbre tableau du Louvre, volé en 1911, a été retrouvé en Italie en 1913 ?", "answer": "La Joconde", "wrong": ["La Liberté guidant le peuple", "Les Noces de Cana", "Le Sacre de Napoléon"] },
+    "en": { "text": "Which famous Louvre painting, stolen in 1911, was found in Italy in 1913?", "answer": "the Mona Lisa", "wrong": ["Liberty Leading the People", "The Wedding Feast at Cana", "The Coronation of Napoleon"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Lequel de ces quatre bâtiments est le plus haut, avec 828 m ?", "answer": "le Burj Khalifa, aux Émirats arabes unis", "wrong": ["le Shanghai Tower, en Chine", "le Lotte World Tower, en Corée du Sud", "le Ping An Finance Centre, en Chine"] },
+    "en": { "text": "Out of these four buildings, which one is the tallest, with a height of 2,717 ft (828 m)?", "answer": "Burj Khalifa, United Arab Emirates", "wrong": ["Shanghai Tower, China", "Lotte World Tower, South Korea", "Ping An Finance Centre, China"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "De quelle nationalité était le célèbre peintre Van Gogh ?", "answer": "néerlandais", "wrong": ["français", "russe", "polonais"] },
+    "en": { "text": "What nationality was the famous artist Van Gogh?", "answer": "Dutch", "wrong": ["French", "Russian", "Polish"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel artiste a peint la fresque « La Cène », réalisée à la fin du XVe siècle ?", "answer": "Léonard de Vinci", "wrong": ["Piero della Francesca", "Paolo Uccello", "Luca Pacioli"] },
+    "en": { "text": "Which artist painted the late 15th century mural 'The Last Supper'?", "answer": "Leonardo da Vinci", "wrong": ["Piero della Francesca", "Paolo Uccello", "Luca Pacioli"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Qui a peint la fresque biblique « La Création d'Adam » ?", "answer": "Michel-Ange", "wrong": ["Léonard de Vinci", "Le Caravage", "Rembrandt"] },
+    "en": { "text": "Who painted the biblical fresco The Creation of Adam?", "answer": "Michelangelo", "wrong": ["Leonardo da Vinci", "Caravaggio", "Rembrandt"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "De quelle nationalité était le célèbre peintre Pablo Picasso ?", "answer": "espagnol", "wrong": ["français", "italien", "allemand"] },
+    "en": { "text": "What nationality was the famous artist Pablo Picasso?", "answer": "Spanish", "wrong": ["French", "Italian", "German"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel est l'autre nom de La Joconde ?", "answer": "« Mona Lisa »", "wrong": ["« La Jeune Fille à la perle »", "« La Nuit étoilée »", "« Les Tournesols »"] },
+    "en": { "text": "What is another name for La Gioconda / La Joconde?", "answer": "The Mona Lisa", "wrong": ["The Girl with a Pearl Earring", "The Starry Night", "Sunflowers"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Qui a peint « Guernica » ?", "answer": "Pablo Picasso", "wrong": ["Francisco de Goya", "Léonard de Vinci", "Henri Matisse"] },
+    "en": { "text": "Who painted the epic mural Guernica?", "answer": "Pablo Picasso", "wrong": ["Francisco Goya", "Leonardo da Vinci", "Henri Matisse"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "De quelle nationalité était le peintre surréaliste Salvador Dalí ?", "answer": "un Espagnol", "wrong": ["un Italien", "un Français", "un Portugais"] },
+    "en": { "text": "What nationality was the surrealist painter Salvador Dali?", "answer": "Spanish", "wrong": ["Italian", "French", "Portuguese"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Qui a peint « Le Cri » ?", "answer": "Edvard Munch", "wrong": ["Vincent Van Gogh", "Picasso", "Henri Matisse"] },
+    "en": { "text": "Who painted \"The Scream\"?", "answer": "Edvard Munch", "wrong": ["Vincent Van Gogh", "Picasso", "Henri Matisse"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Qui a sculpté la statue de David ?", "answer": "Michel-Ange", "wrong": ["Gian Lorenzo Bernin", "Auguste Rodin", "Donatello"] },
+    "en": { "text": "Who sculpted the statue of David?", "answer": "Michelangelo", "wrong": ["Gian Lorenzo Bernini", "Auguste Rodin", "Donatello"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel artiste est célèbre pour s'être coupé l'oreille ?", "answer": "Vincent van Gogh", "wrong": ["Salvador Dalí", "Rembrandt", "Michel-Ange"] },
+    "en": { "text": "Which artist is famous for cutting off his ear?", "answer": "Vincent van Gogh", "wrong": ["Salvador Dali", "Rembrandt", "Michelangelo"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle couleur obtient-on en mélangeant du noir et du blanc ?", "answer": "le gris", "wrong": ["le noir", "le marron", "le blanc"] },
+    "en": { "text": "What color is produced by mixing black and white?", "answer": "Grey", "wrong": ["Black", "Brown", "White"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Qui a peint « Cygnes reflétant des éléphants », « Le Sommeil » et « La Persistance de la mémoire » ?", "answer": "Salvador Dalí", "wrong": ["Jackson Pollock", "Vincent van Gogh", "Edgar Degas"] },
+    "en": { "text": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?", "answer": "Salvador Dali", "wrong": ["Jackson Pollock", "Vincent van Gogh", "Edgar Degas"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Si on mélange de la peinture jaune et de la peinture bleue, quelle couleur obtient-on ?", "answer": "le vert", "wrong": ["le marron", "le violet", "l'orange"] },
+    "en": { "text": "If you mix yellow and blue paint together, what color do you get?", "answer": "Green", "wrong": ["Brown", "Purple", "Orange"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on une composition faite de morceaux de matériaux découpés et collés ?", "answer": "un collage", "wrong": ["une aquarelle", "une sculpture", "le pointillisme"] },
+    "en": { "text": "What is the word for a composition made of cut and pasted pieces of materials?", "answer": "Collage", "wrong": ["Watercolor", "Sculpture", "Pointilism"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel tableau est aussi connu sous le nom de « La Joconde » ?", "answer": "la Mona Lisa", "wrong": ["la Nuit étoilée", "la Naissance de Vénus", "la Cène"] },
+    "en": { "text": "Which painting is also known as \"La Gioconda\"?", "answer": "the Mona Lisa", "wrong": ["the Starry Night", "the Birth of Venus", "the Last Supper"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre se serait coupé l'oreille ?", "answer": "Van Gogh", "wrong": ["Salvador Dalí", "Andy Warhol", "Raphaël"] },
+    "en": { "text": "Which painter reputedly cut off his own ear?", "answer": "Van Gogh", "wrong": ["Salvador Dali", "Andy Warhol", "Raphael"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement artistique explore l'inconscient, en s'inspirant souvent des images de rêves ?", "answer": "le surréalisme", "wrong": ["l'abstraction", "le poétisme", "le pointillisme"] },
+    "en": { "text": "Which art movement explored the unconscious, often using images from dreams?", "answer": "Surrealism", "wrong": ["Abstraction", "Poeticism", "Pointilism"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre espagnol est connu pour ses tableaux psychédéliques ?", "answer": "Salvador Dalí", "wrong": ["Francisco de Zurbarán", "Georges Seurat", "Johannes Vermeer"] },
+    "en": { "text": "Which Spanish painter was known for his trippy paintings?", "answer": "Salvador Dalí", "wrong": ["Francisco de Zurbarán", "Georges Seurat", "Johannes Vermeer"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel était le prénom du peintre espagnol Picasso, figure du cubisme ?", "answer": "Pablo", "wrong": ["Gavroche", "Didi", "Pedro"] },
+    "en": { "text": "What was the first name of the Spanish modernist and cubist painter Picasso?", "answer": "Pablo", "wrong": ["Gavroche", "Didi", "Pedro"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la nationalité de Pablo Picasso ?", "answer": "espagnol", "wrong": ["portugais", "mexicain", "andorran"] },
+    "en": { "text": "What is the nationality of Picasso?", "answer": "Spanish", "wrong": ["Portuguese", "Mexican", "Andorran"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « La Terrasse du café le soir » ?", "answer": "Vincent van Gogh", "wrong": ["Edvard Munch", "Peter Paul Rubens", "Rembrandt van Rijn"] },
+    "en": { "text": "Which artist painted \"Cafe Terrace at Night\"?", "answer": "Vincent van Gogh", "wrong": ["Edvard Munch", "Peter Paul Rubens", "Rembrandt van Rijn"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint le plafond de la chapelle Sixtine ?", "answer": "Michel-Ange", "wrong": ["Vincent van Gogh", "Le Caravage", "Georges Seurat"] },
+    "en": { "text": "Which artist painted the Sistine Chapel ceiling?", "answer": "Michelangelo", "wrong": ["Vincent van Gogh", "Caravaggio", "Georges Seurat"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Où se trouve la chapelle Sixtine ?", "answer": "la Cité du Vatican", "wrong": ["Florence", "Milan", "Naples"] },
+    "en": { "text": "Where can we find the Sistine Chapel?", "answer": "Vatican City", "wrong": ["Florence", "Milan", "Naples"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel mouvement artistique Salvador Dalí est-il associé ?", "answer": "le surréalisme", "wrong": ["l'abstraction", "le pointillisme", "le cubisme"] },
+    "en": { "text": "With what art movement was Salvador Dali associated?", "answer": "Surrealism", "wrong": ["Abstraction", "Pointilism", "Cubism"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel célèbre artiste est resté méconnu de son vivant et s'est suicidé à 37 ans, en 1890 ?", "answer": "Vincent van Gogh", "wrong": ["Pablo Picasso", "Salvador Dalí", "Claude Monet"] },
+    "en": { "text": "Which famous artist went unnoticed during his life, and commited suicide aged 37 in 1890?", "answer": "Vincent van Gogh", "wrong": ["Pablo Picasso", "Salvador Dali", "Claude Monet"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces personnages n'est pas un artiste célèbre de la Renaissance ?", "answer": "Gianluigi Buffon", "wrong": ["Léonard de Vinci", "Michel-Ange", "Raphaël"] },
+    "en": { "text": "Which of the following is NOT a famous Renaissance artist?", "answer": "Gianluigi Buffon", "wrong": ["Leonardo da Vinci", "Michelangelo", "Raphael"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Avec Georges Braque, quel peintre est à l'origine du cubisme ?", "answer": "Pablo Picasso", "wrong": ["Édouard Manet", "Ernst Mach", "Marcel Duchamp"] },
+    "en": { "text": "Which painter, along with Georges Braque, is known for founding Cubism?", "answer": "Pablo Picasso", "wrong": ["Édouard Manet", "Ernst Mach", "Marcel Duchamp"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « La Création d'Adam » ?", "answer": "Michel-Ange", "wrong": ["Gustav Klimt", "Pablo Picasso", "El Greco"] },
+    "en": { "text": "Which artist painted \"Creation of Adam\"?", "answer": "Michelangelo", "wrong": ["Gustav Klimt", "Pablo Picasso", "El Greco"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Les Nymphéas » ?", "answer": "Claude Monet", "wrong": ["Michel-Ange", "René Magritte", "Vincent van Gogh"] },
+    "en": { "text": "Which artist painted \"Water Lilies\"?", "answer": "Claude Monet", "wrong": ["Michelangelo", "René Magritte", "Vincent van Gogh"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle danse est traditionnellement pratiquée par les femmes hawaïennes ?", "answer": "le hula", "wrong": ["le tango", "le flamenco", "la salsa"] },
+    "en": { "text": "What is the dance traditionally performed by Hawaiian women?", "answer": "Hula", "wrong": ["Tango", "Flamenco", "Salsa"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le musée du Louvre est un musée emblématique de quelle ville ?", "answer": "Paris", "wrong": ["Londres", "New York", "Rome"] },
+    "en": { "text": "The Louvre is an iconic museum in what city?", "answer": "Paris", "wrong": ["London", "New York City", "Rome"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le Gherkin est un bâtiment londonien célèbre conçu par Norman Foster. De quel type de bâtiment s'agit-il ?", "answer": "un gratte-ciel", "wrong": ["une cathédrale", "un musée", "un stade"] },
+    "en": { "text": "The Gherkin is a well-known London building designed by Norman Foster. What type of building is it?", "answer": "Skyscraper", "wrong": ["Cathedral", "Museum", "Stadium"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Pour quoi est célèbre Broadway, à Manhattan ?", "answer": "le théâtre", "wrong": ["le hockey sur glace", "le festival de Woodstock", "le trading"] },
+    "en": { "text": "For what is Broadway in Manhattan famous?", "answer": "Theater", "wrong": ["Ice hockey", "Woodstock", "Trading"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre est célèbre pour ses tournesols et ses nuits étoilées ?", "answer": "Vincent van Gogh", "wrong": ["Salvador Dalí", "Henri Matisse", "Georgia O'Keeffe"] },
+    "en": { "text": "Which painter is famous for sunflowers and starry night scenes?", "answer": "Vincent van Gogh", "wrong": ["Salvador Dalí", "Henri Matisse", "Georgia O'Keeffe"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Autoportrait à l'oreille bandée » ?", "answer": "Vincent van Gogh", "wrong": ["Pierre-Auguste Renoir", "Georges Seurat", "Edvard Munch"] },
+    "en": { "text": "Who painted \"Self-Portrait with Bandaged Ear\"?", "answer": "Vincent van Gogh", "wrong": ["Pierre-Auguste Renoir", "Georges Seurat", "Edvard Munch"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle comédie musicale reprend les chansons d'ABBA ?", "answer": "« Mamma Mia! »", "wrong": ["« Grease »", "« West Side Story »", "« Les Misérables »"] },
+    "en": { "text": "Which popular musical features the music of ABBA?", "answer": "Mamma Mia!", "wrong": ["Grease", "West Side Story", "Les Misérables"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces arts n'est pas associé à la Renaissance ?", "answer": "la photographie", "wrong": ["la peinture", "la sculpture", "l'architecture"] },
+    "en": { "text": "Which of the following is NOT a type of art commonly associated with the Renaissance?", "answer": "Photography", "wrong": ["Painting", "Sculpture", "Architecture"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le kabuki, forme de théâtre traditionnel, est originaire de quel pays ?", "answer": "le Japon", "wrong": ["la Chine", "la Corée", "la Thaïlande"] },
+    "en": { "text": "Kabuki theatre originated in which country?", "answer": "Japan", "wrong": ["China", "Korea", "Thailand"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Jeff Koons est surtout connu pour ses ... ?", "answer": "sculptures", "wrong": ["tags", "peintures", "dessins"] },
+    "en": { "text": "Jeff Koons is best known for his...?", "answer": "sculptures", "wrong": ["tags", "paintings", "drawings"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Qui a écrit la pièce « Cyrano de Bergerac » ?", "answer": "Edmond Rostand", "wrong": ["Victor Hugo", "Molière", "Alfred de Musset"] },
+    "en": { "text": "Who wrote the play Cyrano de Bergerac?", "answer": "Edmond Rostand", "wrong": ["Victor Hugo", "Molière", "Alfred de Musset"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel monument de Bruxelles, construit en 1958, représente la maille conventionnelle du cristal de fer agrandie 165 milliards de fois ?", "answer": "l'Atomium", "wrong": ["le Manneken-Pis", "le Parlamentarium", "la Grand-Place"] },
+    "en": { "text": "Which monument in Brussels, built in 1958, represents the conventional unit cell of an iron crystal enlarged 165 billion times?", "answer": "the Atomium", "wrong": ["the Manneken-Pis", "the Parlamentarium", "the Grand-Place"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Comment appelle-t-on la technique de peinture murale exécutée sur un enduit encore frais ?", "answer": "la fresque", "wrong": ["la détrempe", "le camaïeu", "la grisaille"] },
+    "en": { "text": "What is the name of the mural painting technique done on fresh plaster?", "answer": "fresco", "wrong": ["tempera", "monochrome", "grisaille"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle couleur porte le nom du peintre Yves Klein ?", "answer": "le bleu", "wrong": ["le vert", "le noir", "le jaune"] },
+    "en": { "text": "Which color is named after the painter Yves Klein?", "answer": "blue", "wrong": ["green", "black", "yellow"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans le tableau « Le Radeau de la Méduse » de Géricault, à quoi renvoie le nom de la Méduse ?", "answer": "un navire", "wrong": ["une créature mythique", "une reine", "une île"] },
+    "en": { "text": "In Géricault's painting \"The Raft of the Medusa\", what does the name Medusa refer to?", "answer": "a ship", "wrong": ["a mythical creature", "a queen", "an island"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel tableau de Claude Monet, exposé en 1874, a donné son nom au mouvement impressionniste ?", "answer": "Impression, soleil levant", "wrong": ["Les Nymphéas", "La Gare Saint-Lazare", "Les Meules"] },
+    "en": { "text": "Which Claude Monet painting, shown in 1874, gave its name to the Impressionist movement?", "answer": "Impression, Sunrise", "wrong": ["Water Lilies", "Saint-Lazare Station", "Haystacks"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel couturier a popularisé le smoking féminin dans les années 1960 ?", "answer": "Yves Saint Laurent", "wrong": ["Jean Paul Gaultier", "Pierre Cardin", "Stella McCartney"] },
+    "en": { "text": "Which fashion designer popularised women's tuxedos in the 1960s?", "answer": "Yves Saint Laurent", "wrong": ["Jean Paul Gaultier", "Pierre Cardin", "Stella McCartney"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel peintre français a représenté « Liberté guidant le peuple », tableau inspiré de la révolution de juillet 1830 ?", "answer": "Eugène Delacroix", "wrong": ["Jacques-Louis David", "Théodore Géricault", "Jean-Auguste-Dominique Ingres"] },
+    "en": { "text": "Which French painter depicted \"Liberty Leading the People\", a painting inspired by the July Revolution of 1830?", "answer": "Eugène Delacroix", "wrong": ["Jacques-Louis David", "Théodore Géricault", "Jean-Auguste-Dominique Ingres"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel célèbre architecte, mort en 2019 à l'âge de 102 ans, a conçu la pyramide de verre du musée du Louvre à Paris ?", "answer": "I. M. Pei", "wrong": ["Pascale Guédot", "Frank Gehry", "Wang Shu"] },
+    "en": { "text": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?", "answer": "I. M. Pei", "wrong": ["Pascale Guédot", "Frank Gehry", "Wang Shu"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Parmi ces quatre bâtiments, lequel est le plus haut, avec 381 m de hauteur ?", "answer": "l'Empire State Building, États-Unis", "wrong": ["la Bank of China Tower, Hong Kong", "la Federation Tower, Russie", "le Gevora Hotel, Émirats arabes unis"] },
+    "en": { "text": "Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?", "answer": "Empire State Building, United States", "wrong": ["Bank of China Tower, Hong Kong", "Federation Tower, Russia", "Gevora Hotal, United Arab Emirates"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "La composition musicale « 4'33 », créée en 1952 par le compositeur américain John Cage, est constituée principalement de quel son ?", "answer": "le silence", "wrong": ["des pets", "des gens qui parlent", "le chant des grillons"] },
+    "en": { "text": "The 1952 musical composition 4'33\", composed by prolific American composer John Cage, is mainly comprised of what sound?", "answer": "Silence", "wrong": ["Farts", "People talking", "Cricket chirps"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "De quelle pièce est tirée la phrase « L'enfer, c'est les autres » ?", "answer": "« Huis clos »", "wrong": ["« Le Diable et le Bon Dieu »", "« Les Séquestrés d'Altona »", "« Les Mouches »"] },
+    "en": { "text": "What play is the quote \"Hell is other people\" from?", "answer": "No Exit", "wrong": ["The Devil and the Good Lord", "The Condemned of Altona", "The Flies"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Le corps du Sphinx de Gizeh est inspiré de quel animal ?", "answer": "le lion", "wrong": ["le taureau", "le cheval", "le chien"] },
+    "en": { "text": "The body of the Egyptian Sphinx was based on which animal?", "answer": "Lion", "wrong": ["Bull", "Horse", "Dog"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Dans quelle ville indienne se trouve le Taj Mahal ?", "answer": "Agra", "wrong": ["Mumbai", "Faridabad", "Thane"] },
+    "en": { "text": "In which Indian city can the Taj Mahal be found?", "answer": "Agra", "wrong": ["Mumbai", "Faridabad", "Thane"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "La maison de la cascade, en Pennsylvanie, a été conçue par quel architecte ?", "answer": "Frank Lloyd Wright", "wrong": ["Antoni Gaudí", "Frank Gehry", "Le Corbusier"] },
+    "en": { "text": "The Fallingwater House, located in Pennsylvania, was designed by which architect?", "answer": "Frank Lloyd Wright", "wrong": ["Antoni Gaudi", "Frank Gehry", "Le Corbusier"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Lequel de ces noms est celui d'une célèbre marque de marqueurs ?", "answer": "Copic", "wrong": ["Dopix", "Cofix", "Marx"] },
+    "en": { "text": "Which of these are the name of a famous marker brand?", "answer": "Copic", "wrong": ["Dopix", "Cofix", "Marx"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Qui a peint « Les Noctambules » ?", "answer": "Edward Hopper", "wrong": ["Johannes Vermeer", "Vincent van Gogh", "Salvador Dalí"] },
+    "en": { "text": "Who painted the painting \"Nighthawks\"?", "answer": "Edward Hopper", "wrong": ["Johannes Vermeer", "Vincent van Gogh", "Salvador Dali"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel tableau de Van Gogh représente la vue depuis son asile de Saint-Rémy-de-Provence, dans le sud de la France ?", "answer": "« La Nuit étoilée »", "wrong": ["« Champs de blé aux corbeaux »", "« Le Semeur au soleil couchant »", "« L'Église d'Auvers-sur-Oise »"] },
+    "en": { "text": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?", "answer": "The Starry Night", "wrong": ["Wheatfields with Crows", "The Sower with Setting Sun", "The Church at Auvers"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel mouvement artistique Pablo Picasso a-t-il contribué à fonder ?", "answer": "le cubisme", "wrong": ["le futurisme", "l'expressionnisme", "l'impressionnisme"] },
+    "en": { "text": "Which art movement was Pablo Picasso known for co-founding?", "answer": "Cubism", "wrong": ["Futurism", "Expressionism", "Impressionism"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Le tableau « Guernica » de Picasso exprime l'effroi suscité par quelle guerre ?", "answer": "la guerre civile espagnole", "wrong": ["la Première Guerre mondiale", "la guerre de Crimée", "la guerre hispano-américaine"] },
+    "en": { "text": "The painting \"Guernica\" by Pablo Picasso expressed emotions of dread in response to which war?", "answer": "Spanish Civil War", "wrong": ["World War I", "the Crimean War", "Spanish-American War"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Le studio de quel artiste était surnommé « The Factory » ?", "answer": "Andy Warhol", "wrong": ["Roy Lichtenstein", "David Hockney", "Peter Blake"] },
+    "en": { "text": "Which artist’s studio was known as 'The Factory'?", "answer": "Andy Warhol", "wrong": ["Roy Lichtenstein", "David Hockney", "Peter Blake"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel peintre a réalisé « La Trahison des images », une pipe accompagnée de la phrase « Ceci n'est pas une pipe » ?", "answer": "Magritte", "wrong": ["Matisse", "Modigliani", "Munch"] },
+    "en": { "text": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?", "answer": "Magritte", "wrong": ["Matisse", "Modigliani", "Munch"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel peintre utilisait de petits points de couleurs différentes pour composer ses tableaux ?", "answer": "Georges Seurat", "wrong": ["Paul Cézanne", "Vincent van Gogh", "Henri Rousseau"] },
+    "en": { "text": "Which artist's style was to use small different colored dots to create a picture?", "answer": "Georges Seurat", "wrong": ["Paul Cézanne", "Vincent Van Gogh", "Henri Rousseau"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Combien de personnages sont visibles dans « La Cène » de Léonard de Vinci ?", "answer": "13", "wrong": ["10", "7", "3"] },
+    "en": { "text": "How many people are visible in The Last Supper by Leonardo da Vinci?", "answer": "13", "wrong": ["10", "7", "3"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel théâtre londonien lié à Shakespeare a brûlé en 1613, après qu'un canon a mis le feu à son toit de chaume ?", "answer": "le Globe", "wrong": ["le Rose", "le Swan", "le Curtain"] },
+    "en": { "text": "Which London theater, associated with Shakespeare, burned down in 1613 when a cannon set its thatched roof alight?", "answer": "the Globe", "wrong": ["the Rose", "the Swan", "the Curtain"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel terme désigne une peinture murale réalisée sur un enduit frais encore humide, avec des pigments à l'eau ?", "answer": "la fresque", "wrong": ["la mosaïque", "le graffiti", "le pochoir"] },
+    "en": { "text": "What term refers to a type of mural painting executed on freshly laid, still-wet plaster, with water-based pigments?", "answer": "Fresco", "wrong": ["Mosaic", "Graffiti", "Stencil"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel style architectural médiéval est caractérisé par de grands arcs en plein cintre ?", "answer": "l'art roman", "wrong": ["le baroque", "le gothique", "le palladianisme"] },
+    "en": { "text": "Which medieval architectural style is characterized by large semi-circular arches?", "answer": "Romanesque", "wrong": ["Baroque", "Gothic", "Palladian"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement artistique des années 1950 intègre des images de la culture populaire et de masse ?", "answer": "le pop art", "wrong": ["le dadaïsme", "le surréalisme", "le cubisme"] },
+    "en": { "text": "Which 1950's art movement presented a challenge to traditions of fine art by including imagery from popular and mass culture?", "answer": "Pop art", "wrong": ["Dadaism", "Surrealism", "Cubism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel maître du modernisme catalan a conçu la Casa Milà, emblématique bâtiment de Barcelone ?", "answer": "Gaudí", "wrong": ["Frank Lloyd Wright", "Le Corbusier", "I.M. Pei"] },
+    "en": { "text": "Which master of Modernismo architecture designed Casa Mila, an iconic building in Barcelona?", "answer": "Gaudi", "wrong": ["Frank Lloyd Wright", "Le Corbusier", "I.M. Pei"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « La Persistance de la mémoire » ?", "answer": "Salvador Dalí", "wrong": ["James Abbott McNeill Whistler", "Cassius Marcellus Coolidge", "Vincent van Gogh"] },
+    "en": { "text": "Which artist painted \"The Persistence of Memory\"?", "answer": "Salvador Dalí", "wrong": ["James Abbott McNeill Whistler", "Cassius Marcellus Coolidge", "Vincent van Gogh"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle artiste japonaise est connue pour ses « Infinity Mirror Rooms » ?", "answer": "Yayoi Kusama", "wrong": ["Yoko Ono", "Takashi Murakami", "Hokusai"] },
+    "en": { "text": "Which Japanese artist is known for her Infinity Mirror Rooms?", "answer": "Yayoi Kusama", "wrong": ["Yoko Ono", "Takashi Murakami", "Hokusai"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel style artistique de la fin du XVIIIe et du début du XIXe siècle a fait revivre l'ordre et l'harmonie de l'art grec et romain antiques ?", "answer": "le néoclassicisme", "wrong": ["le romantisme", "le fauvisme", "l'impressionnisme"] },
+    "en": { "text": "Which artistic style of the late eighteenth and early nineteenth centuries revived the order and harmony of ancient Greek and Roman art?", "answer": "Neoclassicism", "wrong": ["Romanticism", "Fauvism", "Impressionism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle artiste japonaise est célèbre pour ses pièces, ses citrouilles et elle-même recouvertes de pois ?", "answer": "Yayoi Kusama", "wrong": ["Yoko Ono", "Takashi Murakami", "Hiroshi Sugimoto"] },
+    "en": { "text": "Which Japanese artist is famous for covering rooms, pumpkins and herself in polka dots?", "answer": "Yayoi Kusama", "wrong": ["Yoko Ono", "Takashi Murakami", "Hiroshi Sugimoto"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel parc de Barcelone, avec sa fontaine-dragon en mosaïque, a été dessiné par Antoni Gaudí ?", "answer": "le parc Güell", "wrong": ["la Casa Batlló", "la Casa Milà", "le Palau Güell"] },
+    "en": { "text": "Which Barcelona park, with a mosaic dragon fountain, was designed by Antoni Gaudí?", "answer": "Park Güell", "wrong": ["Casa Batlló", "Casa Milà", "Palau Güell"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a réalisé un téléphone homard ?", "answer": "Salvador Dalí", "wrong": ["Pablo Picasso", "Andy Warhol", "Damien Hirst"] },
+    "en": { "text": "Which artist produced a lobster telephone?", "answer": "Salvador Dali", "wrong": ["Pablo Picasso", "Andy Warhol", "Damien Hirst"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « La Naissance de Vénus » ?", "answer": "Sandro Botticelli", "wrong": ["Léonard de Vinci", "Salvador Dalí", "Vincent van Gogh"] },
+    "en": { "text": "Which artist painted \"The Birth of Venus\"?", "answer": "Sandro Botticelli", "wrong": ["Leonardo da Vinci", "Salvador Dalí", "Vincent van Gogh"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « La Création d'Adam » de Michel-Ange appartient à quel mouvement artistique ?", "answer": "la Renaissance", "wrong": ["l'impressionnisme", "le primitivisme", "le fauvisme"] },
+    "en": { "text": "The painting \"Creation of Adam\" by Michelangelo is a part of which art movement?", "answer": "Renaissance", "wrong": ["Impressionism", "Primitivism", "Fauvism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Qui a créé l'estampe « La Grande Vague de Kanagawa » ?", "answer": "Hokusai", "wrong": ["Pablo Picasso", "Vassily Kandinsky", "Gustave Courbet"] },
+    "en": { "text": "Which artist painted \"The Great Wave off Kanagawa\"?", "answer": "Hokusai", "wrong": ["Pablo Picasso", "Vasily Kandinsky", "Gustave Courbet"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Au plafond de la chapelle Sixtine, quels personnages sont représentés dans la scène intitulée « La Tentation et l'Expulsion » ?", "answer": "Adam et Ève", "wrong": ["Caïn et Abel", "Noé et le Déluge", "Joseph et la femme de Putiphar"] },
+    "en": { "text": "In Michelangelo's scenes on the Sistine Chapel ceiling, which pair is depicted in the panel titled \"Temptation and Expulsion\"?", "answer": "Adam & Eve", "wrong": ["Cain & Abel", "Noah & the Great Flood", "Joseph & Potiphar's wife"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement artistique de la fin du XVIIIe au milieu du XIXe siècle privilégiait l'émotion à la raison ?", "answer": "le romantisme", "wrong": ["le réalisme", "le néoclassicisme", "l'impressionnisme"] },
+    "en": { "text": "Which artistic movement of the late 18th to mid-19th century emphasized emotion over reason?", "answer": "Romanticism", "wrong": ["Realism", "Neoclassicism", "Impressionism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement pictural du XVIIe et du début du XVIIIe siècle joue sur le drame, les couleurs profondes et les ombres marquées ?", "answer": "le baroque", "wrong": ["le classicisme", "la Renaissance", "le gothique"] },
+    "en": { "text": "Which 17th and early 18th century movement in painting is characterized by great drama, deep colour, intense light and dark shadows?", "answer": "Baroque", "wrong": ["Classical", "Renaissance", "Gothic"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel architecte sino-américain a conçu la pyramide de verre du Louvre ?", "answer": "I. M. Pei", "wrong": ["Frank Gehry", "Norman Foster", "Renzo Piano"] },
+    "en": { "text": "Which Chinese-American architect designed the glass pyramid at the Louvre?", "answer": "I. M. Pei", "wrong": ["Frank Gehry", "Norman Foster", "Renzo Piano"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement artistique utilisait une vision analytique fondée sur la fragmentation et les points de vue multiples ?", "answer": "le cubisme", "wrong": ["l'Art déco", "l'impressionnisme", "le dadaïsme"] },
+    "en": { "text": "Which artistic movement employed an analytic vision based on fragmentation and multiple viewpoints?", "answer": "Cubism", "wrong": ["Art Deco", "Impressionism", "Dadaism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « La Jeune Fille à la perle » ?", "answer": "Johannes Vermeer", "wrong": ["Georges Seurat", "Pablo Picasso", "Jackson Pollock"] },
+    "en": { "text": "Which artist painted \"Girl with a Pearl Earring\"?", "answer": "Johannes Vermeer", "wrong": ["Georges Seurat", "Pablo Picasso", "Jackson Pollock"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel musée new-yorkais conçu par Frank Lloyd Wright est connu pour sa rampe en spirale ?", "answer": "le musée Guggenheim", "wrong": ["le Whitney Museum", "le MoMA", "le Metropolitan Museum"] },
+    "en": { "text": "Which New York museum designed by Frank Lloyd Wright is known for its spiral ramp?", "answer": "Guggenheim Museum", "wrong": ["Whitney Museum", "Museum of Modern Art", "Metropolitan Museum of Art"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « Le Bal du moulin de la Galette » ?", "answer": "Pierre-Auguste Renoir", "wrong": ["Edvard Munch", "Pablo Picasso", "Jackson Pollock"] },
+    "en": { "text": "Which artist painted \"Bal du Moulin de la Galette\"?", "answer": "Pierre-Auguste Renoir", "wrong": ["Edvard Munch", "Pablo Picasso", "Jackson Pollock"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste célèbre a été blessé par balle en 1968 par Valerie Solanas ?", "answer": "Andy Warhol", "wrong": ["Pablo Picasso", "Salvador Dalí", "Jackson Pollock"] },
+    "en": { "text": "Which famous artist was shot and wounded by Valerie Solanas in 1968?", "answer": "Andy Warhol", "wrong": ["Pablo Picasso", "Salvador Dalí", "Jackson Pollock"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre français a fait scandale à Paris en 1863 avec « Le Déjeuner sur l'herbe » ?", "answer": "Édouard Manet", "wrong": ["Claude Monet", "Edgar Degas", "Paul Cézanne"] },
+    "en": { "text": "Which French painter's 'Le Dejeuner sur l'herbe' scandalised Paris in 1863?", "answer": "Edouard Manet", "wrong": ["Claude Monet", "Edgar Degas", "Paul Cezanne"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « Trois musiciens » ?", "answer": "Pablo Picasso", "wrong": ["Henri Matisse", "Sandro Botticelli", "Georges Seurat"] },
+    "en": { "text": "Which artist painted \"Three Musicians\"?", "answer": "Pablo Picasso", "wrong": ["Henri Matisse", "Sandro Botticelli", "Georges Seurat"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement décoratif, né à la fin du XIXe siècle, se reconnaît à ses ornements sinueux et asymétriques ?", "answer": "l'art nouveau", "wrong": ["le pop art", "le fauvisme", "l'impressionnisme"] },
+    "en": { "text": "Which decorative art movement emerged in the late nineteenth century and was characterized by dense assymmetrical ornamentation in sinuous forms?", "answer": "Art Nouveau", "wrong": ["Pop Art", "Fauvism", "Impressionism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint le « Portrait de Dora Maar » ?", "answer": "Pablo Picasso", "wrong": ["Salvador Dalí", "Vincent van Gogh", "Pierre-Auguste Renoir"] },
+    "en": { "text": "Which artist painted \"Portrait of Dora Maar\"?", "answer": "Pablo Picasso", "wrong": ["Salvador Dalí", "Vincent van Gogh", "Pierre-Auguste Renoir"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Le Fils de l'homme » de René Magritte relève de quel mouvement artistique ?", "answer": "le surréalisme", "wrong": ["l'impressionnisme", "la Renaissance néerlandaise et flamande", "le cubisme cristallin"] },
+    "en": { "text": "The painting \"The Son of Man\" by René Magritte is a part of which art movement?", "answer": "Surrealism", "wrong": ["Impressionism", "Dutch and Flemish Renaissance", "Crystal Cubism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé le tableau « Le Déjeuner des canotiers » ?", "answer": "Pierre-Auguste Renoir", "wrong": ["Paul Cézanne", "Pablo Picasso", "Jan van Eyck"] },
+    "en": { "text": "Which artist painted \"Luncheon of the Boating Party\"?", "answer": "Pierre-Auguste Renoir", "wrong": ["Paul Cézanne", "Pablo Picasso", "Jan van Eyck"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Les Dormeuses » de Gustave Courbet appartient à quel mouvement artistique ?", "answer": "le réalisme", "wrong": ["la Renaissance italienne", "le cubisme", "la Renaissance flamande et néerlandaise"] },
+    "en": { "text": "The painting \"The Sleepers\" by Gustave Courbet is a part of which art movement?", "answer": "Realism", "wrong": ["Italian Renaissance", "Cubism", "Dutch and Flemish Renaissance"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel maître néerlandais du XVIIe siècle a peint des dizaines d'autoportraits ?", "answer": "Rembrandt", "wrong": ["Vermeer", "Frans Hals", "Jan Steen"] },
+    "en": { "text": "Which 17th-century Dutch master painted dozens of self-portraits?", "answer": "Rembrandt", "wrong": ["Vermeer", "Frans Hals", "Jan Steen"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "« Le Printemps » de Botticelli appartient à quel mouvement artistique ?", "answer": "la Renaissance italienne", "wrong": ["l'Art nouveau", "le surréalisme", "le romantisme"] },
+    "en": { "text": "The painting \"Primavera\" by Sandro Botticelli is a part of which art movement?", "answer": "Italian Renaissance", "wrong": ["Art Nouveau", "Surrealism", "Romanticism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le « Déjeuner des canotiers » de Renoir relève de quel courant artistique ?", "answer": "l'impressionnisme", "wrong": ["le néoclassicisme", "le modernisme", "le cubisme cristallin"] },
+    "en": { "text": "The painting \"Luncheon of the Boating Party\" by Pierre-Auguste Renoir is a part of which art movement?", "answer": "Impressionism", "wrong": ["Neoclassicism", "Modernism", "Crystal Cubism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « Impression, soleil levant » ?", "answer": "Claude Monet", "wrong": ["Léonard de Vinci", "Hokusai", "Pieter Bruegel l'Ancien"] },
+    "en": { "text": "Which artist painted \"Impression, Sunrise\"?", "answer": "Claude Monet", "wrong": ["Leonardo da Vinci", "Hokusai", "Pieter Bruegel the Elder"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Les Demoiselles d'Avignon », de Pablo Picasso, relève de quel courant artistique ?", "answer": "le cubisme", "wrong": ["l'expressionnisme abstrait", "le surréalisme", "le pointillisme"] },
+    "en": { "text": "The painting \"Les Demoiselles d’Avignon\" by Pablo Picasso is a part of which art movement?", "answer": "Cubism", "wrong": ["Abstract expressionism", "Surrealism", "Pointillism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la danse de guerre cérémonielle des Maoris de Nouvelle-Zélande ?", "answer": "le haka", "wrong": ["le tango", "le flamenco", "la salsa"] },
+    "en": { "text": "What is the name of the ceremonial war dance of the Maori people of New Zealand?", "answer": "Haka", "wrong": ["Tango", "Flamenco", "Salsa"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle ville se dresse la basilique Sainte-Sophie ?", "answer": "Istanbul", "wrong": ["Rome", "Moscou", "Athènes"] },
+    "en": { "text": "The Hagia Sophia is an iconic structure in what city?", "answer": "Istanbul", "wrong": ["Rome", "Moscow", "Athens"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel pont enjambe l'East River à New York et fut le premier à utiliser de l'acier pour ses câbles ?", "answer": "le pont de Brooklyn", "wrong": ["le pont du Golden Gate", "le Tower Bridge", "le pont George-Washington"] },
+    "en": { "text": "What is the name of the bridge that spans the East River in New York and was the first to use steel for cable wire?", "answer": "the Brooklyn Bridge", "wrong": ["the Golden Gate Bridge", "Tower Bridge", "George Washington Bridge"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle ville se trouve le Manneken-Pis, statue d'un petit garçon urinant dans une fontaine ?", "answer": "Bruxelles", "wrong": ["Anvers", "Liège", "Amsterdam"] },
+    "en": { "text": "Which city is home to the statue 'Manneken Pis', which depicts a naked boy urinating into a fountain?", "answer": "Brussels", "wrong": ["Antwerp", "Liège", "Amsterdam"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel quartier de Manhattan précède « Shake » et « Shuffle » dans le nom de deux danses ?", "answer": "Harlem", "wrong": ["Greenwich", "Chelsea", "Midtown"] },
+    "en": { "text": "What area of Manhattan precedes 'Shake' and 'Shuffle' in the names of dances?", "answer": "Harlem", "wrong": ["Greenwich", "Chelsea", "Midtown"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle danse compte-t-on cinq positions de pieds de base ?", "answer": "le ballet", "wrong": ["le tap", "le jazz", "le hip-hop"] },
+    "en": { "text": "In which type of dance are there five basic foot positions?", "answer": "Ballet", "wrong": ["Tap", "Jazz", "Hip Hop"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le four utilisé pour cuire la poterie ?", "answer": "un four à céramique", "wrong": ["un enfer", "un haut-fourneau", "une forge"] },
+    "en": { "text": "What is the name of the type of oven used to make pottery?", "answer": "a kiln", "wrong": ["an inferno", "a smelter", "a forge"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on une photo trop claire à cause d'un excès de lumière ?", "answer": "surexposition", "wrong": ["sursaturation", "sous-exposition", "sous-saturation"] },
+    "en": { "text": "What is it called when a photograph is excessively bright due to too much light?", "answer": "Overexposed", "wrong": ["Oversaturated", "Underexposed", "Undersaturated"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quelle couleur est le carmin ?", "answer": "le rouge", "wrong": ["le jaune", "le bleu", "le vert"] },
+    "en": { "text": "What color is carmine?", "answer": "Red", "wrong": ["Yellow", "Blue", "Green"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel ensemble de palais de Pékin a abrité les empereurs chinois pendant près de cinq siècles ?", "answer": "la Cité interdite", "wrong": ["le palais d'Été", "le temple du Ciel", "le palais du Potala"] },
+    "en": { "text": "Which palace complex in Beijing housed Chinese emperors for nearly five centuries?", "answer": "the Forbidden City", "wrong": ["the Summer Palace", "the Temple of Heaven", "the Potala Palace"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le 1er mai 1931, le plus haut bâtiment du monde de l'époque a été inauguré à New York. Lequel était-ce ?", "answer": "l'Empire State Building", "wrong": ["le Chrysler Building", "le World Trade Center", "la CN Tower"] },
+    "en": { "text": "On May 1st 1931 the world's then tallest building was opened in New York City. Which building was it?", "answer": "the Empire State Building", "wrong": ["the Chrysler Building", "the World Trade Center", "the CN Tower"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle reine égyptienne est représentée sur le buste en calcaire peint découvert dans l'atelier d'un sculpteur à Amarna ?", "answer": "Néfertiti", "wrong": ["Cléopâtre", "Hatchepsout", "Néfertari"] },
+    "en": { "text": "Which Egyptian queen is depicted in the painted limestone bust found in a sculptor's workshop at Amarna?", "answer": "Nefertiti", "wrong": ["Cleopatra", "Hatshepsut", "Nefertari"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces monuments se trouve sur l'Acropole d'Athènes ?", "answer": "le Parthénon", "wrong": ["le Colisée", "le vivarium", "l'Académie"] },
+    "en": { "text": "Which of these is a building in the acropolis of Athens?", "answer": "Parthenon", "wrong": ["Colosseum", "Vivarium", "Academy"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle statue colossale représenterait, selon les historiens, le pharaon Khéphren ?", "answer": "le Grand Sphinx", "wrong": ["le Colosse de Rhodes", "la statue de Zeus à Olympie", "les colosses de Memnon"] },
+    "en": { "text": "Which colossal statue is believed to depict the pharaoh Khafre?", "answer": "the Great Sphinx", "wrong": ["Colossus of Rhodes", "Statue of Zeus at Olympia", "Colossi of Memnon"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Sous quel nom est mieux connu le grand sculpteur et artiste italien Buonarroti ?", "answer": "Michel-Ange", "wrong": ["Léonard", "Raphaël", "Donatello"] },
+    "en": { "text": "By what name is the great Italian sculptor and artist Buonarroti better known?", "answer": "Michelangelo", "wrong": ["Leonardo", "Raphael", "Donatello"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « Les Demoiselles d'Avignon » ?", "answer": "Pablo Picasso", "wrong": ["Sandro Botticelli", "Peter Paul Rubens", "Jacques-Louis David"] },
+    "en": { "text": "Which artist painted \"Les Demoiselles d’Avignon\"?", "answer": "Pablo Picasso", "wrong": ["Sandro Botticelli", "Peter Paul Rubens", "Jacques-Louis David"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel ensemble de palais de Pékin passe pour compter 9 999 pièces ?", "answer": "la Cité interdite", "wrong": ["le palais d'Été", "le temple du Ciel", "le palais du Potala"] },
+    "en": { "text": "Which Beijing palace complex is said to have 9,999 rooms?", "answer": "the Forbidden City", "wrong": ["the Summer Palace", "the Temple of Heaven", "the Potala Palace"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « Le Printemps » ?", "answer": "Sandro Botticelli", "wrong": ["Michel-Ange", "Pablo Picasso", "René Magritte"] },
+    "en": { "text": "Which artist painted \"Primavera\"?", "answer": "Sandro Botticelli", "wrong": ["Michelangelo", "Pablo Picasso", "René Magritte"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel style de design, très répandu dans les années 1920 et 1930, se caractérisait par des lignes droites épurées et des formes élancées ?", "answer": "l'art déco", "wrong": ["le cubisme", "le surréalisme", "le dadaïsme"] },
+    "en": { "text": "Which design style prevalent during the 1920s and 1930s was characterized by a sleek use of straight lines and slender forms?", "answer": "Art deco", "wrong": ["Cubism", "Surrealism", "Dadaism"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel courant artistique se réclame des principes de l'art grec et romain antiques ?", "answer": "le classicisme", "wrong": ["l'esthétique", "le romantisme", "le baroque"] },
+    "en": { "text": "Which artistic style refers to the following of principles of Ancient Greek and Roman art?", "answer": "Classicism", "wrong": ["Aesthetics", "Romanticism", "Baroque"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Yves Klein a déposé une couleur qui porte son nom. Quelle est cette couleur ?", "answer": "le bleu", "wrong": ["le noir", "le rouge", "le violet"] },
+    "en": { "text": "Yves Klein registered a colour that bears his name. What is that colour?", "answer": "blue", "wrong": ["black", "red", "purple"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Qui a peint le triptyque « Le Jardin des délices », conservé au musée du Prado ?", "answer": "Jérôme Bosch", "wrong": ["Pieter Brueghel l'Ancien", "Jan van Eyck", "Hans Memling"] },
+    "en": { "text": "Who painted the triptych 'The Garden of Earthly Delights', held at the Prado Museum?", "answer": "Hieronymus Bosch", "wrong": ["Pieter Bruegel the Elder", "Jan van Eyck", "Hans Memling"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Qui a emballé l'Arc de Triomphe à Paris ?", "answer": "Christo", "wrong": ["Tati", "Yoko Ono", "Ben"] },
+    "en": { "text": "Who wrapped the Arc de Triomphe in Paris?", "answer": "Christo", "wrong": ["Tati", "Yoko Ono", "Ben"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "À quel âge Jean-Michel Basquiat est-il mort ?", "answer": "27 ans", "wrong": ["19 ans", "33 ans", "39 ans"] },
+    "en": { "text": "How old was Jean-Michel Basquiat when he died?", "answer": "27 years old", "wrong": ["19 years old", "33 years old", "39 years old"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quelle activité est directement associée à la danse « Pasodoble » ?", "answer": "la corrida", "wrong": ["le carnaval", "la plage", "l'opéra"] },
+    "en": { "text": "Which activity is directly associated with the Pasodoble dance?", "answer": "a bullfight", "wrong": ["a carnival", "a beach", "an opera"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel peintre, né en 1844, est aussi appelé « le Douanier » ?", "answer": "Henri Rousseau", "wrong": ["Pablo Picasso", "Edgar Degas", "Salvador Dalí"] },
+    "en": { "text": "Which painter, born in 1844, is also known as 'the Customs Officer'?", "answer": "Henri Rousseau", "wrong": ["Pablo Picasso", "Edgar Degas", "Salvador Dalí"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel sculpteur baroque italien a réalisé « Le Rapt de Proserpine », exposé à la galerie Borghèse ?", "answer": "le Bernin", "wrong": ["Michel-Ange", "Antonio Canova", "Donatello"] },
+    "en": { "text": "Which Italian Baroque sculptor created \"The Rape of Proserpina\", displayed at the Borghese Gallery?", "answer": "Bernini", "wrong": ["Michelangelo", "Antonio Canova", "Donatello"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel sculpteur français a créé la statue de la Liberté, inaugurée à New York en 1886 ?", "answer": "Auguste Bartholdi", "wrong": ["Gustave Eiffel", "Auguste Rodin", "Camille Claudel"] },
+    "en": { "text": "Which French sculptor created the Statue of Liberty, unveiled in New York in 1886?", "answer": "Auguste Bartholdi", "wrong": ["Gustave Eiffel", "Auguste Rodin", "Camille Claudel"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel est le nom officiel de la statue de la Liberté, inaugurée à New York en 1886 ?", "answer": "La Liberté éclairant le monde", "wrong": ["La Liberté guidant le peuple", "La Liberté brisant les chaînes", "La Liberté protectrice des peuples"] },
+    "en": { "text": "What is the official name of the Statue of Liberty, inaugurated in New York in 1886?", "answer": "Liberty Enlightening the World", "wrong": ["Liberty Leading the People", "Liberty Breaking Her Chains", "Liberty Protecting the Peoples"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quelle merveille du monde antique représentait Hélios, le dieu du Soleil ?", "answer": "le colosse de Rhodes", "wrong": ["le phare d'Alexandrie", "les colonnes d'Hercule", "le mausolée d'Halicarnasse"] },
+    "en": { "text": "Which wonder of the ancient world depicted Helios, the god of the Sun?", "answer": "The Colossus of Rhodes", "wrong": ["The Lighthouse of Alexandria", "The Pillars of Hercules", "The Mausoleum at Halicarnassus"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans quelle ville se tient la Documenta, exposition d'art moderne et contemporain qui a lieu tous les cinq ans ?", "answer": "Kassel", "wrong": ["Dijon", "Brescia", "Burgos"] },
+    "en": { "text": "In which city is Documenta, the modern and contemporary art exhibition held every five years?", "answer": "Kassel", "wrong": ["Dijon", "Brescia", "Burgos"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Frank Lloyd Wright est l'architecte de quel bâtiment célèbre ?", "answer": "le musée Guggenheim", "wrong": ["la villa Savoye", "l'opéra de Sydney", "la Space Needle"] },
+    "en": { "text": "Frank Lloyd Wright was the architect behind what famous building?", "answer": "the Guggenheim", "wrong": ["Villa Savoye", "Sydney Opera House", "the Space Needle"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans quel musée londonien se trouve une statue de Charles Darwin ?", "answer": "le Muséum d'histoire naturelle", "wrong": ["la Tate", "le British Museum", "le Science Museum"] },
+    "en": { "text": "A statue of Charles Darwin sits in what London museum?", "answer": "Natural History Museum", "wrong": ["Tate", "British Museum", "Science Museum"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Parmi ces quatre bâtiments, lequel est le plus haut, avec une hauteur de 541,3 m ?", "answer": "One World Trade Center (États-Unis)", "wrong": ["Taipei 101 (Taïwan)", "Willis Tower (États-Unis)", "Jin Mao Tower (Chine)"] },
+    "en": { "text": "Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?", "answer": "One World Trade Center, United States", "wrong": ["Taipei 101, Taiwan", "Willis Tower, United States", "Jin Mao Tower, China"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "L'opéra La Fenice se trouve dans quelle ville italienne ?", "answer": "Venise", "wrong": ["Milan", "Rome", "Pompéi"] },
+    "en": { "text": "La Fenice opera house is in which Italian city?", "answer": "Venice", "wrong": ["Milan", "Rome", "Pompeii"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces spectacles a remporté le Tony Award de la meilleure comédie musicale ?", "answer": "Rent", "wrong": ["La Couleur pourpre", "American Idiot", "Newsies"] },
+    "en": { "text": "Which of these musicals won the Tony Award for Best Musical?", "answer": "Rent", "wrong": ["The Color Purple", "American Idiot", "Newsies"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Dans quel pays se déroule la comédie musicale « Dirty Rotten Scoundrels » ?", "answer": "la France", "wrong": ["les États-Unis", "l'Allemagne", "la Suède"] },
+    "en": { "text": "The musical \"Dirty Rotten Scoundrels\" is set in what country?", "answer": "France", "wrong": ["USA", "Germany", "Sweden"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "À quoi la couronne de l'Empire State Building était-elle destinée à l'origine ?", "answer": "un mât d'amarrage pour dirigeables", "wrong": ["un paratonnerre", "une antenne", "un mât de drapeau"] },
+    "en": { "text": "The crown of the Empire State Building was originally built for what purpose?", "answer": "Airship Dock", "wrong": ["Lightning Rod", "Antennae", "Flag Pole"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : les sculpteurs grecs et romains peignaient souvent leurs statues.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Ancient Greek and Roman sculptors often colored their statues.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "« La Nuit étoilée » de Vincent van Gogh appartient à quel courant artistique ?", "answer": "le post-impressionnisme", "wrong": ["le romantisme", "le néoclassicisme", "l'impressionnisme"] },
+    "en": { "text": "The painting \"The Starry Night\" by Vincent van Gogh was part of which art movement?", "answer": "Post-Impressionism", "wrong": ["Romanticism", "Neoclassical", "Impressionism"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le nom « impressionnisme » a été donné à ce courant pour la première fois dans une critique satirique d'un tableau de Monet.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: The name \"Impressionsim\" was first given to that art movement by a critic's satirical review of a Monet painting.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Où Albrecht Dürer est-il né et mort ?", "answer": "Nuremberg", "wrong": ["Augsbourg", "Bamberg", "Berlin"] },
+    "en": { "text": "Albrecht Dürer's birthplace and place of death were in...", "answer": "Nürnberg", "wrong": ["Augsburg", "Bamberg", "Berlin"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle toile n'a pas été peinte par Vincent van Gogh ?", "answer": "« La Neuvième Vague »", "wrong": ["« La Terrasse du café le soir »", "« La Chambre à Arles »", "« La Nuit étoilée »"] },
+    "en": { "text": "Which painting was not made by Vincent Van Gogh?", "answer": "The Ninth Wave", "wrong": ["Café Terrace at Night", "Bedroom In Arles", "Starry Night"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : la Vénus de Willendorf, l'une des plus anciennes œuvres d'art, représente Mars et Vénus enlacés dans le ciel nocturne.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Venus of Willendorf is one of the earliest works of art, depicting the planets Mars and Venus embrace in the heavens at night.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel sculpteur grec a conçu la statue d'Athéna Parthénos, à l'intérieur du Parthénon ?", "answer": "Phidias", "wrong": ["Scopas", "Hésiode", "Praxitèle"] },
+    "en": { "text": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?", "answer": "Phidias", "wrong": ["Scopas", "Hesiod", "Praxiteles"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel terme désigne un art qui use de l'accentuation et de la déformation pour exprimer l'émotion ?", "answer": "l'expressionnisme", "wrong": ["le réalisme", "l'impressionnisme", "le fauvisme"] },
+    "en": { "text": "Which term refers to art that uses emphasis and distortion to communicate emotion?", "answer": "Expressionism", "wrong": ["Realism", "Impressionism", "Fauvism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel architecte a conçu l'opéra de Sydney ?", "answer": "Jørn Utzon", "wrong": ["Frank Gehry", "Renzo Piano", "Norman Foster"] },
+    "en": { "text": "Which architect designed the Sydney Opera House?", "answer": "Jørn Utzon", "wrong": ["Frank Gehry", "Renzo Piano", "Norman Foster"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a dessiné le logo en forme de marguerite de la marque Chupa Chups ?", "answer": "Salvador Dalí", "wrong": ["Andy Warhol", "Pablo Picasso", "Joan Miró"] },
+    "en": { "text": "Which artist designed the daisy logo still used by the Chupa Chups lollipop brand?", "answer": "Salvador Dali", "wrong": ["Andy Warhol", "Pablo Picasso", "Joan Miro"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la technique de peinture qui mélange pigments, jaune d'œuf et eau ?", "answer": "la tempera", "wrong": ["l'aquarelle", "le pastel", "le dadaïsme"] },
+    "en": { "text": "What is the word for a painting technique using pigments mixed with egg yolk and water?", "answer": "Tempera", "wrong": ["Watercolor", "Pastel", "Dadaism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans la pièce de Shakespeare « Jules César », qui prononce le discours qui commence par « Amis, Romains, compatriotes... » ?", "answer": "Marc Antoine", "wrong": ["Brutus", "Cassius", "Octave"] },
+    "en": { "text": "In Shakespeare's play Julius Caesar, who begins the speech that opens 'Friends, Romans, countrymen...'?", "answer": "Mark Antony", "wrong": ["Brutus", "Cassius", "Octavius"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement artistique cherchait à créer de l'antiart et du non-art, avec un sens de l'absurde ?", "answer": "le dadaïsme", "wrong": ["le postimpressionnisme", "le fauvisme", "le nihilisme"] },
+    "en": { "text": "Which art movement aimed to create antiart and non art, employing a sense of the absurd?", "answer": "Dadaism", "wrong": ["Post Impressionism", "Fauvism", "Nihilism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce de Shakespeare est à la base de la comédie musicale « Kiss Me, Kate » ?", "answer": "« La Mégère apprivoisée »", "wrong": ["« La Nuit des rois »", "« Beaucoup de bruit pour rien »", "« Roméo et Juliette »"] },
+    "en": { "text": "Which Shakespeare play is the basis for the musical Kiss Me, Kate?", "answer": "The Taming of the Shrew", "wrong": ["Twelfth Night", "Much Ado About Nothing", "Romeo and Juliet"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel courant artistique s'est épanoui à Rome, Florence et Venise entre 1490 et 1520 environ ?", "answer": "la Haute Renaissance", "wrong": ["le baroque", "le gothique", "le néoclassicisme"] },
+    "en": { "text": "Which art style flourished in Rome, Florence, and Venice from about 1490 to 1520?", "answer": "High Renaissance", "wrong": ["Baroque", "Gothic", "Neoclassical"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle technique consiste à peindre à travers des trous découpés dans une surface pour former des images ou des lettres ?", "answer": "le pochoir", "wrong": ["le tamponnage", "le collage", "le gaufrage"] },
+    "en": { "text": "What is a method of producing images or letters by painting over holes cut in a covering surface?", "answer": "Stenciling", "wrong": ["Stamping", "Collaging", "Embossing"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on le procédé d'impression où l'encre est déposée sur une plaque plane préparée avec une substance grasse ?", "answer": "la lithographie", "wrong": ["la sténographie", "la calligraphie", "la photographie"] },
+    "en": { "text": "What is the word given to a printing process in which ink impressions are taken from a flat plate prepared with a greasy substance?", "answer": "Lithography", "wrong": ["Stenography", "Calligraphy", "Photography"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel illustrateur américain a peint les « Quatre Libertés » pour le Saturday Evening Post ?", "answer": "Norman Rockwell", "wrong": ["J.C. Leyendecker", "Maxfield Parrish", "Andrew Wyeth"] },
+    "en": { "text": "Which American illustrator created the Four Freedoms paintings for The Saturday Evening Post?", "answer": "Norman Rockwell", "wrong": ["J.C. Leyendecker", "Maxfield Parrish", "Andrew Wyeth"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle artiste américaine est surtout célèbre pour ses grandes peintures de fleurs en gros plan ?", "answer": "Georgia O'Keeffe", "wrong": ["Mary Cassatt", "Grace Hartigan", "Helen Frankenthaler"] },
+    "en": { "text": "Which American artist is best known for her large close-up paintings of flowers?", "answer": "Georgia O'Keeffe", "wrong": ["Mary Cassatt", "Grace Hartigan", "Helen Frankenthaler"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le métier commun de Michael Flatley et de Martha Graham ?", "answer": "des danseurs", "wrong": ["des acteurs", "des auteurs", "des peintres"] },
+    "en": { "text": "What is the profession of Michael Flatley and Martha Graham?", "answer": "Dancers", "wrong": ["Actors", "Authors", "Painters"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel bâtiment de la Rome antique possède le plus grand dôme en béton non armé du monde ?", "answer": "le Panthéon", "wrong": ["le Colisée", "les thermes de Caracalla", "la basilique de Maxence"] },
+    "en": { "text": "Which ancient Roman building has the world's largest unreinforced concrete dome?", "answer": "Pantheon", "wrong": ["Colosseum", "Baths of Caracalla", "Basilica of Maxentius"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces styles est un style d'architecture islamique ?", "answer": "mauresque", "wrong": ["byzantin", "néoclassique", "gothique"] },
+    "en": { "text": "Which of the following is a style of Islamic architecture?", "answer": "Moorish", "wrong": ["Byzantine", "Neoclassical", "Gothic"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel mouvement artistique des années 1960 et 1970 plaçait l'idée artistique au-dessus de l'objet d'art ?", "answer": "l'art conceptuel", "wrong": ["le dadaïsme", "la peinture à champs colorés", "l'art abstrait"] },
+    "en": { "text": "Which artistic movement of the 1960's and 1970's emphasized the artistic idea over the art object?", "answer": "Conceptual Art", "wrong": ["Dadaism", "Color Field Painting", "Abstract Art"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « La Liberté guidant le peuple » ?", "answer": "Eugène Delacroix", "wrong": ["Salvador Dalí", "Paul Cézanne", "Jackson Pollock"] },
+    "en": { "text": "Which artist painted \"Liberty Leading the People\"?", "answer": "Eugène Delacroix", "wrong": ["Salvador Dalí", "Paul Cézanne", "Jackson Pollock"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de danse accompagne le plus souvent l'air de « Hava Nagila » ?", "answer": "la hora", "wrong": ["le tango", "la valse", "le swing"] },
+    "en": { "text": "What type of dance is most likely to accompany the tune of \"Hava Nagila\"?", "answer": "Hora", "wrong": ["Tango", "Waltz", "Swing"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a conçu un canapé en forme de lèvres de l'actrice Mae West ?", "answer": "Salvador Dalí", "wrong": ["René Magritte", "Max Ernst", "Joan Miró"] },
+    "en": { "text": "Which artist designed a sofa shaped like the lips of the Hollywood star Mae West?", "answer": "Salvador Dali", "wrong": ["Rene Magritte", "Max Ernst", "Joan Miro"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce d'Agatha Christie se joue sans interruption dans le West End de Londres depuis 1952 ?", "answer": "« La Souricière »", "wrong": ["« Témoin à charge »", "« La Toile de l'araignée »", "« Café noir »"] },
+    "en": { "text": "Which Agatha Christie play has run continuously in London's West End since 1952?", "answer": "The Mousetrap", "wrong": ["Witness for the Prosecution", "Spider's Web", "Black Coffee"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « Le 3 mai 1808 » ?", "answer": "Francisco Goya", "wrong": ["Vincent van Gogh", "Paul Cézanne", "Eugène Delacroix"] },
+    "en": { "text": "Which artist painted \"The Third of May\"?", "answer": "Francisco Goya", "wrong": ["Vincent van Gogh", "Paul Cézanne", "Eugène Delacroix"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « La Joconde » de Léonard de Vinci appartient à quel courant artistique ?", "answer": "la Haute Renaissance", "wrong": ["le maniérisme", "le baroque", "le cubisme"] },
+    "en": { "text": "The painting \"Mona Lisa\" by Leonardo da Vinci is a part of which art movement?", "answer": "High Renaissance", "wrong": ["Mannerism", "Baroque", "Cubism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « La Décollation de saint Jean-Baptiste » du Caravage appartient à quel courant artistique ?", "answer": "le baroque", "wrong": ["l'impressionnisme", "le surréalisme", "la Renaissance"] },
+    "en": { "text": "The painting \"Beheading of Saint John the Baptist\" by Caravaggio is a part of which art movement?", "answer": "Baroque", "wrong": ["Impressionism", "Surrealism", "Renaissance"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel dramaturge a écrit « Un tramway nommé Désir » ?", "answer": "Tennessee Williams", "wrong": ["Graham Greene", "Franz Grillparzer", "Anthony Neilson"] },
+    "en": { "text": "What playwright wrote \"A Streetcar Named Desire\"?", "answer": "Tennessee Williams", "wrong": ["Graham Greene", "Franz Grillparzer", "Anthony Neilson"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Le Baiser » de Gustav Klimt fait partie de quel mouvement artistique ?", "answer": "l'Art nouveau", "wrong": ["la Renaissance du Nord", "le surréalisme", "la Haute Renaissance"] },
+    "en": { "text": "The painting \"The Kiss\" by Gustav Klimt is a part of which art movement?", "answer": "Art Nouveau", "wrong": ["Northern Renaissance", "Surrealism", "High Renaissance"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Les Glaneuses » ?", "answer": "Jean-François Millet", "wrong": ["Gustav Klimt", "Pablo Picasso", "Cassius Marcellus Coolidge"] },
+    "en": { "text": "Which artist painted \"The Gleaners\"?", "answer": "Jean-François Millet", "wrong": ["Gustav Klimt", "Pablo Picasso", "Cassius Marcellus Coolidge"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « La Tour de Babel » de Pieter Bruegel l'Ancien relève de quel mouvement artistique ?", "answer": "la Renaissance néerlandaise et flamande", "wrong": ["le dadaïsme", "le primitivisme", "le postimpressionnisme"] },
+    "en": { "text": "The painting \"The Tower of Babel\" by Pieter Bruegel the Elder is a part of which art movement?", "answer": "Dutch and Flemish Renaissance", "wrong": ["Dadaism", "Primitivism", "post-impressionism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Les Ménines » ?", "answer": "Diego Velázquez", "wrong": ["Henri Matisse", "Claude Monet", "Édouard Manet"] },
+    "en": { "text": "Which artist painted \"Las Meninas\"?", "answer": "Diego Velázquez", "wrong": ["Henri Matisse", "Claude Monet", "Édouard Manet"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « No. 5, 1948 » ?", "answer": "Jackson Pollock", "wrong": ["Raphaël", "René Magritte", "Gustave Courbet"] },
+    "en": { "text": "Which artist painted \"No. 5, 1948\"?", "answer": "Jackson Pollock", "wrong": ["Raphael", "René Magritte", "Gustave Courbet"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « La Terrasse du café le soir » de Van Gogh relève de quel mouvement artistique ?", "answer": "le post-impressionnisme", "wrong": ["le cubisme cristallin", "le romantisme", "la Renaissance du Nord"] },
+    "en": { "text": "The painting \"Cafe Terrace at Night\" by Vincent van Gogh is a part of which art movement?", "answer": "Post-Impressionism", "wrong": ["Crystal Cubism", "Romanticism", "Northern Renaissance"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « Vue de Tolède » ?", "answer": "El Greco", "wrong": ["Edvard Munch", "Michel-Ange", "Raphaël"] },
+    "en": { "text": "Which artist painted \"View of Toledo\"?", "answer": "El Greco", "wrong": ["Edvard Munch", "Michelangelo", "Raphael"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « No. 5, 1948 » de Jackson Pollock appartient à quel mouvement artistique ?", "answer": "l'expressionnisme abstrait", "wrong": ["le post-impressionnisme", "la Renaissance du Nord", "le fauvisme"] },
+    "en": { "text": "The painting \"No. 5, 1948\" by Jackson Pollock is a part of which art movement?", "answer": "Abstract expressionism", "wrong": ["post-impressionism", "Northern Renaissance", "Fauvism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Portrait de l'artiste sans barbe » ?", "answer": "Vincent van Gogh", "wrong": ["Léonard de Vinci", "Jacques-Louis David", "Francisco de Goya"] },
+    "en": { "text": "Which artist painted \"Portrait de L’artiste Sans Barbe\"?", "answer": "Vincent van Gogh", "wrong": ["Leonardo da Vinci", "Jacques-Louis David", "Francisco Goya"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste américain a réalisé une série de peintures du drapeau américain et de cibles ?", "answer": "Jasper Johns", "wrong": ["Robert Rauschenberg", "Claes Oldenburg", "Andy Warhol"] },
+    "en": { "text": "Which American artist made a series of paintings of the American flag and of targets?", "answer": "Jasper Johns", "wrong": ["Robert Rauschenberg", "Claes Oldenburg", "Andy Warhol"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel mouvement artistique appartient « La Ronde de nuit » de Rembrandt ?", "answer": "le baroque", "wrong": ["le néoclassicisme", "le surréalisme", "le suprématisme"] },
+    "en": { "text": "The painting \"Night Watch\" by Rembrandt van Rijn is a part of which art movement?", "answer": "Baroque", "wrong": ["Neoclassicism", "Surrealism", "Suprematism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Le Massacre des Innocents » de Rubens relève de quel mouvement artistique ?", "answer": "le baroque", "wrong": ["l'expressionnisme abstrait", "l'ukiyo-e", "le cubisme"] },
+    "en": { "text": "The painting \"Massacre of the Innocents\" by Peter Paul Rubens is a part of which art movement?", "answer": "Baroque", "wrong": ["Abstract expressionism", "Ukiyo-e", "Cubism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Le Triomphe de Galatée » de Raphaël appartient à quel courant artistique ?", "answer": "la Haute Renaissance", "wrong": ["le baroque", "l'impressionnisme", "le maniérisme"] },
+    "en": { "text": "The painting \"The Triumph of Galatea\" by Raphael is a part of which art movement?", "answer": "High Renaissance", "wrong": ["Baroque", "Impressionism", "Mannerism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « La Grande Odalisque » ?", "answer": "Ingres", "wrong": ["Caravage", "Jackson Pollock", "El Greco"] },
+    "en": { "text": "Which artist painted \"The Grand Odalisque\"?", "answer": "Jean Auguste Dominique Ingres", "wrong": ["Caravaggio", "Jackson Pollock", "El Greco"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel courant est né en réaction à la Haute Renaissance, avec des poses allongées et tordues ?", "answer": "le maniérisme", "wrong": ["le surréalisme", "le fauvisme", "l'impressionnisme"] },
+    "en": { "text": "Which art movement arose in reaction to the High Renaissance, featuring elongated, contorted poses, crowded canvases, and harsh lighting and coloring?", "answer": "Mannerism", "wrong": ["Surrealism", "Fauvism", "Impressionism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Un dimanche après-midi à l'île de la Grande Jatte », de Georges Seurat, relève de quel courant artistique ?", "answer": "le pointillisme", "wrong": ["le baroque", "le fauvisme", "le primitivisme"] },
+    "en": { "text": "The painting \"A Sunday Afternoon on the Island of La Grande Jatte\" by Georges Seurat is a part of which art movement?", "answer": "Pointillism", "wrong": ["Baroque", "Fauvism", "Primitivism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Portrait de madame Récamier », de Jacques-Louis David, relève de quel courant artistique ?", "answer": "le néoclassicisme", "wrong": ["le post-impressionnisme", "le maniérisme", "le surréalisme"] },
+    "en": { "text": "The painting \"Portrait of Madame Recamier\" by Jacques-Louis David is a part of which art movement?", "answer": "Neoclassicism", "wrong": ["Post-Impressionism", "Mannerism", "Surrealism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Olympia » ?", "answer": "Édouard Manet", "wrong": ["Edvard Munch", "Pablo Picasso", "Henri Rousseau"] },
+    "en": { "text": "Which artist painted \"Olympia\"?", "answer": "Édouard Manet", "wrong": ["Edvard Munch", "Pablo Picasso", "Henri Rousseau"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel mouvement artistique appartenait Maurice de Vlaminck, connu pour ses couleurs vives ?", "answer": "le fauvisme", "wrong": ["l'impressionnisme", "le cubisme", "le surréalisme"] },
+    "en": { "text": "What art movement was Maurice de Vlaminck part of, known for its bold use of color?", "answer": "Fauvism", "wrong": ["Impressionism", "Cubism", "Surrealism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « La Grande Odalisque » de Jean Auguste Dominique Ingres appartient à quel mouvement artistique ?", "answer": "le néoclassicisme", "wrong": ["le baroque", "l'âge d'or néerlandais", "la haute Renaissance"] },
+    "en": { "text": "The painting \"The Grand Odalisque\" by Jean Auguste Dominique Ingres is a part of which art movement?", "answer": "Neoclassicism", "wrong": ["Baroque", "Dutch Golden Age", "High Renaissance"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle comédie musicale contient les chansons « Little Girls » et « It's the Hard-Knock Life » ?", "answer": "Annie", "wrong": ["Cats", "Chicago", "Les Misérables"] },
+    "en": { "text": "What musical features the songs 'Little Girls' and 'It's The Hard-knock Life'?", "answer": "Annie", "wrong": ["Cats", "Chicago", "Les Misérables"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Les Ménines » de Velázquez appartient à quel mouvement artistique ?", "answer": "le baroque", "wrong": ["le suprématisme", "l'expressionnisme abstrait", "l'âge d'or néerlandais"] },
+    "en": { "text": "The painting \"Las Meninas\" by Diego Velázquez is a part of which art movement?", "answer": "Baroque", "wrong": ["Suprematism", "Abstract expressionism", "Dutch Golden Age"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a peint « Un dimanche après-midi à l'île de la Grande Jatte » ?", "answer": "Georges Seurat", "wrong": ["Caravage", "Gustav Klimt", "Pablo Picasso"] },
+    "en": { "text": "Which artist painted \"A Sunday Afternoon on the Island of La Grande Jatte\"?", "answer": "Georges Seurat", "wrong": ["Caravaggio", "Gustav Klimt", "Pablo Picasso"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « Composition 8 » ?", "answer": "Vassily Kandinsky", "wrong": ["James Abbott McNeill Whistler", "René Magritte", "Pierre-Auguste Renoir"] },
+    "en": { "text": "Which artist painted \"Composition 8\"?", "answer": "Vasily Kandinsky", "wrong": ["James Abbott McNeill Whistler", "René Magritte", "Pierre-Auguste Renoir"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Les Grandes Baigneuses » de Paul Cézanne fait partie de quel mouvement artistique ?", "answer": "le post-impressionnisme", "wrong": ["le baroque", "la Renaissance", "le néoclassicisme"] },
+    "en": { "text": "The painting \"The Large Bathers\" by Paul Cézanne is a part of which art movement?", "answer": "Post-Impressionism", "wrong": ["Baroque", "Renaissance", "Neoclassicism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Portrait de l'artiste sans barbe » de Vincent van Gogh appartient à quel mouvement artistique ?", "answer": "le post-impressionnisme", "wrong": ["le maniérisme", "la Renaissance italienne", "l'âge d'or néerlandais"] },
+    "en": { "text": "The painting \"Portrait de L’artiste Sans Barbe\" by Vincent van Gogh is a part of which art movement?", "answer": "post-impressionism", "wrong": ["Mannerism", "Italian Renaissance", "Dutch Golden Age"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "« La Grande Vague de Kanagawa » d'Hokusai fait partie de quel mouvement artistique ?", "answer": "l'ukiyo-e", "wrong": ["l'impressionnisme", "le maniérisme", "le surréalisme"] },
+    "en": { "text": "The painting \"The Great Wave off Kanagawa\" by Hokusai is a part of which art movement?", "answer": "Ukiyo-e", "wrong": ["Impressionism", "Mannerism", "Surrealism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel courant artistique abstrait utilisait des formes géométriques pour créer des illusions d'optique ?", "answer": "l'Op Art", "wrong": ["le cubisme", "l'illusionnisme", "le Form Faking"] },
+    "en": { "text": "What abstract art movement used geometric forms to create optical illusions?", "answer": "Op Art", "wrong": ["Cubism", "Illusionism", "Form Faking"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Napoléon franchissant les Alpes » de Jacques-Louis David relève de quel mouvement artistique ?", "answer": "le néoclassicisme", "wrong": ["l'âge d'or néerlandais", "le cubisme cristallin", "le primitivisme"] },
+    "en": { "text": "The painting \"Napoleon crossing the Alps\" by Jacques-Louis David is a part of which art movement?", "answer": "Neoclassicism", "wrong": ["Dutch Golden Age", "Crystal Cubism", "Primitivism"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "En 1984, Steve McCurry a photographié une jeune Afghane pour quel magazine réputé ?", "answer": "National Geographic", "wrong": ["Time", "Life", "International Geographic"] },
+    "en": { "text": "In 1984, Steve McCurry took a photo of an Afghan girl for which venerated magazine?", "answer": "National Geographic", "wrong": ["Time Magazine", "Life Magazine", "International Geographic"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle statue colossale surplombant la ville russe de Volgograd commémore la bataille de Stalingrad ?", "answer": "« La Mère patrie appelle »", "wrong": ["« Le Cavalier de bronze »", "« L'Ouvrier et la Kolkhozienne »", "« Pierre le Grand »"] },
+    "en": { "text": "Which colossal statue overlooking the Russian city of Volgograd commemorates the Battle of Stalingrad?", "answer": "The Motherland Calls", "wrong": ["The Bronze Horseman", "Worker and Kolkhoz Woman", "Peter the Great Statue"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le Panthéon de Rome est un exemple de quel style d'architecture ?", "answer": "le style classique", "wrong": ["le style gothique", "le style baroque", "le style moderniste"] },
+    "en": { "text": "The Pantheon in Rome is an example of what style of architecture?", "answer": "Classical", "wrong": ["Gothic", "Baroque", "Modernist"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel monument célèbre possède une réplique grandeur nature à Nashville, dans le Tennessee ?", "answer": "le Parthénon", "wrong": ["le Colisée", "la tour Eiffel", "la Grande Muraille"] },
+    "en": { "text": "Which famous landmark has a full scale replica in Nashville, Tennessee?", "answer": "the Parthenon", "wrong": ["the Colosseum", "the Eiffel Tower", "the Great Wall"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle comédie musicale de Kander et Ebb, située dans les années 1920, contient « Razzle Dazzle », chanté par un avocat ?", "answer": "Chicago", "wrong": ["Cabaret", "Guys and Dolls", "Oliver!"] },
+    "en": { "text": "Which Kander and Ebb musical, set in the 1920s, features the song 'Razzle Dazzle' sung by a lawyer?", "answer": "Chicago", "wrong": ["Cabaret", "Guys and Dolls", "Oliver!"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la tour à degrés utilisée comme temple par les peuples de Mésopotamie ?", "answer": "une ziggourat", "wrong": ["une pyramide", "un obélisque", "un sphinx"] },
+    "en": { "text": "What is the name of the stepped structure used as a temple by Mesopotamian cultures?", "answer": "Ziggurat", "wrong": ["Pyramid", "Obelisk", "Sphinx"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on les auberges fortifiées où s'abritaient les marchands de la route de la Soie ?", "answer": "un caravansérail", "wrong": ["un bazar", "une médersa", "un stupa"] },
+    "en": { "text": "What were the fortified roadside inns that sheltered Silk Road merchants and their camels called?", "answer": "Caravanserais", "wrong": ["Bazaars", "Madrasas", "Stupas"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel ingénieur a conçu la structure en fer à l'intérieur de la statue de la Liberté ?", "answer": "Gustave Eiffel", "wrong": ["Frédéric Auguste Bartholdi", "Isambard Kingdom Brunel", "Thomas Edison"] },
+    "en": { "text": "Which engineer designed the iron skeleton inside the Statue of Liberty?", "answer": "Gustave Eiffel", "wrong": ["Frédéric Auguste Bartholdi", "Isambard Kingdom Brunel", "Thomas Edison"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle danseuse russe a donné son nom à un dessert ?", "answer": "Anna Pavlova", "wrong": ["Galina Oulanova", "Maïa Plissetskaïa", "Tamara Karsavina"] },
+    "en": { "text": "Who was the female Russian dancer who had a dessert named after her?", "answer": "Anna Pavlova", "wrong": ["Galina Ulanova", "Maya Plisetskaya", "Tamara Karsavina"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la pièce la plus longue de Shakespeare ?", "answer": "« Hamlet »", "wrong": ["« Macbeth »", "« Roméo et Juliette »", "« Othello »"] },
+    "en": { "text": "What is the title of Shakespeare's longest play?", "answer": "Hamlet", "wrong": ["Macbeth", "Romeo and Juliet", "Othello"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce de théâtre d'Anton Tchekhov, créée en 1901, met en scène Olga, Macha et Irina ?", "answer": "« Les Trois Sœurs »", "wrong": ["« Anna Karénine »", "« Oncle Vania »", "« Les Frères Karamazov »"] },
+    "en": { "text": "What is the name of the 1901 Anton Chekhov play that features the characters Olga, Masha, and Irina?", "answer": "Three Sisters", "wrong": ["Anna Karenina", "Uncle Vanya", "The Brothers Karamazov"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel dramaturge a écrit « La Nuit de l'iguane », dont l'action se déroule à l'hôtel Costa Verde, au Mexique ?", "answer": "Tennessee Williams", "wrong": ["Arthur Miller", "Samuel Beckett", "Edward Albee"] },
+    "en": { "text": "Which playwright's 'The Night of the Iguana' takes place at the rustic Costa Verde Hotel in Mexico?", "answer": "Tennessee Williams", "wrong": ["Arthur Miller", "Samuel Beckett", "Edward Albee"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce de Molière, créée en 1666, avait Molière lui-même dans le rôle-titre ?", "answer": "« Le Misanthrope »", "wrong": ["« Tartuffe »", "« L'Avare »", "« L'École des femmes »"] },
+    "en": { "text": "Which of Molierre's play premiered in 1666 and had Molierre himself playing the title role?", "answer": "The Misanthrope", "wrong": ["Tartuffe", "The Miser", "The School for Wives"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle comédie musicale Andrea McArdle s'est-elle fait connaître pour la première fois ?", "answer": "« Annie »", "wrong": ["« La Mélodie du bonheur »", "« Oliver! »", "« Les Misérables »"] },
+    "en": { "text": "In which production did Andrea McArdle first become famous?", "answer": "Annie", "wrong": ["The Sound of Music", "Oliver!", "Les Miserables"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce de Tennessee Williams met en scène Amanda, Tom et Laura Wingfield ?", "answer": "« La Ménagerie de verre »", "wrong": ["« Un tramway nommé Désir »", "« La Chatte sur un toit brûlant »", "« Doux Oiseau de jeunesse »"] },
+    "en": { "text": "Which Tennessee Williams play features characters named Amanda, Tom, and Laura Wingfield?", "answer": "The Glass Menagerie", "wrong": ["A Streetcar Named Desire", "Cat on a Hot Tin Roof", "Sweet Bird of Youth"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel grand peintre néoclassique a réalisé « La Mort de Socrate » ?", "answer": "Jacques-Louis David", "wrong": ["Léonard de Vinci", "Vincent van Gogh", "Pablo Picasso"] },
+    "en": { "text": "Which master painter's neoclassical style is exemplified in the work 'Death of Socrates'?", "answer": "Jacques-Louis David", "wrong": ["Leonardo da Vinci", "Vincent van Gogh", "Pablo Picasso"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « L'Escarpolette » de Jean-Honoré Fragonard relève de quel mouvement artistique ?", "answer": "le rococo", "wrong": ["la Renaissance italienne", "la Renaissance du Nord", "l'école de Washington"] },
+    "en": { "text": "The painting \"The Swing\" by Jean-Honoré Fragonard is a part of which art movement?", "answer": "Rococo", "wrong": ["Italian Renaissance", "Northern Renaissance", "Washington Color School"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre de « La Famille de Charles IV » a dessiné des cartons de tapisseries à Madrid à la fin du XVIIIe siècle ?", "answer": "Goya", "wrong": ["Picasso", "Velázquez", "El Greco"] },
+    "en": { "text": "Which painter of the \"The Family of Charles IV\" created designs for tapestries in Madrid in the late 1700s?", "answer": "Goya", "wrong": ["Picasso", "Velázquez", "El Greco"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre français a fait scandale au Salon de Paris en 1819 avec « Le Radeau de la Méduse » ?", "answer": "Théodore Géricault", "wrong": ["Eugène Delacroix", "Jean-Auguste-Dominique Ingres", "Jacques-Louis David"] },
+    "en": { "text": "Which French painter's 1819 canvas 'The Raft of the Medusa' caused a scandal at the Paris Salon?", "answer": "Theodore Gericault", "wrong": ["Eugène Delacroix", "Jean-Auguste-Dominique Ingres", "Jacques-Louis David"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre a réalisé « La Bohémienne endormie » ?", "answer": "Henri Rousseau", "wrong": ["Raphaël", "Pablo Picasso", "Vassily Kandinsky"] },
+    "en": { "text": "Which artist painted \"The Sleeping Gypsy\"?", "answer": "Henri Rousseau", "wrong": ["Raphael", "Pablo Picasso", "Vasily Kandinsky"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Quel peintre, surnommé « Il Braghettone », fut chargé de voiler les nudités du Jugement dernier de Michel-Ange ?", "answer": "Daniele da Volterra", "wrong": ["Giorgio Vasari", "Agnolo Bronzino", "Domenico Beccafumi"] },
+    "en": { "text": "Which painter, nicknamed 'Il Braghettone', was tasked with covering the nudity in Michelangelo's Last Judgment?", "answer": "Daniele da Volterra", "wrong": ["Giorgio Vasari", "Agnolo Bronzino", "Domenico Beccafumi"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel architecte a conçu le nouveau One World Trade Center, à Manhattan ?", "answer": "David Childs", "wrong": ["Bjarke Ingels", "Michael Arad", "Fumihiko Maki"] },
+    "en": { "text": "The new One World Trade Center in Manhattan, New York City was designed by which architect?", "answer": "David Childs", "wrong": ["Bjarke Ingels", "Michael Arad", "Fumihiko Maki"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces pièces a été créée à titre posthume, après le suicide de son autrice ?", "answer": "« 4.48 Psychose »", "wrong": ["« Hamilton »", "« Beaucoup de bruit pour rien »", "« La Fête d'anniversaire »"] },
+    "en": { "text": "Which of these plays was famously first performed posthumously after the playwright committed suicide?", "answer": "4.48 Psychosis", "wrong": ["Hamilton", "Much Ado About Nothing", "The Birthday Party"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Qui a écrit la pièce « Angels in America » ?", "answer": "Tony Kushner", "wrong": ["Tom Stoppard", "Matthew Lopez", "Anthony Neilson"] },
+    "en": { "text": "Who wrote the play 'Angels in America'?", "answer": "Tony Kusher", "wrong": ["Tom Stoppard", "Matthew Lopez", "Anthony Neilson"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle couleur n'apparaît pas dans « Broadway Boogie-Woogie », tableau de Mondrian ?", "answer": "le vert", "wrong": ["le bleu", "le jaune", "le rouge"] },
+    "en": { "text": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?", "answer": "Green", "wrong": ["Blue", "Yellow", "Red"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année a été achevé le tableau « La Persistance de la mémoire » de Salvador Dalí ?", "answer": "1931", "wrong": ["1932", "1929", "1934"] },
+    "en": { "text": "When was Salvador Dali's painting, \"The Persistence of Memory,\" completed?", "answer": "1931", "wrong": ["1932", "1929", "1934"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Le peintre Piet Mondrian (1872-1944) faisait partie de quel mouvement ?", "answer": "le néoplasticisme", "wrong": ["le précisionnisme", "le cubisme", "l'impressionnisme"] },
+    "en": { "text": "Painter Piet Mondrian (1872 - 1944) was a part of what movement?", "answer": "Neoplasticism", "wrong": ["Precisionism", "Cubism", "Impressionism"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : l'expressionnisme se caractérise notamment par une déformation radicale du monde pour produire un effet émotionnel.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: A typical trait of the Expressionist art movement is to distort the world radically for emotional effect.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle maison de Frank Lloyd Wright, en Pennsylvanie, est construite directement au-dessus d'un ruisseau ?", "answer": "la maison sur la cascade", "wrong": ["la maison Robie", "la maison Hollyhock", "la maison Taliesin"] },
+    "en": { "text": "Which Frank Lloyd Wright house in Pennsylvania is built directly over a stream?", "answer": "Fallingwater", "wrong": ["Robie House", "Hollyhock House", "Taliesin"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel peintre est l'auteur de « Royal Red and Blue » ?", "answer": "Mark Rothko", "wrong": ["James Abbott McNeill Whistler", "Vincent van Gogh", "Henri Rousseau"] },
+    "en": { "text": "Which artist painted \"Royal Red and Blue\"?", "answer": "Mark Rothko", "wrong": ["James Abbott McNeill Whistler", "Vincent van Gogh", "Henri Rousseau"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Les Époux Arnolfini » de Jan van Eyck relève de quel mouvement artistique ?", "answer": "la Renaissance du Nord", "wrong": ["l'art nouveau", "le rococo", "le primitivisme"] },
+    "en": { "text": "The painting \"The Arnolfini Marriage\" by Jan van Eyck is a part of which art movement?", "answer": "Northern Renaissance", "wrong": ["Art Nouveau", "Rococo", "Primitivism"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « Vue de Tolède » du Greco appartient à quel courant artistique ?", "answer": "le maniérisme", "wrong": ["la Renaissance italienne", "le baroque", "la Renaissance néerlandaise et flamande"] },
+    "en": { "text": "The painting \"View of Toledo\" by El Greco is a part of which art movement?", "answer": "Mannerism", "wrong": ["Italian Renaissance", "Baroque", "Dutch and Flemish Renaissance"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Le tableau « American Gothic », de Grant Wood, relève de quel courant artistique ?", "answer": "le régionalisme", "wrong": ["le pointillisme", "l'ukiyo-e", "le baroque"] },
+    "en": { "text": "The painting \"American Gothic\" by Grant Wood is a part of which art movement?", "answer": "Regionalism", "wrong": ["Pointillism", "Ukiyo-e", "Baroque"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel courant de peinture abstraite né dans les années 1950 s'intéresse aux grands aplats de couleur sans détail de surface ?", "answer": "la peinture à champs colorés", "wrong": ["le raccourci", "la peinture gestuelle", "le remplissage de toile"] },
+    "en": { "text": "Which technique in abstract painting developed in the 1950's focuses on the effects of large areas of color having a minimum of surface detail?", "answer": "Color Field Painting", "wrong": ["Foreshortening", "Gestural Painting", "Canvas Filling"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « The Flower Carrier » ?", "answer": "Diego Rivera", "wrong": ["Salvador Dalí", "Paul Cézanne", "Vincent van Gogh"] },
+    "en": { "text": "Which artist painted \"The Flower Carrier\"?", "answer": "Diego Rivera", "wrong": ["Salvador Dalí", "Paul Cézanne", "Vincent van Gogh"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Dans la pièce « Les Rivaux » de Sheridan, quel personnage est célèbre pour mal employer les mots ?", "answer": "Madame Malaprop", "wrong": ["Madame Bennet", "Madame Gamp", "Lady Bracknell"] },
+    "en": { "text": "Which character in Sheridan's play The Rivals is famous for misusing words?", "answer": "Mrs Malaprop", "wrong": ["Mrs Bennet", "Mrs Gamp", "Lady Bracknell"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Qui n'était pas un peintre russe ?", "answer": "Sandro Botticelli", "wrong": ["Ivan Aïvazovski", "Vassily Kandinsky", "Léonid Pasternak"] },
+    "en": { "text": "Who was NOT a Russian painter?", "answer": "Sandro Botticelli", "wrong": ["Ivan Aivazovsky", "Wassily Kandinsky", "Leonid Pasternak"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel architecte a popularisé la maxime « less is more » ?", "answer": "Mies van der Rohe", "wrong": ["Le Corbusier", "Walter Gropius", "Frank Lloyd Wright"] },
+    "en": { "text": "Which architect popularized the maxim 'less is more'?", "answer": "Mies van der Rohe", "wrong": ["Le Corbusier", "Walter Gropius", "Frank Lloyd Wright"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « Dogs Playing Poker » ?", "answer": "Cassius Marcellus Coolidge", "wrong": ["James Abbott McNeill Whistler", "Edvard Munch", "René Magritte"] },
+    "en": { "text": "Which artist painted \"Dogs Playing Poker\"?", "answer": "Cassius Marcellus Coolidge", "wrong": ["James Abbott McNeill Whistler", "Edvard Munch", "René Magritte"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle l'image unique obtenue par impression d'une plaque polie peinte à l'encre ?", "answer": "un monotype", "wrong": ["une aquarelle", "une mache", "une sténographie"] },
+    "en": { "text": "What is the word given to a unique image printed from a polished plate which has been painted with a design in ink?", "answer": "Monotype", "wrong": ["Watercolor", "Mache", "Stenography"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pièce, se déroulant à Tuscumbia (Alabama) et à l'institut Perkins pour aveugles, raconte la vie d'Helen Keller ?", "answer": "«Miracle en Alabama»", "wrong": ["«Un raisin au soleil»", "«La Ménagerie de verre»", "«Mort d'un commis voyageur»"] },
+    "en": { "text": "What play, set in Tuscumbia, Alabama and at the Perkins Institute for the blind, tells the story of Helen Keller's life?", "answer": "The Miracle Worker", "wrong": ["A Raisin in the Sun", "The Glass Menagerie", "Death of a Salesman"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel groupe de peintres anglais, fondé en 1848 par Rossetti, Millais et Hunt, rejetait l'Angleterre industrielle ?", "answer": "la Confrérie préraphaélite", "wrong": ["le groupe de Bloomsbury", "le groupe de Camden Town", "l'école de Norwich"] },
+    "en": { "text": "Which group of English painters, founded in 1848 by Rossetti, Millais and Hunt, rejected industrial England?", "answer": "the Pre-Raphaelite Brotherhood", "wrong": ["the Bloomsbury Group", "the Camden Town Group", "the Norwich School"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la célèbre bibliothèque florentine qui conserve de nombreux textes de la Renaissance ?", "answer": "Bibliothèque laurentienne", "wrong": ["Bibliothèque nationale", "Bibliothèque d'Alexandrie", "Bibliothèque Ulpienne"] },
+    "en": { "text": "What is the name of the famous Florentine library where many Renaissance texts are kept?", "answer": "Laurentian Library", "wrong": ["Bibliotheque Nationale", "Library of Alexandria", "Ulpian Library"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel artiste a peint « Les Dormeuses » ?", "answer": "Gustave Courbet", "wrong": ["Caravage", "René Magritte", "Pablo Picasso"] },
+    "en": { "text": "Which artist painted \"The Sleepers\"?", "answer": "Gustave Courbet", "wrong": ["Caravaggio", "René Magritte", "Pablo Picasso"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la danse traditionnelle du peuple zoulou d'Afrique du Sud ?", "answer": "l'indlamu", "wrong": ["le hula", "le tango", "le flamenco"] },
+    "en": { "text": "What is the traditional dance of the Zulu people of South Africa?", "answer": "Indlamu", "wrong": ["Hula", "Tango", "Flamenco"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la plus ancienne structure en bois à poteaux et poutres encore debout au monde ?", "answer": "le temple Hōryū-ji", "wrong": ["la Cité interdite", "la cathédrale Notre-Dame", "le Parthénon"] },
+    "en": { "text": "What is the world's oldest surviving post-and-beam wooden structure?", "answer": "Horyuji Temple", "wrong": ["Forbidden City", "Notre Dame Cathedral", "Parthenon"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le nom du pas de ballet où l'on saute d'un pied sur l'autre en avant ?", "answer": "le jeté", "wrong": ["la pirouette", "le relevé", "le plié"] },
+    "en": { "text": "What is the term for jumping forward from one foot to the other in ballet?", "answer": "Jeté", "wrong": ["Pirouette", "Relevé", "Plié"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Que donna Johannes Vermeer à un boulanger en échange d'un crédit ?", "answer": "deux tableaux", "wrong": ["deux couronnes", "deux doigts", "deux livres"] },
+    "en": { "text": "What did Jan Vermeer give two of to a baker in exchange for credit?", "answer": "Paintings", "wrong": ["Crowns", "Fingers", "Books"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on une galerie extérieure couverte dont un côté est ouvert sur l'air libre ?", "answer": "une loggia", "wrong": ["une terrasse", "un kiosque", "un patio"] },
+    "en": { "text": "Which of these architectural features is an outdoor corridor or gallery with a fully covered roof and an outer wall that is open to the elements?", "answer": "Loggia", "wrong": ["Terrace", "Gazebo", "Patio"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle grande danseuse et chorégraphe moderne, morte en 1991, descendait directement de Miles Standish ?", "answer": "Martha Graham", "wrong": ["Isadora Duncan", "Merce Cunningham", "Twyla Tharp"] },
+    "en": { "text": "Which great female modern dancer and choreographer, who died in 1991, was a direct descendant of Miles Standish?", "answer": "Martha Graham", "wrong": ["Isadora Duncan", "Merce Cunningham", "Twyla Tharp"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel dramaturge a répondu au scandale suscité par « Les Revenants » en écrivant « Un ennemi du peuple » ?", "answer": "Ibsen", "wrong": ["Tchekhov", "Shaw", "Wilde"] },
+    "en": { "text": "What playwright retaliated against public disgust over his play 'Ghosts' with 'An Enemy of the People'?", "answer": "Ibsen", "wrong": ["Chekhov", "Shaw", "Wilde"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel mot vient d'un terme grec signifiant « imitateur de tout » ?", "answer": "la pantomime", "wrong": ["le Colisée", "le théâtral", "le cabaret"] },
+    "en": { "text": "Which word comes from a Greek word meaning 'imitator of all'?", "answer": "Pantomime", "wrong": ["Colosseum", "Theatrical", "Cabaret"] }
+  }
+]

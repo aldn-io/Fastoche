@@ -226,6 +226,10 @@ a.source{padding:11px 0}
 #edit{width:100%;font-weight:700;margin-top:8px}
 
 @media (max-height:830px){
+#who{margin-top:26px}
+.ask h2.long{font-size:23px}
+.answers{padding-top:20px}
+#stake{font-size:96px;margin-top:22px}
 #setup .col{gap:14px;padding-top:14px}
 #setup h1{font-size:min(64px,17vw);margin-bottom:4px}
 #setup .block{gap:8px}

@@ -15,8 +15,8 @@ export function CategoriesDialog({
 }: {
   ref: RefObject<HTMLDialogElement | null>;
   categories: readonly Category[];
-  /** Questions left with the levels and categories chosen. */
-  available: number;
+  /** Questions left with the levels and categories chosen; null until they are loaded. */
+  available: number | null;
   dispatch: Dispatch<Action>;
 }) {
   const all = categories.length === CATEGORIES.length;
@@ -69,7 +69,9 @@ export function CategoriesDialog({
         ))}
       </div>
       <p id="catCount" aria-live="polite">
-        {available ? plural(available, "question") : "Aucune question"} avec ces choix.
+        {available === null
+          ? "Les questions arrivent…"
+          : `${available ? plural(available, "question") : "Aucune question"} avec ces choix.`}
       </p>
     </Sheet>
   );

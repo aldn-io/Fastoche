@@ -1,0 +1,1807 @@
+[
+  {
+    "level": 2,
+    "fr": { "text": "Au football, combien de joueurs une équipe aligne-t-elle sur le terrain ?", "answer": "11", "wrong": ["9", "10", "12"] },
+    "en": { "text": "In football (soccer), how many players does a team have on the pitch?", "answer": "11", "wrong": ["9", "10", "12"] }
+  },
+  {
+    "level": 2,
+    "fr": { "text": "Au basket, combien de joueurs une équipe aligne-t-elle sur le terrain ?", "answer": "5", "wrong": ["6", "7", "4"] },
+    "en": { "text": "In basketball, how many players does a team have on the court?", "answer": "5", "wrong": ["6", "7", "4"] }
+  },
+  {
+    "level": 2,
+    "fr": { "text": "Quel sport se joue avec une raquette et un volant ?", "answer": "le badminton", "wrong": ["le tennis", "le squash", "le ping-pong"] },
+    "en": { "text": "Which sport is played with a racket and a shuttlecock?", "answer": "badminton", "wrong": ["tennis", "squash", "table tennis"] }
+  },
+  {
+    "level": 5,
+    "fr": { "text": "Qui a gagné le tout premier Tour de France, en 1903 ?", "answer": "Maurice Garin", "wrong": ["Henri Cornet", "Louis Trousselier", "Lucien Petit-Breton"] },
+    "en": { "text": "Who won the very first Tour de France, in 1903?", "answer": "Maurice Garin", "wrong": ["Henri Cornet", "Louis Trousselier", "Lucien Petit-Breton"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": {"text": "Qui a remporté la Coupe du monde de football 1998 ?", "answer": "la France", "wrong": ["le Brésil", "l'Argentine", "le Pérou"]},
+    "en": {"text": "Who won the 1998 World Cup?", "answer": "France", "wrong": ["Brazil", "Argentina", "Peru"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Quel boxeur a été suspendu pour avoir mordu l'oreille d'Evander Holyfield en 1997 ?", "answer": "Mike Tyson", "wrong": ["Roy Jones Jr.", "Evander Holyfield", "Lennox Lewis"]},
+    "en": {"text": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?", "answer": "Mike Tyson", "wrong": ["Roy Jones Jr.", "Evander Holyfield", "Lennox Lewis"]}
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Quel pays a produit des footballeurs comme Cafu, Roberto Carlos et Pelé ?", "answer": "le Brésil", "wrong": ["l'Argentine", "le Portugal", "l'Espagne"]},
+    "en": {"text": "Which country produced football players such as Cafu, Roberto Carlos and Pelé?", "answer": "Brazil", "wrong": ["Argentina", "Portugal", "Spain"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "À quel sport est associé Rafael Nadal ?", "answer": "le tennis", "wrong": ["la gymnastique", "le cyclisme", "la natation"]},
+    "en": {"text": "With which sport is Rafael Nadal associated?", "answer": "Tennis", "wrong": ["Gymnastics", "Cycling", "Swimming"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Laquelle de ces médailles n'est PAS décernée aux Jeux olympiques ?", "answer": "le cuivre", "wrong": ["l'or", "l'argent", "le bronze"]},
+    "en": {"text": "Which of these medals is NOT awarded at the Olympic games?", "answer": "Copper", "wrong": ["Gold", "Silver", "Bronze"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Monza et Silverstone accueillent quelle discipline automobile ?", "answer": "la Formule 1", "wrong": ["le rallye", "le speedway", "le drag-racing"]},
+    "en": {"text": "Monza and Silverstone are venues for which motorsport?", "answer": "Formula One", "wrong": ["Rallying", "Speedway", "Drag racing"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Lequel de ces arts martiaux est d'origine coréenne ?", "answer": "le taekwondo", "wrong": ["le karaté", "le judo", "la boxe thaïlandaise"]},
+    "en": {"text": "Which of these is a Korean martial art?", "answer": "Taekwondo", "wrong": ["Karate", "Judo", "Muay Thai"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "À quel sport est associé Lewis Hamilton ?", "answer": "le sport automobile", "wrong": ["le basket-ball", "le baseball", "la natation"]},
+    "en": {"text": "With which sport is Lewis Hamilton associated?", "answer": "Motor racing", "wrong": ["Basketball", "Baseball", "Swimming"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Combien de kilomètres mesure un marathon, arrondi au kilomètre près ?", "answer": "42", "wrong": ["40", "50", "12"]},
+    "en": {"text": "To the nearest mile, how many miles are in a marathon?", "answer": "26", "wrong": ["40", "50", "12"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel sport extrême a rendu Tony Hawk célèbre ?", "answer": "le skateboard", "wrong": ["le surf", "le BMX", "le parachutisme"]},
+    "en": {"text": "What extreme sport is Tony Hawk known for?", "answer": "Skateboarding", "wrong": ["Surfing", "BMX", "Skydiving"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Quelle équipe ayant déjà remporté la Coupe du monde de rugby est surnommée « les Springboks » ?", "answer": "l'Afrique du Sud", "wrong": ["l'Australie", "la Nouvelle-Zélande", "les Fidji"]},
+    "en": {"text": "Which team that has already won the Rugby World Cup is nicknamed “the Springboks”?", "answer": "South Africa", "wrong": ["Australia", "New Zealand", "Fiji"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Où se sont tenus les Jeux olympiques d'été de l'an 2000 ?", "answer": "Sydney", "wrong": ["Athènes", "Pékin", "Atlanta"]},
+    "en": {"text": "Where were the 2000 Summer Olympics held?", "answer": "Sydney", "wrong": ["Athens", "Beijing", "Atlanta"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Quelle équipe a remporté la toute première Coupe du monde de rugby à XV, en 1987 ?", "answer": "la Nouvelle-Zélande", "wrong": ["la France", "l'Afrique du Sud", "l'Angleterre"]},
+    "en": {"text": "Which team won the very first Rugby World Cup, in 1987?", "answer": "New Zealand", "wrong": ["France", "South Africa", "England"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Au golf, combien de trous compte un parcours standard ?", "answer": "dix-huit", "wrong": ["neuf", "dix-neuf", "douze"]},
+    "en": {"text": "In golf, how many holes does a standard course have?", "answer": "eighteen", "wrong": ["nine", "nineteen", "twelve"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Quel pays a organisé la Coupe du monde de rugby en 2019 ?", "answer": "le Japon", "wrong": ["l'Angleterre", "l'Italie", "l'Australie"]},
+    "en": {"text": "Which country hosted the 2019 Rugby World Cup?", "answer": "Japan", "wrong": ["England", "Italy", "Australia"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "Quel athlète britannique fut, le 6 mai 1954 à Oxford, le premier à courir le mile en moins de quatre minutes ?", "answer": "Roger Bannister", "wrong": ["John Landy", "Chris Chataway", "Sebastian Coe"]},
+    "en": {"text": "Which British athlete was the first to run the mile in under four minutes, on 6 May 1954 in Oxford?", "answer": "Roger Bannister", "wrong": ["John Landy", "Chris Chataway", "Sebastian Coe"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "En natation sportive, quelle est la nage la plus rapide ?", "answer": "le crawl", "wrong": ["le papillon", "la brasse", "le dos"]},
+    "en": {"text": "In competitive swimming, which stroke is the fastest?", "answer": "the front crawl", "wrong": ["the butterfly", "the breaststroke", "the backstroke"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Qui a remporté le championnat du monde des pilotes de Formule 1 en 2017 ?", "answer": "Lewis Hamilton", "wrong": ["Sebastian Vettel", "Nico Rosberg", "Max Verstappen"]},
+    "en": {"text": "Who won the 2017 Formula One World Drivers' Championship?", "answer": "Lewis Hamilton", "wrong": ["Sebastian Vettel", "Nico Rosberg", "Max Verstappen"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Quel joueur a marqué le plus de buts en Premier League anglaise ?", "answer": "Alan Shearer", "wrong": ["Wayne Rooney", "Lionel Messi", "Didier Drogba"]},
+    "en": {"text": "Which player has scored the most goals in the England Premier League (EPL)?", "answer": "Alan Shearer", "wrong": ["Wayne Rooney", "Lionel Messi", "Didier Drogba"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Avec quel club Steven Gerrard a-t-il remporté la Ligue des champions ?", "answer": "Liverpool", "wrong": ["Real Madrid", "Chelsea", "Manchester City"]},
+    "en": {"text": "Who did Steven Gerrard win the Champions League with?", "answer": "Liverpool", "wrong": ["Real Madrid", "Chelsea", "Man City"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "De quelle île portugaise est originaire le footballeur Cristiano Ronaldo ?", "answer": "l'île de Madère", "wrong": ["l'île Terceira", "l'île de Santa Maria", "l'île de Porto Santo"]},
+    "en": {"text": "Which portuguese island is soccer player Cristiano Ronaldo from?", "answer": "Madeira", "wrong": ["Terceira", "Santa Maria", "Porto Santo"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Quel était le score final du match Allemagne-Brésil de la Coupe du monde 2014 ?", "answer": "7 à 1", "wrong": ["0 à 1", "3 à 4", "16 à 0"]},
+    "en": {"text": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?", "answer": "7 - 1", "wrong": ["0 - 1", "3 - 4", "16 - 0"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelle ville écossaise était autrefois une cité religieuse, mais est aujourd'hui la Mecque du golf ?", "answer": "Saint-Andrews", "wrong": ["Édimbourg", "Glasgow", "Inverness"]},
+    "en": {"text": "Which Scottish town was once a church town but is now a golfing Mecca?", "answer": "St. Andrews", "wrong": ["Edinburgh", "Glasgow", "Inverness"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quel est le nom de marque du disque de lancer concave en plastique, utilisé pour les loisirs ?", "answer": "un Frisbee", "wrong": ["un boomerang", "un disque de lancer", "une soucoupe volante"]},
+    "en": {"text": "What is the trademark name for a plastic concave throwing disk, often used for recreational purposes?", "answer": "a Frisbee", "wrong": ["a Boomerang", "a Discus", "a Flying Saucer"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Combien de couloirs de nage sont utilisés en finale olympique ?", "answer": "huit", "wrong": ["quatre", "six", "dix"]},
+    "en": {"text": "How many swimming lanes are used in an Olympic final?", "answer": "Eight", "wrong": ["Four", "Six", "Ten"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quel mot de trois lettres désigne un point à rejouer au tennis ?", "answer": "un let", "wrong": ["un ace", "un out", "un set"]},
+    "en": {"text": "What three-letter word describes a point that is replayed in tennis?", "answer": "Let", "wrong": ["Ace", "Out", "Set"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "À quel sport est associé Kelly Slater ?", "answer": "le surf", "wrong": ["le cricket", "le patinage artistique", "le tennis de table"]},
+    "en": {"text": "With which sport is Kelly Slater associated?", "answer": "Surfing", "wrong": ["Cricket", "Figure skating", "Table tennis"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Dans quel sport d'hiver les athlètes skient en fond jusqu'à un stand de tir ?", "answer": "le biathlon", "wrong": ["le saut à ski", "le ball-trap", "le combat d'hiver"]},
+    "en": {"text": "In which winter sport do athletes ski cross-country to a shooting range?", "answer": "Biathlon", "wrong": ["Ski jumping", "Skeet shooting", "Winter combat"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quel maillot récompense le meilleur grimpeur du Tour de France ?", "answer": "le maillot à pois", "wrong": ["le maillot vert", "le maillot blanc", "le maillot jaune"]},
+    "en": {"text": "Which jersey is awarded to the best climber in the Tour de France?", "answer": "the polka-dot jersey", "wrong": ["the green jersey", "the white jersey", "the yellow jersey"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quelle ville française a accueilli les premiers Jeux olympiques d'hiver en 1924 ?", "answer": "Chamonix", "wrong": ["Albertville", "Chamrousse", "Grenoble"]},
+    "en": {"text": "Which French city hosted the first Winter Olympic Games in 1924?", "answer": "Chamonix", "wrong": ["Albertville", "Chamrousse", "Grenoble"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quel nageur américain a remporté sept médailles d'or aux Jeux olympiques de 1972 à Munich ?", "answer": "Mark Spitz", "wrong": ["Michael Phelps", "Johnny Weissmuller", "Matt Biondi"]},
+    "en": {"text": "Which American swimmer won seven gold medals at the 1972 Olympic Games in Munich?", "answer": "Mark Spitz", "wrong": ["Michael Phelps", "Johnny Weissmuller", "Matt Biondi"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Dans quelle province canadienne est né Wayne Gretzky, joueur de hockey ?", "answer": "l'Ontario", "wrong": ["la Colombie-Britannique", "le Québec", "l'Alberta"]},
+    "en": {"text": "Hockey player Wayne Gretzky was born in what Canadian province?", "answer": "Ontario", "wrong": ["British Columbia", "Quebec", "Alberta"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Quelle équipe a remporté le plus de Coupes Stanley dans la LNH ?", "answer": "les Canadiens de Montréal", "wrong": ["les Blackhawks de Chicago", "les Maple Leafs de Toronto", "les Red Wings de Détroit"]},
+    "en": {"text": "Which team has won the most Stanley Cups in the NHL?", "answer": "Montreal Canadians", "wrong": ["Chicago Blackhawks", "Toronto Maple Leafs", "Detroit Red Wings"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Pourquoi le mur vert du Fenway Park a-t-il été construit à l'origine ?", "answer": "pour empêcher de voir les matchs depuis l'extérieur du parc", "wrong": ["pour rendre les home runs plus difficiles", "pour afficher des publicités", "pour offrir des places assises supplémentaires"]},
+    "en": {"text": "Why was The Green Monster at Fenway Park was originally built?", "answer": "To prevent viewing games from outside the park.", "wrong": ["To make getting home runs harder.", "To display advertisements.", "To provide extra seating."]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Vrai ou faux : Wilt Chamberlain a marqué 100 points contre les Knicks de New York en 1962.", "answer": "vrai", "wrong": ["faux"]},
+    "en": {"text": "True or false: Wilt Chamberlain scored his infamous 100-point-game against the New York Knicks in 1962.", "answer": "true", "wrong": ["false"]}
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": {"text": "Pour quel constructeur Enzo Ferrari a-t-il d'abord couru avant de fonder sa propre marque automobile ?", "answer": "Alfa Romeo", "wrong": ["Auto Union", "Mercedes-Benz", "Bentley"]},
+    "en": {"text": "Enzo Ferrari was originally an auto racer for what manufacturer before founding his own car company?", "answer": "Alfa Romeo", "wrong": ["Auto Union", "Mercedes Benz", "Bentley"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Comment appelle-t-on l'entraînement où un boxeur combat un adversaire imaginaire ?", "answer": "le shadowboxing", "wrong": ["le boxe fictive", "le doxing", "le ghostboxing"]},
+    "en": {"text": "What is the term used when a boxer practices fighting against an imaginary opponent?", "answer": "Shadowboxing", "wrong": ["Make-believe boxing", "Doxing", "Ghostboxing"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "À quel sport Colin Montgomerie est-il associé ?", "answer": "le golf", "wrong": ["le tennis", "le snooker", "le rugby"]},
+    "en": {"text": "With which sport is Colin Montgomerie associated?", "answer": "Golf", "wrong": ["Tennis", "Snooker", "Rugby"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Lequel de ces mots n'est pas utilisé pour décrire l'allure d'un cheval ?", "answer": "la fourchette", "wrong": ["le trot", "le galop", "le petit galop"]},
+    "en": {"text": "Which of these words is NOT used to describe how a horse moves?", "answer": "Thrush", "wrong": ["Trot", "Gallop", "Canter"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel type de course tire son nom de courses entre deux églises de village ?", "answer": "le steeple-chase", "wrong": ["le marathon", "le triathlon", "le relais"]},
+    "en": {"text": "Which type of race is said to take its name from cross-country races between two village churches?", "answer": "Steeplechase", "wrong": ["Marathon", "Triathlon", "Relay"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel tournoi majeur de golf remet le Claret Jug à son vainqueur ?", "answer": "The Open Championship", "wrong": ["The Masters", "The U.S. Open", "The PGA Championship"]},
+    "en": {"text": "Which golf major presents its winner with the Claret Jug?", "answer": "The Open Championship", "wrong": ["The Masters", "The U.S. Open", "The PGA Championship"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Dans quel sport rencontre-t-on le système Cyclops ?", "answer": "le tennis", "wrong": ["le football", "le badminton", "le volley-ball"]},
+    "en": {"text": "In which sport might you encounter the Cyclops system?", "answer": "Tennis", "wrong": ["Soccer", "Badminton", "Volleyball"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel champion du monde des poids lourds a pris sa retraite en 1956 avec 49 victoires et aucune défaite ?", "answer": "Rocky Marciano", "wrong": ["Joe Louis", "Jack Dempsey", "Gene Tunney"]},
+    "en": {"text": "Which heavyweight champion retired in 1956 with a perfect record of 49 wins and no defeats?", "answer": "Rocky Marciano", "wrong": ["Joe Louis", "Jack Dempsey", "Gene Tunney"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "À quel sport est associée Gabriela Sabatini ?", "answer": "le tennis", "wrong": ["le football", "le golf", "l'athlétisme"]},
+    "en": {"text": "With what sport is Gabriela Sabatini associated?", "answer": "Tennis", "wrong": ["Soccer", "Golf", "Athletics"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Sur quelle distance court-on le steeple aux Jeux olympiques ?", "answer": "3 000 mètres", "wrong": ["1 500 mètres", "5 000 mètres", "10 000 mètres"]},
+    "en": {"text": "Over what distance is the steeplechase run in Olympic athletics?", "answer": "3,000 meters", "wrong": ["1,500 meters", "5,000 meters", "10,000 meters"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel sport de raquette tire son nom d'une demeure du Gloucestershire ?", "answer": "le badminton", "wrong": ["le squash", "le tennis", "le croquet"]},
+    "en": {"text": "Which racket sport is named after a Gloucestershire country house?", "answer": "Badminton", "wrong": ["Squash", "Tennis", "Croquet"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quelle joueuse de tennis a été suspendue deux ans après un contrôle positif à la cocaïne à Wimbledon en 2007 ?", "answer": "Martina Hingis", "wrong": ["Serena Williams", "Maria Sharapova", "Jennifer Capriati"]},
+    "en": {"text": "Which female tennis star was banned for two years after testing positive for cocaine at Wimbledon in 2007?", "answer": "Martina Hingis", "wrong": ["Serena Williams", "Maria Sharapova", "Jennifer Capriati"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "À quel sport associe-t-on « Flushing Meadows » ?", "answer": "le tennis", "wrong": ["le rugby", "le baseball", "le golf"]},
+    "en": {"text": "With which sport do you associate `Flushing Meadows`?", "answer": "Tennis", "wrong": ["Rugby", "Baseball", "Golf"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel sauteur en hauteur américain a remporté l'or olympique en 1968 avec la technique qui porte aujourd'hui son nom ?", "answer": "Dick Fosbury", "wrong": ["Dwight Stones", "Javier Sotomayor", "Valeriy Brumel"]},
+    "en": {"text": "Which American high jumper won 1968 Olympic gold using a back-first technique now named after him?", "answer": "Dick Fosbury", "wrong": ["Dwight Stones", "Javier Sotomayor", "Valeriy Brumel"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle la ceinture portée par les lutteurs de sumo ?", "answer": "un mawashi", "wrong": ["un obi", "un hakama", "un fundoshi"]},
+    "en": {"text": "What is the belt worn by sumo wrestlers called?", "answer": "Mawashi", "wrong": ["Obi", "Hakama", "Fundoshi"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "En 1988, McLaren a remporté toutes les courses de Formule 1 sauf une. Laquelle ?", "answer": "le Grand Prix d'Italie", "wrong": ["le Grand Prix du Japon", "le Grand Prix de Monaco", "le Grand Prix du Brésil"]},
+    "en": {"text": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?", "answer": "Italian Grand Prix", "wrong": ["Japanese Grand Prix", "Monaco Grand Prix", "Brazilian Grand Prix"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Quel club de football anglais est surnommé « The Tigers » ?", "answer": "Hull City", "wrong": ["Cardiff City", "Bristol City", "Manchester City"]},
+    "en": {"text": "Which English football team is nicknamed 'The Tigers'?", "answer": "Hull City", "wrong": ["Cardiff City", "Bristol City", "Manchester City"]}
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": {"text": "Vrai ou faux : en 1991, Mazda est devenu le premier constructeur automobile japonais à remporter les 24 Heures du Mans.", "answer": "vrai", "wrong": ["faux"]},
+    "en": {"text": "True or false: In 1991, Mazda became the first Japanese car manufacturer to win Le Mans.", "answer": "true", "wrong": ["false"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Quel nom de famille a été porté par trois champions du monde de Formule 1 au XXe siècle ?", "answer": "Hill", "wrong": ["Schumacher", "Hunt", "Villeneuve"]},
+    "en": {"text": "Which surname was shared by three Formula One world champions of the 20th century?", "answer": "Hill", "wrong": ["Schumacher", "Hunt", "Villeneuve"]}
+  },
+  {
+    "level": 1, "source": "quizapi",
+    "fr": { "text": "Quel sport se joue avec un ballon rond, principalement avec les pieds ?", "answer": "le football", "wrong": ["le basketball", "le tennis", "le rugby"] },
+    "en": { "text": "Which sport is played with a round ball, mainly with the feet?", "answer": "football", "wrong": ["basketball", "tennis", "rugby"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Roger Federer ?", "answer": "le tennis", "wrong": ["le badminton", "la natation", "le cyclisme"] },
+    "en": { "text": "With which sport is Roger Federer associated?", "answer": "Tennis", "wrong": ["Badminton", "Swimming", "Cycling"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport Andy Murray est-il associé ?", "answer": "le tennis", "wrong": ["le badminton", "le surf", "la course automobile"] },
+    "en": { "text": "With which sport is Andy Murray associated?", "answer": "Tennis", "wrong": ["Badminton", "Surfing", "Motor racing"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel sport est associé au trophée de la Ryder Cup ?", "answer": "le golf", "wrong": ["le tennis", "le baseball", "le rugby"] },
+    "en": { "text": "Which sport is associated with the Ryder Cup trophy?", "answer": "golf", "wrong": ["tennis", "baseball", "rugby"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle est la couleur du maillot porté par le leader du classement général du Tour de France ?", "answer": "le jaune", "wrong": ["le vert", "le blanc", "le rose"] },
+    "en": { "text": "What color is the jersey worn by the overall leader of the Tour de France?", "answer": "yellow", "wrong": ["green", "white", "pink"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel tournoi du Grand Chelem se joue sur terre battue ?", "answer": "Roland-Garros", "wrong": ["Wimbledon", "US Open", "Open d'Australie"] },
+    "en": { "text": "Which Grand Slam tennis tournament is played on clay?", "answer": "Roland Garros", "wrong": ["Wimbledon", "US Open", "Australian Open"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Qui porte le numéro 44 en Formule 1 ?", "answer": "Lewis Hamilton", "wrong": ["Esteban Ocon", "Oscar Piastri", "Valtteri Bottas"] },
+    "en": { "text": "Who wears number 44 in Formula 1?", "answer": "Lewis Hamilton", "wrong": ["Esteban Ocon", "Oscar Piastri", "Valtteri Bottas"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel pays le sumo est-il né ?", "answer": "le Japon", "wrong": ["la Chine", "la Corée du Sud", "la Mongolie"] },
+    "en": { "text": "In which country did sumo originate?", "answer": "Japan", "wrong": ["China", "South Korea", "Mongolia"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel sport utilise-t-on l'expression « ippon » ?", "answer": "le judo", "wrong": ["le karaté", "le sumo", "le taekwondo"] },
+    "en": { "text": "In which sport is the term “ippon” used?", "answer": "judo", "wrong": ["karate", "sumo", "taekwondo"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel sport utilise un ballon ovale ?", "answer": "le rugby", "wrong": ["le football", "le basket-ball", "le handball"] },
+    "en": { "text": "Which sport uses an oval ball?", "answer": "rugby", "wrong": ["football", "basketball", "handball"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Comment s'appelle le système mécanique qui permet de changer de vitesse sur un vélo ?", "answer": "un dérailleur", "wrong": ["un gripshift", "une boîte de vitesses", "un Shimano"] },
+    "en": { "text": "What is the mechanical system that lets you change gears on a bike called?", "answer": "a derailleur", "wrong": ["a gripshift", "a gearbox", "a Shimano"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel boxeur est surnommé « The Greatest » ?", "answer": "Muhammad Ali", "wrong": ["Mike Tyson", "Joe Frazier", "George Foreman"] },
+    "en": { "text": "Which boxer is nicknamed 'The Greatest'?", "answer": "Muhammad Ali", "wrong": ["Mike Tyson", "Joe Frazier", "George Foreman"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Qui est Zlatan Ibrahimović ?", "answer": "un joueur de football suédois", "wrong": ["un joueur de football serbe", "un joueur de football croate", "un joueur de football bulgare"] },
+    "en": { "text": "Who is Zlatan Ibrahimović?", "answer": "a Swedish footballer", "wrong": ["a Serbian footballer", "a Croatian footballer", "a Bulgarian footballer"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel pays se trouve le circuit automobile de Zandvoort ?", "answer": "les Pays-Bas", "wrong": ["la Belgique", "la Suisse", "la France"] },
+    "en": { "text": "In which country is the Zandvoort circuit located?", "answer": "the Netherlands", "wrong": ["Belgium", "Switzerland", "France"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel footballeur brésilien est le seul à avoir remporté trois fois la Coupe du monde ?", "answer": "Pelé", "wrong": ["Ronaldinho", "Romário", "Garrincha"] },
+    "en": { "text": "Which Brazilian footballer is the only one to have won the World Cup three times?", "answer": "Pelé", "wrong": ["Ronaldinho", "Romário", "Garrincha"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Michael Phelps, athlète le plus médaillé de l'histoire des Jeux olympiques, excellait dans quel sport ?", "answer": "la natation", "wrong": ["la gymnastique", "l'athlétisme", "l'escrime"] },
+    "en": { "text": "Michael Phelps, the most decorated athlete in Olympic history, excelled in which sport?", "answer": "swimming", "wrong": ["gymnastics", "athletics", "fencing"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel sport utilise le terme « birdie » ?", "answer": "golf", "wrong": ["cricket", "baseball", "tennis"] },
+    "en": { "text": "Which sport uses the term \"birdie\"?", "answer": "golf", "wrong": ["cricket", "baseball", "tennis"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel pays les premiers Jeux olympiques d'été modernes ont-ils eu lieu en 1896 ?", "answer": "la Grèce", "wrong": ["la France", "les États-Unis", "le Royaume-Uni"] },
+    "en": { "text": "In which country were the first modern Summer Olympics held in 1896?", "answer": "Greece", "wrong": ["France", "the United States", "the United Kingdom"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans le biathlon, quelles sont les deux disciplines combinées ?", "answer": "le ski de fond et le tir", "wrong": ["le ski alpin et le tir", "le ski de fond et le tir à l'arc", "le saut à ski et le tir"] },
+    "en": { "text": "In biathlon, which two disciplines are combined?", "answer": "cross-country skiing and shooting", "wrong": ["alpine skiing and shooting", "cross-country skiing and archery", "ski jumping and shooting"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel sport se pratique dans une piscine avec un ballon ?", "answer": "le water-polo", "wrong": ["la plongée", "le saut", "la natation synchronisée"] },
+    "en": { "text": "What sport is played in a swimming pool with a ball?", "answer": "water polo", "wrong": ["diving", "a jump", "synchronised swimming"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel sport réussit-on un « slam dunk » ?", "answer": "le basket-ball", "wrong": ["le rugby", "le baseball", "le handball"] },
+    "en": { "text": "In which sport do you pull off a slam dunk?", "answer": "basketball", "wrong": ["rugby", "baseball", "handball"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Combien d'anneaux entrelacés figurent sur le drapeau olympique ?", "answer": "5", "wrong": ["4", "6", "8"] },
+    "en": { "text": "How many interlocking rings appear on the Olympic flag?", "answer": "5", "wrong": ["4", "6", "8"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Qui a remporté la Coupe du monde de football en 2022 ?", "answer": "l'Argentine", "wrong": ["l'Algérie", "le Congo", "le Sri Lanka"] },
+    "en": { "text": "Who won the 2022 FIFA World Cup?", "answer": "Argentina", "wrong": ["Algeria", "Congo", "Sri Lanka"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans quel sport utilise-t-on une raquette et un volant ?", "answer": "badminton", "wrong": ["tennis", "squash", "ping-pong"] },
+    "en": { "text": "In which sport is a racket and a shuttlecock used?", "answer": "badminton", "wrong": ["tennis", "squash", "ping-pong"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel club de football a remporté la Ligue 1 lors de la saison 2021-2022 ?", "answer": "le PSG", "wrong": ["le LOSC", "l'OM", "les Girondins"] },
+    "en": { "text": "Which football club won Ligue 1 in the 2021-2022 season?", "answer": "PSG", "wrong": ["LOSC", "OM", "Girondins"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Sur une cible de fléchettes, quel chiffre est directement en face du 1 ?", "answer": "19", "wrong": ["20", "12", "15"] },
+    "en": { "text": "On a dartboard, what number is directly opposite No. 1?", "answer": "19", "wrong": ["20", "12", "15"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : Roger Federer est un célèbre footballeur.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Roger Federer is a famous soccer player.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel sport utilise les termes « love », « deuce », « volley » et « match » ?", "answer": "le tennis", "wrong": ["le cricket", "le basket-ball", "le curling"] },
+    "en": { "text": "What sport features the terms love, deuce, match and volley?", "answer": "Tennis", "wrong": ["Cricket", "Basketball", "Curling"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Comment s'appelle le bâton utilisé pour frapper la bille blanche au billard ?", "answer": "la queue", "wrong": ["la raquette", "la batte", "le maillet"] },
+    "en": { "text": "What is the name of the \"tool\" used to hit the white ball in snooker or billiards?", "answer": "Cue", "wrong": ["Racquet", "Bat", "Mallet"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle sélection nationale a remporté l'Euro 2016 de football ?", "answer": "le Portugal", "wrong": ["la France", "l'Allemagne", "l'Angleterre"] },
+    "en": { "text": "What national team won the 2016 edition of UEFA European Championship?", "answer": "Portugal", "wrong": ["France", "Germany", "England"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel pays a remporté la Coupe du monde 2018, organisée en Russie ?", "answer": "la France", "wrong": ["la Croatie", "la Belgique", "l'Angleterre"] },
+    "en": { "text": "Which country won the 2018 FIFA World Cup hosted in Russia?", "answer": "France", "wrong": ["Croatia", "Belgium", "England"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle équipe a remporté la Coupe du monde de football 2014 au Brésil ?", "answer": "l'Allemagne", "wrong": ["l'Argentine", "le Brésil", "les Pays-Bas"] },
+    "en": { "text": "Which team won 2014 FIFA World Cup in Brazil?", "answer": "Germany", "wrong": ["Argentina", "Brazil", "Netherlands"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Edson Arantes do Nascimento est le nom complet de quel footballeur légendaire ?", "answer": "Pelé", "wrong": ["Romário", "Zico", "Ronaldinho"] },
+    "en": { "text": "Edson Arantes do Nascimento is the full name of which legendary football player?", "answer": "Pelé", "wrong": ["Romário", "Zico", "Ronaldinho"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Combien de joueurs compte une équipe de football sur le terrain ?", "answer": "11", "wrong": ["10", "9", "8"] },
+    "en": { "text": "How many players are there in an association football/soccer team?", "answer": "11", "wrong": ["10", "9", "8"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel pays a accueilli la Coupe du monde de football en 2006 ?", "answer": "l'Allemagne", "wrong": ["le Royaume-Uni", "le Brésil", "l'Afrique du Sud"] },
+    "en": { "text": "Which nation hosted the FIFA World Cup in 2006?", "answer": "Germany", "wrong": ["United Kingdom", "Brazil", "South Africa"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Combien de joueurs au total sont sur le terrain en même temps lors d'un match de football ?", "answer": "22", "wrong": ["20", "24", "26"] },
+    "en": { "text": "How many soccer players should be on the field at the same time?", "answer": "22", "wrong": ["20", "24", "26"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel est le nom du stade de Manchester United ?", "answer": "Old Trafford", "wrong": ["Anfield", "City of Manchester Stadium", "St James' Park"] },
+    "en": { "text": "What is the name of Manchester United's home stadium?", "answer": "Old Trafford", "wrong": ["Anfield", "City of Manchester Stadium", "St James Park"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel pays a organisé la Coupe du monde de football 2018 ?", "answer": "la Russie", "wrong": ["l'Allemagne", "les États-Unis", "l'Arabie saoudite"] },
+    "en": { "text": "Which country hosted the 2018 FIFA World Cup?", "answer": "Russia", "wrong": ["Germany", "United States", "Saudi Arabia"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Qui est surnommé « le Maestro » sur le circuit masculin de tennis ?", "answer": "Roger Federer", "wrong": ["Bill Tilden", "Boris Becker", "Pete Sampras"] },
+    "en": { "text": "Who is often called \"the Maestro\" in the men's tennis circuit?", "answer": "Roger Federer", "wrong": ["Bill Tilden", "Boris Becker", "Pete Sampras"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel pays a accueilli la Coupe du monde de football de 2022 ?", "answer": "le Qatar", "wrong": ["les États-Unis", "le Japon", "la Suisse"] },
+    "en": { "text": "Which country hosted the 2022 FIFA World Cup?", "answer": "Qatar", "wrong": ["USA", "Japan", "Switzerland"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Dans quel pays se sont déroulés les Jeux olympiques d'hiver de 2014, à Sotchi ?", "answer": "la Russie", "wrong": ["la Corée du Sud", "la Norvège", "le Canada"] },
+    "en": { "text": "In what country were the 2014 Winter Olympics held in the town of Sochi?", "answer": "Russia", "wrong": ["South Korea", "Norway", "Canada"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Lequel de ces sports ne fait pas partie du triathlon ?", "answer": "l'équitation", "wrong": ["le cyclisme", "la natation", "la course à pied"] },
+    "en": { "text": "Which of the following sports is not part of the triathlon?", "answer": "Horse-Riding", "wrong": ["Cycling", "Swimming", "Running"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle est la ceinture la plus haute au taekwondo ?", "answer": "le noir", "wrong": ["le blanc", "le rouge", "le vert"] },
+    "en": { "text": "What is the highest belt you can get in Taekwondo?", "answer": "Black", "wrong": ["White", "Red", "Green"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle mode de fitness des années 1980 a popularisé les couleurs fluo, le lycra et les jambières ?", "answer": "l'aérobic", "wrong": ["le grunge", "le punk", "le preppy"] },
+    "en": { "text": "Which 1980s fitness craze popularised neon colours, spandex and leg warmers?", "answer": "Aerobics", "wrong": ["Grunge", "Punk", "Preppy"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel constructeur automobile fabrique la Passat ?", "answer": "Volkswagen", "wrong": ["Aston Martin", "Bugatti", "Audi"] },
+    "en": { "text": "Which car manufacturer makes the Passat?", "answer": "Volkswagen", "wrong": ["Aston Martin", "Bugatti", "Audi"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces modèles de voiture est fabriqué par Fiat ?", "answer": "la 500", "wrong": ["la Camry", "la Phantom", "la Clio"] },
+    "en": { "text": "Which of these is a model of car made by Fiat?", "answer": "500", "wrong": ["Camry", "Phantom", "Clio"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le 100 m papillon et le 100 m nage libre sont deux épreuves de quel sport olympique ?", "answer": "la natation", "wrong": ["l'athlétisme", "la gymnastique", "le patinage artistique"] },
+    "en": { "text": "The 100-meter butterfly and 100-meter freestyle are both events in what Olympic sport?", "answer": "Swimming", "wrong": ["Track and Field", "Gymnastics", "Figure Skating"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle marque d'articles de sport a pour logo trois bandes ?", "answer": "Adidas", "wrong": ["Reebok", "Puma", "Nike"] },
+    "en": { "text": "Which sportswear company uses three stripes as its logo?", "answer": "Adidas", "wrong": ["Reebok", "Puma", "Nike"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport associe-t-on les 24 Heures du Mans ?", "answer": "le sport automobile", "wrong": ["le football américain", "le hockey sur glace", "le hippisme"] },
+    "en": { "text": "What sport would you associate with Le Mans 24 Hours?", "answer": "Motorsports", "wrong": ["American Football", "Ice Hockey", "Horse Racing"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport associe-t-on le Tour de France ?", "answer": "le cyclisme", "wrong": ["le football américain", "le cricket", "le tennis"] },
+    "en": { "text": "What sport would you associate with The Tour de France?", "answer": "Cycling", "wrong": ["American Football", "Cricket", "Tennis"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Michael Schumacher ?", "answer": "la course automobile", "wrong": ["le hockey", "l'athlétisme", "le tennis de table"] },
+    "en": { "text": "With which sport is Michael Schumacher associated?", "answer": "Motor racing", "wrong": ["Hockey", "Track and field", "Table tennis"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Usain Bolt ?", "answer": "l'athlétisme", "wrong": ["le snooker", "le sport automobile", "le hockey sur glace"] },
+    "en": { "text": "With which sport is Usain Bolt associated?", "answer": "Athletics", "wrong": ["Snooker", "Motor racing", "Ice Hockey"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Lance Armstrong ?", "answer": "Le cyclisme", "wrong": ["Le cricket", "La gymnastique", "Le hockey sur glace"] },
+    "en": { "text": "With which sport is Lance Armstrong associated?", "answer": "Cycling", "wrong": ["Cricket", "Gymnastics", "Ice hockey"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle épreuve d'athlétisme consiste en un bond, un pas et un saut ?", "answer": "le triple saut", "wrong": ["le saut en longueur", "le saut en hauteur", "le saut à la perche"] },
+    "en": { "text": "Which athletics event consists of a hop, a step and a jump?", "answer": "Triple jump", "wrong": ["Long jump", "High jump", "Pole vault"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces sports se joue avec une raquette ?", "answer": "le squash", "wrong": ["le rugby", "le baseball", "le basket-ball"] },
+    "en": { "text": "Which of these sports requires a racket?", "answer": "Squash", "wrong": ["Rugby", "Baseball", "Basketball"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Muhammad Ali ?", "answer": "la boxe", "wrong": ["le rugby", "le cricket", "le football"] },
+    "en": { "text": "With which sport is Muhammad Ali associated?", "answer": "Boxing", "wrong": ["Rugby", "Cricket", "Football"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport est célèbre à Wimbledon ?", "answer": "le tennis", "wrong": ["le football", "le hockey sur glace", "le cricket"] },
+    "en": { "text": "What sport is famously played at Wimbledon?", "answer": "Tennis", "wrong": ["Football", "Ice hockey", "Cricket"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle épreuve olympique consiste à lancer une sorte de lance le plus loin possible ?", "answer": "le javelot", "wrong": ["le lancer du poids", "le lancer du disque", "le lancer du marteau"] },
+    "en": { "text": "Which Olympic sport involves throwing a spear?", "answer": "Javelin", "wrong": ["Shot put", "Discus", "Hammer throw"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays a accueilli les Jeux olympiques d'été de 2004 ?", "answer": "la Grèce", "wrong": ["l'Australie", "la Chine", "l'Italie"] },
+    "en": { "text": "Which country hosted the 2004 Summer Olympics?", "answer": "Greece", "wrong": ["Australia", "China", "Italy"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport utilise les mots « égalité » et « avantage » pour compter les points ?", "answer": "le tennis", "wrong": ["le rugby", "le golf", "le polo"] },
+    "en": { "text": "Which sport keeps track of the score with the words \"deuce\" and \"advantage\"?", "answer": "Tennis", "wrong": ["Rugby", "Golf", "Polo"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport Michael Phelps est-il associé ?", "answer": "la natation", "wrong": ["le patinage artistique", "l'athlétisme", "la boxe"] },
+    "en": { "text": "With which sport is Michael Phelps associated?", "answer": "Swimming", "wrong": ["Figure skating", "Track and field", "Boxing"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Serena Williams ?", "answer": "le tennis", "wrong": ["le football", "le tennis de table", "la course automobile"] },
+    "en": { "text": "With which sport is Serena Williams associated?", "answer": "Tennis", "wrong": ["Football", "Table tennis", "Motor Racing"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Combien d'anneaux compte le drapeau olympique ?", "answer": "cinq", "wrong": ["trois", "quatre", "six"] },
+    "en": { "text": "Of how many rings does the Olympic Flag consist?", "answer": "5", "wrong": ["3", "4", "6"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel baron français a fondé les Jeux olympiques modernes ?", "answer": "Pierre de Coubertin", "wrong": ["Avery Brundage", "Demetrios Vikelas", "Henri de Baillet-Latour"] },
+    "en": { "text": "Which French baron founded the modern Olympic Games?", "answer": "Pierre de Coubertin", "wrong": ["Avery Brundage", "Demetrios Vikelas", "Henri de Baillet-Latour"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel sport est associé John McEnroe ?", "answer": "le tennis", "wrong": ["le snooker", "le hockey", "le cyclisme"] },
+    "en": { "text": "With which sport is John McEnroe associated?", "answer": "Tennis", "wrong": ["Snooker", "Hockey", "Cycling"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces événements est une compétition de sport automobile ?", "answer": "le Grand Prix de Formule 1", "wrong": ["la Coupe du monde de football", "la Coupe d'Afrique des nations", "la Coupe Hopman"] },
+    "en": { "text": "Which of these is a Motorsports competition?", "answer": "the F1 Grand Prix", "wrong": ["the FIFA World Cup", "the Africa Cup of Nations", "the Hopman Cup"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Billie Jean King ?", "answer": "le tennis", "wrong": ["le volley-ball", "le cyclisme", "le badminton"] },
+    "en": { "text": "With which sport is Billie Jean King associated?", "answer": "Tennis", "wrong": ["Volleyball", "Cycling", "Badminton"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel sport l'Écosse est-elle considérée comme le berceau ?", "answer": "le golf", "wrong": ["le cricket", "le rugby", "le tennis"] },
+    "en": { "text": "What sport is Scotland widely considered to be the home of?", "answer": "Golf", "wrong": ["Cricket", "Rugby", "Tennis"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel accessoire n'est PAS utilisé en gymnastique rythmique ?", "answer": "le pied-de-biche", "wrong": ["la corde", "le cerceau", "le ruban"] },
+    "en": { "text": "Which item is NOT used for rhythmic gymnastics?", "answer": "Crowbar", "wrong": ["Rope", "Hoop", "Ribbon"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel sport Steffi Graf est-elle associée ?", "answer": "le tennis", "wrong": ["le badminton", "le cyclisme", "le basket-ball"] },
+    "en": { "text": "With which sport is Steffi Graf associated?", "answer": "Tennis", "wrong": ["Badminton", "Cycling", "Basketball"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces arts martiaux est japonais ?", "answer": "le karaté", "wrong": ["le hapkido", "le taekwondo", "le muay-thaï"] },
+    "en": { "text": "Which of these is a Japanese martial art?", "answer": "Karate", "wrong": ["Hapkido", "Taekwondo", "Muay Thai"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport se joue à Roland-Garros ?", "answer": "le tennis", "wrong": ["le cricket", "le hockey sur glace", "le football"] },
+    "en": { "text": "Which sport is played at Roland-Garros?", "answer": "Tennis", "wrong": ["Cricket", "Ice Hockey", "Soccer"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Ayrton Senna ?", "answer": "la course automobile", "wrong": ["l'athlétisme", "l'aviron", "le baseball"] },
+    "en": { "text": "With which sport is Ayrton Senna associated?", "answer": "Motor racing", "wrong": ["Track and field", "Rowing", "Baseball"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport se joue lors de la Ryder Cup ?", "answer": "le golf", "wrong": ["le hockey sur glace", "le cricket", "la voile"] },
+    "en": { "text": "Which sport is played at The Ryder Cup?", "answer": "Golf", "wrong": ["Ice Hockey", "Cricket", "Sailing"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport se joue au PGA américain ?", "answer": "le golf", "wrong": ["la voile", "le tennis", "l'athlétisme"] },
+    "en": { "text": "Which sport is played at The US PGA?", "answer": "Golf", "wrong": ["Sailing", "Tennis", "Athletics"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de sport est le muay-thaï, très populaire en Asie ?", "answer": "un art martial", "wrong": ["un sport nautique", "un sport de raquette", "un jeu de balle"] },
+    "en": { "text": "What type of sport is muay thai, a popular sport in Asia?", "answer": "a martial art", "wrong": ["a watersport", "a racquet sport", "a ball game"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel boxeur a pris sa retraite avec un bilan parfait de 50 combats gagnés et aucune défaite ?", "answer": "Floyd Mayweather", "wrong": ["Rocky Marciano", "Joe Calzaghe", "Ricardo Lopez"] },
+    "en": { "text": "Which boxer retired from professional boxing with a perfect 50-0 record?", "answer": "Floyd Mayweather", "wrong": ["Rocky Marciano", "Joe Calzaghe", "Ricardo Lopez"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces événements est un tournoi de tennis ?", "answer": "Wimbledon", "wrong": ["PGA des États-Unis", "Coupe des Présidents", "24 Heures du Mans"] },
+    "en": { "text": "Which of these is a competition in Tennis?", "answer": "Wimbledon", "wrong": ["The US PGA", "The Presidents Cup", "Le Mans 24 Hours"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Monica Seles ?", "answer": "le tennis", "wrong": ["les courses automobiles", "la natation", "le tennis de table"] },
+    "en": { "text": "With which sport is Monica Seles associated?", "answer": "Tennis", "wrong": ["Motor Racing", "Swimming", "Table tennis"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "En Formule 1, que signifie le drapeau noir agité par les commissaires ?", "answer": "un pilote a été disqualifié", "wrong": ["la course est gagnée", "un pilote est mort", "le tour le plus rapide a été réalisé"] },
+    "en": { "text": "In Formula One what does it mean when they are waving a black flag?", "answer": "a Driver Has Been Disqualified", "wrong": ["the Race Has Been Won", "a Driver Has Died", "the Fastest Lap Has Been Set"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport est associé à Chris Evert Lloyd ?", "answer": "le tennis", "wrong": ["le football", "le badminton", "le volley-ball"] },
+    "en": { "text": "With which sport is Chris Evert Lloyd identified?", "answer": "Tennis", "wrong": ["Soccer", "Badminton", "Volleyball"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Rod Laver ?", "answer": "le tennis", "wrong": ["le baseball", "la gymnastique", "le ski"] },
+    "en": { "text": "With which sport is Rod Laver associated?", "answer": "Tennis", "wrong": ["Baseball", "Gymnastics", "Skiing"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Entré aux Jeux olympiques, quel est le sport collectif aquatique « par excellence » ?", "answer": "le water-polo", "wrong": ["le fistball", "l'ultimate", "le triathlon"] },
+    "en": { "text": "Admitted to the Olympic Games, which team water sport is the quintessential one?", "answer": "water polo", "wrong": ["fistball", "ultimate", "triathlon"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Au rugby, à quel poste est attribué le numéro 11 ?", "answer": "ailier gauche", "wrong": ["premier centre", "arrière", "ouvreur"] },
+    "en": { "text": "In rugby, which position wears the number 11?", "answer": "left wing", "wrong": ["first centre", "fullback", "fly-half"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "À quelle fréquence la Coupe du monde de rugby à XV est-elle organisée ?", "answer": "tous les 4 ans", "wrong": ["tous les 3 ans", "tous les 5 ans", "tous les 6 ans"] },
+    "en": { "text": "How often is the Rugby World Cup held?", "answer": "every 4 years", "wrong": ["every 3 years", "every 5 years", "every 6 years"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle est la distance officielle d'un marathon, en course à pied ?", "answer": "42,195 km", "wrong": ["21 km", "40 km", "37,42 km"] },
+    "en": { "text": "What is the official distance of a marathon, in running?", "answer": "42.195 km", "wrong": ["21 km", "40 km", "37.42 km"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Qui était le sélectionneur de l'équipe de France à la Coupe du monde 2010 ?", "answer": "Raymond Domenech", "wrong": ["Didier Deschamps", "Aimé Jacquet", "Michel Hidalgo"] },
+    "en": { "text": "Who was France's national team coach at the 2010 World Cup?", "answer": "Raymond Domenech", "wrong": ["Didier Deschamps", "Aimé Jacquet", "Michel Hidalgo"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle est la durée d'une mi-temps dans un match de rugby à XV ?", "answer": "40 minutes", "wrong": ["30 minutes", "35 minutes", "45 minutes"] },
+    "en": { "text": "How long is one half of a rugby union match?", "answer": "40 minutes", "wrong": ["30 minutes", "35 minutes", "45 minutes"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quelle ville du Texas évolue l'équipe de NBA des Spurs où Tony Parker a joué l'essentiel de sa carrière ?", "answer": "San Antonio", "wrong": ["Dallas", "Houston", "Austin"] },
+    "en": { "text": "In which Texas city do the NBA's Spurs play, the team where Tony Parker spent most of his career?", "answer": "San Antonio", "wrong": ["Dallas", "Houston", "Austin"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quel pays d'Amérique du Sud la première Coupe du monde de football fut-elle organisée en 1930 ?", "answer": "l'Uruguay", "wrong": ["l'Argentine", "le Brésil", "la Bolivie"] },
+    "en": { "text": "In which South American country was the first football World Cup held in 1930?", "answer": "Uruguay", "wrong": ["Argentina", "Brazil", "Bolivia"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quel sport Michael Chang excellait-il ?", "answer": "le tennis", "wrong": ["le rugby", "le golf", "le basket-ball"] },
+    "en": { "text": "In which sport did Michael Chang excel?", "answer": "tennis", "wrong": ["rugby", "golf", "basketball"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Dans quelle ville se dispute l'Open d'Australie, premier tournoi du Grand Chelem de la saison de tennis ?", "answer": "Melbourne", "wrong": ["Sydney", "Brisbane", "Perth"] },
+    "en": { "text": "In which city is the Australian Open played, the first Grand Slam tournament of the tennis season?", "answer": "Melbourne", "wrong": ["Sydney", "Brisbane", "Perth"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel club de football est surnommé « Les Merengues » ?", "answer": "Real Madrid", "wrong": ["FC Barcelone", "Atlético Madrid", "Valence CF"] },
+    "en": { "text": "Which football club is nicknamed \"Los Merengues\"?", "answer": "Real Madrid", "wrong": ["FC Barcelona", "Atlético Madrid", "Valencia CF"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle nation a remporté le plus de titres en Coupe du monde de rugby ?", "answer": "l'Afrique du Sud", "wrong": ["la Nouvelle-Zélande", "l'Angleterre", "l'Australie"] },
+    "en": { "text": "Which nation has won the most Rugby World Cup titles?", "answer": "South Africa", "wrong": ["New Zealand", "England", "Australia"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Dans quel pays se sont déroulés les Jeux olympiques d'été de 1992 ?", "answer": "l'Espagne", "wrong": ["la Russie", "la Corée", "les États-Unis"] },
+    "en": { "text": "In which country was the 1992 Summer Olympics Games held?", "answer": "Spain", "wrong": ["Russia", "Korea", "USA"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel joueur NBA a été élu MVP pour la saison 1999-2000 ?", "answer": "Shaquille O'Neal", "wrong": ["Allen Iverson", "Kobe Bryant", "Paul Pierce"] },
+    "en": { "text": "Which NBA player won Most Valuable Player for the 1999-2000 season?", "answer": "Shaquille O'Neal", "wrong": ["Allen Iverson", "Kobe Bryant", "Paul Pierce"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Qui a remporté le championnat du monde de Formule 1 en 2016 ?", "answer": "Nico Rosberg", "wrong": ["Lewis Hamilton", "Max Verstappen", "Kimi Räikkönen"] },
+    "en": { "text": "Who won the 2016 Formula 1 World Driver's Championship?", "answer": "Nico Rosberg", "wrong": ["Lewis Hamilton", "Max Verstappen", "Kimi Raikkonen"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Qui a remporté la Ligue des champions de l'UEFA en 2016 ?", "answer": "Real Madrid", "wrong": ["Bayern de Munich", "Atlético de Madrid", "Manchester City"] },
+    "en": { "text": "Who won the UEFA Champions League in 2016?", "answer": "Real Madrid C.F.", "wrong": ["FC Bayern Munich", "Atletico Madrid", "Manchester City F.C."] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel a été le score final du match Brésil-Allemagne de la Coupe du monde 2014 ?", "answer": "1-7", "wrong": ["1-5", "1-6", "2-6"] },
+    "en": { "text": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?", "answer": "1-7", "wrong": ["1-5", "1-6", "2-6"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "De quel pays vient le kabaddi, sport de contact où l'on plaque l'adversaire ?", "answer": "l'Inde", "wrong": ["l'Australie", "la Turquie", "le Cambodge"] },
+    "en": { "text": "Which country did Kabaddi, a contact sport involving tackling, originate from?", "answer": "India", "wrong": ["Australia", "Turkey", "Cambodia"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le footballeur Cristiano Ronaldo a ouvert un musée consacré à lui-même.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Soccer player Cristiano Ronaldo opened a museum dedicated to himself.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : au football, un corner est la reprise du jeu après un but.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: In association football, or soccer, a corner kick is when the game restarts after someone scores a goal.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel pays a accueilli les Jeux olympiques d'été de 2020 ?", "answer": "le Japon", "wrong": ["la Chine", "l'Australie", "l'Allemagne"] },
+    "en": { "text": "Which country hosted the 2020 Summer Olympics?", "answer": "Japan", "wrong": ["China", "Australia", "Germany"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quelle équipe a remporté le championnat NBA de la saison 2015-2016 ?", "answer": "les Cavaliers de Cleveland", "wrong": ["les Warriors de Golden State", "les Raptors de Toronto", "les Thunder d'Oklahoma City"] },
+    "en": { "text": "Which team was the 2015-2016 NBA Champions?", "answer": "Cleveland Cavaliers", "wrong": ["Golden State Warriors", "Toronto Raptors", "Oklahoma City Thunders"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "La chanson « Three Lions » des Lightning Seeds a été écrite pour quel grand événement de football en 1996 ?", "answer": "l'Euro", "wrong": ["la Coupe du monde", "la Ligue des champions", "la Coupe des confédérations"] },
+    "en": { "text": "The song \"Three Lions\" by the Lightning Seeds was made for which major football event in 1996?", "answer": "European Championships", "wrong": ["World Cup", "Champions League", "Confederations Cup"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel pays a accueilli les Jeux olympiques d'hiver de 2014 ?", "answer": "la Russie", "wrong": ["le Canada", "les États-Unis", "l'Allemagne"] },
+    "en": { "text": "What country hosted the 2014 Winter Olympics?", "answer": "Russia", "wrong": ["Canada", "United States", "Germany"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Qui a remporté la Ligue des champions de l'UEFA en 2017 ?", "answer": "le Real Madrid", "wrong": ["l'Atlético de Madrid", "l'AS Monaco", "la Juventus"] },
+    "en": { "text": "Who won the UEFA Champions League in 2017?", "answer": "Real Madrid C.F.", "wrong": ["Atletico Madrid", "AS Monaco FC", "Juventus F.C."] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel joueur a donné un coup de kung-fu à un supporter de Crystal Palace en janvier 1995 ?", "answer": "Eric Cantona", "wrong": ["David Seaman", "Ashley Cole", "Mark Hughes"] },
+    "en": { "text": "Which player \"kung-fu kicked\" a Crystal Palace fan in January 1995?", "answer": "Eric Cantona", "wrong": ["David Seamen", "Ashley Cole", "Mark Hughes"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Lequel de ces tournois du Grand Chelem de tennis a lieu en dernier dans l'année ?", "answer": "l'US Open", "wrong": ["Roland-Garros", "Wimbledon", "l'Open d'Australie"] },
+    "en": { "text": "Which of the following Grand Slam tennis tournaments occurs LAST?", "answer": "US Open", "wrong": ["French Open", "Wimbledon", "Australian Open"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel club a remporté la Ligue des champions en 1999 ?", "answer": "Manchester United", "wrong": ["Barcelone", "Bayern Munich", "Liverpool"] },
+    "en": { "text": "Who won the \"Champions League\" in 1999?", "answer": "Manchester United", "wrong": ["Barcelona", "Bayern Munich", "Liverpool"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Le stade Etihad accueille les matchs de quel club ?", "answer": "Manchester City", "wrong": ["Manchester United", "Arsenal", "Blackpool"] },
+    "en": { "text": "Etihad Stadium is the home stadium for which team?", "answer": "Manchester City", "wrong": ["Manchester United", "Arsenal", "Blackpool"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le tennis s'appelait autrefois « racquetball ».", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Tennis was once known as Racquetball.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel club a remporté la Premier League 2015-2016 au terme d'une saison de conte de fées ?", "answer": "Leicester City", "wrong": ["Tottenham Hotspur", "Watford", "Stoke City"] },
+    "en": { "text": "Who won the premier league title in the 2015-2016 season following a fairy tale run?", "answer": "Leicester City", "wrong": ["Tottenham Hotspur", "Watford", "Stoke City"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Contre quelle équipe l'Angleterre a-t-elle remporté la finale de la Coupe du monde 1966 ?", "answer": "l'Allemagne de l'Ouest", "wrong": ["l'Union soviétique", "le Portugal", "le Brésil"] },
+    "en": { "text": "What team did England beat to win in the 1966 World Cup final?", "answer": "West Germany", "wrong": ["Soviet Union", "Portugal", "Brazil"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel club de football anglais est surnommé « The Foxes » ?", "answer": "Leicester City", "wrong": ["Northampton Town", "Bradford City", "West Bromwich Albion"] },
+    "en": { "text": "Which English football club has the nickname 'The Foxes'?", "answer": "Leicester City", "wrong": ["Northampton Town", "Bradford City", "West Bromwich Albion"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel pilote de Formule 1 était surnommé « le Professeur » ?", "answer": "Alain Prost", "wrong": ["Ayrton Senna", "Niki Lauda", "Emerson Fittipaldi"] },
+    "en": { "text": "Which Formula One driver was nicknamed 'The Professor'?", "answer": "Alain Prost", "wrong": ["Ayrton Senna", "Niki Lauda", "Emerson Fittipaldi"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel Afro-Américain a contribué à intégrer la Ligue majeure de baseball ?", "answer": "Jackie Robinson", "wrong": ["Curt Flood", "Roy Campanella", "Satchel Paige"] },
+    "en": { "text": "Which African American is in part responsible for integrating Major League baseball?", "answer": "Jackie Robinson", "wrong": ["Curt Flood", "Roy Campanella", "Satchell Paige"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Où se sont déroulvà les Jeux olympiques de 1980 ?", "answer": "Moscou", "wrong": ["Barcelone", "Tokyo", "Los Angeles"] },
+    "en": { "text": "Where was the Games of the XXII Olympiad held?", "answer": "Moscow", "wrong": ["Barcelona", "Tokyo", "Los Angeles"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Marilyn Monroe a épousé quel célèbre voltigeur des Yankees de New York ?", "answer": "Joe DiMaggio", "wrong": ["Tino Martinez", "Babe Ruth", "Mason Williams"] },
+    "en": { "text": "Which famous New York Yankees outfielder did Marilyn Monroe marry?", "answer": "Joe DiMaggio", "wrong": ["Tino Martinez", "Babe Ruth", "Mason Williams"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quelle marque de voitures de sport est suédoise ?", "answer": "Koenigsegg", "wrong": ["Bugatti", "Lamborghini", "McLaren"] },
+    "en": { "text": "Which supercar company is from Sweden?", "answer": "Koenigsegg", "wrong": ["Bugatti", "Lamborghini", "McLaren"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quelle entreprise japonaise est le premier constructeur mondial de motos ?", "answer": "Honda", "wrong": ["Yamaha", "Suzuki", "Kawasaki"] },
+    "en": { "text": "Which Japanese company is the world's largest manufacturer of motorcycles?", "answer": "Honda", "wrong": ["Yamaha", "Suzuki", "Kawasaki"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Manny Pacquiao ?", "answer": "la boxe", "wrong": ["le cricket", "le rugby à XV", "le hockey sur glace"] },
+    "en": { "text": "With which sport is Manny Pacquiao associated?", "answer": "Boxing", "wrong": ["Cricket", "Rugby Union", "Ice Hockey"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Sur quoi pose-t-on la balle de golf au début du jeu ?", "answer": "le tee", "wrong": ["l'enclume", "le stand", "le chapiteau"] },
+    "en": { "text": "Where is the golf ball rested at the start of the game?", "answer": "Tee", "wrong": ["Anvil", "Stall", "Marquee"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel sport utilise-t-on les mots « birdie », « eagle » et « bogey » ?", "answer": "le golf", "wrong": ["le volley-ball", "le cricket", "le triathlon"] },
+    "en": { "text": "In which sport do we use the words \"Birdie\", \"Eagle\" and \"Bogey\"?", "answer": "Golf", "wrong": ["Volleyball", "Cricket", "Triathlon"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport Jack Nicklaus est-il associé ?", "answer": "le golf", "wrong": ["le tennis", "le cricket", "le rugby"] },
+    "en": { "text": "With what sport is Jack Nicklaus associated?", "answer": "Golf", "wrong": ["Tennis", "Cricket", "Rugby"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quelle couleur est la boule numéro 8 au billard américain ?", "answer": "le noir", "wrong": ["le blanc", "le rouge", "le jaune"] },
+    "en": { "text": "What color is the 8 ball in pool?", "answer": "Black", "wrong": ["White", "Red", "Yellow"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle ville a accueilli les Jeux olympiques d'hiver de 1984 ?", "answer": "Sarajevo", "wrong": ["Lake Placid", "Calgary", "Sapporo"] },
+    "en": { "text": "Which city hosted the 1984 Winter Olympics?", "answer": "Sarajevo", "wrong": ["Lake Placid", "Calgary", "Sapporo"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Jesse Owens ?", "answer": "l'athlétisme", "wrong": ["le volley-ball", "le cricket", "le cyclisme"] },
+    "en": { "text": "With which sport is Jesse Owens associated?", "answer": "Athletics", "wrong": ["Volleyball", "Cricket", "Cycling"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport se pratique au Masters ?", "answer": "le golf", "wrong": ["le cyclisme", "le football américain", "le football"] },
+    "en": { "text": "Which sport is played at The Masters?", "answer": "Golf", "wrong": ["Cycling", "American Football", "Soccer"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel boxeur fut le seul à battre Mohamed Ali, en 1980 ?", "answer": "Larry Holmes", "wrong": ["George Foreman", "Mike Tyson", "Sugar Ray Robinson"] },
+    "en": { "text": "Which boxer was the only man to stop Muhammad Ali, in 1980?", "answer": "Larry Holmes", "wrong": ["George Foreman", "Mike Tyson", "Sugar Ray Robinson"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Depuis 1987, quel circuit accueille le Grand Prix de Grande-Bretagne ?", "answer": "Silverstone", "wrong": ["Brands Hatch", "Donington Park", "Snetterton"] },
+    "en": { "text": "Since 1987, which circuit has hosted the British Grand Prix?", "answer": "Silverstone", "wrong": ["Brands Hatch", "Donington Park", "Snetterton"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport de glisse sur les vagues a fait ses débuts aux Jeux olympiques de Tokyo en 2021 ?", "answer": "le surf", "wrong": ["le skateboard", "l'escalade sportive", "le karaté"] },
+    "en": { "text": "Which wave-riding sport made its Olympic debut at the Tokyo Games in 2021?", "answer": "Surfing", "wrong": ["Skateboarding", "Sport climbing", "Karate"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Contre qui Muhammad Ali a-t-il combattu lors du « Rumble in the Jungle » en 1974 ?", "answer": "George Foreman", "wrong": ["Joe Frazier", "Ken Norton", "Sonny Liston"] },
+    "en": { "text": "Who did Muhammad Ali fight in the 1974 'Rumble in the Jungle'?", "answer": "George Foreman", "wrong": ["Joe Frazier", "Ken Norton", "Sonny Liston"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays a accueilli les Jeux olympiques d'été de 1992 ?", "answer": "l'Espagne", "wrong": ["l'Italie", "les États-Unis", "le Japon"] },
+    "en": { "text": "Which country hosted the 1992 Summer Olympics?", "answer": "Spain", "wrong": ["Italy", "United States", "Japan"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Pourquoi Mike Tyson a-t-il été condamné par la commission de boxe à une amende de 3 millions de dollars en 1997 ?", "answer": "un coup de dent à l'oreille d'un adversaire", "wrong": ["un contrôle antidopage positif", "un contrôle positif à la cocaïne", "des matchs truqués"] },
+    "en": { "text": "Why was Mike Tyson fined $3 million by the boxing association in 1997?", "answer": "He bit off an opponent's ear", "wrong": ["He was found to be doping", "He had cocaine detected during a drugs test", "Match fixing"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel club de golf est conçu pour jouer depuis un bunker ?", "answer": "le sand wedge", "wrong": ["le pitching wedge", "le driver", "le putter"] },
+    "en": { "text": "Which golf club is designed for playing out of a bunker?", "answer": "Sand wedge", "wrong": ["Pitching wedge", "Driver", "Putter"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Un décathlon comporte combien d'épreuves ?", "answer": "10", "wrong": ["6", "12", "8"] },
+    "en": { "text": "A decathlon consists of how many disciplines?", "answer": "10", "wrong": ["6", "12", "8"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Björn Borg ?", "answer": "le tennis", "wrong": ["le football", "le volley-ball", "le rugby"] },
+    "en": { "text": "With which sport is Bjorn Borg associated?", "answer": "Tennis", "wrong": ["Soccer", "Volleyball", "Rugby"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la catégorie la plus lourde en haltérophilie ?", "answer": "Super lourds", "wrong": ["Mouches", "Lourds", "Maxiweight"] },
+    "en": { "text": "What is the heaviest class of weight-lifting?", "answer": "Super heavyweight", "wrong": ["Flyweight", "Heavyweight", "Maxweight"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces disciplines ne fait pas partie des Jeux olympiques d'hiver ?", "answer": "le tir à la corde", "wrong": ["le biathlon", "le skeleton", "le patinage artistique"] },
+    "en": { "text": "Which is NOT a discipline at the Winter Olympic Games?", "answer": "Tug of war", "wrong": ["Biathlon", "Skeleton", "Figure skating"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel art martial est devenu le premier venu d'Asie à figurer aux Jeux olympiques, à Tokyo en 1964 ?", "answer": "le judo", "wrong": ["le karaté", "le taekwondo", "le kendo"] },
+    "en": { "text": "Which martial art became the first from Asia to appear at the Olympics, at the 1964 Tokyo Games?", "answer": "Judo", "wrong": ["Karate", "Taekwondo", "Kendo"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel sport gagne celui qui a le score le plus bas ?", "answer": "le golf", "wrong": ["le hockey sur glace", "le tennis", "le bowling"] },
+    "en": { "text": "In which sport does the one with the lowest score win?", "answer": "Golf", "wrong": ["Ice Hockey", "Tennis", "Bowling"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport se joue à la Billie Jean King Cup ?", "answer": "le tennis", "wrong": ["le baseball", "l'athlétisme", "les sports mécaniques"] },
+    "en": { "text": "Which sport is played at The Billie Jean King Cup?", "answer": "Tennis", "wrong": ["Baseball", "Athletics", "Motorsports"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel art martial Bruce Lee a-t-il mis au point ?", "answer": "le Jeet Kune Do", "wrong": ["le Wing Chun", "le Taekwondo", "le Hapkido"] },
+    "en": { "text": "Which martial art did Bruce Lee develop?", "answer": "Jeet Kune Do", "wrong": ["Wing Chun", "Taekwondo", "Hapkido"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de vélo combine des caractéristiques du vélo de route et du VTT, sans assistance électrique ?", "answer": "un vélo hybride", "wrong": ["un vélo électrique", "un vélo couché", "un tandem"] },
+    "en": { "text": "What type of bicycle combines features of a road bike with those of a mountain bike, and uses no electricity?", "answer": "a hybrid bicycle", "wrong": ["an electric bike", "a recumbent bike", "a tandem bike"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le score parfait au bowling ?", "answer": "300", "wrong": ["200", "330", "240"] },
+    "en": { "text": "What is the 'perfect score' in a game of Ten Pin Bowling?", "answer": "300", "wrong": ["200", "330", "240"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle île japonaise est le berceau du karaté ?", "answer": "Okinawa", "wrong": ["Hokkaido", "Kyushu", "Honshu"] },
+    "en": { "text": "Which Japanese island is the birthplace of karate?", "answer": "Okinawa", "wrong": ["Hokkaido", "Kyushu", "Honshu"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Seve Ballesteros ?", "answer": "le golf", "wrong": ["le cricket", "le badminton", "le surf"] },
+    "en": { "text": "With which sport is Seve Ballesteros associated?", "answer": "Golf", "wrong": ["Cricket", "Badminton", "Surfing"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Jacques Anquetil ?", "answer": "le cyclisme", "wrong": ["les courses automobiles", "la gymnastique", "le hockey"] },
+    "en": { "text": "With which sport is Jacques Anquetil associated?", "answer": "Cycling", "wrong": ["Motor racing", "Gymnastics", "Hockey"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport appartiennent les termes « hot-dog » et « bottom turn » ?", "answer": "le surf", "wrong": ["le skateboard", "le ski", "la boxe"] },
+    "en": { "text": "What sport do the following terms belong to - \"Hotdog & Bottom Turn\"?", "answer": "Surfing", "wrong": ["Skateboarding", "Skiing", "Boxing"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel joueur de tennis était célèbre pour son coup de gueule « You cannot be serious! » ?", "answer": "John McEnroe", "wrong": ["Pete Sampras", "Björn Borg", "Ivan Lendl"] },
+    "en": { "text": "Which tennis player was famous for the 'You cannot be serious!' outburst?", "answer": "John McEnroe", "wrong": ["Pete Sampras", "Bjorn Borg", "Ivan Lendl"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Martina Navratilova ?", "answer": "le tennis", "wrong": ["le tennis de table", "la gymnastique", "le sport automobile"] },
+    "en": { "text": "With which sport is Martina Navratilova associated?", "answer": "Tennis", "wrong": ["Table tennis", "Gymnastics", "Motor Racing"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Eddy Merckx ?", "answer": "le cyclisme", "wrong": ["le ski", "le snooker", "le tennis"] },
+    "en": { "text": "With which sport is Eddy Merckx associated?", "answer": "Cycling", "wrong": ["Skiing", "Snooker", "Tennis"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Paula Radcliffe ?", "answer": "l'athlétisme", "wrong": ["le ski", "le rugby à XV", "la gymnastique"] },
+    "en": { "text": "With which sport is Paula Radcliffe associated?", "answer": "Athletics", "wrong": ["Skiing", "Rugby union", "Gymnastics"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel sport décerne-t-on la Coupe de l'America ?", "answer": "la voile", "wrong": ["le baseball", "le volley-ball", "le golf"] },
+    "en": { "text": "In which sport is the America's Cup awarded?", "answer": "Sailboat racing", "wrong": ["Baseball", "Volleyball", "Golf"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Paavo Nurmi ?", "answer": "l'athlétisme", "wrong": ["la boxe", "le cricket", "le tennis"] },
+    "en": { "text": "With which sport is Paavo Nurmi associated?", "answer": "Athletics", "wrong": ["Boxing", "Cricket", "Tennis"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport olympique d'hiver consiste à glisser allongé sur le dos, pieds devant ?", "answer": "la luge", "wrong": ["le skeleton", "le bobsleigh", "le curling"] },
+    "en": { "text": "What is the name of the winter Olympic sport in which you ride a sled face up and feet first?", "answer": "the Luge", "wrong": ["Skeleton", "Bobsleigh", "Curling"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Kenenisa Bekele ?", "answer": "l'athlétisme", "wrong": ["la boxe", "le sport automobile", "l'aviron"] },
+    "en": { "text": "With which sport is Kenenisa Bekele associated?", "answer": "Athletics", "wrong": ["Boxing", "Motor racing", "Rowing"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport Alberto Tomba est-il associé ?", "answer": "le ski", "wrong": ["le cricket", "le volley-ball", "le snooker"] },
+    "en": { "text": "With which sport is Alberto Tomba associated?", "answer": "Skiing", "wrong": ["Cricket", "Volleyball", "Snooker"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel pilote a remporté neuf Grands Prix de Formule 1 lors de la saison 2000 ?", "answer": "Michael Schumacher", "wrong": ["Mika Häkkinen", "David Coulthard", "Rubens Barrichello"] },
+    "en": { "text": "Which driver won nine Formula One Grands Prix in the 2000 season?", "answer": "Michael Schumacher", "wrong": ["Mika Häkkinen", "David Coulthard", "Rubens Barrichello"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Combien de joueurs composent une équipe de hockey sur gazon ?", "answer": "onze", "wrong": ["quatorze", "treize", "douze"] },
+    "en": { "text": "How many players make up a field hockey team?", "answer": "Eleven", "wrong": ["Fourteen", "Thirteen", "Twelve"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la première gymnaste olympique à avoir reçu un 10 parfait des juges ?", "answer": "Nadia Comăneci", "wrong": ["Mary Lou Retton", "Simone Biles", "Kerri Strug"] },
+    "en": { "text": "Who was the first Olympic gymnast to receive a perfect 10 from the judges?", "answer": "Nadia Comaneci", "wrong": ["Mary Lou Retton", "Simone Biles", "Kerri Strug"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport associez-vous les championnats du monde de l'UCI ?", "answer": "le cyclisme", "wrong": ["le rugby", "les courses hippiques", "le golf"] },
+    "en": { "text": "What sport would you associate with The UCI World Championships?", "answer": "Cycling", "wrong": ["Rugby", "Horse Racing", "Golf"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Comment appelle-t-on l'espace situé entre deux skis placés côte à côte ?", "answer": "la cambrure", "wrong": ["le half-pipe", "le stem", "le télémark"] },
+    "en": { "text": "What is the name of the space between two skis placed side by side?", "answer": "the camber", "wrong": ["the half-pipe", "the stem", "the telemark"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Qui a remporté le Tour de France 1997 ?", "answer": "Jan Ullrich", "wrong": ["Bjarne Riis", "Marco Pantani", "Miguel Indurain"] },
+    "en": { "text": "Who won the 1997 Tour de France?", "answer": "Jan Ullrich", "wrong": ["Bjarne Riis", "Marco Pantani", "Miguel Indurain"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Lequel de ces pays n'a jamais remporté la Coupe du monde de rugby à XV ?", "answer": "le Canada", "wrong": ["l'Afrique du Sud", "l'Angleterre", "l'Australie"] },
+    "en": { "text": "Which of these countries has never won the Rugby World Cup?", "answer": "Canada", "wrong": ["South Africa", "England", "Australia"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel club de football français a été le premier à disputer une finale de C1 ?", "answer": "le Stade de Reims", "wrong": ["l'Olympique de Marseille", "le FC Nantes", "l'AS Saint-Étienne"] },
+    "en": { "text": "Which French football club was the first to play in a European Cup final?", "answer": "Stade de Reims", "wrong": ["Olympique de Marseille", "FC Nantes", "AS Saint-Étienne"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "À quelle place du concours Eurovision de la chanson 2021, Barbara Pravi a-t-elle terminé avec la chanson Voilà ?", "answer": "deuxième", "wrong": ["première", "troisième", "quatrième"] },
+    "en": { "text": "In what place did Barbara Pravi finish at the 2021 Eurovision Song Contest with the song \"Voilà\"?", "answer": "second", "wrong": ["first", "third", "fourth"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel pilote a remporté le premier championnat du monde de Formule 1, en 1950 ?", "answer": "Giuseppe Farina", "wrong": ["Juan Manuel Fangio", "Alberto Ascari", "Stirling Moss"] },
+    "en": { "text": "Which driver won the first Formula 1 World Championship, in 1950?", "answer": "Giuseppe Farina", "wrong": ["Juan Manuel Fangio", "Alberto Ascari", "Stirling Moss"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel joueur de rugby détient le record de points marqués en Coupe du monde de rugby ?", "answer": "Jonny Wilkinson", "wrong": ["Frédéric Michalak", "Daniel Carter", "Gavin Hastings"] },
+    "en": { "text": "Which rugby player holds the record for most points scored in the Rugby World Cup?", "answer": "Jonny Wilkinson", "wrong": ["Frédéric Michalak", "Daniel Carter", "Gavin Hastings"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel cycliste est le petit-fils de Raymond Poulidor ?", "answer": "Mathieu van der Poel", "wrong": ["Thibault Pinot", "Romain Bardet", "Victor Lafay"] },
+    "en": { "text": "Which cyclist is the grandson of Raymond Poulidor?", "answer": "Mathieu van der Poel", "wrong": ["Thibault Pinot", "Romain Bardet", "Victor Lafay"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Depuis 2024, pendant quel mois se déroule le Tour de France Femmes ?", "answer": "août", "wrong": ["juin", "juillet", "septembre"] },
+    "en": { "text": "Since 2024, during which month does the Tour de France Femmes take place?", "answer": "August", "wrong": ["June", "July", "September"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "En 1974, dans quel pays s'est déroulé le « Rumble in the Jungle », le combat de boxe opposant Muhammad Ali à George Foreman ?", "answer": "Zaïre", "wrong": ["Ghana", "Kenya", "Nigeria"] },
+    "en": { "text": "In 1974, in which country was the Rumble in the Jungle boxing match between Muhammad Ali and George Foreman held?", "answer": "Zaire", "wrong": ["Ghana", "Kenya", "Nigeria"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quelle équipe a été exclue de la Coupe du monde de rugby en 1987 et 1991 ?", "answer": "l'Afrique du Sud", "wrong": ["la Russie", "les États-Unis", "l'Italie"] },
+    "en": { "text": "Which team was excluded from the Rugby World Cup in 1987 and 1991?", "answer": "South Africa", "wrong": ["Russia", "the United States", "Italy"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quels Jeux olympiques ont été annulés à cause de la Seconde Guerre mondiale ?", "answer": "1940 et 1944", "wrong": ["1936 et 1940", "1944 et 1948", "1932 et 1936"] },
+    "en": { "text": "Which Olympic Games were cancelled because of the Second World War?", "answer": "1940 and 1944", "wrong": ["1936 and 1940", "1944 and 1948", "1932 and 1936"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le ping-pong est né en Angleterre.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Ping-Pong originated in England", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Bob et Mike Bryan étaient deux frères célèbres dans quel sport ?", "answer": "le tennis", "wrong": ["le basket-ball", "le football", "le baseball"] },
+    "en": { "text": "Bob and Mike Bryan were well known brothers in which sport?", "answer": "Tennis", "wrong": ["Basketball", "Football", "Baseball"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle équipe nationale a remporté la première Ligue des nations de l'UEFA ?", "answer": "le Portugal", "wrong": ["les Pays-Bas", "l'Angleterre", "la Suisse"] },
+    "en": { "text": "What national team won the first UEFA Nations League?", "answer": "Portugal", "wrong": ["Netherlands", "England", "Switzerland"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Combien de fois Martina Navratilova a-t-elle remporté le simple dames de Wimbledon ?", "answer": "neuf", "wrong": ["dix", "sept", "huit"] },
+    "en": { "text": "How many times did Martina Navratilova win the Wimbledon Singles Championship?", "answer": "Nine", "wrong": ["Ten", "Seven", "Eight"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui a remporté le championnat du monde de Formule 1 en 2015 ?", "answer": "Lewis Hamilton", "wrong": ["Nico Rosberg", "Sebastian Vettel", "Jenson Button"] },
+    "en": { "text": "Who won the 2015 Formula 1 World Championship?", "answer": "Lewis Hamilton", "wrong": ["Nico Rosberg", "Sebastian Vettel", "Jenson Button"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel est le nom complet du footballeur « Cristiano Ronaldo » ?", "answer": "Cristiano Ronaldo dos Santos Aveiro", "wrong": ["Cristiano Ronaldo los Santos Diego", "Cristiano Armando Diego Ronaldo", "Cristiano Luis Armando Ronaldo"] },
+    "en": { "text": "What is the full name of the footballer \"Cristiano Ronaldo\"?", "answer": "Cristiano Ronaldo dos Santos Aveiro", "wrong": ["Cristiano Ronaldo los Santos Diego", "Cristiano Armando Diego Ronaldo", "Cristiano Luis Armando Ronaldo"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel joueur détient le record de points en carrière de la LNH, avec 2 857 points ?", "answer": "Wayne Gretzky", "wrong": ["Mario Lemieux", "Sidney Crosby", "Gordie Howe"] },
+    "en": { "text": "Which player holds the NHL record of 2,857 points?", "answer": "Wayne Gretzky", "wrong": ["Mario Lemieux", "Sidney Crosby", "Gordie Howe"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Au golf, comment appelle-t-on un score de deux coups sous le par sur un trou ?", "answer": "un eagle", "wrong": ["un birdie", "un bogey", "un albatros"] },
+    "en": { "text": "In golf, what name is given to a hole score of two under par?", "answer": "Eagle", "wrong": ["Birdie", "Bogey", "Albatross"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En 2016, quelle écurie a remporté pour la troisième fois d'affilée le championnat du monde des constructeurs de Formule 1 ?", "answer": "Mercedes-AMG Petronas", "wrong": ["Scuderia Ferrari", "McLaren Honda", "Red Bull Racing Renault"] },
+    "en": { "text": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?", "answer": "Mercedes-AMG Petronas", "wrong": ["Scuderia Ferrari", "McLaren Honda", "Red Bull Racing Renault"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel constructeur a remporté les 24 Heures du Mans 2017 ?", "answer": "Porsche", "wrong": ["Toyota", "Audi", "Chevrolet"] },
+    "en": { "text": "Which car manufacturer won the 2017 24 Hours of Le Mans?", "answer": "Porsche", "wrong": ["Toyota", "Audi", "Chevrolet"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle équipe de football a remporté la Copa América 2015 ?", "answer": "le Chili", "wrong": ["l'Argentine", "le Brésil", "le Paraguay"] },
+    "en": { "text": "Which soccer team won the Copa América 2015 Championship ?", "answer": "Chile", "wrong": ["Argentina", "Brazil", "Paraguay"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle équipe a été championne NBA en 2014-2015 ?", "answer": "les Golden State Warriors", "wrong": ["les Cleveland Cavaliers", "les Houston Rockets", "les Atlanta Hawks"] },
+    "en": { "text": "Which team was the 2014-2015 NBA Champions?", "answer": "Golden State Warriors", "wrong": ["Cleveland Cavaliers", "Houston Rockets", "Atlanta Hawks"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Combien de titres de Premier League Sir Alex Ferguson a-t-il remportés avec Manchester United ?", "answer": "13", "wrong": ["11", "20", "22"] },
+    "en": { "text": "How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?", "answer": "13", "wrong": ["11", "20", "22"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Au baseball, combien de lancers hors de la zone de prise faut-il pour qu'un frappeur obtienne un passage sur balles ?", "answer": "4", "wrong": ["1", "2", "3"] },
+    "en": { "text": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?", "answer": "4", "wrong": ["1", "2", "3"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle marque automobile a remporté les 24 Heures du Mans 2016 ?", "answer": "Porsche", "wrong": ["Toyota", "Audi", "Ferrari"] },
+    "en": { "text": "Which car manufacturer won the 2016 24 Hours of Le Mans?", "answer": "Porsche", "wrong": ["Toyota", "Audi", "Ferrari"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En F1, la voiture de sécurité virtuelle a été introduite après l'accident mortel de quel pilote ?", "answer": "Jules Bianchi", "wrong": ["Ayrton Senna", "Ronald Ratzenberger", "Gilles Villeneuve"] },
+    "en": { "text": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?", "answer": "Jules Bianchi", "wrong": ["Ayrton Senna", "Ronald Ratzenberger", "Gilles Villeneuve"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Combien de fois Björn Borg a-t-il remporté Roland-Garros ?", "answer": "6", "wrong": ["4", "9", "2"] },
+    "en": { "text": "How many French Open's did Björn Borg win?", "answer": "6", "wrong": ["4", "9", "2"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle ville les Lakers représentaient-ils avant de déménager à Los Angeles ?", "answer": "Minneapolis", "wrong": ["Philadelphie", "Chicago", "San Francisco"] },
+    "en": { "text": "What city did the Lakers represent before relocating to Los Angeles?", "answer": "Minneapolis", "wrong": ["Philadelphia", "Chicago", "San Francisco"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Contre quelle équipe l'Angleterre a-t-elle gagné en demi-finale de la Coupe du monde 1966 ?", "answer": "le Portugal", "wrong": ["l'Allemagne de l'Ouest", "l'Union soviétique", "le Brésil"] },
+    "en": { "text": "What team did England beat in the semi-final stage to win in the 1966 World Cup final?", "answer": "Portugal", "wrong": ["West Germany", "Soviet Union", "Brazil"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel catcheur est mort en chutant de la charpente d'une arène lors d'un pay-per-view en direct en 1999 ?", "answer": "Owen Hart", "wrong": ["Chris Benoit", "Lex Luger", "Al Snow"] },
+    "en": { "text": "Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?", "answer": "Owen Hart", "wrong": ["Chris Benoit", "Lex Luger", "Al Snow"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle équipe a remporté la Copa América Centenario en 2016 ?", "answer": "le Chili", "wrong": ["l'Argentine", "le Brésil", "la Colombie"] },
+    "en": { "text": "Which soccer team won the Copa América Centenario 2016?", "answer": "Chile", "wrong": ["Argentina", "Brazil", "Colombia"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui est le meilleur buteur de Manchester United en Premier League ?", "answer": "Wayne Rooney", "wrong": ["Sir Bobby Charlton", "Ryan Giggs", "David Beckham"] },
+    "en": { "text": "Who is Manchester United's top premier league goal scorer?", "answer": "Wayne Rooney", "wrong": ["Sir Bobby Charlton", "Ryan Giggs", "David Beckham"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui a remporté le Grand Prix de Monaco 2018 ?", "answer": "Daniel Ricciardo", "wrong": ["Sebastian Vettel", "Kimi Raikkonen", "Lewis Hamilton"] },
+    "en": { "text": "Who won the 2018 Monaco Grand Prix?", "answer": "Daniel Ricciardo", "wrong": ["Sebastian Vettel", "Kimi Raikkonen", "Lewis Hamilton"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année Jenson Button a-t-il remporté le championnat du monde de Formule 1 ?", "answer": "2009", "wrong": ["2010", "2007", "2006"] },
+    "en": { "text": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?", "answer": "2009", "wrong": ["2010", "2007", "2006"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Pendant la saison 2003-2004 de Premier League, combien de matchs Arsenal a-t-il disputés sans défaite ?", "answer": "38", "wrong": ["51", "49", "22"] },
+    "en": { "text": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League", "answer": "38", "wrong": ["51", "49", "22"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui a été le meilleur buteur de la Coupe du monde de football 2014 ?", "answer": "James Rodríguez", "wrong": ["Thomas Müller", "Lionel Messi", "Neymar"] },
+    "en": { "text": "Who was the top scorer of the 2014 FIFA World Cup?", "answer": "James Rodríguez", "wrong": ["Thomas Müller", "Lionel Messi", "Neymar"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces joueurs a inscrit un triplé lors de ses débuts avec Manchester United ?", "answer": "Wayne Rooney", "wrong": ["Cristiano Ronaldo", "Robin van Persie", "David Beckham"] },
+    "en": { "text": "Which of the following player scored a hat-trick during their Manchester United debut?", "answer": "Wayne Rooney", "wrong": ["Cristiano Ronaldo", "Robin Van Persie", "David Beckham"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Qui a marqué le but victorieux du temps additionnel de la finale de Ligue des champions 1999, Manchester United - Bayern ?", "answer": "Ole Gunnar Solskjær", "wrong": ["Dwight Yorke", "Andy Cole", "David Beckham"] },
+    "en": { "text": "Who scored the injury time winning goal in the 1999 UEFA Champions League final between Manchester United and Bayern Munich?", "answer": "Ole Gunnar Solskjær", "wrong": ["Dwight Yorke", "Andy Cole", "David Beckham"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces villes russes n'a pas de stade utilisé pour la Coupe du monde 2018 ?", "answer": "Vladivostok", "wrong": ["Rostov-sur-le-Don", "Iekaterinbourg", "Kaliningrad"] },
+    "en": { "text": "Which of these Russian cities did NOT contain a stadium that was used in the 2018 FIFA World Cup?", "answer": "Vladivostok", "wrong": ["Rostov-on-Don", "Yekaterinburg", "Kaliningrad"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "En quelle année les Saints de La Nouvelle-Orléans ont-ils remporté le Super Bowl ?", "answer": "2010", "wrong": ["2008", "2009", "2011"] },
+    "en": { "text": "What year did the New Orleans Saints win the Super Bowl?", "answer": "2010", "wrong": ["2008", "2009", "2011"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle équipe de basket a disputé le plus de finales NBA ?", "answer": "les Lakers de Los Angeles", "wrong": ["les Celtics de Boston", "les 76ers de Philadelphie", "les Warriors de Golden State"] },
+    "en": { "text": "Which basketball team has attended the most NBA grand finals?", "answer": "Los Angeles Lakers", "wrong": ["Boston Celtics", "Philadelphia 76ers", "Golden State Warriors"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Lequel de ces clubs de football anglais est basé à Liverpool ?", "answer": "Everton", "wrong": ["West Ham United", "Crystal Palace", "Arsenal"] },
+    "en": { "text": "Which of these English football clubs is based in Liverpool?", "answer": "Everton", "wrong": ["West Ham United", "Crystal Palace", "Arsenal"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Laquelle de ces équipes nationales s'est qualifiée pour la Coupe du monde 2018 en Russie ?", "answer": "la Tunisie", "wrong": ["les États-Unis", "l'Italie", "les Pays-Bas"] },
+    "en": { "text": "Which of these countries' national teams qualified for the 2018 FIFA World Cup in Russia?", "answer": "Tunisia", "wrong": ["United States of America", "Italy", "Netherlands"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Au snooker, quelle bille vaut 3 points ?", "answer": "la verte", "wrong": ["la jaune", "la marron", "la bleue"] },
+    "en": { "text": "In a game of snooker, what colour ball is worth 3 points?", "answer": "Green", "wrong": ["Yellow", "Brown", "Blue"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quelle épreuve d'athlétisme n'est pas au programme du décathlon masculin olympique ?", "answer": "le lancer du marteau", "wrong": ["le saut à la perche", "le saut en longueur", "le lancer du poids"] },
+    "en": { "text": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?", "answer": "Hammer throw", "wrong": ["Pole vault", "Long jump", "Shot put"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel animal figure sur le logo d'Abarth, la marque sportive de Fiat ?", "answer": "un scorpion", "wrong": ["un serpent", "un taureau", "un cheval"] },
+    "en": { "text": "Which animal features on the logo for Abarth, the motorsport division of Fiat?", "answer": "Scorpion", "wrong": ["Snake", "Bull", "Horse"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces voitures est un modèle Alfa Romeo ?", "answer": "la Giulietta", "wrong": ["la Polo", "la Camry", "la Quattro"] },
+    "en": { "text": "Which of these is a model of car made by Alfa Romeo?", "answer": "Giulietta", "wrong": ["Polo", "Camry", "Quattro"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel champion de Formule 1 est revenu sur la piste six semaines après un accident qui a failli lui coûter la vie ?", "answer": "Niki Lauda", "wrong": ["James Hunt", "Jackie Stewart", "Emerson Fittipaldi"] },
+    "en": { "text": "Which Formula One champion returned to racing six weeks after a crash that nearly killed him?", "answer": "Niki Lauda", "wrong": ["James Hunt", "Jackie Stewart", "Emerson Fittipaldi"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle épreuve est la première du décathlon ?", "answer": "le 100 mètres", "wrong": ["le saut en longueur", "le lancer du poids", "le 400 mètres"] },
+    "en": { "text": "Which event comes first in the decathlon?", "answer": "100 meters", "wrong": ["Long jump", "Shot put", "400 meters"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Margaret Court ?", "answer": "le tennis", "wrong": ["le rugby à XV", "le volley-ball", "le snooker"] },
+    "en": { "text": "With which sport is Margaret Smith Court associated?", "answer": "Tennis", "wrong": ["Rugby union", "Volleyball", "Snooker"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel coureur kényan a couru un marathon en moins de deux heures à Vienne en 2019, dans une course non homologable ?", "answer": "Eliud Kipchoge", "wrong": ["Haile Gebrselassie", "Kenenisa Bekele", "Mo Farah"] },
+    "en": { "text": "Which Kenyan runner completed a marathon in under two hours in Vienna in 2019, in a non-record-eligible event?", "answer": "Eliud Kipchoge", "wrong": ["Haile Gebrselassie", "Kenenisa Bekele", "Mo Farah"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel athlète fut le premier à sauter plus de huit mètres en longueur, en 1935 ?", "answer": "Jesse Owens", "wrong": ["Carl Lewis", "Bruce Jenner", "Bob Beamon"] },
+    "en": { "text": "Who was the first athlete to long jump more than eight metres, in 1935?", "answer": "Jesse Owens", "wrong": ["Carl Lewis", "Bruce Jenner", "Bob Beamon"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on un boxeur qui mène avec sa main droite et son pied droit ?", "answer": "un southpaw", "wrong": ["un orthodoxe", "un contre-attaquant", "un puncheur"] },
+    "en": { "text": "What is a boxer who leads with their right hand and right foot called?", "answer": "Southpaw", "wrong": ["Orthodox", "Counterpuncher", "Slugger"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport d'hiver est né d'un jouet des années 1960 appelé Snurfer ?", "answer": "le snowboard", "wrong": ["le ski", "le bobsleigh", "le patinage sur glace"] },
+    "en": { "text": "Which winter sport grew out of a 1960s toy called the Snurfer?", "answer": "Snowboarding", "wrong": ["Skiing", "Bobsleigh", "Ice skating"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle course automobile américaine le vainqueur boit-il traditionnellement du lait ?", "answer": "les 500 Miles d'Indianapolis", "wrong": ["les 500 Miles de Daytona", "les 24 Heures du Mans", "le Grand Prix de Monaco"] },
+    "en": { "text": "Which famous American motor race has its winner traditionally drink milk in victory lane?", "answer": "Indianapolis 500", "wrong": ["Daytona 500", "Le Mans 24 Hours", "Monaco Grand Prix"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle épreuve de saut Carl Lewis a-t-il remporté quatre médailles d'or olympiques consécutives ?", "answer": "le saut en longueur", "wrong": ["le saut en hauteur", "le triple saut", "le saut à la perche"] },
+    "en": { "text": "Which field event did Carl Lewis win four consecutive Olympic gold medals in?", "answer": "Long Jump", "wrong": ["High Jump", "Triple Jump", "Pole Vault"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel sport évolue Lee Westwood ?", "answer": "le golf", "wrong": ["la boxe", "le tennis", "le snooker"] },
+    "en": { "text": "In which sport does Lee Westwood play?", "answer": "Golf", "wrong": ["Boxing", "Tennis", "Snooker"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel joueur de tennis a mis fin à 77 ans d'attente britannique pour un titre en simple messieurs à Wimbledon ?", "answer": "Andy Murray", "wrong": ["Tim Henman", "Greg Rusedski", "Dan Evans"] },
+    "en": { "text": "Which tennis player ended Britain's 77-year wait for a men's Wimbledon singles champion?", "answer": "Andy Murray", "wrong": ["Tim Henman", "Greg Rusedski", "Dan Evans"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Au bowling, comment appelle-t-on le fait d'abattre les dix quilles en deux lancers dans un même tour ?", "answer": "une réserve", "wrong": ["un strike", "un split", "une gouttière"] },
+    "en": { "text": "In ten-pin bowling, what is it called when you knock down all ten pins using two balls in one frame?", "answer": "a spare", "wrong": ["a strike", "a split", "a gutter ball"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel éducateur japonais a fondé le judo en 1882 ?", "answer": "Jigoro Kano", "wrong": ["Gichin Funakoshi", "Morihei Ueshiba", "Mas Oyama"] },
+    "en": { "text": "Which Japanese educator founded the martial art of judo in 1882?", "answer": "Jigoro Kano", "wrong": ["Gichin Funakoshi", "Morihei Ueshiba", "Mas Oyama"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport William Morgan a-t-il inventé en 1895 comme alternative plus douce au basket-ball ?", "answer": "le volley-ball", "wrong": ["le netball", "le handball", "le water-polo"] },
+    "en": { "text": "Which sport did William Morgan invent in 1895 as a gentler alternative to basketball?", "answer": "Volleyball", "wrong": ["Netball", "Handball", "Water polo"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "En boxe, que signifie le terme « southpaw » ?", "answer": "un gaucher", "wrong": ["un poids léger", "un boxeur mobile", "un boxeur imprévisible"] },
+    "en": { "text": "In boxing, what is meant by, the term 'southpaw'?", "answer": "Left-handed", "wrong": ["Lightweight", "Quick-footed", "Unpredictable"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel sport utilise-t-on la prise « crayon » ?", "answer": "le tennis de table", "wrong": ["le golf", "le tir à l'arc", "le cricket"] },
+    "en": { "text": "In which sport is the 'penholder grip' used?", "answer": "Table tennis", "wrong": ["Golf", "Archery", "Cricket"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel sprinter écossais, dont l'histoire a inspiré « Les Chariots de feu », refusa de courir un dimanche aux JO de 1924 ?", "answer": "Eric Liddell", "wrong": ["Harold Abrahams", "Chris Chataway", "Roger Bannister"] },
+    "en": { "text": "Which Scottish sprinter, whose story inspired 'Chariots of Fire', refused to race on a Sunday at the 1924 Paris Olympics?", "answer": "Eric Liddell", "wrong": ["Harold Abrahams", "Chris Chataway", "Roger Bannister"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle catégorie de poids en boxe se situe entre les poids mouches et les poids plumes ?", "answer": "coq", "wrong": ["poids lourds", "poids légers", "poids cruiser"] },
+    "en": { "text": "Which weight division in boxing lies between flyweight and featherweight?", "answer": "Bantamweight", "wrong": ["Heavyweight", "Lightweight", "Cruiserweight"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces compétitions est une épreuve de golf ?", "answer": "l'Open britannique", "wrong": ["les 24 Heures du Mans", "la Copa Libertadores", "les Championnats du monde d'athlétisme"] },
+    "en": { "text": "Which of these is a competition in Golf?", "answer": "the Open Championship", "wrong": ["Le Mans 24 Hours", "the Copa Libertadores", "the IAAF World Championships"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le cercle surélevé où s'affrontent les lutteurs de sumo ?", "answer": "le dohyo", "wrong": ["le dojo", "le mawashi", "le banzuke"] },
+    "en": { "text": "What is the name of the raised ring in which sumo wrestlers compete?", "answer": "Dohyo", "wrong": ["Dojo", "Mawashi", "Banzuke"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle joueuse de tennis a remporté son dernier tournoi du Grand Chelem à Paris en 1999 ?", "answer": "Steffi Graf", "wrong": ["Billie Jean King", "Venus Williams", "Maria Sharapova"] },
+    "en": { "text": "Which player won her last tennis Grand Slam Tournament in Paris in 1999?", "answer": "Steffi Graf", "wrong": ["Billie Jean King", "Venus Williams", "Maria Sharapova"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel joueur de tennis est surnommé « Pistol Pete » ?", "answer": "Pete Sampras", "wrong": ["Petr Korda", "Peter Fleming", "Peter McNamara"] },
+    "en": { "text": "Which tennis player is known as 'Pistol Pete'?", "answer": "Pete Sampras", "wrong": ["Petr Korda", "Peter Fleming", "Peter McNamara"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Combien de tournois majeurs composent le Grand Chelem masculin de golf ?", "answer": "4", "wrong": ["3", "5", "6"] },
+    "en": { "text": "How many major tournaments make up golf's men's Grand Slam?", "answer": "4", "wrong": ["3", "5", "6"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Mark Spitz ?", "answer": "la natation", "wrong": ["le cyclisme", "l’aviron", "l’athlétisme"] },
+    "en": { "text": "With which sport is Mark Spitz associated?", "answer": "Swimming", "wrong": ["Cycling", "Rowing", "Track and field"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Wilma Rudolph ?", "answer": "l'athlétisme", "wrong": ["le tennis", "le patinage artistique", "la natation"] },
+    "en": { "text": "With which sport is Wilma Rudolph associated?", "answer": "Track and field", "wrong": ["Tennis", "Figure skating", "Swimming"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Jackie Joyner-Kersee ?", "answer": "l'athlétisme", "wrong": ["le tennis", "le rugby à XV", "le tennis de table"] },
+    "en": { "text": "With which sport is Jackie Joyner-Kersee associated?", "answer": "Athletics", "wrong": ["Tennis", "Rugby Union", "Table tennis"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Combien de joueurs compte une équipe de polo sur le terrain ?", "answer": "quatre", "wrong": ["six", "onze", "deux"] },
+    "en": { "text": "How many players are in a polo team on the field?", "answer": "Four", "wrong": ["Six", "Eleven", "Two"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Chris Hoy ?", "answer": "le cyclisme", "wrong": ["le badminton", "l'athlétisme", "le volley-ball"] },
+    "en": { "text": "With which sport is Chris Hoy associated?", "answer": "Cycling", "wrong": ["Badminton", "Track and field", "Volleyball"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel pilote finlandais a remporté les titres mondiaux de Formule 1 en 1998 et 1999 ?", "answer": "Mika Häkkinen", "wrong": ["Kimi Räikkönen", "Keke Rosberg", "Valtteri Bottas"] },
+    "en": { "text": "Which Finnish driver won back-to-back Formula One world titles in 1998 and 1999?", "answer": "Mika Häkkinen", "wrong": ["Kimi Räikkönen", "Keke Rosberg", "Valtteri Bottas"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a remporté le tournoi masculin de l'US Open en 1990, à 19 ans ?", "answer": "Pete Sampras", "wrong": ["André Agassi", "Boris Becker", "Stefan Edberg"] },
+    "en": { "text": "Who won the men's US Open tennis title in 1990 at the age of 19?", "answer": "Pete Sampras", "wrong": ["Andre Agassi", "Boris Becker", "Stefan Edberg"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans le relais 4 nages, quelle nage est nagée en premier ?", "answer": "le dos", "wrong": ["la brasse", "le crawl", "le papillon"] },
+    "en": { "text": "Which swimming stroke is swum first in the medley relay?", "answer": "Backstroke", "wrong": ["Breaststroke", "Freestyle", "Butterfly"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel boxeur américain a battu l'Allemand Max Schmeling lors de leur revanche de 1938, surnommée « le combat du siècle » ?", "answer": "Joe Louis", "wrong": ["Jack Dempsey", "Rocky Marciano", "Jack Johnson"] },
+    "en": { "text": "Which American boxer beat Germany's Max Schmeling in their 1938 rematch, billed as the 'Fight of the Century'?", "answer": "Joe Louis", "wrong": ["Jack Dempsey", "Rocky Marciano", "Jack Johnson"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Combien de titres consécutifs à Wimbledon, en simple messieurs, Björn Borg a-t-il remportés ?", "answer": "cinq", "wrong": ["trois", "quatre", "sept"] },
+    "en": { "text": "How many consecutive Wimbledon men's singles titles did Björn Borg win?", "answer": "Five", "wrong": ["Three", "Four", "Seven"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Tegla Laroupe ?", "answer": "l'athlétisme", "wrong": ["le sport automobile", "le hockey sur glace", "le patinage artistique"] },
+    "en": { "text": "With which sport is Tegla Laroupe associated?", "answer": "Athletics", "wrong": ["Motor racing", "Ice hockey", "Figure skating"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a remporté le simple dames à Wimbledon en 2004 ?", "answer": "Maria Sharapova", "wrong": ["Martina Hingis", "Steffi Graf", "Victoria Azarenka"] },
+    "en": { "text": "Who won the Ladies singles title at Wimbledon in 2004?", "answer": "Maria Sharapova", "wrong": ["Martina Hingis", "Steffi Graf", "Victoria Azarenka"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel circuit allemand est surnommé « l'Enfer vert » ?", "answer": "le Nürburgring", "wrong": ["le Hockenheimring", "le Sachsenring", "le Lausitzring"] },
+    "en": { "text": "Which German race circuit is nicknamed the Green Hell?", "answer": "Nürburgring", "wrong": ["Hockenheimring", "Sachsenring", "Lausitzring"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Emil Zátopek ?", "answer": "l'athlétisme", "wrong": ["le badminton", "le sport automobile", "le basket-ball"] },
+    "en": { "text": "With which sport is Emil Zatopek associated?", "answer": "Athletics", "wrong": ["Badminton", "Motor racing", "Basketball"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel sport a vu émerger des athlètes comme John Curry et Peggy Fleming, élèves de l'entraîneur Carlo Fassi ?", "answer": "le patinage artistique", "wrong": ["le hockey sur glace", "la gymnastique", "le tennis"] },
+    "en": { "text": "Which sport saw athletes like John Curry and Peggy Fleming rise to prominence as proteges of coach Carlo Fassi?", "answer": "Figure skating", "wrong": ["Ice hockey", "Gymnastics", "Tennis"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Hicham El Guerrouj ?", "answer": "l'athlétisme", "wrong": ["le rugby à XV", "le hockey sur glace", "le cyclisme"] },
+    "en": { "text": "With which sport is Hicham El Guerrouj associated?", "answer": "Athletics", "wrong": ["Rugby Union", "Ice Hockey", "Cycling"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Où ont eu lieu les Jeux olympiques de 1920 ?", "answer": "la Belgique", "wrong": ["la France", "l’Italie", "l’Autriche"] },
+    "en": { "text": "Where were the 1920 Olympics held?", "answer": "Belgium", "wrong": ["France", "Italy", "Austria"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel perchiste ukrainien a été le premier à franchir six mètres ?", "answer": "Sergueï Bubka", "wrong": ["Renaud Lavillenie", "Elena Isinbaïeva", "Armand Duplantis"] },
+    "en": { "text": "Which Ukrainian pole vaulter was the first to clear six meters?", "answer": "Sergey Bubka", "wrong": ["Renaud Lavillenie", "Yelena Isinbayeva", "Armand Duplantis"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel était le surnom de Jack Nicklaus ?", "answer": "l'ours d'or", "wrong": ["le tigre noir", "le cygne d'argent", "l'aigle rouge"] },
+    "en": { "text": "What was Jack Nicklaus' nickname?", "answer": "Golden Bear", "wrong": ["Black Tiger", "Silver Swan", "Red Eagle"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Annika Sörenstam ?", "answer": "le golf", "wrong": ["le cyclisme", "le surf", "le patinage artistique"] },
+    "en": { "text": "With which sport is Annika Sörenstam associated?", "answer": "Golf", "wrong": ["Cycling", "Surfing", "Figure skating"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays a eu lieu le « Combat de Kinshasa » de 1974 entre Mohamed Ali et George Foreman ?", "answer": "le Zaïre", "wrong": ["le Nigeria", "le Ghana", "l'Ouganda"] },
+    "en": { "text": "In which country did the 1974 'Rumble in the Jungle' between Muhammad Ali and George Foreman take place?", "answer": "Zaire", "wrong": ["Nigeria", "Ghana", "Uganda"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qui a été la première Afro-Américaine à remporter un tournoi de Wimbledon ?", "answer": "Althea Gibson", "wrong": ["Venus Williams", "Serena Williams", "Zina Garrison"] },
+    "en": { "text": "Who was the first African-American female to win a Wimbledon Tennis event?", "answer": "Althea Gibson", "wrong": ["Venus Williams", "Serena Williams", "Zina Garrison"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Contre qui Muhammad Ali a-t-il gagné lors du « Thrilla in Manila » en 1975 ?", "answer": "Joe Frazier", "wrong": ["George Foreman", "Ken Norton", "Sonny Liston"] },
+    "en": { "text": "Who did Muhammad Ali beat in the 1975 fight known as the 'Thrilla in Manila'?", "answer": "Joe Frazier", "wrong": ["George Foreman", "Ken Norton", "Sonny Liston"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle championne de tennis a quitté la Tchécoslovaquie pour les États-Unis en 1975 ?", "answer": "Martina Navratilova", "wrong": ["Chris Evert", "Steffi Graf", "Billie Jean King"] },
+    "en": { "text": "Which tennis champion defected from Czechoslovakia to the United States in 1975?", "answer": "Martina Navratilova", "wrong": ["Chris Evert", "Steffi Graf", "Billie Jean King"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Karch Kiraly ?", "answer": "le volley-ball", "wrong": ["le cyclisme", "le golf", "le rugby à XV"] },
+    "en": { "text": "With which sport is Karch Kiraly associated?", "answer": "Volleyball", "wrong": ["Cycling", "Golf", "Rugby Union"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "En 1935, avec quel véhicule Sir Malcolm Campbell a-t-il dépassé les 483 km/h ?", "answer": "l'Oiseau bleu", "wrong": ["la Libellule", "le Moineau", "le Pinson"] },
+    "en": { "text": "What was the name of the vehicle in which Sir Malcom Campbell broke the 300mph barrier in 1935?", "answer": "Bluebird", "wrong": ["Dragonfly", "Sparrow", "Finch"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Larisa Latynina ?", "answer": "la gymnastique", "wrong": ["le basket-ball", "le rugby à XV", "le football"] },
+    "en": { "text": "With which sport is Larisa Latynina associated?", "answer": "Gymnastics", "wrong": ["Basketball", "Rugby Union", "Football"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel site se déroule le tournoi de tennis de l'US Open ?", "answer": "Flushing Meadows", "wrong": ["le Newport Casino", "l'Orange Tennis Club", "le Philadelphia Cricket Club"] },
+    "en": { "text": "The US Tennis Open takes place at which venue?", "answer": "Flushing Meadows", "wrong": ["Newport Casino", "Orange Tennis Club", "Philadelphia Cricket Club"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associée Sonja Henie ?", "answer": "le patinage artistique", "wrong": ["le badminton", "le rugby à XV", "le sport automobile"] },
+    "en": { "text": "With which sport is Sonja Henie associated?", "answer": "Figure skating", "wrong": ["Badminton", "Rugby Union", "Motor Racing"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel boxeur poids lourd est surnommé « The Real Deal » ?", "answer": "Evander Holyfield", "wrong": ["Mike Tyson", "Lennox Lewis", "George Foreman"] },
+    "en": { "text": "Which heavyweight boxer is nicknamed 'The Real Deal'?", "answer": "Evander Holyfield", "wrong": ["Mike Tyson", "Lennox Lewis", "George Foreman"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel sport associe-t-on la « Presidents Cup » ?", "answer": "le golf", "wrong": ["le baseball", "la voile", "le cricket"] },
+    "en": { "text": "What sport would you associate with The Presidents Cup?", "answer": "Golf", "wrong": ["Baseball", "Sailing", "Cricket"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle joueuse de tennis a été poignardée sur le court en 1993 par un spectateur ?", "answer": "Monica Seles", "wrong": ["Steffi Graf", "Martina Navratilova", "Chris Evert"] },
+    "en": { "text": "Which tennis champion was stabbed on court by a spectator in 1993?", "answer": "Monica Seles", "wrong": ["Steffi Graf", "Martina Navratilova", "Chris Evert"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel sport est associé Roger Bannister ?", "answer": "l'athlétisme", "wrong": ["la gymnastique", "le hockey", "la boxe"] },
+    "en": { "text": "With which sport is Roger Bannister associated?", "answer": "Athletics", "wrong": ["Gymnastics", "Hockey", "Boxing"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "En judo, quelle ceinture de couleur suit généralement la jaune ?", "answer": "l'orange", "wrong": ["le vert", "le bleu", "le marron"] },
+    "en": { "text": "In judo, which color belt typically follows yellow?", "answer": "Orange", "wrong": ["Green", "Blue", "Brown"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Quel athlète a été le premier à courir officiellement le 100 mètres en moins de 10 secondes ?", "answer": "Jim Hines", "wrong": ["Carl Lewis", "Ben Johnson", "Jesse Owens"] },
+    "en": { "text": "Which athlete was the first to officially run the 100 metres in under 10 seconds?", "answer": "Jim Hines", "wrong": ["Carl Lewis", "Ben Johnson", "Jesse Owens"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Comment est également appelée la « Transat Jacques Vabre » ?", "answer": "Route du café", "wrong": ["Route du rhum", "Vendée Globe", "Trophée du rhum"] },
+    "en": { "text": "What else is the Transat Jacques Vabre called?", "answer": "Route du café", "wrong": ["Route du rhum", "Vendée Globe", "Trophée du rhum"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel boxeur était célèbre pour frapper le gong au début des films de J. Arthur Rank ?", "answer": "Bombardier Billy Wells", "wrong": ["Freddie Mills", "Terry Spinks", "Don Cockell"] },
+    "en": { "text": "Which boxer was famous for striking the gong in the introduction to J. Arthur Rank films?", "answer": "Bombardier Billy Wells", "wrong": ["Freddie Mills", "Terry Spinks", "Don Cockell"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Avec quelle écurie Michael Schumacher a-t-il fait ses débuts en Formule 1 au Grand Prix de Belgique 1991 ?", "answer": "Jordan", "wrong": ["Benetton", "Ferrari", "Mercedes"] },
+    "en": { "text": "With which team did Michael Schumacher make his Formula One debut at the 1991 Belgian Grand Prix?", "answer": "Jordan", "wrong": ["Benetton", "Ferrari", "Mercedes"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Le « Stadium of Light » est le stade de quelle équipe de football ?", "answer": "le Sunderland AFC", "wrong": ["le FC Barcelone", "le Paris Saint-Germain", "Manchester United"] },
+    "en": { "text": "\"Stadium of Light\" is the home stadium for which soccer team?", "answer": "Sunderland FC", "wrong": ["Barcelona FC", "Paris Saints-Germain", "Manchester United"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : la saison 2016 de Formule 1 comptait 20 Grands Prix.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: There are a total of 20 races in Formula One 2016 season.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle joueuse a remporté la médaille d'or du simple dames de tennis de table aux JO de Rio 2016 ?", "answer": "Ding Ning", "wrong": ["Li Xiaoxia", "Ai Fukuhara", "Song Kim"] },
+    "en": { "text": "Which female player won the gold medal of table tennis singles in 2016 Olympics Games?", "answer": "DING Ning (China)", "wrong": ["LI Xiaoxia (China)", "Ai FUKUHARA (Japan)", "Song KIM (North Korea)"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle est la date de la cérémonie de clôture des Jeux olympiques de Rio 2016 ?", "answer": "le 21 août", "wrong": ["le 23 août", "le 19 août", "le 17 août"] },
+    "en": { "text": "The Rio 2016 Summer Olympics held it's closing ceremony on what date?", "answer": "August 21", "wrong": ["August 23", "August 19", "August 17"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année a eu lieu le troisième Super Bowl ?", "answer": "1969", "wrong": ["1968", "1971", "1970"] },
+    "en": { "text": "Which year was the third Super Bowl held?", "answer": "1969", "wrong": ["1968", "1971", "1970"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année le FC Schalke 04 a-t-il été fondé ?", "answer": "1904", "wrong": ["1909", "2008", "1999"] },
+    "en": { "text": "When was the FC Schalke 04 founded?", "answer": "1904", "wrong": ["1909", "2008", "1999"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Avant 2018, quel constructeur automobile japonais est le seul à avoir remporté les 24 Heures du Mans ?", "answer": "Mazda", "wrong": ["Toyota", "Subaru", "Nissan"] },
+    "en": { "text": "Prior to 2018, which car company is the only Japanese company which won the 24 Hours of Le Mans?", "answer": "Mazda", "wrong": ["Toyota", "Subaru", "Nissan"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année le Steaua de Bucarest a-t-il battu le FC Barcelone en finale de la Coupe d'Europe des clubs champions ?", "answer": "1986", "wrong": ["1990", "1982", "1989"] },
+    "en": { "text": "In what year did Steaua București win the European Cup, actual UEFA Champions League, against FC Barcelona?", "answer": "1986", "wrong": ["1990", "1982", "1989"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel joueur NBA a disputé le plus de matchs au cours de sa carrière ?", "answer": "Robert Parish", "wrong": ["Kareem Abdul-Jabbar", "Kevin Garnett", "Kobe Bryant"] },
+    "en": { "text": "Which NBA player has the most games played over the course of their career?", "answer": "Robert Parish", "wrong": ["Kareem Abdul-Jabbar", "Kevin Garnett", "Kobe Bryant"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "En quelle année est né Wayne Gretzky, la légende du hockey ?", "answer": "1961", "wrong": ["1965", "1959", "1963"] },
+    "en": { "text": "What year was hockey legend Wayne Gretzky born?", "answer": "1961", "wrong": ["1965", "1959", "1963"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Combien de points LeBron James a-t-il marqués lors de son tout premier match en NBA ?", "answer": "25", "wrong": ["19", "69", "41"] },
+    "en": { "text": "How many points did LeBron James score in his first NBA game?", "answer": "25", "wrong": ["19", "69", "41"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quel joueur a remporté la médaille d'or du simple messieurs de tennis de table aux JO de Rio 2016 ?", "answer": "Ma Long (Chine)", "wrong": ["Zhang Jike (Chine)", "Jun Mizutani (Japon)", "Vladimir Samsonov (Biélorussie)"] },
+    "en": { "text": "Which male player won the gold medal of table tennis singles in 2016 Olympics Games?", "answer": "Ma Long (China)", "wrong": ["Zhang Jike (China)", "Jun Mizutani (Japan)", "Vladimir Samsonov (Belarus)"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Combien de zones de score compte une cible de fléchettes classique ?", "answer": "82", "wrong": ["62", "42", "102"] },
+    "en": { "text": "How many scoring zones are there on a conventional dart board?", "answer": "82", "wrong": ["62", "42", "102"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Quelle est la voie d'ascension la plus courante du K2, deuxième plus haut sommet du monde ?", "answer": "l'éperon des Abruzzes", "wrong": ["la Magic Line", "la voie Cesen", "la voie polonaise"] },
+    "en": { "text": "What is the most common climbing route for the second highest mountain in the world, K2?", "answer": "Abruzzi Spur", "wrong": ["Magic Line", "Cesen Route", "Polish Line"] }
+  },
+  {
+    "level": 5, "source": "opentdb",
+    "fr": { "text": "Sous quel nom Taïwan peut-il participer séparément aux compétitions sportives internationales, selon la résolution de Nagoya ?", "answer": "Taipei chinois", "wrong": ["Taïwan chinois", "République de Taïwan", "République de Taipei"] },
+    "en": { "text": "Due to the Nagoya Resolution, China agreed to allow Taiwan to compete separately in international sporting events under what name?", "answer": "Chinese Taipei", "wrong": ["Chinese Taiwan", "Republic of Taiwan", "Republic of Taipei"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelait le pilates à l'origine ?", "answer": "la contrologie", "wrong": ["le yoga", "la méthode tibétaine", "la thérapie de l'équilibre"] },
+    "en": { "text": "What was pilates originally known as?", "answer": "Contrology", "wrong": ["Yoga", "the Tibet Method", "Balance Therapy"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle station suisse a accueilli les Jeux olympiques d'hiver en 1928 et en 1948 ?", "answer": "Saint-Moritz", "wrong": ["Zermatt", "Davos", "Verbier"] },
+    "en": { "text": "Which Swiss resort hosted the Winter Olympics in both 1928 and 1948?", "answer": "St. Moritz", "wrong": ["Zermatt", "Davos", "Verbier"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Sur quelle épreuve d'athlétisme Colin Jackson a-t-il battu un record du monde en 1993 ?", "answer": "le 110 m haies", "wrong": ["le saut en hauteur", "le saut en longueur", "le saut à la perche"] },
+    "en": { "text": "In which athletics event did Colin Jackson set a world record in 1993?", "answer": "110-meter hurdles", "wrong": ["High jump", "Long jump", "Pole vault"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle île écossaise fournit le granit de la plupart des pierres de curling ?", "answer": "Ailsa Craig", "wrong": ["Arran", "Staffa", "Bass Rock"] },
+    "en": { "text": "Which Scottish island supplies the granite for most curling stones?", "answer": "Ailsa Craig", "wrong": ["Isle of Arran", "Staffa", "Bass Rock"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle joueuse a remporté le simple dames de Wimbledon en 1978 ?", "answer": "Martina Navratilova", "wrong": ["Chris Evert", "Billie Jean King", "Evonne Goolagong"] },
+    "en": { "text": "Which tennis player won the Wimbledon women's singles title in 1978?", "answer": "Martina Navratilova", "wrong": ["Chris Evert", "Billie Jean King", "Evonne Goolagong"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "La Solheim Cup est l'équivalent féminin de quelle compétition masculine de golf ?", "answer": "la Ryder Cup", "wrong": ["la Walker Cup", "la Presidents Cup", "le Masters"] },
+    "en": { "text": "The Solheim Cup is the women's equivalent of which men's golf team competition?", "answer": "Ryder Cup", "wrong": ["Walker Cup", "Presidents Cup", "Masters Tournament"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Qui fut le premier joueur à réaliser le grand chelem de carrière au tennis ?", "answer": "Fred Perry", "wrong": ["Roy Emerson", "Rod Laver", "André Agassi"] },
+    "en": { "text": "Who was the first to win the career grand slam of tennis (all four major championships)?", "answer": "Fred Perry", "wrong": ["Roy Emerson", "Rod Laver", "Andre Agassi"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on le bar situé à la fin d'un parcours de golf ?", "answer": "le dix-neuvième trou", "wrong": ["le bain d'oiseau", "le repos des aigles", "la serre"] },
+    "en": { "text": "What popular golf term refers to a bar or pub at the end of a golf course?", "answer": "Nineteenth Hole", "wrong": ["Bird Bath", "Eagles Rest", "the greenhouse"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Dans quelle ville se sont tenus, en 1956, les premiers Jeux olympiques organisés dans l'hémisphère Sud ?", "answer": "Melbourne", "wrong": ["Le Cap", "Buenos Aires", "Rio de Janeiro"] },
+    "en": { "text": "The first ever Olympic Games to be held south of the equator opened in which city in 1956?", "answer": "Melbourne", "wrong": ["Cape Town", "Buenos Aires", "Rio de Janeiro"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Qui a été le premier à remporter cinq fois le Masters d'Augusta ?", "answer": "Jack Nicklaus", "wrong": ["Tiger Woods", "Phil Mickelson", "Bobby Jones"] },
+    "en": { "text": "Who was first to win the US Masters five times?", "answer": "Jack Nicklaus", "wrong": ["Tiger Woods", "Phil Mickelson", "Bobby Jones"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le motif de jonglage le plus simple ?", "answer": "la cascade", "wrong": ["le shuffle", "la fontaine", "le reverse"] },
+    "en": { "text": "What is the most basic juggling pattern?", "answer": "a cascade", "wrong": ["a shuffle", "a fountain", "a reverse"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Au billard américain à neuf boules, de quelle couleur est la boule numéro 2 ?", "answer": "le bleu", "wrong": ["le jaune", "le violet", "le rouge"] },
+    "en": { "text": "In a nine-ball pool set what colour is the number 2 ball?", "answer": "Blue", "wrong": ["Yellow", "Purple", "Red"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel nageur hawaïen, médaillé olympique, a contribué à populariser le surf dans le monde ?", "answer": "Duke Kahanamoku", "wrong": ["Greg Noll", "Kelly Slater", "Laird Hamilton"] },
+    "en": { "text": "Which Hawaiian swimmer and Olympic medalist helped popularize surfing around the world?", "answer": "Duke Kahanamoku", "wrong": ["Greg Noll", "Kelly Slater", "Laird Hamilton"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le premier Américain à avoir remporté le championnat du monde de Formule 1 ?", "answer": "Phil Hill", "wrong": ["Mario Andretti", "Lance Stroll", "Dan Gurney"] },
+    "en": { "text": "Who was the first American to win the Formula 1 championship?", "answer": "Phil Hill", "wrong": ["Mario Andretti", "Lance Stroll", "Dan Gurney"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Qui a remporté le décathlon des Jeux olympiques de 1912 avec le record de l'époque, 8 412 points ?", "answer": "Jim Thorpe", "wrong": ["Bob Mathias", "Bruce Jenner", "Ashton Eaton"] },
+    "en": { "text": "Who won the decathlon with a then-record 8,412 points in the 1912 Olympics?", "answer": "Jim Thorpe", "wrong": ["Bob Mathias", "Bruce Jenner", "Ashton Eaton"] }
+  }
+]
