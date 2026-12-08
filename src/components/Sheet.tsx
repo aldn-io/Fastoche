@@ -3,7 +3,16 @@
 import type { ReactNode, RefObject } from "react";
 import { later } from "@/lib/motion";
 
-/** A panel that slides up from the bottom. Opened with `ref.current.showModal()`. */
+/**
+ * Opens a sheet with the focus on its title. Left alone, the browser gives it to the first button,
+ * and Safari outlines that one even after a tap.
+ */
+export function openSheet(dialog: HTMLDialogElement) {
+  dialog.showModal();
+  dialog.querySelector("h2")!.focus({ preventScroll: true });
+}
+
+/** A panel that slides up from the bottom. Opened with `openSheet`. */
 export function Sheet({
   ref,
   id,
@@ -45,7 +54,7 @@ export function Sheet({
     >
       <div className="sheet">
         <div className="top">
-          <h2 className="big" id={`${id}Title`}>
+          <h2 className="big" id={`${id}Title`} tabIndex={-1}>
             {title}
           </h2>
           {action}
