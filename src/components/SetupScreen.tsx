@@ -23,6 +23,7 @@ import { shake } from "@/lib/motion";
 import { plural } from "@/lib/text";
 import { CategoriesDialog } from "./CategoriesDialog";
 import { GamesDialog } from "./GamesDialog";
+import { openSheet } from "./Sheet";
 import { Cta, Glass, Logo, Screen, vars } from "./ui";
 
 export function SetupScreen({
@@ -190,7 +191,7 @@ export function SetupScreen({
                 id="openGames"
                 type="button"
                 aria-haspopup="dialog"
-                onClick={() => gamesDialog.current!.showModal()}
+                onClick={() => openSheet(gamesDialog.current!)}
               >
                 Jeux
                 <span>
@@ -205,7 +206,7 @@ export function SetupScreen({
                   id="openCats"
                   type="button"
                   aria-haspopup="dialog"
-                  onClick={() => categoriesDialog.current!.showModal()}
+                  onClick={() => openSheet(categoriesDialog.current!)}
                 >
                   Catégories
                   <span>{all ? "toutes" : `${categories.length} sur ${CATEGORIES.length}`}</span>
