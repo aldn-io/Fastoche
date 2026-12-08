@@ -37,6 +37,7 @@ export function SetupScreen({
   count,
   categories,
   available,
+  loading,
   focus,
   dispatch,
   onStart,
@@ -51,6 +52,8 @@ export function SetupScreen({
   categories: readonly Category[];
   /** Rounds there can be with the choices made. */
   available: number;
+  /** The questions are still on their way. */
+  loading: boolean;
   focus: boolean;
   dispatch: Dispatch<Action>;
   onStart: () => void;
@@ -68,6 +71,7 @@ export function SetupScreen({
 
   let startLabel = "C'est parti";
   if (!available) startLabel = "Rien à jouer";
+  if (loading) startLabel = "Ça arrive…";
   if (missing > 0) startLabel = `Ajoute ${plural(missing, "joueur")}`;
 
   function add(e: SubmitEvent<HTMLFormElement>) {
@@ -180,7 +184,7 @@ export function SetupScreen({
                   key={c}
                   type="button"
                   aria-pressed={c === count}
-                  disabled={c > available}
+                  disabled={!loading && c > available}
                   onClick={() => dispatch({ type: "count", count: c })}
                 >
                   {c}
@@ -215,24 +219,24 @@ export function SetupScreen({
                 </button>
               )}
             </div>
-            {available < COUNTS[0] && available > 0 && (
+            {!loading && available < COUNTS[0] && available > 0 && (
               <p>Seulement {plural(available, unit)} avec ces choix.</p>
             )}
           </div>
         </div>
       </div>
       <div className="dock">
-        <Cta id="go" disabled={missing > 0 || !available} onClick={onStart}>
+        <Cta id="go" disabled={missing > 0 || loading || !available} onClick={onStart}>
           {startLabel}
         </Cta>
       </div>
       <CategoriesDialog
         ref={categoriesDialog}
         categories={categories}
-        available={countCards(sorted)}
+        available={loading ? null : countCards(sorted)}
         dispatch={dispatch}
       />
-      <GamesDialog ref={gamesDialog} games={games} decks={decks} dispatch={dispatch} />
+      <GamesDialog ref={gamesDialog} games={games} decks={loading ? [] : decks} dispatch={dispatch} />
     </Screen>
   );
 }

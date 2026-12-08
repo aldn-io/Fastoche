@@ -1,0 +1,29 @@
+import type { Category, Question } from "../rules";
+
+/** One file per category. Each is a chunk of its own: a phone only downloads again the ones that changed. */
+const FILES: Record<Category, () => Promise<{ default: unknown }>> = {
+  Arts: () => import("./arts.json"),
+  "Cinéma et séries": () => import("./cinema-et-series.json"),
+  Culture: () => import("./culture.json"),
+  Gastronomie: () => import("./gastronomie.json"),
+  Géographie: () => import("./geographie.json"),
+  Histoire: () => import("./histoire.json"),
+  Jeux: () => import("./jeux.json"),
+  Littérature: () => import("./litterature.json"),
+  Musique: () => import("./musique.json"),
+  Sciences: () => import("./sciences.json"),
+  Société: () => import("./societe.json"),
+  Sport: () => import("./sport.json"),
+};
+
+/** All the questions: too heavy to come with the page. */
+export async function loadQuestions(): Promise<readonly Question[]> {
+  const files = await Promise.all(
+    Object.entries(FILES).map(async ([category, load]) => {
+      // TypeScript cannot check what is in the JSON: questions.test.ts does.
+      const questions = (await load()).default as Omit<Question, "category">[];
+      return questions.map((q) => ({ ...q, category: category as Category }));
+    }),
+  );
+  return files.flat();
+}

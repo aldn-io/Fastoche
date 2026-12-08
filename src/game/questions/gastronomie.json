@@ -1,0 +1,2217 @@
+[
+  {
+    "level": 1,
+    "fr": { "text": "De quel fruit fait-on le vin ?", "answer": "le raisin", "wrong": ["la pomme", "la cerise", "la figue"] },
+    "en": { "text": "Which fruit is wine made from?", "answer": "grapes", "wrong": ["apples", "cherries", "figs"] }
+  },
+  {
+    "level": 1,
+    "fr": { "text": "Avec quoi fait-on une omelette ?", "answer": "des œufs", "wrong": ["des pommes", "du riz", "du pain"] },
+    "en": { "text": "What do you make an omelette with?", "answer": "eggs", "wrong": ["apples", "rice", "bread"] }
+  },
+  {
+    "level": 2,
+    "fr": { "text": "Quelle boisson se fabrique avec du houblon et de l'orge ?", "answer": "la bière", "wrong": ["le vin", "le cidre", "le rhum"] },
+    "en": { "text": "Which drink is made with hops and barley?", "answer": "beer", "wrong": ["wine", "cider", "rum"] }
+  },
+  {
+    "level": 2,
+    "fr": { "text": "De quel pays vient la tequila ?", "answer": "le Mexique", "wrong": ["l'Espagne", "le Pérou", "la Colombie"] },
+    "en": { "text": "Which country does tequila come from?", "answer": "Mexico", "wrong": ["Spain", "Peru", "Colombia"] }
+  },
+  {
+    "level": 3,
+    "fr": { "text": "Dans quel pays la bière Guinness est-elle née ?", "answer": "l'Irlande", "wrong": ["l'Écosse", "l'Angleterre", "le pays de Galles"] },
+    "en": { "text": "In which country was Guinness beer born?", "answer": "Ireland", "wrong": ["Scotland", "England", "Wales"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": {"text": "Quel alcool est fabriqué à partir de mélasse ?", "answer": "le rhum", "wrong": ["le gin", "la vodka", "le whisky"]},
+    "en": {"text": "What alcoholic drink is made from molasses?", "answer": "Rum", "wrong": ["Gin", "Vodka", "Whisky"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quelle herbe aromatique sert souvent de décoration et existe en variétés à feuilles frisées et plates ?", "answer": "le persil", "wrong": ["le basilic", "l'origan", "l'aneth"]},
+    "en": {"text": "Which herb is often used as a garnish and comes in curly-leaf and flat-leaf varieties?", "answer": "Parsley", "wrong": ["Basil", "Oregano", "Dill"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel fromage râpe-t-on sur les spaghettis ?", "answer": "le parmesan", "wrong": ["le Wensleydale", "le stilton", "le gorgonzola"]},
+    "en": {"text": "What sort of cheese would you sprinkle on spaghetti?", "answer": "Parmesan", "wrong": ["Wensleydale", "Stilton", "Gorgonzola"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "De quel pays vient la paella ?", "answer": "l'Espagne", "wrong": ["l'Italie", "la France", "la Russie"]},
+    "en": {"text": "From which country does the dish paella originate?", "answer": "Spain", "wrong": ["Italy", "France", "Russia"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quelle chaîne de restauration rapide utilise le slogan « It's finger lickin' good ! » ?", "answer": "Kentucky Fried Chicken", "wrong": ["McDonald's", "Burger King", "Taco Bell"]},
+    "en": {"text": "Which fast food chain advertises with the slogan\"'It's finger lickin' good!\"?", "answer": "Kentucky Fried Chicken", "wrong": ["McDonald's", "Burger King", "Taco Bell"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle le plat de pain trempé dans un mélange d'œufs et de lait, puis frit ?", "answer": "le pain perdu", "wrong": ["le toast Melba", "le pain plat", "le toast à l'œuf"]},
+    "en": {"text": "What is the name of the dish made by dipping bread in a mixture of eggs and milk and frying until golden brown?", "answer": "French toast", "wrong": ["Melba toast", "Flatbread", "Egg bathed toast"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel cocktail se prépare avec du triple sec, de la tequila et du jus de citron vert ?", "answer": "la margarita", "wrong": ["la Bloody Mary", "le mojito", "le martini"]},
+    "en": {"text": "What cocktail is made with triple sec, tequila, and lime juice?", "answer": "Margarita", "wrong": ["Bloody Mary", "Mojito", "Martini"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel type de vin est le Beaujolais nouveau ?", "answer": "un vin rouge", "wrong": ["un vin blanc", "un vin rosé", "un vin mousseux"]},
+    "en": {"text": "What type of wine is Beaujolais Nouveau?", "answer": "Red", "wrong": ["White", "Rosé", "Sparkling"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle la pâtisserie en forme d'anneau, souvent fourrée à la confiture ou à la crème pâtissière ?", "answer": "un beignet", "wrong": ["un strudel", "un kringle", "un cannoli"]},
+    "en": {"text": "What is the name of a pastry made of dough shaped into a ring and often filled with jam or custard?", "answer": "Doughnut", "wrong": ["Strudel", "Kringle", "Cannoli"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle la soupe froide espagnole à base de poivrons et de tomates ?", "answer": "le gaspacho", "wrong": ["la minestrone", "le bortsch", "la vichyssoise"]},
+    "en": {"text": "What is the name of cold Spanish soup made from peppers and tomatoes?", "answer": "Gazpacho", "wrong": ["Minestrone", "Borscht", "Vichyssoise"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Dans quel pays mangerait-on le plus probablement un biryani ?", "answer": "en Inde", "wrong": ["en Ouzbékistan", "aux États-Unis", "au Bénin"]},
+    "en": {"text": "Where in the world would you most expect to be served Biryani?", "answer": "India", "wrong": ["Uzbekistan", "United States", "Benin"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel plat espagnol est une omelette épaisse aux pommes de terre ?", "answer": "la tortilla espagnole", "wrong": ["la paella", "le gazpacho", "les churros"]},
+    "en": {"text": "Which Spanish dish is a thick omelette made with potatoes?", "answer": "Tortilla española", "wrong": ["Paella", "Gazpacho", "Churros"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel procédé sert à fabriquer la bière, le vin et le pain au levain ?", "answer": "la fermentation", "wrong": ["la cartographie", "la substitution", "le titrage"]},
+    "en": {"text": "What process is used for making beer, wine and sourdough bread?", "answer": "Fermentation", "wrong": ["Cartography", "Substitution", "Titration"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "De quoi le saké japonais est-il fait ?", "answer": "du riz", "wrong": ["de la pomme de terre", "du maïs", "du poisson"]},
+    "en": {"text": "What is Japanese \"sake\" made from?", "answer": "Rice", "wrong": ["Potato", "Corn", "Fish"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel est l'ingrédient principal d'une fondue traditionnelle ?", "answer": "le fromage", "wrong": ["le chocolat", "la glace", "les œufs"]},
+    "en": {"text": "What is the main ingredient of a traditional fondue?", "answer": "Cheese", "wrong": ["Chocolate", "Ice Cream", "Eggs"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel est l'ingrédient principal d'un bento ?", "answer": "le riz", "wrong": ["le pain plat", "la pomme de terre", "le champignon"]},
+    "en": {"text": "What is the main ingredient of a bento box?", "answer": "Rice", "wrong": ["Flatbread", "Potato", "Mushroom"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quel légume est traditionnellement utilisé dans la moussaka, un plat grec au four à base d'agneau ou de bœuf haché ?", "answer": "l'aubergine", "wrong": ["le concombre", "l'avocat", "le chou-fleur"]},
+    "en": {"text": "What vegetable is traditionally used in moussaka, a Greek baked dish made with ground lamb or beef?", "answer": "Eggplant", "wrong": ["Cucumber", "Avocado", "Cauliflower"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "De quel poisson provient le caviar ?", "answer": "l'esturgeon", "wrong": ["le saumon", "la truite", "le hareng"]},
+    "en": {"text": "Which fish does caviar come from?", "answer": "Sturgeon", "wrong": ["Salmon", "Trout", "Herring"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": {"text": "Quelle expression italienne désigne des pâtes cuites juste assez, encore légèrement fermes sous la dent ?", "answer": "al dente", "wrong": ["al forno", "al fresco", "al sugo"]},
+    "en": {"text": "Which Italian phrase is used to describe pasta cooked only until it offers a slight resistance when bitten?", "answer": "Al dente", "wrong": ["Al forno", "Al fresco", "Al sugo"]}
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": {"text": "De quelle région de France est originaire l'aligot ?", "answer": "l'Auvergne", "wrong": ["la Corse", "la Bourgogne", "l'Île-de-France"]},
+    "en": {"text": "From which region of France does aligot come?", "answer": "Auvergne", "wrong": ["Corsica", "Burgundy", "Île-de-France"]}
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": {"text": "Comment appelle-t-on la cuisine indienne cuite au charbon de bois dans un four en argile ?", "answer": "le tandoori", "wrong": ["le biryani", "le pani puri", "le tikka masala"]},
+    "en": {"text": "What is the name given to Indian food cooked over charcoal in a clay oven?", "answer": "Tandoori", "wrong": ["Biryani", "Pani puri", "Tiki masala"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Comment appelait-on le rhum très dilué autrefois distribué aux marins britanniques ?", "answer": "le grog", "wrong": ["le guppy", "le roller", "le repas"]},
+    "en": {"text": "What was the name of the highly diluted rum that was once given to British sailors?", "answer": "Grog", "wrong": ["Guppy", "Roller", "Meal"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quel fromage néerlandais tire son nom d'une ville de Hollande-Méridionale ?", "answer": "le gouda", "wrong": ["l'edam", "le maasdam", "le leerdammer"]},
+    "en": {"text": "Which Dutch cheese takes its name from a city in South Holland?", "answer": "Gouda", "wrong": ["Edam", "Maasdam", "Leerdammer"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Dans quel pays servirait-on le plus probablement du ceviche ?", "answer": "le Pérou", "wrong": ["la Belgique", "le Japon", "le Cambodge"]},
+    "en": {"text": "Where in the world would you most expect to be served Ceviche?", "answer": "Peru", "wrong": ["Belgium", "Japan", "Cambodia"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Fabriqué en France, quel type d'alcool est l'Armagnac ?", "answer": "une eau-de-vie", "wrong": ["un gin", "un vin", "un whisky"]},
+    "en": {"text": "Made in France, what type of alcohol is Armagnac?", "answer": "Brandy", "wrong": ["Gin", "Wine", "Whiskey"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Lequel de ces desserts est un petit gâteau français parfumé au rhum et à la vanille, au cœur moelleux et à la croûte caramélisée ?", "answer": "le canelé", "wrong": ["le strudel", "le kringle", "le cannoli"]},
+    "en": {"text": "Which of these is a small French pastry flavored with rum and vanilla with a soft and tender custard center and a dark, thick caramelized crust?", "answer": "Canelé", "wrong": ["Strudel", "Kringle", "Cannoli"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "À quelle région du monde le masala dosa est-il le plus associé ?", "answer": "l'Inde", "wrong": ["le Ghana", "la Thaïlande", "la Barbade"]},
+    "en": {"text": "Masala Dosa is a dish that is most associated with which part of the world?", "answer": "India", "wrong": ["Ghana", "Thailand", "Barbados"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelle liqueur à la noisette tire son nom d'un moine ermite qui la fabriquait il y a 600 ans ?", "answer": "le Frangelico", "wrong": ["l'absinthe", "le Disaronno", "le Moscatel"]},
+    "en": {"text": "Which hazelnut liqueur is named for the hermit monk who made it 600 years ago?", "answer": "Frangelico", "wrong": ["Absinthe", "Disaronno", "Moscatel"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "De quel pays vient la Sachertorte, gâteau au chocolat ?", "answer": "l'Autriche", "wrong": ["l'Allemagne", "la Belgique", "la Suisse"]},
+    "en": {"text": "'Sachertorte' is a chocolate cake from which country?", "answer": "Austria", "wrong": ["Germany", "Belgium", "Switzerland"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Lequel de ces alcools est très populaire en Corée ?", "answer": "le soju", "wrong": ["le canelazo", "le rakı", "le tuba"]},
+    "en": {"text": "Which of these is a popular drink in Korea?", "answer": "Soju", "wrong": ["Canelazo", "Rakı", "Tuba"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Quelles pâtes signifient « papillons » en italien ?", "answer": "les farfalle", "wrong": ["les strozzapreti", "les fusilli", "les orzo"]},
+    "en": {"text": "Which pasta's name means 'Butterflies'?", "answer": "Farfalle", "wrong": ["Strozzapreti", "Fusilli", "Orzo"]}
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": {"text": "Le meat pie est un plat surtout associé à quelle partie du monde ?", "answer": "l'Australie", "wrong": ["Singapour", "l'Ouzbékistan", "la Russie"]},
+    "en": {"text": "Meat Pie is a dish that is most associated with which part of the world?", "answer": "Australia", "wrong": ["Singapore", "Uzbekistan", "Russia"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quelle spécialité culinaire est devenue emblématique de Commercy ?", "answer": "la madeleine", "wrong": ["les bêtises", "le calisson", "le camembert"]},
+    "en": {"text": "Which culinary specialty became emblematic of Commercy?", "answer": "a madeleine", "wrong": ["a bêtise sweet", "a calisson", "a camembert"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Le tempura, ce beignet frit emblématique du Japon, a été introduit au XVIe siècle grâce à des Européens venus de quel pays ?", "answer": "le Portugal", "wrong": ["l'Espagne", "l'Italie", "la France"]},
+    "en": {"text": "Tempura, the fried batter dish emblematic of Japan, was introduced in the 16th century by Europeans from which country?", "answer": "Portugal", "wrong": ["Spain", "Italy", "France"]}
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": {"text": "Quel plat emblématique de l'île de la Réunion est fait à base de saucisses ?", "answer": "le rougail saucisses", "wrong": ["le goulash de saucisses", "la frittata à la saucisse", "la soupe épicée aux haricots et à la saucisse"]},
+    "en": {"text": "Which iconic dish of Réunion island is made with sausages?", "answer": "rougail saucisses", "wrong": ["sausage goulash", "sausage frittata", "spicy bean and sausage soup"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quelle céréale riche en protéines, apparentée aux épinards, était surnommée « l'or des Incas » ?", "answer": "le quinoa", "wrong": ["l'amarante", "l'orge", "le sarrasin"]},
+    "en": {"text": "Which high-protein grain, related to spinach, was known as the \"gold of the Incas\"?", "answer": "Quinoa", "wrong": ["Amaranth", "Barley", "Buckwheat"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel fromage italien dur et salé, au lait de brebis, râpe-t-on traditionnellement sur les pâtes comme la carbonara ?", "answer": "le pecorino romain", "wrong": ["le parmigiano-reggiano", "la mozzarella", "le gorgonzola"]},
+    "en": {"text": "Which hard, salty Italian sheep's-milk cheese is classically grated over pasta dishes such as carbonara?", "answer": "Pecorino Romano", "wrong": ["Parmigiano Reggiano", "Mozzarella", "Gorgonzola"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel cocktail est la boisson officielle de Porto Rico ?", "answer": "la piña colada", "wrong": ["le mojito", "la margarita", "le daiquiri"]},
+    "en": {"text": "Which cocktail is the official drink of Puerto Rico?", "answer": "Piña colada", "wrong": ["Mojito", "Margarita", "Daiquiri"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel plat mexicain est composé d'œufs servis sur des tortillas et nappés de salsa ?", "answer": "huevos rancheros", "wrong": ["enchiladas", "tacos", "burritos"]},
+    "en": {"text": "What famous Mexican dish consists of eggs served on tortillas and topped with salsa?", "answer": "Huevos Rancheros", "wrong": ["Enchiladas", "Tacos", "Burritos"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Dans le célèbre poulet tandoori indien, la cuisson se fait dans un four fabriqué dans quelle matière ?", "answer": "l'argile", "wrong": ["le bois", "le métal", "le verre"]},
+    "en": {"text": "In India's popular Tandoori chicken, the food is cooked in an oven made of which material?", "answer": "Clay", "wrong": ["Wood", "Metal", "Glass"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel plat mexicain, dont le nom signifie « petites viandes », est préparé avec du porc effiloché ?", "answer": "carnitas", "wrong": ["tacos", "burritos", "enchiladas"]},
+    "en": {"text": "What Mexican dish that means \"little meats\" is made with shredded pork?", "answer": "Carnitas", "wrong": ["Tacos", "Burritos", "Enchiladas"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Laquelle de ces soupes mexicaines est à base de tripes ?", "answer": "le menudo", "wrong": ["le gaspacho", "le pho", "le gumbo"]},
+    "en": {"text": "Which of these is a Mexican tripe soup?", "answer": "Menudo", "wrong": ["Gazpacho", "Pho", "Gumbo"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel cocktail contient de la vodka, du jus de canneberge, du jus de citron vert, du triple sec et un zeste d'orange ?", "answer": "un cosmopolitan", "wrong": ["un martini", "un mojito", "une margarita"]},
+    "en": {"text": "Which cocktail contains vodka, cranberry juice, lime juice, triple sec, and an orange twist?", "answer": "a cosmopolitan", "wrong": ["a martini", "a mojito", "a margarita"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Lequel de ces plats trouve-t-on le plus probablement en Estonie ?", "answer": "le verivorst", "wrong": ["le cou-cou et poisson volant", "le plov", "le pad thaï"]},
+    "en": {"text": "Which of these dishes would you most expect to find in Estonia?", "answer": "Verivorst", "wrong": ["Cou Cou and Flying Fish", "Plov", "Pad Thai"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "D'où viennent à l'origine les pêches ?", "answer": "la Chine", "wrong": ["l'Amérique centrale", "le Moyen-Orient", "l'Asie centrale"]},
+    "en": {"text": "From which part of the world do peaches originate?", "answer": "China", "wrong": ["Central America", "the Middle East", "Central Asia"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle le plat japonais à base de gonades d'oursin ?", "answer": "l'uni", "wrong": ["l'ika", "l'ebi", "l'ahi"]},
+    "en": {"text": "What is the name of the Japanese food made from the gonads of sea urchins?", "answer": "Uni", "wrong": ["Ika", "Ebi", "Ahi"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "D'où vient à l'origine l'épinard ?", "answer": "du Moyen-Orient", "wrong": ["d'Asie centrale", "d'Afrique", "d'Amérique du Sud"]},
+    "en": {"text": "Where in the world is spinach originally from?", "answer": "the Middle East", "wrong": ["Central Asia", "Africa", "South America"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Quel pays est associé à la boisson rakı ?", "answer": "la Turquie", "wrong": ["l'Espagne", "la France", "Taïwan"]},
+    "en": {"text": "Which country is associated with the drink rakı?", "answer": "Turkey", "wrong": ["Spain", "France", "Taiwan"]}
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle le dessert fait d'un gâteau au chocolat fourré à la confiture d'abricot et recouvert d'un glaçage au chocolat ?", "answer": "la Sachertorte", "wrong": ["le strudel", "le kringle", "le cannoli"]},
+    "en": {"text": "What is the name of a dessert which is a chocolate gateaux filled with apricot jam and topped with chocolate icing?", "answer": "Sachertorte", "wrong": ["Strudel", "Kringle", "Cannoli"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Quel arbre a un genre scientifique, Theobroma, signifiant « nourriture des dieux » ?", "answer": "le cacaoyer", "wrong": ["le caféier", "le vanillier", "le théier"]},
+    "en": {"text": "Which tree's scientific genus name, Theobroma, means 'food of the gods'?", "answer": "Cacao", "wrong": ["Coffee", "Vanilla", "Tea"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Le tayberry est un croisement entre quels deux fruits ?", "answer": "la mûre et la framboise", "wrong": ["la myrtille et la fraise", "la groseille à maquereau et la framboise", "la fraise et la groseille à maquereau"]},
+    "en": {"text": "A tayberry is a cross between which two fruits?", "answer": "Blackberry and raspberry", "wrong": ["Blueberry and Strawberry", "Gooseberry and Raspberry", "Strawberry and Gooseberry"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Comment appelle-t-on le petit fruit noir du prunellier, qui parfume le gin ?", "answer": "une prunelle", "wrong": ["une prune de Damas", "une baie de genévrier", "une baie de sureau"]},
+    "en": {"text": "What is the small, dark fruit of the blackthorn tree, used to flavor gin, called?", "answer": "Sloe", "wrong": ["Damson", "Juniper", "Elderberry"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Avec quel pays associe-t-on le « barmbrack » ?", "answer": "l'Irlande", "wrong": ["l'Allemagne", "le Danemark", "la Finlande"]},
+    "en": {"text": "Which country does one associate with 'Barmbrack'?", "answer": "Ireland", "wrong": ["Germany", "Denmark", "Finland"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Lequel de ces plats s'attendrait-on le plus à trouver en Afghanistan ?", "answer": "le kabuli pulao", "wrong": ["la frikadelle", "l'ema datshi", "le masala dosa"]},
+    "en": {"text": "Which of these dishes would you most expect to find in Afghanistan?", "answer": "Kabuli Pulao", "wrong": ["Frikadeller", "Ema Datshi", "Masala Dosa"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Quelle herbe est la plus proche de l'origan ?", "answer": "la marjolaine", "wrong": ["le thym", "le basilic", "la menthe"]},
+    "en": {"text": "What herb is oregano most closely related to?", "answer": "Marjoram", "wrong": ["Thyme", "Basil", "Mint"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Le nom de quelle pâte signifie « évider » en italien ?", "answer": "des cavatelli", "wrong": ["des rotelles", "des vermicelles", "des pappardelles"]},
+    "en": {"text": "Which pasta's name means 'to hollow'?", "answer": "Cavatelli", "wrong": ["Rotelle", "Vermicelli", "Pappardelle"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Dans quel pays le pitorro est-il une boisson populaire ?", "answer": "Porto Rico", "wrong": ["Portugal", "Pérou", "Lettonie"]},
+    "en": {"text": "In which country is pitorro a popular drink?", "answer": "Puerto Rico", "wrong": ["Portugal", "Peru", "Latvia"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Comment s'appelle le résidu pâteux qui reste lorsqu'on fabrique du tofu à partir de soja ?", "answer": "okara", "wrong": ["lait de soja", "soupe miso", "nattō"]},
+    "en": {"text": "What is the name of the pulpy leftover when tofu is made from soybeans?", "answer": "Okara", "wrong": ["Soy milk", "Miso Soup", "Nattō"]}
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": {"text": "Quel poisson, fumé et salé, est appelé « finnan » ?", "answer": "un églefin", "wrong": ["un hareng", "un saumon", "un thon"]},
+    "en": {"text": "Which fish is smoked and cured and called 'finnan'?", "answer": "Haddock", "wrong": ["Herring", "Salmon", "Tuna"]}
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat existe en version « lorraine » ?", "answer": "la quiche", "wrong": ["l'omelette", "la frittata", "la pizza"] },
+    "en": { "text": "What type of food has a version called \"Lorraine\"?", "answer": "Quiche", "wrong": ["Omelette", "Frittata", "Pizza"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits n'est pas un fruit tropical ?", "answer": "la pomme", "wrong": ["la mangue", "la papaye", "l'ananas"] },
+    "en": { "text": "Which of these fruits is not a tropical fruit?", "answer": "Apple", "wrong": ["Mango", "Papaya", "Pineapple"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle chaîne de restauration rapide est connue pour son menu surtout composé de poulet frit ?", "answer": "KFC", "wrong": ["McDonald's", "Burger King", "Wendy's"] },
+    "en": { "text": "Which fast food is known for a menu that mainly contains fried chicken?", "answer": "KFC", "wrong": ["McDonald's", "Burger King", "Wendy's"] }
+  },
+  {
+    "level": 1, "source": "the-trivia-api",
+    "fr": { "text": "Quel aliment fondu sert-on en général avec des morceaux de fruits pour la fondue dessert ?", "answer": "le chocolat", "wrong": ["le fromage", "le beurre", "le beurre de cacahuète"] },
+    "en": { "text": "Which melted food is typically served with fruit pieces for dipping in a dessert fondue?", "answer": "Chocolate", "wrong": ["Cheese", "Butter", "Peanut butter"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte signifie « petites ficelles » en italien ?", "answer": "les spaghetti", "wrong": ["les fettuccine", "les ravioli", "les linguine"] },
+    "en": { "text": "Which pasta's name means 'Little twine'?", "answer": "Spaghetti", "wrong": ["Fettuccine", "Ravioli", "Linguine"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "De quelle région française le camembert est-il originaire ?", "answer": "la Normandie", "wrong": ["la Bretagne", "l'Alsace", "la Provence"] },
+    "en": { "text": "Which French region is Camembert originally from?", "answer": "Normandy", "wrong": ["Brittany", "Alsace", "Provence"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quelle herbe aromatique est l'ingrédient principal du pesto alla genovese ?", "answer": "le basilic", "wrong": ["le persil", "la coriandre", "l'estragon"] },
+    "en": { "text": "Which aromatic herb is the main ingredient of pesto alla genovese?", "answer": "basil", "wrong": ["parsley", "coriander", "tarragon"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel pays est célèbre pour le plat appelé paella ?", "answer": "l'Espagne", "wrong": ["le Portugal", "le Mexique", "l'Italie"] },
+    "en": { "text": "Which country is famous for the dish called paella?", "answer": "Spain", "wrong": ["Portugal", "Mexico", "Italy"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "En cuisine, comment appelle-t-on une viande cuite longuement dans sa propre graisse, puis conservée dans celle-ci ?", "answer": "le confit", "wrong": ["le braisage", "le saumurage", "le fumage"] },
+    "en": { "text": "In cooking, what do you call meat slowly cooked in its own fat, then kept in that fat?", "answer": "confit", "wrong": ["braising", "brining", "smoking"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel est l'ingrédient principal du guacamole ?", "answer": "l'avocat", "wrong": ["la tomate", "le concombre", "le poivron"] },
+    "en": { "text": "What is the main ingredient of guacamole?", "answer": "an avocado", "wrong": ["a tomato", "a cucumber", "a bell pepper"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel est le principal ingrédient du tofu ?", "answer": "le soja", "wrong": ["le riz", "le blé", "le maïs"] },
+    "en": { "text": "What is the main ingredient of tofu?", "answer": "soy", "wrong": ["rice", "wheat", "corn"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "De quel pays vient le sushi ?", "answer": "le Japon", "wrong": ["la Chine", "la Corée du Sud", "la Thaïlande"] },
+    "en": { "text": "Which country does sushi come from?", "answer": "Japan", "wrong": ["China", "South Korea", "Thailand"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Dans le kir, l'apéritif emblématique de la Bourgogne, quel ingrédient sucré est mélangé au vin blanc ?", "answer": "la crème de cassis", "wrong": ["le sirop de framboise", "la crème de mûre", "la liqueur de pêche"] },
+    "en": { "text": "In kir, the signature aperitif of Burgundy, which sweet ingredient is mixed with white wine?", "answer": "blackcurrant liqueur", "wrong": ["raspberry syrup", "blackberry liqueur", "peach liqueur"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Où mange-t-on régulièrement de la moussaka en buvant de la retsina ?", "answer": "en Grèce", "wrong": ["en Russie", "au Canada", "au Maroc"] },
+    "en": { "text": "Where do people regularly eat moussaka while drinking retsina?", "answer": "in Greece", "wrong": ["in Russia", "in Canada", "in Morocco"] }
+  },
+  {
+    "level": 2, "source": "quizapi",
+    "fr": { "text": "Quel plat italien est composé de couches de pâtes et de sauce, entre autres ingrédients ?", "answer": "les lasagnes", "wrong": ["les cannelloni", "les gnocchis", "le risotto"] },
+    "en": { "text": "Which Italian dish is made of layers of pasta and sauce, among other ingredients?", "answer": "lasagne", "wrong": ["cannelloni", "gnocchi", "risotto"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle boisson alcoolisée est principalement fabriquée à partir de baies de genévrier ?", "answer": "gin", "wrong": ["vodka", "rhum", "tequila"] },
+    "en": { "text": "What alcoholic drink is mainly made from juniper berries?", "answer": "Gin", "wrong": ["Vodka", "Rum", "Tequila"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Le fromage gouda vient de quel pays européen ?", "answer": "les Pays-Bas", "wrong": ["la Belgique", "l'Allemagne", "la France"] },
+    "en": { "text": "Gouda cheese is from which European country?", "answer": "the Netherlands", "wrong": ["Belgium", "Germany", "France"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel couvert convient le mieux pour manger de la soupe ?", "answer": "la cuillère", "wrong": ["la fourchette", "le couteau", "les baguettes"] },
+    "en": { "text": "Which type of cutlery is most suited for eating soup?", "answer": "Spoon", "wrong": ["Fork", "Knife", "Chopsticks"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quel fruit entre traditionnellement dans le gâteau Forêt-Noire ?", "answer": "la cerise", "wrong": ["l'abricot", "le raisin", "la pomme"] },
+    "en": { "text": "What fruit is a traditional ingredient of a Black Forest Gateau?", "answer": "Cherries", "wrong": ["Apricots", "Raisins", "Apples"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Quelle boisson alcoolisée, à base de pommes de terre ou de céréales, est originaire de Pologne et de Russie ?", "answer": "la vodka", "wrong": ["l'absinthe", "le rhum", "le saké"] },
+    "en": { "text": "What is the name of the alcoholic beverage made from potatoes or grains that originates from Poland and Russia?", "answer": "Vodka", "wrong": ["Absinthe", "Rum", "Sake"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le Nutella est produit par la société allemande Ferrero.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Nutella is produced by the German company Ferrero.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 2, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le sucre contient des matières grasses.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: Sugar contains fat.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits est le plus gros ?", "answer": "la pastèque", "wrong": ["l'orange", "la pomme", "la pêche"] },
+    "en": { "text": "Which of these fruits is the largest?", "answer": "Watermelon", "wrong": ["Orange", "Apple", "Peach"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Les ailerons de quel animal marin servent à préparer une soupe ?", "answer": "le requin", "wrong": ["la baleine", "le dauphin", "l'orque"] },
+    "en": { "text": "The fins of what sea creature are made into a soup?", "answer": "Shark", "wrong": ["Whale", "Dolphin", "Orca"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Qu'étudie l'œnologie ?", "answer": "le vin et sa fabrication", "wrong": ["les baleines, dauphins et marsouins", "les choses dégoûtantes", "le Tibet"] },
+    "en": { "text": "What is enology the study of?", "answer": "Wine and winemaking", "wrong": ["Whales, dolphins and porpoises", "Gross and disgusting things", "Tibet"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la confiserie turque traditionnelle à base de gel d'amidon et de sucre, souvent parfumée à l'eau de rose ou au citron ?", "answer": "le loukoum", "wrong": ["le baklava", "le börek", "le kadayıf"] },
+    "en": { "text": "What is the traditional Turkish sweet made of gel of starch and sugar, often flavored with rosewater or lemon?", "answer": "Turkish Delight", "wrong": ["Baklava", "Börek", "Kadayıf"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Qu'est-ce qu'un kumquat ?", "answer": "un fruit", "wrong": ["un chapeau", "un instrument de musique", "un poisson"] },
+    "en": { "text": "What is a kumquat?", "answer": "Fruit", "wrong": ["Hat", "Musical instrument", "Fish"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel type de boisson alcoolisée le bourbon est-il un type ?", "answer": "du whisky", "wrong": ["de la bière", "du vin", "du rhum"] },
+    "en": { "text": "What type of alcoholic beverage is bourbon?", "answer": "Whiskey", "wrong": ["Beer", "Wine", "Rum"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays s'attend-on le plus à manger du haggis ?", "answer": "l'Écosse", "wrong": ["l'Estonie", "la Hongrie", "la Thaïlande"] },
+    "en": { "text": "Where in the world would you most expect to be served Haggis?", "answer": "Scotland", "wrong": ["Estonia", "Hungary", "Thailand"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces bières mexicaines est très populaire ?", "answer": "Corona", "wrong": ["Budweiser", "Coors", "Heineken"] },
+    "en": { "text": "Which of these is a popular Mexican beer?", "answer": "Corona", "wrong": ["Budweiser", "Coors", "Heineken"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel type d'aliment est la pita ?", "answer": "le pain", "wrong": ["le fromage", "le fruit", "la noix"] },
+    "en": { "text": "What type of food is pitta?", "answer": "Bread", "wrong": ["Cheese", "Fruit", "Nut"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays serait-il le plus logique de manger des sushis ?", "answer": "le Japon", "wrong": ["la Turquie", "l'Espagne", "l'Estonie"] },
+    "en": { "text": "Where in the world would you most expect to be served Sushi?", "answer": "Japan", "wrong": ["Turkey", "Spain", "Estonia"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces aliments n'est pas un fruit ?", "answer": "le navet", "wrong": ["la cerise", "la prune", "le lucuma"] },
+    "en": { "text": "Which of these foods is not a fruit?", "answer": "Turnip", "wrong": ["Cherry", "Plum", "Lúcuma"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Iceberg, Boston et Bibb sont des variétés de quoi ?", "answer": "une laitue", "wrong": ["un œuf", "une tomate", "du pain"] },
+    "en": { "text": "Iceberg, Boston, and Bibb are types of what?", "answer": "Lettuce", "wrong": ["Egg", "Tomato", "Bread"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays mangerait-on le plus probablement du mac and cheese ?", "answer": "les États-Unis", "wrong": ["le Brunei", "le Bahreïn", "le Viêt Nam"] },
+    "en": { "text": "Where in the world would you most expect to be served Mac 'N' Cheese?", "answer": "United States", "wrong": ["Brunei", "Bahrain", "Vietnam"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats s'attend-on le plus à trouver au Japon ?", "answer": "le ramen", "wrong": ["le ceviche", "le plov", "le crabe pimenté"] },
+    "en": { "text": "Which of these dishes would you most expect to find in Japan?", "answer": "Ramen", "wrong": ["Ceviche", "Plov", "Chilli Crab"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Les raviolis sont de quel type d'aliment ?", "answer": "des pâtes", "wrong": ["du riz", "du pain", "de la soupe"] },
+    "en": { "text": "What type of food is ravioli?", "answer": "Pasta", "wrong": ["Rice", "Bread", "Soup"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le tajine est un plat particulièrement associé à quelle région du monde ?", "answer": "l'Afrique du Nord", "wrong": ["le Ghana", "la Belgique", "l'Amérique du Sud"] },
+    "en": { "text": "Tagine is a dish that is most associated with which part of the world?", "answer": "North Africa", "wrong": ["Ghana", "Belgium", "South America"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel aliment fait pleurer quand on le coupe ?", "answer": "les oignons", "wrong": ["les brocolis", "les choux-fleurs", "les navets"] },
+    "en": { "text": "What food makes your eyes water when cut?", "answer": "Onions", "wrong": ["Broccoli", "Cauliflower", "Turnip"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats n'est pas italien ?", "answer": "sashimi", "wrong": ["risotto", "pizza", "lasagnes"] },
+    "en": { "text": "Which of these dishes isn't Italian?", "answer": "Sashimi", "wrong": ["Risotto", "Pizza", "Lasagne"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on chaque partie d'une tête d'ail ?", "answer": "une gousse", "wrong": ["une enveloppe", "un grain", "une tige"] },
+    "en": { "text": "What is a segment of garlic called?", "answer": "Clove", "wrong": ["Husk", "Kernel", "Stem"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit est traditionnellement enrobé de caramel dans les fêtes foraines ?", "answer": "une pomme", "wrong": ["une mûre", "une fraise", "une banane"] },
+    "en": { "text": "Which fruit is traditionally covered with toffee at a fairground?", "answer": "Apple", "wrong": ["Blackberry", "Strawberry", "Banana"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle marque de pneus publie le fameux guide rouge qui attribue des étoiles aux restaurants ?", "answer": "Michelin", "wrong": ["Goodyear", "Pirelli", "Bridgestone"] },
+    "en": { "text": "Which tire company publishes the famous red guide that awards stars to restaurants?", "answer": "Michelin", "wrong": ["Goodyear", "Pirelli", "Bridgestone"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage suisse est célèbre pour ses trous ?", "answer": "l'emmental", "wrong": ["le gruyère", "le gouda", "l'edam"] },
+    "en": { "text": "Which Swiss cheese is famous for its holes?", "answer": "Emmental", "wrong": ["Gruyère", "Gouda", "Edam"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel coquillage est réputé aphrodisiaque ?", "answer": "Les huîtres", "wrong": ["Les homards", "Les crabes", "Les crevettes"] },
+    "en": { "text": "Which shellfish is said to be an aphrodisiac?", "answer": "Oysters", "wrong": ["Lobsters", "Crabs", "Shrimps"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays sert-on le plus souvent de la paella ?", "answer": "l'Espagne", "wrong": ["le Danemark", "le Cambodge", "le Costa Rica"] },
+    "en": { "text": "Where in the world would you most expect to be served Paella?", "answer": "Spain", "wrong": ["Denmark", "Cambodia", "Costa Rica"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est populaire au Mexique ?", "answer": "un taco", "wrong": ["un sushi", "un ramen", "un pho"] },
+    "en": { "text": "Which of these is a popular dish in Mexico?", "answer": "Taco", "wrong": ["Sushi", "Ramen", "Pho"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays serait-il le plus probable de manger un taco ?", "answer": "le Mexique", "wrong": ["le Bhoutan", "le Japon", "le Brésil"] },
+    "en": { "text": "Where in the world would you most expect to be served a taco?", "answer": "Mexico", "wrong": ["Bhutan", "Japan", "Brazil"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces aliments est un allergène alimentaire majeur ?", "answer": "les cacahuètes", "wrong": ["les lentilles", "les haricots noirs", "les pois chiches"] },
+    "en": { "text": "Which of these is a major food allergen?", "answer": "Peanuts", "wrong": ["Lentils", "Black beans", "Chickpeas"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quelle couleur est le wasabi ?", "answer": "le vert", "wrong": ["le rouge", "le bleu", "le violet"] },
+    "en": { "text": "What colour is wasabi?", "answer": "Green", "wrong": ["Red", "Blue", "Purple"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel type d'aliment est l'orge ?", "answer": "une céréale", "wrong": ["un fromage", "un vin", "du beurre"] },
+    "en": { "text": "What type of food is barley?", "answer": "Grain", "wrong": ["Cheese", "Wine", "Butter"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit sert le plus souvent à faire du vin ?", "answer": "le raisin", "wrong": ["la pomme", "la cerise", "la datte"] },
+    "en": { "text": "Which fruit is typically used to make wine?", "answer": "Grapes", "wrong": ["Apples", "Cherries", "Dates"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on la longue tige en métal ou en bois qui maintient les aliments pendant la cuisson au barbecue ?", "answer": "une brochette", "wrong": ["une spatule", "une pince", "un pinceau"] },
+    "en": { "text": "What is the name of a long metal or wooden pin used to secure food during barbecuing?", "answer": "Skewer", "wrong": ["Spatula", "Tongs", "Basting brush"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits est à noyau ?", "answer": "la pêche", "wrong": ["l'ananas", "le kiwi", "la banane"] },
+    "en": { "text": "Which of these fruits is a stone fruit?", "answer": "Peach", "wrong": ["Pineapple", "Kiwi", "Banana"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé au Moyen-Orient ?", "answer": "le falafel", "wrong": ["l'ema datshi", "le succotash", "le dholl puri"] },
+    "en": { "text": "Which of these dishes is most associated with The Middle East?", "answer": "Falafel", "wrong": ["Ema Datshi", "Succotash", "Dholl Puri"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel lait est un ingrédient de base de la cuisine thaïlandaise ?", "answer": "le lait de coco", "wrong": ["le lait d'amande", "le lait de chèvre", "le lait de brebis"] },
+    "en": { "text": "What type of milk is a basic ingredient of Thai cookery?", "answer": "Coconut milk", "wrong": ["Almond milk", "Goat milk", "Sheep milk"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on un professionnel du vin, formé à la dégustation et au service ?", "answer": "un sommelier", "wrong": ["un charnaud", "un chimbaud", "un caranee"] },
+    "en": { "text": "What is the term used for a trained wine professional?", "answer": "Sommelier", "wrong": ["Charnaud", "Chimbaud", "Caranee"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel pays vient le fromage Edam ?", "answer": "les Pays-Bas", "wrong": ["l'Allemagne", "la France", "l'Écosse"] },
+    "en": { "text": "From which country does Edam cheese originate?", "answer": "the Netherlands", "wrong": ["Germany", "France", "Scotland"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le shawarma est surtout associé à quelle partie du monde ?", "answer": "le Moyen-Orient", "wrong": ["la Chine", "le Cameroun", "la Guyane"] },
+    "en": { "text": "Shawarma is a dish that is most associated with which part of the world?", "answer": "the Middle East", "wrong": ["China", "Cameroon", "Guyana"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays est associé au cocktail Mojito ?", "answer": "Cuba", "wrong": ["Brésil", "Zimbabwe", "Finlande"] },
+    "en": { "text": "Which country is associated with the cocktail Mojito?", "answer": "Cuba", "wrong": ["Brazil", "Zimbabwe", "Finland"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le nom coquille Saint-Jacques désigne quel fruit de mer ?", "answer": "le pétoncle", "wrong": ["le homard", "l'huître", "le calamar"] },
+    "en": { "text": "Coquille St Jaques is another name for which seafood?", "answer": "Scallop", "wrong": ["Lobster", "Oyster", "Squid"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits est un agrume ?", "answer": "l'orange", "wrong": ["la fraise", "la pomme", "la myrtille"] },
+    "en": { "text": "Which of these fruits is a citrus fruit?", "answer": "Orange", "wrong": ["Strawberry", "Apple", "Blueberry"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits n'est pas tropical ?", "answer": "la cerise", "wrong": ["la mangue", "la papaye", "l'ananas"] },
+    "en": { "text": "Which of these fruits is not a tropical fruit?", "answer": "Cherry", "wrong": ["Mango", "Papaya", "Pineapple"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle sauce est préparée avec de la mayonnaise et des cornichons hachés ?", "answer": "la sauce tartare", "wrong": ["la sauce hollandaise", "la sauce béarnaise", "la sauce Worcestershire"] },
+    "en": { "text": "Which sauce is made with mayonnaise and chopped pickled gherkin?", "answer": "Tartare Sauce", "wrong": ["Hollandaise Sauce", "Béarnaise Sauce", "Worcestershire Sauce"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat est le plus associé à l'Autriche ?", "answer": "l'escalope viennoise", "wrong": ["le plov", "le döner kebab", "le pho"] },
+    "en": { "text": "Which of these dishes is most associated with Austria?", "answer": "Wiener Schnitzel", "wrong": ["Plov", "Döner Kebab", "Pho"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Traditionnellement, quelle viande utilise-t-on pour faire une moussaka ?", "answer": "l'agneau", "wrong": ["le bœuf", "le porc", "le poulet"] },
+    "en": { "text": "Traditionally what type of meat is used to make a moussaka?", "answer": "Lamb", "wrong": ["Beef", "Pork", "Chicken"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays le gin est-il une boisson populaire ?", "answer": "l'Angleterre", "wrong": ["la Norvège", "la Thaïlande", "le Mexique"] },
+    "en": { "text": "In which country is gin a popular drink?", "answer": "England", "wrong": ["Norway", "Thailand", "Mexico"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle graine est l'ingrédient de base du tahini ?", "answer": "le sésame", "wrong": ["le tournesol", "le chia", "la courge"] },
+    "en": { "text": "Which seed is the basic ingredient for tahini paste?", "answer": "Sesame", "wrong": ["Sunflower", "Chia", "Pumpkin"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats trouve-t-on le plus souvent en Chine ?", "answer": "le dim sum", "wrong": ["le pepperpot", "l'ema datshi", "le kushari"] },
+    "en": { "text": "Which of these dishes would you most expect to find in China?", "answer": "Dim Sum", "wrong": ["Pepperpot", "Ema Datshi", "Kushari"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel alcool se boit traditionnellement avec du tonic ?", "answer": "le gin", "wrong": ["la tequila", "le whisky", "le rhum"] },
+    "en": { "text": "What liquor is popularly paired with tonic?", "answer": "Gin", "wrong": ["Tequila", "Whiskey", "Rum"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat de pâtes romain se prépare avec des œufs, du guanciale et du pecorino, sans crème traditionnellement ?", "answer": "spaghetti alla carbonara", "wrong": ["fettuccine Alfredo", "spaghetti bolognaise", "penne all'arrabbiata"] },
+    "en": { "text": "Which Roman pasta dish is made with eggs, guanciale and pecorino, and traditionally no cream?", "answer": "Spaghetti carbonara", "wrong": ["Fettuccine Alfredo", "Spaghetti Bolognese", "Penne arrabbiata"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel dessert français a une base de crème riche et une croûte de sucre caramélisé dur ?", "answer": "la crème brûlée", "wrong": ["le tiramisu", "l'Eton mess", "la pavlova"] },
+    "en": { "text": "Which French dessert has a rich custard base and a hard caramelized sugar crust?", "answer": "Crème brûlée", "wrong": ["Tiramisu", "Eton mess", "Pavlova"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel nom porte le plat japonais où du poisson, des fruits de mer ou des légumes sont frits dans une pâte ?", "answer": "la tempura", "wrong": ["le bento", "le sashimi", "le nori"] },
+    "en": { "text": "What name is given to the Japanese dish in which fish, shellfish, or vegetables are fried in batter?", "answer": "Tempura", "wrong": ["Bento", "Sashimi", "Nori"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel légume doux, nommé d'après sa forme, se mange souvent en salade ?", "answer": "le poivron", "wrong": ["le piment jalapeño", "le piment habanero", "le piment serrano"] },
+    "en": { "text": "Which sweet pepper is named for its shape and is commonly used in salads?", "answer": "Bell pepper", "wrong": ["Jalapeno pepper", "Habanero pepper", "Serrano pepper"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage utilise-t-on dans une salade grecque classique ?", "answer": "la feta", "wrong": ["le gouda", "la mozzarella", "le parmesan"] },
+    "en": { "text": "What type of cheese is used in a classic Greek salad?", "answer": "Feta", "wrong": ["Gouda", "Mozzarella", "Parmesan"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel type d'alcool est traditionnellement utilisé dans le coq au vin ?", "answer": "du vin rouge", "wrong": ["du cognac", "du porto", "de la bière"] },
+    "en": { "text": "What type of alcohol is traditionally used in the French dish 'Coq au Vin'?", "answer": "Red wine", "wrong": ["Brandy", "Port", "Beer"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quoi est fait l'hydromel ?", "answer": "du miel", "wrong": ["du beurre", "de l'amande", "du citron"] },
+    "en": { "text": "From what is mead made?", "answer": "Honey", "wrong": ["Butter", "Almond", "Lemon"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons vous fait penser au Japon ?", "answer": "du saké", "wrong": ["du schnaps", "de la grappa", "de la rakia"] },
+    "en": { "text": "Which of these drinks would you associate with Japan?", "answer": "Nihonshu", "wrong": ["Schnapps", "Grappa", "Rakia"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage trouve-t-on le plus souvent dans un risotto ?", "answer": "le parmesan", "wrong": ["la feta", "le gouda", "le brie"] },
+    "en": { "text": "What type of cheese would you be most likely to find in a Risotto?", "answer": "Parmesan", "wrong": ["Feta", "Gouda", "Brie"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat du Moyen-Orient est fait de pois chiches écrasés, épicés puis frits ?", "answer": "le falafel", "wrong": ["le houmous", "le baba ganouj", "le taboulé"] },
+    "en": { "text": "What Middle Eastern dish is made of spiced, mashed chickpeas which are then deep fried?", "answer": "Falafel", "wrong": ["Hummus", "Baba ganoush", "Tabbouleh"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on le procédé qui transforme le jus de raisin en vin ?", "answer": "la fermentation", "wrong": ["la distillation", "l'oxydation", "la clarification"] },
+    "en": { "text": "What is the process used to convert grape juice into wine called?", "answer": "Fermentation", "wrong": ["Distillation", "Oxidation", "Clarification"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays s'attend-on le plus à être servi un döner kebab ?", "answer": "la Turquie", "wrong": ["le Ghana", "le Bhoutan", "l'Amérique centrale"] },
+    "en": { "text": "Where in the world would you most expect to be served Döner Kebab?", "answer": "Turkey", "wrong": ["Ghana", "Bhutan", "Central America"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé à la Grèce ?", "answer": "la moussaka", "wrong": ["le verivorst", "l'escalope viennoise", "le poulet adobo"] },
+    "en": { "text": "Which of these dishes is most associated with Greece?", "answer": "Moussaka", "wrong": ["Verivorst", "Wiener Schnitzel", "Chicken Adobo"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage utilise-t-on pour préparer un tiramisu ?", "answer": "le mascarpone", "wrong": ["la feta", "le gouda", "la mozzarella"] },
+    "en": { "text": "What type of cheese is used to make a Tiramisu?", "answer": "Mascarpone", "wrong": ["Feta", "Gouda", "Mozzarella"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment le steak tartare est-il cuit ?", "answer": "cru", "wrong": ["frit", "bouilli", "grillé"] },
+    "en": { "text": "How is steak tartare cooked?", "answer": "Raw", "wrong": ["Fried", "Boiled", "Grilled"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons est populaire au Mexique ?", "answer": "tequila", "wrong": ["Guinness", "rhum Sang Som", "Sombai"] },
+    "en": { "text": "Which of these is a popular drink in Mexico?", "answer": "Tequila", "wrong": ["Guinness", "Sang Som Rum", "Sombai"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays du monde s'attend-on le plus à être servi de la polenta ?", "answer": "l'Italie", "wrong": ["la Côte d'Ivoire", "la France", "le Ghana"] },
+    "en": { "text": "Where in the world would you most expect to be served Polenta?", "answer": "Italy", "wrong": ["Ivory Coast", "France", "Ghana"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle ce ragoût hongrois à base de viande, de légumes et de paprika ?", "answer": "le goulasch", "wrong": ["le bœuf stroganov", "le bortsch", "la choucroute"] },
+    "en": { "text": "What is the name of the Hungarian stew that contains meat and vegetables and is flavored with paprika?", "answer": "Goulash", "wrong": ["Stroganoff", "Borscht", "Sauerkraut"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage italien est traditionnellement fabriqué à partir de lait de bufflonne ?", "answer": "la mozzarella", "wrong": ["le gorgonzola", "le parmesan", "le pecorino"] },
+    "en": { "text": "Which Italian cheese is traditionally made from buffalo milk?", "answer": "Mozzarella", "wrong": ["Gorgonzola", "Parmesan", "Pecorino"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Les moules-frites sont surtout associées à quel pays ?", "answer": "la Belgique", "wrong": ["le Japon", "le Bahreïn", "le Laos"] },
+    "en": { "text": "Moules-Frites is a dish that is most associated with which part of the world?", "answer": "Belgium", "wrong": ["Japan", "Bahrain", "Laos"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est une soupe italienne épaisse aux légumes ?", "answer": "le minestrone", "wrong": ["les linguines", "le tiramisu", "le pesto"] },
+    "en": { "text": "Which of these is a thick Italian vegetable soup?", "answer": "Minestrone", "wrong": ["Linguine", "Tiramisu", "Pesto"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le Port-Salut, c'est quel type d'aliment ?", "answer": "un fromage", "wrong": ["du pain", "un vin fortifié", "une confiserie"] },
+    "en": { "text": "What type of food is Port Salut?", "answer": "Cheese", "wrong": ["Bread", "Fortified Wine", "Confectionary"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel type de pâtes font partie les raviolis ?", "answer": "des pâtes farcies", "wrong": ["des pâtes à soupe", "des pâtes longues", "des pâtes en rubans"] },
+    "en": { "text": "What type of pasta is ravioli?", "answer": "Stuffed pasta", "wrong": ["Soup pasta", "Strand pasta", "Ribbon pasta"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fromages présente des veines bleu-vert ?", "answer": "Gorgonzola", "wrong": ["Gouda", "Provolone", "Mozzarella"] },
+    "en": { "text": "Which of these cheeses has a blue-green vein?", "answer": "Gorgonzola", "wrong": ["Gouda", "Provolone", "Mozzarella"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le pho est un plat surtout associé à quel pays ?", "answer": "le Viêt Nam", "wrong": ["la Thaïlande", "la Russie", "l'Ouzbékistan"] },
+    "en": { "text": "Pho is a dish that is most associated with which part of the world?", "answer": "Vietnam", "wrong": ["Thailand", "Russia", "Uzbekistan"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Sur une carte de restaurant, que signifie « à la carte » ?", "answer": "des plats commandés et payés à l'unité", "wrong": ["un menu à prix fixe", "le plat du jour du chef", "un buffet à volonté"] },
+    "en": { "text": "What does the term 'à la carte' mean on a restaurant menu?", "answer": "Dishes ordered and priced individually", "wrong": ["a fixed-price set menu", "the chef's special of the day", "an all-you-can-eat buffet"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "En cuisine française, comment appelle-t-on une entrée de légumes crus ?", "answer": "les crudités", "wrong": ["l'amuse-bouche", "la béchamel", "le poisson"] },
+    "en": { "text": "In French cooking, what is the word for an appetizer of raw vegetables?", "answer": "Crudites", "wrong": ["Amouse Bouche", "Béchamel", "Poisson"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel pays est originaire le fromage emmental ?", "answer": "la Suisse", "wrong": ["les Pays-Bas", "le Danemark", "la France"] },
+    "en": { "text": "From which country does emmental cheese originate?", "answer": "Switzerland", "wrong": ["the Netherlands", "Denmark", "France"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Qu'est-ce que les gnocchis ?", "answer": "des boulettes de pommes de terre", "wrong": ["de la viande de bœuf crue", "du navet mariné", "une sauce à la carotte"] },
+    "en": { "text": "What is gnocchi?", "answer": "Potato dumplings", "wrong": ["Raw beef", "Pickled turnip", "Carrot sauce"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit a les variétés Concord, Niagara et Muscat ?", "answer": "le raisin", "wrong": ["la pomme", "la pêche", "l'orange"] },
+    "en": { "text": "Which fruit has varieties called Concord, Niagara and Muscat?", "answer": "Grapes", "wrong": ["Apples", "Peaches", "Oranges"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit est une variété de melon ?", "answer": "le cantaloup", "wrong": ["la mangue", "le kiwi", "la banane"] },
+    "en": { "text": "Which of these fruits is a type of melon?", "answer": "Cantaloupe", "wrong": ["Mango", "Kiwi", "Banana"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats n'est pas japonais ?", "answer": "le wonton", "wrong": ["le sushi", "le sashimi", "la tempura"] },
+    "en": { "text": "Which of these is not a Japanese dish?", "answer": "Wonton", "wrong": ["Sushi", "Sashimi", "Tempura"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel vin utilise-t-on traditionnellement pour faire la sangria ?", "answer": "le vin rouge", "wrong": ["le vin blanc", "le rosé", "le vin mousseux"] },
+    "en": { "text": "What type of wine is traditionally used to make sangria?", "answer": "Red wine", "wrong": ["White wine", "Rosé wine", "Sparkling wine"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel aliment cultive-t-on couramment sur des rondins de bois ?", "answer": "les champignons", "wrong": ["les tomates", "les pommes de terre", "les haricots verts"] },
+    "en": { "text": "Which food item is commonly grown on logs?", "answer": "Mushrooms", "wrong": ["Tomatoes", "Potatoes", "Green beans"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le jasmin, l'arborio et le texmati sont des variétés de quel aliment ?", "answer": "riz", "wrong": ["pain", "pâtes", "pommes de terre"] },
+    "en": { "text": "What type of food has varieties such as Jasmine, Arborio, and Texmati?", "answer": "Rice", "wrong": ["Bread", "Apples", "Potatoes"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel pays la poutine est-elle le plus associée ?", "answer": "le Canada", "wrong": ["le Vietnam", "l'Équateur", "la France"] },
+    "en": { "text": "Poutine is a dish that is most associated with which part of the world?", "answer": "Canada", "wrong": ["Vietnam", "Ecuador", "France"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays la grappa est-elle une boisson très populaire ?", "answer": "l'Italie", "wrong": ["le Ghana", "le Panama", "le Népal"] },
+    "en": { "text": "In which country is grappa a popular drink?", "answer": "Italy", "wrong": ["Ghana", "Panama", "Nepal"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel champignon souterrain est surnommé « diamant noir » de la cuisine ?", "answer": "la truffe", "wrong": ["la morille", "le cèpe", "la girolle"] },
+    "en": { "text": "Which prized underground fungus is nicknamed the 'black diamond' of the kitchen?", "answer": "Truffle", "wrong": ["Morel", "Porcini", "Chanterelle"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de pâte sert à faire les profiteroles ?", "answer": "la pâte à choux", "wrong": ["la pâte filo", "la pâte brisée", "la pâte feuilletée"] },
+    "en": { "text": "What type of pastry is used for profiteroles?", "answer": "Choux", "wrong": ["Filo", "Shortcrust", "Puff"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats trouverait-on le plus probablement en Géorgie ?", "answer": "khachapuri", "wrong": ["ropa vieja", "nasi lemak", "moussaka"] },
+    "en": { "text": "Which of these dishes would you most expect to find in the country of Georgia?", "answer": "Khachapuri", "wrong": ["Ropa Vieja", "Nasi Lemak", "Moussaka"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel fromage prépare-t-on traditionnellement la fondue suisse ?", "answer": "le gruyère", "wrong": ["la mozzarella", "la feta", "le gouda"] },
+    "en": { "text": "Which type of cheese is used to make fondue?", "answer": "Gruyère", "wrong": ["Mozzarella", "Feta", "Gouda"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de restaurant a popularisé le tapis roulant ?", "answer": "le sushi", "wrong": ["le dessert", "le sandwich", "la pizza"] },
+    "en": { "text": "Which type of restaurant popularized the use of conveyor belts?", "answer": "Sushi", "wrong": ["Dessert", "Sandwich", "Pizza"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle plante aromatise le Pernod ?", "answer": "l'anis", "wrong": ["la cannelle", "le gingembre", "le romarin"] },
+    "en": { "text": "Which herb is used to flavour Pernod?", "answer": "Anise", "wrong": ["Cinnamon", "Ginger", "Rosemary"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons est originaire de France ?", "answer": "le pastis", "wrong": ["le whisky", "la mastika", "le Caesar"] },
+    "en": { "text": "Which of these drinks originates from France?", "answer": "Pastis", "wrong": ["Whisky", "Mastika", "Caesar"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel fruit fabrique-t-on le calvados ?", "answer": "la pomme", "wrong": ["la banane", "la cerise", "le citron vert"] },
+    "en": { "text": "Which fruit is used to make Calvados?", "answer": "Apples", "wrong": ["Bananas", "Cherries", "Limes"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel légume est l'ingrédient principal de la rösti ?", "answer": "la pomme de terre", "wrong": ["la tomate", "l'oignon", "la carotte"] },
+    "en": { "text": "Which vegetable is the principal ingredient of rosti?", "answer": "Potato", "wrong": ["Tomato", "Onion", "Carrot"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le rösti est surtout associé à quelle région du monde ?", "answer": "la Suisse", "wrong": ["le Vietnam", "la Barbade", "le Ghana"] },
+    "en": { "text": "Rösti is a dish that is most associated with which part of the world?", "answer": "Switzerland", "wrong": ["Vietnam", "Barbados", "Ghana"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on un coq castré et engraissé pour la table ?", "answer": "un chapon", "wrong": ["un poussin", "une poulette", "un poulet de chair"] },
+    "en": { "text": "What name is given to a cockerel that is castrated and fattened for the table?", "answer": "Capon", "wrong": ["Poussin", "Pullet", "Broiler"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quelle grande région viticole a pour centre la ville de Reims ?", "answer": "la Champagne", "wrong": ["le Médoc", "Saint-Émilion", "les Côtes-du-Rhône"] },
+    "en": { "text": "Which famous wine region is centered on the city of Reims?", "answer": "Champagne", "wrong": ["Médoc", "Saint-Émilion", "Côtes du Rhône"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Que boirait-on si on vous servait du Earl Grey ?", "answer": "du thé", "wrong": ["du café", "du chocolat chaud", "du cidre"] },
+    "en": { "text": "What would you be drinking if you were given Earl Grey?", "answer": "Tea", "wrong": ["Coffee", "Hot chocolate", "Cider"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "La bruschetta est principalement à base de quoi ?", "answer": "pain", "wrong": ["fromage", "gâteau", "vin"] },
+    "en": { "text": "What is bruschetta mainly made from?", "answer": "Bread", "wrong": ["Cheese", "Cake", "Wine"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé à la Corée ?", "answer": "le kimchi", "wrong": ["le verivorst", "le fufu", "le nasi lemak"] },
+    "en": { "text": "Which of these dishes is most associated with Korea?", "answer": "Kimchi", "wrong": ["Verivorst", "Fufu", "Nasi Lemak"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Le poulet tandoori est un plat associé à quelle région du monde ?", "answer": "l'Inde", "wrong": ["l'Écosse", "le Cameroun", "l'île Maurice"] },
+    "en": { "text": "Tandoori Chicken is a dish that is most associated with which part of the world?", "answer": "India", "wrong": ["Scotland", "Cameroon", "Mauritius"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le nom d'un poisson en forme de serpent souvent utilisé dans les sushis ?", "answer": "une anguille", "wrong": ["un saumon", "un thon", "un poulpe"] },
+    "en": { "text": "What is the name of a snake-like fish that is often used in sushi?", "answer": "Eel", "wrong": ["Salmon", "Tuna", "Octopus"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage met-on le plus souvent sur une soupe à l'oignon gratinée ?", "answer": "du gruyère", "wrong": ["de la feta", "du cheddar", "de la mozzarella"] },
+    "en": { "text": "What type of cheese would you be most likely to add to the top of a classic French onion soup?", "answer": "Gruyere", "wrong": ["Feta", "Cheddar", "Mozzarella"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit, dit-on, éloigne le médecin si l'on en mange un par jour ?", "answer": "des pommes", "wrong": ["des bananes", "des cerises", "des oranges"] },
+    "en": { "text": "What fruit allegedly keeps the doctor away if you eat one per day?", "answer": "Apples", "wrong": ["Bananas", "Cherries", "Oranges"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "De quel légume est faite la choucroute ?", "answer": "le chou", "wrong": ["le concombre", "le navet", "la betterave"] },
+    "en": { "text": "What is sauerkraut made from?", "answer": "Cabbage", "wrong": ["Cucumber", "Turnip", "Beetroot"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "À quelle partie du monde sont surtout associées les crêpes ?", "answer": "la France", "wrong": ["l'Autriche", "le Bénin", "l'Afrique du Nord"] },
+    "en": { "text": "Crêpes are most associated with which part of the world?", "answer": "France", "wrong": ["Austria", "Benin", "North Africa"] }
+  },
+  {
+    "level": 2, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits ne contient pas de noyau ?", "answer": "la fraise", "wrong": ["la nectarine", "la pêche", "la cerise"] },
+    "en": { "text": "Which of these fruits does not contain a stone?", "answer": "Strawberry", "wrong": ["Nectarine", "Peach", "Cherry"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel dessert doit son nom à une opérette de Jacques Offenbach ?", "answer": "une poire Belle-Hélène", "wrong": ["une fraise Melba", "une crème Chiboust", "un opéra"] },
+    "en": { "text": "Which dessert owes its name to an operetta by Jacques Offenbach?", "answer": "a pear Belle-Hélène", "wrong": ["a strawberry Melba", "a Chiboust cream", "an opera cake"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel fruit est aussi connu sous le nom de « groseille de Chine » ?", "answer": "le kiwi", "wrong": ["le litchi", "la mangue", "le durian"] },
+    "en": { "text": "Which fruit is also known as the \"Chinese gooseberry\"?", "answer": "the kiwi", "wrong": ["the lychee", "the mango", "the durian"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Le Roquefort, célèbre fromage français à pâte persillée, est fabriqué avec le lait de quel animal ?", "answer": "la brebis", "wrong": ["la vache", "la chèvre", "la bufflonne"] },
+    "en": { "text": "Roquefort, the famous French blue cheese, is made from the milk of which animal?", "answer": "a sheep", "wrong": ["a cow", "a goat", "a female buffalo"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "De quel pays vient le plat « ceviche » ?", "answer": "le Pérou", "wrong": ["l'Argentine", "le Chili", "le Mexique"] },
+    "en": { "text": "Which country does the dish 'ceviche' come from?", "answer": "Peru", "wrong": ["Argentina", "Chile", "Mexico"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel plat traditionnel écossais consiste en une panse de brebis farcie d'un hachis de viande d'abats de mouton et d'avoine ?", "answer": "le haggis", "wrong": ["le Cullen skink", "le rumbledethumps", "le Dunlop"] },
+    "en": { "text": "Which traditional Scottish dish is a sheep's stomach stuffed with a mince of sheep offal and oats?", "answer": "haggis", "wrong": ["Cullen skink", "rumbledethumps", "Dunlop"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel est le nom du plat japonais composé d’anguille grillée sur du riz ?", "answer": "un unagi-don", "wrong": ["un katsu-don", "un gyudon", "un oyakodon"] },
+    "en": { "text": "What is the name of the Japanese dish made of grilled eel on rice?", "answer": "an unagi don", "wrong": ["a katsu don", "a gyudon", "an oyakodon"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel est l'ingrédient principal du houmous, la purée emblématique de la cuisine du Moyen-Orient ?", "answer": "les pois chiches", "wrong": ["les fèves", "les lentilles", "les petits pois"] },
+    "en": { "text": "What is the main ingredient of hummus, the emblematic purée of Middle Eastern cuisine?", "answer": "chickpeas", "wrong": ["broad beans", "lentils", "garden peas"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "De quelle région le kouglof est-il une spécialité ?", "answer": "l'Alsace", "wrong": ["la Franche-Comté", "la région Rhône-Alpes", "l'Aveyron"] },
+    "en": { "text": "Which region is kouglof a specialty of?", "answer": "Alsace", "wrong": ["Franche-Comté", "Rhône-Alpes", "Aveyron"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "À partir de quelle plante la tequila est-elle principalement fabriquée ?", "answer": "l'agave", "wrong": ["le cactus", "la canne à sucre", "le maïs"] },
+    "en": { "text": "What plant is tequila mainly made from?", "answer": "the agave", "wrong": ["the cactus", "the sugar cane", "the corn"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "De quelle couleur est la praline de la tarte aux pralines lyonnaise ?", "answer": "le rose", "wrong": ["le vert", "l'orange", "le bleu"] },
+    "en": { "text": "What colour is the praline used in the Lyon praline tart?", "answer": "pink", "wrong": ["green", "orange", "blue"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle épice provient du pistil d'une fleur de crocus ?", "answer": "le safran", "wrong": ["la cardamome", "le gingembre", "le curcuma"] },
+    "en": { "text": "Which spice comes from the pistil of a crocus flower?", "answer": "saffron", "wrong": ["cardamom", "ginger", "turmeric"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quel cinquième goût fondamental Kikunae Ikeda a-t-il identifié en 1908, après le sucré, le salé, l'acide et l'amer ?", "answer": "l'umami", "wrong": ["l'âpreté", "le piquant", "la saveur grasse"] },
+    "en": { "text": "Which fifth basic taste did Japanese chemist Kikunae Ikeda identify in 1908, after sweet, salty, sour and bitter?", "answer": "umami", "wrong": ["astringency", "pungency", "fatty taste"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Quelle tarte aux pommes caramélisées, cuite avec la pâte au-dessus puis retournée, doit son nom à deux sœurs hôtelières de Sologne ?", "answer": "la tarte Tatin", "wrong": ["la tarte normande", "la galette des rois", "la tarte tropézienne"] },
+    "en": { "text": "Which caramelised apple tart, baked with the pastry on top and then flipped over, owes its name to two hotel-keeping sisters from the Sologne region?", "answer": "a Tatin tart", "wrong": ["a Normandy apple tart", "a king cake", "a tarte tropézienne"] }
+  },
+  {
+    "level": 3, "source": "quizapi",
+    "fr": { "text": "Le gâteau « Forêt-Noire » porte le nom d'une région de quel pays ?", "answer": "l'Allemagne", "wrong": ["la Suisse", "l'Autriche", "la Belgique"] },
+    "en": { "text": "The « Black Forest » cake is named after a region of which country?", "answer": "Germany", "wrong": ["Switzerland", "Austria", "Belgium"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le haggis se mange traditionnellement pendant la nuit de Burns.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Haggis is traditionally ate on Burns Night.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Le thé Earl Grey est un thé noir parfumé à quoi ?", "answer": "l'huile de bergamote", "wrong": ["la lavande", "la vanille", "le miel"] },
+    "en": { "text": "Earl Grey tea is black tea flavoured with what?", "answer": "Bergamot oil", "wrong": ["Lavender", "Vanilla", "Honey"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "La salade de chou cru (coleslaw) est originaire de quel pays européen ?", "answer": "les Pays-Bas", "wrong": ["le Royaume-Uni", "le Danemark", "l'Allemagne"] },
+    "en": { "text": "Coleslaw originated from which European country?", "answer": "the Netherlands", "wrong": ["United Kingdom", "Denmark", "Germany"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le concombre est composé à plus de 90 % d'eau.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Cucumbers are usually more than 90% water.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quelle est l'épice la plus chère au poids ?", "answer": "le safran", "wrong": ["la cannelle", "la cardamome", "la vanille"] },
+    "en": { "text": "What is the world's most expensive spice by weight?", "answer": "Saffron", "wrong": ["Cinnamon", "Cardamom", "Vanilla"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Avec quels fruits à coque fabrique-t-on le massepain ?", "answer": "des amandes", "wrong": ["des cacahuètes", "des noix", "des pistaches"] },
+    "en": { "text": "What nuts are used in the production of marzipan?", "answer": "Almonds", "wrong": ["Peanuts", "Walnuts", "Pistachios"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Quel condiment est aussi appelé raifort japonais ?", "answer": "le wasabi", "wrong": ["le mentsuyu", "le karashi", "le ponzu"] },
+    "en": { "text": "Which essential condiment is also known as Japanese horseradish?", "answer": "Wasabi", "wrong": ["Mentsuyu", "Karashi", "Ponzu"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Combien d'étoiles Michelin un restaurant peut-il obtenir au maximum ?", "answer": "trois", "wrong": ["quatre", "cinq", "six"] },
+    "en": { "text": "What is the highest number of Michelin stars a restaurant can receive?", "answer": "Three", "wrong": ["Four", "Five", "Six"] }
+  },
+  {
+    "level": 3, "source": "opentdb",
+    "fr": { "text": "Avec quel poisson prépare-t-on le fugu ?", "answer": "un poisson-globe", "wrong": ["un bar", "un saumon", "un maquereau"] },
+    "en": { "text": "The dish Fugu, is made from what family of fish?", "answer": "Pufferfish", "wrong": ["Bass", "Salmon", "Mackerel"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Au lieu du charbon, quel gaz en bouteille peut alimenter un barbecue ?", "answer": "du propane", "wrong": ["du méthane", "de l'hydrogène", "de l'acétylène"] },
+    "en": { "text": "Instead of charcoal, what gas in a tank might you use to fuel a barbecue?", "answer": "Propane", "wrong": ["Methane", "Hydrogen", "Acetylene"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le ghee, base de la cuisine indienne, est fabriqué à partir de quoi ?", "answer": "du beurre", "wrong": ["du yaourt", "de la noix de coco", "de l'huile d'olive"] },
+    "en": { "text": "What is ghee, a staple of Indian cooking, made from?", "answer": "Butter", "wrong": ["Yogurt", "Coconut", "Olive oil"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Pour cuire du poisson en papillote et garder ses saveurs et son jus, quel type de papier faut-il utiliser ?", "answer": "du papier sulfurisé", "wrong": ["du papier journal", "du papier de riz", "du papier cadeau"] },
+    "en": { "text": "What type of paper do you need to cook fish en papillote, in order to seal in the flavor and juices?", "answer": "Parchment paper", "wrong": ["Newspaper", "Rice paper", "Wrapping paper"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est cette spécialité indienne frite, en forme de triangle ?", "answer": "un samoussa", "wrong": ["un pakora", "un curry", "un bhaji"] },
+    "en": { "text": "What name is given to an Indian deep fried triangular pastry?", "answer": "Samosa", "wrong": ["Pakora", "Curry", "Bhaji"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "D'où vient le poulet jerk ?", "answer": "la Jamaïque", "wrong": ["Cuba", "le Mexique", "le Brésil"] },
+    "en": { "text": "Where did jerk chicken originate?", "answer": "Jamaica", "wrong": ["Cuba", "Mexico", "Brazil"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces aliments est un fruit ?", "answer": "la canneberge", "wrong": ["la barbarée", "les épinards", "la moutarde"] },
+    "en": { "text": "Which of these is a fruit?", "answer": "Cranberry", "wrong": ["Land cress", "Spinach", "Mustard"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays le tofu a-t-il vu le jour ?", "answer": "la Chine", "wrong": ["le Japon", "la Corée", "la Thaïlande"] },
+    "en": { "text": "In which country did tofu originate?", "answer": "China", "wrong": ["Japan", "Korea", "Thailand"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats se trouve le plus souvent dans le nord de la Thaïlande ?", "answer": "le khao soi", "wrong": ["le Toad in the Hole", "le Kentucky Fried Chicken", "le Chicken Tikka Masala"] },
+    "en": { "text": "Which of these dishes is most commonly found in Northern regions of Thailand?", "answer": "Khao Soi", "wrong": ["Toad in the Hole", "Kentucky Fried Chicken", "Chicken Tikka Masala"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel État américain est le plus associé au chili con carne ?", "answer": "le Texas", "wrong": ["la Floride", "la Californie", "la Géorgie"] },
+    "en": { "text": "Which US state is most associated with Chilli Con Carne?", "answer": "Texas", "wrong": ["Florida", "California", "Georgia"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel riz faut-il utiliser pour préparer un risotto ?", "answer": "l'arborio", "wrong": ["le basmati", "le jasmin", "le riz long"] },
+    "en": { "text": "Which type of rice should be used to make risotto?", "answer": "Arborio", "wrong": ["Basmati", "Jasmine", "Long-grain"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel est l'alcool principal du screwdriver ?", "answer": "la vodka", "wrong": ["la tequila", "le rhum", "le gin"] },
+    "en": { "text": "What is the main alcoholic ingredient typically used in a screwdriver?", "answer": "Vodka", "wrong": ["Tequila", "Rum", "Gin"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on les rouleaux de sushi enveloppés d'algue ?", "answer": "maki", "wrong": ["nigiri", "sashimi", "temari"] },
+    "en": { "text": "What are sushi rolls wrapped in seaweed called?", "answer": "Maki", "wrong": ["Nigiri", "Sashimi", "Temari"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage italien à pâte dure, affiné en grandes meules, est surnommé le roi des fromages ?", "answer": "le parmigiano-reggiano", "wrong": ["le pecorino romano", "le gorgonzola", "la mozzarella"] },
+    "en": { "text": "Which Italian hard cheese, aged in large wheels, is nicknamed the king of cheeses?", "answer": "Parmigiano Reggiano", "wrong": ["Pecorino Romano", "Gorgonzola", "Mozzarella"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quel pays vient le fromage Stilton ?", "answer": "l'Angleterre", "wrong": ["les Pays-Bas", "la Belgique", "la France"] },
+    "en": { "text": "Which country is Stilton cheese from?", "answer": "England", "wrong": ["Netherlands", "Belgium", "France"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle cette pâtisserie italienne, faite d'une pâte frite en forme de tube et garnie de crème ?", "answer": "le cannolo", "wrong": ["le bombolone", "le kringle", "le torti"] },
+    "en": { "text": "What is the name of an Italian pastry made of deep-fried dough shaped into a tube and filled with custard or cream?", "answer": "Cannoli", "wrong": ["Bomboloni", "Kringle", "Torti"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle liqueur aux amandes tire son nom du mot italien signifiant « amer » ?", "answer": "un amaretto", "wrong": ["une grappa", "un limoncello", "un schnaps"] },
+    "en": { "text": "What drink is an almond liqueur that comes from the Italian word for 'bitter'?", "answer": "Amaretto", "wrong": ["Grappa", "Limoncello", "Schnapps"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la banane à cuire, riche en amidon, qu'on peut faire sauter et servir en accompagnement ?", "answer": "le plantain", "wrong": ["le manioc", "la goyave", "le durian"] },
+    "en": { "text": "What is the name of the starchy 'cooking bananas' that can be sautéed and served as a side dish?", "answer": "Plantain", "wrong": ["Casava", "Guava", "Durian"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment les Américains appellent-ils l'aubergine ?", "answer": "eggplant", "wrong": ["zucchini", "squash", "rutabaga"] },
+    "en": { "text": "What do Americans call an Aubergine?", "answer": "Eggplant", "wrong": ["Zucchini", "Squash", "Rutabaga"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie le sigle UHT sur une brique de lait ?", "answer": "ultra haute température", "wrong": ["traitement ultra-hygiénique", "traitement thermique non filtré", "test thermique universel"] },
+    "en": { "text": "What does UHT stand for on a carton of milk?", "answer": "Ultra high temperature", "wrong": ["Ultra hygienic treatment", "Unfiltered heat treatment", "Universal heat test"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel procédé culinaire consiste à chauffer à feu doux des ingrédients contenant du sucre pour en modifier le goût et la couleur ?", "answer": "la caramélisation", "wrong": ["la friture", "l'ébullition", "le blanchiment"] },
+    "en": { "text": "What cooking process involves cooking ingredients containing sugar on a low heat to alter the flavour and color?", "answer": "Caramelization", "wrong": ["Frying", "Boiling", "Blanching"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Combien de morceaux de pain y a-t-il dans un Big Mac de McDonald's ?", "answer": "trois", "wrong": ["deux", "quatre", "cinq"] },
+    "en": { "text": "How many pieces of bun are in a Mcdonald's Big Mac?", "answer": "Three", "wrong": ["Two", "Four", "Five"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces alcools est populaire en Autriche ?", "answer": "le schnaps", "wrong": ["la rakia", "la tequila", "la mama juana"] },
+    "en": { "text": "Which of these is a popular drink in Austria?", "answer": "Schnapps", "wrong": ["Rakia", "Tequila", "Mama Juana"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle viande trouve-t-on dans un sandwich Reuben ?", "answer": "du corned-beef", "wrong": ["du pastrami", "du rôti de bœuf", "du jambon"] },
+    "en": { "text": "What type of meat is found in a Reuben sandwich?", "answer": "Corned beef", "wrong": ["Pastrami", "Roast beef", "Ham"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quels biscuits secs entrent dans la recette du tiramisu ?", "answer": "des biscuits à la cuillère", "wrong": ["des madeleines", "des amaretti", "des sablés"] },
+    "en": { "text": "Which sponge cakes are used in the popular Italian dessert Tiramisu?", "answer": "Ladyfingers", "wrong": ["Madeleines", "Amaretti", "Shortbread"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment sera un vin mousseux étiqueté « brut » ?", "answer": "Sec", "wrong": ["Doux", "Fruité", "Léger"] },
+    "en": { "text": "What will a sparkling wine labeled 'brut' taste like?", "answer": "Dry", "wrong": ["Sweet", "Fruity", "Light"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel État américain est née la tarte au citron vert ?", "answer": "la Floride", "wrong": ["la Louisiane", "le Texas", "la Californie"] },
+    "en": { "text": "In which US state did key lime pie originate?", "answer": "Florida", "wrong": ["Louisiana", "Texas", "California"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quelle plante est fait le rhum ?", "answer": "la canne à sucre", "wrong": ["le bananier", "le tabac", "le palmier"] },
+    "en": { "text": "From which plant is Rum made?", "answer": "Sugar Cane", "wrong": ["Banana Tree", "Tobacco", "Palm Tree"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "D’où viennent à l’origine les bananes ?", "answer": "l’Asie du Sud-Est", "wrong": ["l’Europe", "l’Asie centrale", "l’Amérique du Nord"] },
+    "en": { "text": "From which part of the world do bananas originate?", "answer": "Southeast Asia", "wrong": ["Europe", "Central Asia", "North America"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le condiment à base d'épices et de fruits qui accompagne souvent les plats indiens ?", "answer": "le chutney", "wrong": ["la salsa", "le pesto", "le houmous"] },
+    "en": { "text": "What is the name of the popular relishes of spices and fruits that often accompany Indian foods?", "answer": "Chutney", "wrong": ["Salsa", "Pesto", "Hummus"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel cocktail à base de jus d'orange et de champagne est souvent bu au petit-déjeuner ?", "answer": "le mimosa", "wrong": ["le daiquiri", "le cosmopolitan", "la margarita"] },
+    "en": { "text": "What is the name of the orange juice and champagne cocktail often drank at breakfast?", "answer": "Mimosa", "wrong": ["Daiquiri", "Cosmopolitan", "Margarita"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Whisky, café chaud et crème fouettée composent quel cocktail classique ?", "answer": "l'Irish coffee", "wrong": ["le Black Russian", "l'espresso martini", "le Black velvet"] },
+    "en": { "text": "Whiskey, hot coffee and whipped cream make up which classic cocktail?", "answer": "Irish coffee", "wrong": ["Black Russian", "Espresso martini", "Black velvet"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Traditionnel en Allemagne à Noël, quel type d'aliment est le stollen ?", "answer": "un gâteau", "wrong": ["une charcuterie", "un fromage", "un légume mariné"] },
+    "en": { "text": "Traditional in Germany at Christmas, what sort of food is stollen?", "answer": "Cake", "wrong": ["Cured Meat", "Cheese", "Pickled Vegetables"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de pâtes est la farfalle ?", "answer": "des pâtes façonnées", "wrong": ["des pâtes à soupe", "des pâtes farcies", "des pâtes en rubans"] },
+    "en": { "text": "What type of pasta is farfalle?", "answer": "Shaped pasta", "wrong": ["Soup pasta", "Stuffed pasta", "Ribbon pasta"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle ville italienne a donné son nom à un fromage et à un jambon ?", "answer": "Parme", "wrong": ["Gênes", "Venise", "Florence"] },
+    "en": { "text": "Which Italian city gave its name to a cheese and a type of ham?", "answer": "Parma", "wrong": ["Genoa", "Venice", "Florence"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À quoi sert généralement la dorure à l'œuf ?", "answer": "dorer les pâtisseries", "wrong": ["nettoyer les légumes", "glacer les gâteaux", "servir de base à des cocktails"] },
+    "en": { "text": "Eggwash is generally used for what purpose?", "answer": "Glazing pastry", "wrong": ["Cleaning vegetables", "Icing cakes", "Cocktail bases"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la forme des macaronis ?", "answer": "tubulaire", "wrong": ["plate", "en spirale", "en coquillage"] },
+    "en": { "text": "What shape is macaroni?", "answer": "Tubular", "wrong": ["Flat", "Spiral", "Shell"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces trempettes mexicaines est à base de fromage ?", "answer": "le queso", "wrong": ["la salsa", "le guacamole", "le houmous"] },
+    "en": { "text": "Which of these is a type of Mexican cheese dip?", "answer": "Queso", "wrong": ["Salsa", "Guacamole", "Hummus"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel aliment du petit-déjeuner tire son nom d'un mot yiddish signifiant « anneau » ou « bracelet » ?", "answer": "un bagel", "wrong": ["un croissant", "un muffin", "un donut"] },
+    "en": { "text": "What breakfast item takes its name from the Yiddish word for 'ring' or 'bracelet'?", "answer": "a bagel", "wrong": ["a croissant", "a muffin", "a doughnut"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays la cachaça est-elle une boisson populaire ?", "answer": "le Brésil", "wrong": ["le Costa Rica", "la France", "l'Italie"] },
+    "en": { "text": "In which country is cachaca a popular drink?", "answer": "Brazil", "wrong": ["Costa Rica", "France", "Italy"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle sauce est une émulsion d'ail et d'huile d'olive ?", "answer": "l'aïoli", "wrong": ["la hollandaise", "la béarnaise", "la tartare"] },
+    "en": { "text": "Which sauce is an emulsion of garlic and olive oil?", "answer": "Aioli", "wrong": ["Hollandaise", "Béarnaise", "Tartar"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quel fruit la grenadine est-elle traditionnellement tirée ?", "answer": "la grenade", "wrong": ["la mangue", "la canneberge", "la framboise"] },
+    "en": { "text": "From which fruit is grenadine traditionally made?", "answer": "Pomegranate", "wrong": ["Mango", "Cranberry", "Raspberry"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays est réputé pour ses vins blancs issus principalement du cépage riesling ?", "answer": "l'Allemagne", "wrong": ["la Grèce", "l'Italie", "l'Espagne"] },
+    "en": { "text": "Which country is known for its distinctive white wines mainly made from Riesling grapes?", "answer": "Germany", "wrong": ["Greece", "Italy", "Spain"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel est le nom du sirop extrait du sucre brut ?", "answer": "la mélasse", "wrong": ["le sirop d'érable", "le sirop de maïs", "le nectar d'agave"] },
+    "en": { "text": "What is the name of the syrup drained from raw sugar?", "answer": "Molasses", "wrong": ["Maple syrup", "Corn syrup", "Agave nectar"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la viande de bœuf fumée, coupée en fines tranches ?", "answer": "le pastrami", "wrong": ["le pepperoni", "le salami", "le prosciutto"] },
+    "en": { "text": "What is the name of the sliced meat that is made from smoked beef?", "answer": "Pastrami", "wrong": ["Pepperoni", "Salami", "Prosciutto"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel pays associe-t-on la boisson ouzo ?", "answer": "la Grèce", "wrong": ["l'Autriche", "la Norvège", "le Brésil"] },
+    "en": { "text": "Which country is associated with the drink ouzo?", "answer": "Greece", "wrong": ["Austria", "Norway", "Brazil"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de pâtes sont les tortellinis ?", "answer": "des pâtes farcies", "wrong": ["des pâtes pour soupe", "des pâtes longues", "des pâtes tubulaires"] },
+    "en": { "text": "What type of pasta is tortellini?", "answer": "Stuffed pasta", "wrong": ["Soup pasta", "Strand pasta", "Tubular pasta"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel est l'ingrédient principal du cheesecake new-yorkais ?", "answer": "le fromage à la crème", "wrong": ["le fromage de chèvre", "le roquefort", "l'emmental"] },
+    "en": { "text": "Which cheese is the main ingredient of a classic New York cheesecake?", "answer": "Cream cheese", "wrong": ["Goat cheese", "Blue cheese", "Swiss cheese"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment prépare-t-on le canard de Pékin ?", "answer": "rôti", "wrong": ["frit", "cuit à la vapeur", "bouilli"] },
+    "en": { "text": "How is Peking duck prepared?", "answer": "Roasted", "wrong": ["Fried", "Steamed", "Boiled"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle boisson, inventée en 1886, fut d'abord commercialisée comme « Esteemed Brain Tonic and Intellectual Beverage » ?", "answer": "Coca-Cola", "wrong": ["Budweiser", "Lucozade", "Pepsi"] },
+    "en": { "text": "Which drink, invented in 1886, was first marketed as the 'Esteemed Brain Tonic and Intellectual Beverage'?", "answer": "Coca Cola", "wrong": ["Budweiser", "Lucozade", "Pepsi"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le Vegemite, pâte à tartiner à base d'extrait de légumes, vient de quel pays ?", "answer": "l'Australie", "wrong": ["la Nouvelle-Zélande", "le Canada", "l'Irlande"] },
+    "en": { "text": "Vegemite, a trademarked vegetable extract used as a food spread, is from which country?", "answer": "Australia", "wrong": ["New Zealand", "Canada", "Ireland"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel dessert doit son nom à la région allemande où il est né ?", "answer": "le gâteau Forêt-Noire", "wrong": ["le strudel aux pommes", "la pavlova", "les profiteroles"] },
+    "en": { "text": "Which dessert is named after the German region in which it originated?", "answer": "Black Forest Gateau", "wrong": ["Apple Strudel", "Pavlova", "Profiteroles"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Parmi les cinq sauces mères françaises, laquelle est faite de lait lié avec un roux au beurre et à la farine ?", "answer": "la béchamel", "wrong": ["la hollandaise", "le velouté", "l'espagnole"] },
+    "en": { "text": "Which of the five French mother sauces is made from milk thickened with a butter-and-flour roux?", "answer": "Béchamel", "wrong": ["Hollandaise", "Velouté", "Espagnole"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays serait-il le plus probable de manger des frikadeller ?", "answer": "le Danemark", "wrong": ["le Costa Rica", "Cuba", "le Cambodge"] },
+    "en": { "text": "Where in the world would you most expect to be served Frikadeller?", "answer": "Denmark", "wrong": ["Costa Rica", "Cuba", "Cambodia"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la feuille d'algue utilisée pour enrouler les makis ?", "answer": "le nori", "wrong": ["le wasabi", "le saké", "le mirin"] },
+    "en": { "text": "What name is given to the seaweed sheets used to wrap sushi rolls?", "answer": "Nori", "wrong": ["Wasabi", "Sake", "Mirin"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Pour quelle boisson la ville tchèque de Budweis est-elle célèbre ?", "answer": "la bière", "wrong": ["le vin", "la vodka", "l'absinthe"] },
+    "en": { "text": "For which beverage is the Czech town of Budweis famous?", "answer": "Beer", "wrong": ["Wine", "Vodka", "Absinthe"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces alcools est un liqueur à l'orange ?", "answer": "le Grand Marnier", "wrong": ["le Disaronno", "le limoncello", "la Midori"] },
+    "en": { "text": "Which of these is an orange flavoured liqueur?", "answer": "Grand Marnier", "wrong": ["Disaronno", "Limoncello", "Midori"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces aliments est une bonne source d'oméga-3 ?", "answer": "la sardine", "wrong": ["le brocoli", "le bœuf", "les cacahuètes"] },
+    "en": { "text": "Which of these foods is a good source of omega-3 fatty acids?", "answer": "Sardine", "wrong": ["Broccoli", "Beef", "Peanuts"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la pâtisserie française faite de couches feuilletées et garnie de crème pâtissière ?", "answer": "le mille-feuille", "wrong": ["l'Antoinette", "Charles de Gaulle", "l'éclair"] },
+    "en": { "text": "What is the name of a French pastry known for its flaky layers of puff pastry and pastry cream filling?", "answer": "Napoleon", "wrong": ["Antoinette", "Charles de Gaulle", "Eclair"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat d'Asie du Sud-Est est préparé avec des nouilles de riz et des cacahuètes ?", "answer": "le pad thaï", "wrong": ["le rendang", "le tom yam", "le laksa"] },
+    "en": { "text": "Which Southeast Asian dish is made with rice noodes and peanuts?", "answer": "Pad Thai", "wrong": ["Rendang", "Tom Yum", "Laksa"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat contient abats et flocons d'avoine, et se cuit traditionnellement dans une poche faite de l'estomac d'un animal ?", "answer": "le haggis", "wrong": ["les pieds et paquets", "le papaitan", "le foie gras"] },
+    "en": { "text": "Which dish contains offal and oatmeal, and is traditionally boiled in a bag made from the stomach of an animal?", "answer": "Haggis", "wrong": ["Pieds Paquets", "Papaitan", "Fois Grois"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat s'attend-on le plus à trouver au Ghana ?", "answer": "le fufu", "wrong": ["le dim sum", "l'ema datshi", "le kushari"] },
+    "en": { "text": "Which of these dishes would you most expect to find in Ghana?", "answer": "Fufu", "wrong": ["Dim Sum", "Ema Datshi", "Kushari"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte a la forme d'un nœud papillon ?", "answer": "des farfalles", "wrong": ["des conchiglie", "des rigatoni", "des fusilli"] },
+    "en": { "text": "What type of pasta resembles a bow-tie in shape?", "answer": "Farfalle", "wrong": ["Conchiglie", "Rigatoni", "Fusilli"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle boisson gazeuse courante contient de la quinine ?", "answer": "le tonic", "wrong": ["le Dr Pepper", "le Coca-Cola", "l'eau gazeuse"] },
+    "en": { "text": "Which familiar carbonated soft drink contains quinine?", "answer": "Tonic Water", "wrong": ["Dr Pepper", "Coca Cola", "Soda Water"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment cuit-on traditionnellement les plats tandoori ?", "answer": "dans un four en argile", "wrong": ["dans une friteuse", "à la vapeur", "dans l'eau bouillante"] },
+    "en": { "text": "How are tandoori dishes traditionally cooked?", "answer": "In a clay oven", "wrong": ["Deep-fried", "Steamed", "Boiled"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel terme culinaire, désignant souvent un cuisinier de premier ordre, signifie littéralement « ruban bleu » ?", "answer": "le cordon-bleu", "wrong": ["le sacré bleu", "le bleu du Fafa", "le bleu lundi"] },
+    "en": { "text": "What culinary term, often referring to a first-class cook, literally means 'Blue Ribbon'?", "answer": "Cordon Bleu", "wrong": ["Sacre Bleu", "Bleu du Fafa", "Bleu Lundi"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle entreprise italienne a créé la pâte à tartiner aux noisettes Nutella ?", "answer": "Ferrero", "wrong": ["Barilla", "Lavazza", "Parmalat"] },
+    "en": { "text": "Which Italian company created the hazelnut spread Nutella?", "answer": "Ferrero", "wrong": ["Barilla", "Lavazza", "Parmalat"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel terme de cuisine vient du mot français désignant le charbon de bois ?", "answer": "braise", "wrong": ["sauté", "rôti", "bain-marie"] },
+    "en": { "text": "Which cooking term stems from the French word for coal?", "answer": "Braise", "wrong": ["Sautée", "Roast", "Bain Marie"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quelle région du monde vient le gombo ?", "answer": "l'Afrique", "wrong": ["la Chine", "l'Asie du Sud-Est", "l'Amérique du Sud"] },
+    "en": { "text": "From which part of the world does okra originate?", "answer": "Africa", "wrong": ["China", "Southeast Asia", "South America"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces légumes est vivace ?", "answer": "les asperges", "wrong": ["les brocolis", "la laitue", "les carottes"] },
+    "en": { "text": "Which of these is a perennial vegetable?", "answer": "Asparagus", "wrong": ["Broccoli", "Lettuce", "Carrot"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats japonais mijote de fines tranches de bœuf et des légumes dans une casserole en fer peu profonde ?", "answer": "le sukiyaki", "wrong": ["le tempura", "le yakitori", "le sashimi"] },
+    "en": { "text": "Which of these Japanese dishes is made by simmering thin slices of beef and vegetables in a shallow iron pot?", "answer": "Sukiyaki", "wrong": ["Tempura", "Yakitori", "Sashimi"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Avec quelle viande prépare-t-on traditionnellement l'osso buco ?", "answer": "du veau", "wrong": ["du bœuf", "du porc", "de l'agneau"] },
+    "en": { "text": "What type of meat is used in the preparation of Osso Bucco?", "answer": "Veal", "wrong": ["Beef", "Pork", "Lamb"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le plov est un plat typique de quel pays ?", "answer": "l'Ouzbékistan", "wrong": ["le Guyana", "la Suisse", "le Ghana"] },
+    "en": { "text": "Plov is a dish that is most associated with which part of the world?", "answer": "Uzbekistan", "wrong": ["Guyana", "Switzerland", "Ghana"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment éviter qu'un anneau gris se forme autour du jaune d'un œuf dur ?", "answer": "le refroidissement dans l'eau froide", "wrong": ["l'ajout d'une goutte de vinaigre", "le trempage de l'œuf avant cuisson", "le fait de casser l'œuf en pleine cuisson"] },
+    "en": { "text": "How do you prevent a black rim forming round the yolk of a boiled egg?", "answer": "Plunge into cold water after boiling", "wrong": ["Add a drop of vinegar when boiling", "Soak the egg before boiling", "Crack the egg a little mid boil"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit d'Asie du Sud-Est est célèbre pour son odeur putride ?", "answer": "le durian", "wrong": ["le mangoustan", "le litchi", "la pitaya"] },
+    "en": { "text": "Which Southeast Asian fruit is notorious for its putrid smell?", "answer": "Durian", "wrong": ["Mangosteen", "Lychee", "Dragonfruit"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le Chablis provient de quelle région viticole française ?", "answer": "la Bourgogne", "wrong": ["le Bordelais", "l'Alsace", "la vallée de la Loire"] },
+    "en": { "text": "Chablis comes from which French wine region?", "answer": "Burgundy", "wrong": ["Bordeaux", "Alsace", "Loire Valley"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de pâte s'achète surgelé en feuilles très fines ?", "answer": "la pâte filo", "wrong": ["la pâte à choux", "la pâte feuilletée", "la pâte brisée"] },
+    "en": { "text": "What type of pastry is usually bought frozen in wafer thin slices?", "answer": "Filo", "wrong": ["Choux", "Flaky", "Short crust"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Selon une histoire populaire, quelle sauce le duc de Richelieu aurait-il introduite en France après la prise de Mahón en 1756 ?", "answer": "la mayonnaise", "wrong": ["la moutarde", "la soupe à l'oignon", "la quiche"] },
+    "en": { "text": "According to a popular story, which sauce did the Duke of Richelieu bring to France after capturing Mahón in 1756?", "answer": "Mayonnaise", "wrong": ["Mustard", "Onion Soup", "Quiche"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel terme de cuisine, lié à l'alcool et à une allumette, conclut la préparation du steak Diane ?", "answer": "flambé", "wrong": ["sauté", "al dente", "brûlée"] },
+    "en": { "text": "What French verb, involving liquor and a match, is the last step in preparing Steak Diane?", "answer": "Flambé", "wrong": ["Sauté", "Al denté", "Brulée"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle liqueur mexicaine est le troisième ingrédient habituel d'un White Russian, avec la vodka et la crème ?", "answer": "Kahlúa", "wrong": ["Amaretto", "Triple sec", "Galliano"] },
+    "en": { "text": "Which Mexican liqueur is the usual third ingredient in a White Russian, alongside vodka and cream?", "answer": "Kahlúa", "wrong": ["Amaretto", "Triple sec", "Galliano"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le pain traditionnellement cuit pour le shabbat ?", "answer": "la challah", "wrong": ["le matzo", "le bagel", "la pita"] },
+    "en": { "text": "What is the name of the loaf of bread traditionally baked for the Jewish Sabbath?", "answer": "Challah", "wrong": ["Matzo", "Bagel", "Pita"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits n'est pas un melon ?", "answer": "le kiwi", "wrong": ["le cantaloup", "le melon miel", "la pastèque"] },
+    "en": { "text": "Which of these fruits is not a melon?", "answer": "Kiwi", "wrong": ["Cantaloupe", "Honeydew", "Watermelon"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "La racine de chicorée sert de substitut à quelle boisson ?", "answer": "Le café", "wrong": ["Le vin", "La bière", "Le cola"] },
+    "en": { "text": "Chicory root is used in a substitute for which drink?", "answer": "Coffee", "wrong": ["Wine", "Beer", "Cola"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays est produit le vinho verde ?", "answer": "le Portugal", "wrong": ["l'Italie", "l'Espagne", "la France"] },
+    "en": { "text": "Which country produces the wine Vinho Verde?", "answer": "Portugal", "wrong": ["Italy", "Spain", "France"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "À partir de quel fruit est fabriqué le kirsch ?", "answer": "la cerise", "wrong": ["la prune", "la pomme", "l'abricot"] },
+    "en": { "text": "From which fruit is the liqueur Kirsh made?", "answer": "Cherry", "wrong": ["Plum", "Apple", "Apricot"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "D'où viennent originellement les abricots ?", "answer": "de Chine", "wrong": ["d'Amérique centrale", "d'Afrique", "d'Amérique du Sud"] },
+    "en": { "text": "Where in the world are apricots originally from?", "answer": "China", "wrong": ["Central America", "Africa", "South America"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quelle noix porte le nom d'un chimiste d'origine écossaise ?", "answer": "la noix de macadamia", "wrong": ["la noix de cajou", "la noix de pécan", "la noisette"] },
+    "en": { "text": "Which nut is named after a Scottish-born chemist?", "answer": "the macadamia nut", "wrong": ["the cashew nut", "the pecan nut", "the hazelnut"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons est populaire au Portugal ?", "answer": "le porto", "wrong": ["le soju", "la Vana Tallinn", "l'arak"] },
+    "en": { "text": "Which of these is a popular drink in Portugal?", "answer": "Port", "wrong": ["Soju", "Vana Tallinn", "Arak"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats trouverait-on le plus probablement en Russie ?", "answer": "les pelmeni", "wrong": ["le larb", "le biryani", "le khatchapouri"] },
+    "en": { "text": "Which of these dishes would you most expect to find in Russia?", "answer": "Pelmeni", "wrong": ["Larb", "Biryani", "Khachapuri"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Le nasi lemak est un plat surtout associé à quel pays ?", "answer": "la Malaisie", "wrong": ["l'Iran", "le Japon", "le Bhoutan"] },
+    "en": { "text": "Nasi Lemak is a dish that is most associated with which part of the world?", "answer": "Malaysia", "wrong": ["Iran", "Japan", "Bhutan"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Avec quoi recouvre-t-on traditionnellement les bouteilles de Chianti ?", "answer": "de paille", "wrong": ["de bois", "de lin", "de ficelle"] },
+    "en": { "text": "What are bottles of Chianti traditionally covered with?", "answer": "Straw", "wrong": ["Wood", "Linen", "Twine"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat chinois ajoute des nouilles sautées au chop suey ?", "answer": "le chow mein", "wrong": ["le poulet Kung Pao", "le mapo doufu", "le xiao long bao"] },
+    "en": { "text": "What Chinese dish extends Chop suey with the addition of stir-fried noodles?", "answer": "Chow mein", "wrong": ["Kung Pao chicken", "Mapo doufu", "Xiao Long Bao"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel jambon espagnol provient de porcs nourris aux glands ?", "answer": "le jambon ibérique", "wrong": ["le jambon serrano", "le prosciutto", "le jambon de la Forêt-Noire"] },
+    "en": { "text": "Which Spanish cured ham comes from pigs raised on a diet of acorns?", "answer": "Jamón ibérico", "wrong": ["Serrano ham", "Prosciutto", "Black Forest ham"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quel pays vient la boisson lassi ?", "answer": "l'Inde", "wrong": ["l'Indonésie", "le Mexique", "le Nigeria"] },
+    "en": { "text": "From which country does the drink 'lassi' originate?", "answer": "India", "wrong": ["Indonesia", "Mexico", "Nigeria"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays est surtout associé à l'ouzo, alcool anisé ?", "answer": "la Grèce", "wrong": ["l'Italie", "l'Espagne", "l'Égypte"] },
+    "en": { "text": "Which country is most strongly associated with the aniseed-flavored spirit ouzo?", "answer": "Greece", "wrong": ["Italy", "Spain", "Egypt"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "De quel animal provient la venaison ?", "answer": "le cerf", "wrong": ["le mouton", "le porc", "la chèvre"] },
+    "en": { "text": "From what animal do we get venison?", "answer": "Deer", "wrong": ["Sheep", "Pig", "Goat"] }
+  },
+  {
+    "level": 3, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat italien de poulet est souvent appelé « poulet à la chasseur » ?", "answer": "Pollo cacciatore", "wrong": ["Pollo arrabbiata", "Pollo francese", "Pollo parmigiana"] },
+    "en": { "text": "What Italian chicken dish is commonly referred to as 'Hunters Style Chicken'?", "answer": "Chicken Cacciatore", "wrong": ["Chicken Arrabiata", "Chicken Francese", "Chicken Parmigiana"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Quel pays est le premier producteur mondial de tomates ?", "answer": "la Chine", "wrong": ["l'Italie", "le Maroc", "les Pays-Bas"] },
+    "en": { "text": "Which country is the world's largest tomato producer?", "answer": "China", "wrong": ["Italy", "Morocco", "the Netherlands"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Comment appelle-t-on la confiserie espagnole à base d'amandes grillées et de miel ?", "answer": "le turrón", "wrong": ["le polvorón", "le mascarpone", "le chuletón"] },
+    "en": { "text": "What is the Spanish confection made of toasted almonds and honey called?", "answer": "turrón", "wrong": ["polvorón", "mascarpone", "chuletón"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Dans quelles feuilles le banon, fromage AOP de Haute-Provence, est-il traditionnellement enveloppé ?", "answer": "des feuilles de châtaignier", "wrong": ["des feuilles de noyer", "des feuilles de figuier", "des feuilles de vigne"] },
+    "en": { "text": "In which leaves is banon, a PDO cheese from Haute-Provence, traditionally wrapped?", "answer": "chestnut leaves", "wrong": ["walnut leaves", "fig leaves", "vine leaves"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Traditionnellement, un jimador utilise une coa de jima pour récolter quelle plante ?", "answer": "l'agave", "wrong": ["l'ananas", "le figuier de Barbarie", "la canne à sucre"] },
+    "en": { "text": "Traditionally, a jimador uses a coa de jima to harvest which plant?", "answer": "the agave", "wrong": ["the pineapple", "the prickly pear", "the sugar cane"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "De quelle région le kig ha farz est-il une spécialité ?", "answer": "la Bretagne", "wrong": ["la Normandie", "l'Occitanie", "la Nouvelle-Aquitaine"] },
+    "en": { "text": "Which region is kig ha farz a specialty of?", "answer": "Brittany", "wrong": ["Normandy", "Occitania", "Nouvelle-Aquitaine"] }
+  },
+  {
+    "level": 4, "source": "quizapi",
+    "fr": { "text": "Comment appelle-t-on le fruit du plaqueminier ?", "answer": "kaki", "wrong": ["kiwi", "kumquat", "kiwano"] },
+    "en": { "text": "What is the fruit of the persimmon tree called?", "answer": "persimmon", "wrong": ["kiwi", "kumquat", "kiwano"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "La bière mexicaine Corona est de quel type ?", "answer": "une pale lager", "wrong": ["une India Pale Ale", "une pilsner", "une porter baltique"] },
+    "en": { "text": "The Mexican Beer \"Corona\" is what type of beer?", "answer": "Pale Lager", "wrong": ["India Pale Ale", "Pilfsner", "Baltic Porter"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Quel pays compte le plus de brasseries trappistes ?", "answer": "la Belgique", "wrong": ["les Pays-Bas", "la France", "les États-Unis"] },
+    "en": { "text": "Which country has the most Trappist breweries?", "answer": "Belgium", "wrong": ["Netherlands", "France", "USA"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le gumbo est un ragoût originaire de Louisiane.", "answer": "vrai", "wrong": ["faux"] },
+    "en": { "text": "True or false: Gumbo is a stew that originated in Louisiana.", "answer": "true", "wrong": ["false"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Vrai ou faux : le pasodoble est une sauce italienne pour pâtes.", "answer": "faux", "wrong": ["vrai"] },
+    "en": { "text": "True or false: A pasodoble is a type of Italian pasta sauce.", "answer": "false", "wrong": ["true"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "Le whisky écossais et la Drambuie composent quel cocktail ?", "answer": "Rusty Nail", "wrong": ["Screwdriver", "Sex on the Beach", "Manhattan"] },
+    "en": { "text": "Scotch whisky and Drambuie make up which cocktail?", "answer": "Rusty Nail", "wrong": ["Screwdriver", "Sex on the Beach", "Manhattan"] }
+  },
+  {
+    "level": 4, "source": "opentdb",
+    "fr": { "text": "De quoi est fait le vrai haggis ?", "answer": "cœur, foie et poumons de mouton", "wrong": ["cœur, rein et poumons de mouton", "foie, rein et yeux de mouton", "un mouton entier"] },
+    "en": { "text": "What is real haggis made of?", "answer": "Sheep's Heart, Liver and Lungs", "wrong": ["Sheep's Heart, Kidneys and Lungs", "Sheep's Liver, Kidneys and Eyes", "Whole Sheep"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle plante de la famille des orchidées est très utilisée comme arôme ?", "answer": "la vanille", "wrong": ["l'amande", "la cannelle", "le cacao"] },
+    "en": { "text": "Which member of the orchid family is widely used as a flavoring?", "answer": "Vanilla", "wrong": ["Almond", "Cinnamon", "Cocoa"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé aux Pays-Bas ?", "answer": "le stamppot", "wrong": ["la ropa vieja", "la tourte à la viande", "le ramen"] },
+    "en": { "text": "Which of these dishes is most associated with Netherlands?", "answer": "Stamppot", "wrong": ["Ropa Vieja", "Meat Pie", "Ramen"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel aliment de base a été domestiqué pour la première fois dans les Andes ?", "answer": "la pomme de terre", "wrong": ["le maïs", "le manioc", "le riz"] },
+    "en": { "text": "Which staple vegetable was first domesticated in the Andes of South America?", "answer": "Potato", "wrong": ["Maize", "Cassava", "Rice"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays la pizza hawaïenne a-t-elle été inventée ?", "answer": "le Canada", "wrong": ["l'Italie", "l'Australie", "les États-Unis"] },
+    "en": { "text": "In which country was Hawaiian pizza invented?", "answer": "Canada", "wrong": ["Italy", "Australia", "United States"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel légume est aussi un emblème du pays de Galles ?", "answer": "le poireau", "wrong": ["la carotte", "la pomme de terre", "l'oignon"] },
+    "en": { "text": "Which vegetable is also a Welsh emblem?", "answer": "Leek", "wrong": ["Carrot", "Potato", "Onion"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé à l'Allemagne ?", "answer": "le sauerbraten", "wrong": ["le kuli-kuli", "le khatchapouri", "le pho"] },
+    "en": { "text": "Which of these dishes is most associated with Germany?", "answer": "Sauerbraten", "wrong": ["Kuli Kuli", "Khachapuri", "Pho"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte italienne tire son nom du mot « plumes » ?", "answer": "les penne", "wrong": ["les raviolis", "les fusilli", "les orecchiette"] },
+    "en": { "text": "Which pasta's name means 'Pens'?", "answer": "Penne", "wrong": ["Ravioli", "Fusilli", "Orecchiette"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la spécialité suédoise de saumon cru mariné au sel, au sucre et à l'aneth ?", "answer": "le gravlax", "wrong": ["les kroppkakor", "le smörgåsbord", "la falukorv"] },
+    "en": { "text": "What is the name of the Swedish specialty that consists of raw salmon cured in a salt-sugar-dill mixture?", "answer": "Gravlax", "wrong": ["Kroppkakor", "Smorgasbord", "Falukorv"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le long piment rouge et fin, souvent réduit en poudre, de la cuisine cajun ?", "answer": "le cayenne", "wrong": ["le jalapeño", "le serrano", "l'habanero"] },
+    "en": { "text": "What is the common name of the long, thin red chili pepper often ground into a powder and used in Cajun cuisine?", "answer": "Cayenne", "wrong": ["Jalapeno", "Serrano", "Habanero"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de whisky est « Old Rip Van Winkle », une marque produite au Kentucky ?", "answer": "un bourbon", "wrong": ["un scotch", "un whisky de seigle", "un whisky irlandais"] },
+    "en": { "text": "What type of whiskey is Old Rip Van Winkle, a brand made in Kentucky?", "answer": "Bourbon", "wrong": ["Scotch", "Rye", "Irish whiskey"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle le pain de seigle noir allemand ?", "answer": "le pumpernickel", "wrong": ["le lumperpickel", "le mumperdickel", "le grumperfickel"] },
+    "en": { "text": "What is the name given to a black German rye bread?", "answer": "Pumpernickel", "wrong": ["Lumperpickel", "Mumperdickel", "Grumperfickel"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on la membrane blanche située entre l'écorce et la chair d'une orange ?", "answer": "l'albédo", "wrong": ["la pulpe", "la peau", "le zeste"] },
+    "en": { "text": "What is the term that refers to the white substance between the peel and flesh of an orange?", "answer": "the pith", "wrong": ["the pulp", "the skin", "the zest"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle épice présente sur toutes les tables a jadis été si précieuse qu'on payait loyers et impôts avec ?", "answer": "le poivre noir", "wrong": ["la cannelle", "le safran", "le paprika"] },
+    "en": { "text": "Which common table spice was once so valuable it was used to pay rent and taxes?", "answer": "Black pepper", "wrong": ["Cinnamon", "Saffron", "Paprika"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on la technique qui attendrit des aliments à feu doux sans les colorer ?", "answer": "faire suer", "wrong": ["faire bouillir", "faire sauter", "faire pocher"] },
+    "en": { "text": "What cooking method involves softening ingredients over low heat without browning them?", "answer": "Sweating", "wrong": ["Boiling", "Sautéing", "Poaching"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle boisson est la plus consommée au monde après l'eau ?", "answer": "le thé", "wrong": ["le café", "la bière", "le lait"] },
+    "en": { "text": "Which drink is the most consumed in the world after water?", "answer": "Tea", "wrong": ["Coffee", "Beer", "Milk"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel jus mélange-t-on du champagne pour obtenir un « Buck's Fizz » ?", "answer": "du jus d'orange", "wrong": ["du jus de citron", "du jus d'ananas", "du jus de pomme"] },
+    "en": { "text": "With what is champagne mixed to produce `Buck's Fizz'?", "answer": "Orange Juice", "wrong": ["Lemon Juice", "Pineapple Juice", "Apple Juice"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel agrume, cultivé surtout en Italie, est utilisé pour parfumer le thé Earl Grey et l'eau de Cologne ?", "answer": "la bergamote", "wrong": ["le citron", "le pamplemousse", "le citron vert"] },
+    "en": { "text": "Which citrus fruit grows predominantly in Italy and is used in Earl Grey tea and eau de Cologne?", "answer": "Bergamot", "wrong": ["Lemon", "Grapefruit", "Lime"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie le nom des pâtes radiatori en italien ?", "answer": "les radiateurs", "wrong": ["les petites oreilles", "les anneaux", "couper"] },
+    "en": { "text": "What does the name of the pasta radiatori mean in Italian?", "answer": "Radiators", "wrong": ["Little ears", "Rings", "To cut"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fruits contient le plus de calories par gramme ?", "answer": "l'avocat", "wrong": ["la mangue", "la banane", "l'ananas"] },
+    "en": { "text": "Which of these fruits has the most calories per gram?", "answer": "Avocado", "wrong": ["Mango", "Banana", "Pineapple"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "De quel pays provient l'advocaat ?", "answer": "les Pays-Bas", "wrong": ["la France", "la Pologne", "la Turquie"] },
+    "en": { "text": "From what country does Advocaat originate?", "answer": "the Netherlands", "wrong": ["France", "Poland", "Turkey"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat porte le nom d'un comte russe du XIXe siècle ?", "answer": "le bœuf Stroganov", "wrong": ["le poulet Kiev", "la moussaka", "le goulasch"] },
+    "en": { "text": "Which dish is named after a 19th-century Russian count?", "answer": "Beef Stroganoff", "wrong": ["Chicken Kiev", "Moussaka", "Goulash"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Combien de bouteilles standard de champagne contient un magnum ?", "answer": "deux", "wrong": ["cinq", "quatre", "trois"] },
+    "en": { "text": "How many standard bottles of champagne are in a magnum?", "answer": "Two", "wrong": ["Five", "Four", "Three"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Les vermicelles font partie de quelle catégorie de pâtes ?", "answer": "les pâtes longues", "wrong": ["les pâtes façonnées", "les pâtes tubulaires", "les pâtes farcies"] },
+    "en": { "text": "What type of pasta is vermicelli?", "answer": "Strand pasta", "wrong": ["Shaped pasta", "Tubular pasta", "Stuffed pasta"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel pays associe-t-on le plat « dum aloo » ?", "answer": "l'Inde", "wrong": ["la Jamaïque", "la France", "les États-Unis"] },
+    "en": { "text": "Which country does one associate with 'Dum Aloo'?", "answer": "India", "wrong": ["Jamaica", "France", "the USA"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "D'où viennent à l'origine les courges ?", "answer": "l'Amérique", "wrong": ["l'Asie du Sud-Est", "l'Afrique", "l'Europe"] },
+    "en": { "text": "From which part of the world do squashes originate?", "answer": "the Americas", "wrong": ["Southeast Asia", "Africa", "Europe"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quoi le cappuccino doit-il son nom ?", "answer": "un ordre religieux", "wrong": ["une ville italienne", "un célèbre barista", "une montagne"] },
+    "en": { "text": "What is the coffee drink cappuccino named after?", "answer": "a religious order", "wrong": ["an Italian town", "a famous barista", "a mountain"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "De quel aliment tire-t-on le coprah ?", "answer": "la noix de coco", "wrong": ["la banane", "le piment", "la citrouille"] },
+    "en": { "text": "From what food do you get copra?", "answer": "Coconut", "wrong": ["Banana", "Chilli", "Pumpkin"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel arôme ajoute-t-on à l'eau-de-vie et aux jaunes d'œufs pour faire de l'advocaat ?", "answer": "la vanille", "wrong": ["l'amande", "la cannelle", "le cacao"] },
+    "en": { "text": "Which flavouring is added to brandy and egg yolks to make advocaat?", "answer": "Vanilla", "wrong": ["Almond", "Cinnamon", "Cocoa"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment appelle-t-on la partie liquide du lait qui reste après la fabrication du fromage ?", "answer": "le petit-lait", "wrong": ["le caillé", "la caséine", "la présure"] },
+    "en": { "text": "What is the name given to the watery part of milk left after making cheese?", "answer": "Whey", "wrong": ["Curds", "Casein", "Rennet"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelles pâtes tirent leur nom d'un mot italien signifiant « petits vers » ?", "answer": "les vermicelles", "wrong": ["les penne", "les gemelli", "les tagliatelles"] },
+    "en": { "text": "Which pasta's name means 'Little worms'?", "answer": "Vermicelli", "wrong": ["Penne", "Gemelli", "Tagliatelle"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel chef a écrit le mémoire « Kitchen Confidential », publié en 2000 ?", "answer": "Anthony Bourdain", "wrong": ["Michel Roux Jr.", "Gordon Ramsay", "Heston Blumenthal"] },
+    "en": { "text": "Which chef wrote the 2000 memoir 'Kitchen Confidential'?", "answer": "Anthony Bourdain", "wrong": ["Michel Roux Jr.", "Gordon Ramsay", "Heston Blumenthal"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "En cuisine, que signifie l'expression « en croûte » ?", "answer": "enveloppé dans une pâte", "wrong": ["farci de viande", "mangé cru", "servi avec du fromage fondu"] },
+    "en": { "text": "In cooking does the French term 'en croute' mean?", "answer": "Wrapped in pastry", "wrong": ["Stuffed with meat", "Eaten raw", "Served with melted cheese"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qu'ajoute-t-on à un martini sale traditionnel ?", "answer": "de la saumure d'olive", "wrong": ["de la saumure de citron", "de la saumure de cornichon", "de la saumure d'anchois"] },
+    "en": { "text": "What type of brine is added to a traditional dirty martini?", "answer": "Olive", "wrong": ["Lemon", "Pickle", "Anchovy"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat chinois se compose de porc émincé sauté avec des œufs, des pousses de bambou et d'autres légumes, servi dans de fines crêpes ?", "answer": "le moo shoo", "wrong": ["le kung pao", "le poulet du général Tso", "le lo mein"] },
+    "en": { "text": "What Chinese dish is traditionally made of shredded pork stir-fried with eggs, bamboo shoots, other vegetables, and served in thin pancakes?", "answer": "Moo Shoo", "wrong": ["Kung Pao", "General Tso's Chicken", "Lo Mein"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel type de pâtes sont les rigatoni ?", "answer": "des pâtes tubulaires", "wrong": ["des pâtes à soupe", "des pâtes farcies", "des pâtes façonnées"] },
+    "en": { "text": "What type of pasta is rigatoni?", "answer": "Tubular pasta", "wrong": ["Soup pasta", "Stuffed pasta", "Shaped pasta"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel cocktail se prépare avec de la vodka et de la Kahlúa ?", "answer": "Black Russian", "wrong": ["Stinger", "Harvey Wallbanger", "Manhattan"] },
+    "en": { "text": "What cocktail is made from vodka and Kahlua?", "answer": "Black Russian", "wrong": ["Stinger", "Harvey Wallbanger", "Manhattan"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle liqueur allemande est parfumée aux graines de carvi ?", "answer": "le Kümmel", "wrong": ["le Jägermeister", "le Korn", "le Kirschwasser"] },
+    "en": { "text": "Which German liqueur is flavoured with caraway seeds?", "answer": "Kümmel", "wrong": ["Jägermeister", "Korn", "Kirschwasser"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie « gemelli », le nom de ces pâtes, en italien ?", "answer": "Jumeaux", "wrong": ["En forme de calmar", "Stylos", "Bavoirs"] },
+    "en": { "text": "The pasta gemelli has what meaning in Italian?", "answer": "Twins", "wrong": ["Squid-like", "Pens", "Bibs"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel pays la boisson tuica est-elle associée ?", "answer": "la Roumanie", "wrong": ["le Danemark", "la Finlande", "la Lettonie"] },
+    "en": { "text": "Which country is associated with the drink tuica?", "answer": "Romania", "wrong": ["Denmark", "Finland", "Latvia"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "À quel fruit correspond la damson ?", "answer": "la prune", "wrong": ["la cerise", "la pêche", "la framboise"] },
+    "en": { "text": "What type of fruit is a damson?", "answer": "Plum", "wrong": ["Cherry", "Peach", "Raspberry"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le rollmops est fait à base de quoi ?", "answer": "du poisson", "wrong": ["du gâteau", "du fromage", "du pain"] },
+    "en": { "text": "What type of food is a rollmop?", "answer": "Fish", "wrong": ["Cake", "Cheese", "Bread"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé aux Philippines ?", "answer": "le poulet adobo", "wrong": ["le nasi lemak", "le ramen", "les moules-frites"] },
+    "en": { "text": "Which of these dishes is most associated with The Philippines?", "answer": "Chicken Adobo", "wrong": ["Nasi Lemak", "Ramen", "Moules-Frites"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces aliments est un type de radis japonais ?", "answer": "le daikon", "wrong": ["le pak-choï", "les soba", "le miso"] },
+    "en": { "text": "Which of these is a type of Japanese radish?", "answer": "Daikon", "wrong": ["Bok Choy", "Soba", "Miso"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel cocktail à base de gin a été inventé à l'hôtel Raffles ?", "answer": "le Singapore Sling", "wrong": ["le mojito", "le daiquiri", "le manhattan"] },
+    "en": { "text": "Which gin-based cocktail was invented at the Raffles Hotel?", "answer": "Singapore Sling", "wrong": ["Mojito", "Daiquiri", "Manhattan"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Qu'ajoute-t-on à un martini pour en faire un Gibson ?", "answer": "un oignon", "wrong": ["un poivron", "une tomate", "une gousse d'ail"] },
+    "en": { "text": "What do you add to a martini to make it a Gibson?", "answer": "Onion", "wrong": ["Pepper", "Tomato", "Garlic"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Où dans le monde s'attend-on le plus à manger du kebbé ?", "answer": "le Moyen-Orient", "wrong": ["le Japon", "le Cambodge", "la Scandinavie"] },
+    "en": { "text": "Where in the world would you most expect to be served Kibbeh?", "answer": "the Middle East", "wrong": ["Japan", "Cambodia", "Scandinavia"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Comment s'appelle la tarte au beurre garnie de framboise, couverte d'un treillis, nommée d'après une ville autrichienne ?", "answer": "la Linzer Torte", "wrong": ["le strudel viennois", "le gâteau de Salzbourg", "la tarte de Graz"] },
+    "en": { "text": "What is the name for a buttery pastry with raspberry jam and a lattice-top crust, named after an Austrian city?", "answer": "Linzer Torte", "wrong": ["Viennese Strudel", "Salzburg Cake", "Graz Tart"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays mangerait-on le plus probablement du bigos ?", "answer": "la Pologne", "wrong": ["la Belgique", "le Brunéi", "le Japon"] },
+    "en": { "text": "Where in the world would you most expect to be served Bigos?", "answer": "Poland", "wrong": ["Belgium", "Brunei", "Japan"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel cocktail est préparé avec du gin, du citron, du sucre et de l'eau gazeuse ?", "answer": "Tom Collins", "wrong": ["Singapore Sling", "Long Island Iced Tea", "Martini"] },
+    "en": { "text": "Which Cocktail is made from gin, lemon, sugar and soda water?", "answer": "Tom Collins", "wrong": ["Singapore Sling", "Long Island Iced Tea", "Martini"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le bucatini est de quel type de pâtes ?", "answer": "des pâtes tubulaires", "wrong": ["des pâtes en rubans", "des pâtes farcies", "des pâtes façonnées"] },
+    "en": { "text": "What type of pasta is bucatini?", "answer": "Tubular pasta", "wrong": ["Ribbon pasta", "Stuffed pasta", "Shaped pasta"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces fromages est norvégien et a des notes de noisette ?", "answer": "le Jarlsberg", "wrong": ["le gouda", "le cheddar", "le brie"] },
+    "en": { "text": "Which of these is a Norwegian cheese with undertones of nuts?", "answer": "Jarlsberg", "wrong": ["Gouda", "Cheddar", "Brie"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Le ropa vieja est un plat particulièrement associé à quel pays ?", "answer": "Cuba", "wrong": ["l'Italie", "la Côte d'Ivoire", "la Russie"] },
+    "en": { "text": "Ropa Vieja is a dish that is most associated with which part of the world?", "answer": "Cuba", "wrong": ["Italy", "Ivory Coast", "Russia"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé à la Côte d'Ivoire ?", "answer": "l'aloco", "wrong": ["le bortsch", "le chawarma", "le dhalpuri"] },
+    "en": { "text": "Which of these dishes is most associated with Côte d'Ivoire?", "answer": "Aloco", "wrong": ["Borscht", "Shawarma", "Dholl Puri"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "D'où viennent à l'origine les kakis ?", "answer": "la Chine", "wrong": ["l'Amérique centrale", "l'Asie du Sud-Est", "le Moyen-Orient"] },
+    "en": { "text": "From which part of the world do persimmons originate?", "answer": "China", "wrong": ["Central America", "Southeast Asia", "the Middle East"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat de poulet porte le nom d'une bataille des guerres napoléoniennes ?", "answer": "le poulet Marengo", "wrong": ["le poulet Kiev", "le poulet chasseur", "le suprême de volaille"] },
+    "en": { "text": "Which chicken dish is named after a battle in the Napoleonic wars?", "answer": "Chicken Marengo", "wrong": ["Chicken Kiev", "Hunter's Chicken", "Chicken Supreme"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelles pâtes ont un nom qui signifie « tire-bouchons » ?", "answer": "cavatappi", "wrong": ["orecchiette", "penne", "ravioli"] },
+    "en": { "text": "Which pasta's name means 'Corkscrews'?", "answer": "Cavatappi", "wrong": ["Orecchiette", "Penne", "Ravioli"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel pain croustillant, coupé en tranches très fines, doit son nom à une cantatrice australienne ?", "answer": "le toast Melba", "wrong": ["le pain au levain", "la ciabatta", "le pain de seigle"] },
+    "en": { "text": "Which crisp, thinly sliced bread is named after an Australian opera singer?", "answer": "Melba toast", "wrong": ["Sourdough", "Ciabatta", "Rye bread"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons est associée au Canada ?", "answer": "un Caesar", "wrong": ["un Chibuku", "une sangria", "un ouzo"] },
+    "en": { "text": "Which of these drinks would you associate with Canada?", "answer": "Caesar", "wrong": ["Chibuku", "Sangria", "Ouzo"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats trouve-t-on le plus probablement au Chili ?", "answer": "pastel de choclo", "wrong": ["moules-frites", "pelmeni", "dal bhat"] },
+    "en": { "text": "Which of these dishes would you most expect to find in Chile?", "answer": "Pastel De Choclo", "wrong": ["Moules-Frites", "Pelmeni", "Dal Bhaath"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte italienne a un nom qui signifie « anneaux » ?", "answer": "les anelli", "wrong": ["les gomiti", "les penne", "les ravioli"] },
+    "en": { "text": "Which pasta's name means 'Rings'?", "answer": "Anelli", "wrong": ["Gomiti", "Penne", "Ravioli"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces alcools est associé à la République tchèque ?", "answer": "la Becherovka", "wrong": ["la Sangria", "le Seco Herrerano", "la Koskenkorva Viina"] },
+    "en": { "text": "Which of these drinks would you associate with The Czech Republic?", "answer": "Becherovka", "wrong": ["Sangria", "Seco Herrerano", "Koskenkorva Viina"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel poisson est traditionnellement fumé pour obtenir un kipper ?", "answer": "un hareng", "wrong": ["un cabillaud", "un aiglefin", "un maquereau"] },
+    "en": { "text": "Which fish is traditionally cured to make a kipper?", "answer": "Herring", "wrong": ["Cod", "Haddock", "Mackerel"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons associe-t-on à la Norvège ?", "answer": "l'aquavit", "wrong": ["le slivovitz", "la mama juana", "le gin"] },
+    "en": { "text": "Which of these drinks would you associate with Norway?", "answer": "Akevitt", "wrong": ["Slivovitz", "Mama Juana", "Gin"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel alcool est l'ingrédient principal du cocktail « Zombie » ?", "answer": "le rhum", "wrong": ["la vodka", "le whisky", "le brandy"] },
+    "en": { "text": "Which alcoholic drink is the main ingredient of the cocktail 'Zombie'?", "answer": "Rum", "wrong": ["Vodka", "Whiskey", "Brandy"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé à Bahreïn ?", "answer": "le machboos au poulet", "wrong": ["l'ambuyat", "le pepperpot", "le pho"] },
+    "en": { "text": "Which of these dishes is most associated with Bahrain?", "answer": "Chicken Machboos", "wrong": ["Ambuyat", "Pepperpot", "Pho"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel légume le président George Bush père a-t-il déclaré publiquement détester ?", "answer": "le brocoli", "wrong": ["les carottes", "les épinards", "le chou"] },
+    "en": { "text": "Which vegetable did President George Bush senior declare publicly that he did not like?", "answer": "Broccoli", "wrong": ["Carrots", "Spinach", "Cabbage"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Bourbon, sucre et menthe : de quel cocktail s'agit-il ?", "answer": "un mint julep", "wrong": ["un mojito", "un daiquiri à la menthe", "un cosmopolitan"] },
+    "en": { "text": "Bourbon, sugar and mint make up which type of Cocktail?", "answer": "Mint Julep", "wrong": ["Mojito", "Mint Daiqiri", "Cosmopolitan"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats n'est pas mexicain ?", "answer": "le maafe", "wrong": ["le pozole", "l'enchilada", "le tamale"] },
+    "en": { "text": "Which is these is not a Mexican dish?", "answer": "Maafe", "wrong": ["Pozole", "Enchilada", "Tamales"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte italienne tire son nom de « petits fuseaux » ?", "answer": "fusilli", "wrong": ["penne", "bavette", "strozzapreti"] },
+    "en": { "text": "Which pasta's name means 'little spindles'?", "answer": "Fusilli", "wrong": ["Penne", "Bavette", "Strozzapreti"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays le moutaï est-il une boisson populaire ?", "answer": "la Chine", "wrong": ["le Brésil", "l'Angleterre", "l'Ukraine"] },
+    "en": { "text": "In which country is maotai a popular drink?", "answer": "China", "wrong": ["Brazil", "England", "Ukraine"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat s'attend-on le plus à trouver au Costa Rica ?", "answer": "le gallo pinto", "wrong": ["la polenta", "le taco", "la ropa vieja"] },
+    "en": { "text": "Which of these dishes would you most expect to find in Costa Rica?", "answer": "Gallo Pinto", "wrong": ["Polenta", "Taco", "Ropa Vieja"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel condiment est fabriqué à partir des graines de plantes du genre Brassica ?", "answer": "la moutarde", "wrong": ["le ketchup", "la mayonnaise", "la relish"] },
+    "en": { "text": "What is the name of the condiment made with the seeds of plants of the genus Brassica?", "answer": "Mustard", "wrong": ["Ketchup", "Mayonnaise", "Relish"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie « demi-sec » sur une étiquette de champagne, à propos du goût ?", "answer": "moyennement sucré", "wrong": ["très sec", "sec", "fruité"] },
+    "en": { "text": "What does 'demi-sec' on a Champagne label indicate about its taste?", "answer": "Medium-sweet", "wrong": ["Very dry", "Fully dry", "Fruity"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte signifie « fiancée et fiancé » ?", "answer": "les ziti", "wrong": ["les macaronis", "les penne", "les tagliatelle"] },
+    "en": { "text": "Which pasta's name means 'Bride and bridegroom'?", "answer": "Ziti", "wrong": ["Macaroni", "Penne", "Tagliatelle"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel jus rend rouge le cocktail Cape Cod ?", "answer": "le jus de canneberge", "wrong": ["le jus de grenade", "le jus de cerise", "le jus de framboise"] },
+    "en": { "text": "What juice makes a Cape Cod cocktail red?", "answer": "Cranberry juice", "wrong": ["Pomegranate juice", "Cherry juice", "Raspberry juice"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons est très populaire en Ukraine ?", "answer": "l'horilka", "wrong": ["le schnaps", "la grappa", "le waragi"] },
+    "en": { "text": "Which of these is a popular drink in Ukraine?", "answer": "Horilka", "wrong": ["Schnapps", "Grappa", "Waragi"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie « capellini », le nom d'une pâte italienne, en italien ?", "answer": "des cheveux fins", "wrong": ["des jumeaux", "des petits dés à coudre", "des bavettes"] },
+    "en": { "text": "The pasta capellini has what meaning in Italian?", "answer": "Fine hair", "wrong": ["Twins", "Small thimbles", "Bibs"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "L'agar-agar est très utilisé en cuisine. Qu'est-ce que c'est ?", "answer": "un substitut de gélatine", "wrong": ["un édulcorant", "une épice", "un levain chimique"] },
+    "en": { "text": "Agar-agar is often used in cooking. What is it?", "answer": "a gelatine substitute", "wrong": ["a sweetener", "a spice", "a raising agent"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit est associé à l'eau-de-vie appelée Kirschwasser ?", "answer": "la cerise", "wrong": ["la pomme", "la pêche", "la prune"] },
+    "en": { "text": "What fruit is associated with the spirit called Kirschwasser?", "answer": "Cherry", "wrong": ["Apple", "Peach", "Plum"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces plats est le plus associé au Cameroun ?", "answer": "le ndolé", "wrong": ["l'ambuyat", "le bortsch", "le plov"] },
+    "en": { "text": "Which of these dishes is most associated with Cameroon?", "answer": "Ndolé", "wrong": ["Ambuyat", "Borscht", "Plov"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle cantatrice d'opéra a donné son nom à un dessert ?", "answer": "Nellie Melba", "wrong": ["Maria Callas", "Joan Sutherland", "Renée Fleming"] },
+    "en": { "text": "Which opera singer had a dessert named after her?", "answer": "Nellie Melba", "wrong": ["Maria Callas", "Joan Sutherland", "Renée Fleming"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays sert-on le plus probablement du koshari ?", "answer": "l'Égypte", "wrong": ["le Cambodge", "la Turquie", "le Bénin"] },
+    "en": { "text": "Where in the world would you most expect to be served Kushari?", "answer": "Egypt", "wrong": ["Cambodia", "Turkey", "Benin"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat japonais frit a été introduit au Japon par des missionnaires portugais au XVIe siècle ?", "answer": "la tempura", "wrong": ["le tonkatsu", "le karaage", "le gyoza"] },
+    "en": { "text": "Which Japanese deep-fried dish was introduced to Japan by Portuguese missionaries in the 16th century?", "answer": "Tempura", "wrong": ["Tonkatsu", "Karaage", "Gyoza"] }
+  },
+  {
+    "level": 4, "source": "the-trivia-api",
+    "fr": { "text": "Quelle boisson existe en versions « ruby » et « tawny » ?", "answer": "le porto", "wrong": ["la vodka", "le brandy", "l'amaretto"] },
+    "en": { "text": "Which drink comes in Ruby and Tawny varieties?", "answer": "Port", "wrong": ["Vodka", "Brandy", "Amaretto"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Quel plat traditionnel des Pays-Bas consiste en une purée mélangée à des légumes ?", "answer": "la stamppot", "wrong": ["la lefse", "la potaye", "le frico"] },
+    "en": { "text": "Which traditional Dutch dish consists of mashed potatoes mixed with vegetables?", "answer": "a stamppot", "wrong": ["a lefse", "a potaye", "a frico"] }
+  },
+  {
+    "level": 5, "source": "quizapi",
+    "fr": { "text": "Quelle pâtisserie « en escargot », sucrée, fermentée et cuite au four, est un dessert traditionnel et emblématique de l'île de Majorque ?", "answer": "l'ensaïmada", "wrong": ["le turrón", "le quesillo", "les torrijas"] },
+    "en": { "text": "Which snail-shaped pastry, sweet, fermented and baked, is a traditional and emblematic dessert of the island of Majorca?", "answer": "ensaimada", "wrong": ["turrón", "quesillo", "torrijas"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "En 2008, les autorités françaises ont autorisé 40 villages à se classer dans quelle région de vins effervescents ?", "answer": "la Champagne", "wrong": ["le Prosecco", "le Cava", "l'Asti"] },
+    "en": { "text": "In 2008, French authorities allowed 40 villages to classify themselves as part of which sparkling wine region?", "answer": "Champagne", "wrong": ["Prosecco", "Cava", "Asti"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Avec quel pays associe-t-on le « kasutera » ?", "answer": "le Japon", "wrong": ["l'Inde", "l'Italie", "le Brésil"] },
+    "en": { "text": "Which country does one associate with 'Kasutera'?", "answer": "Japan", "wrong": ["India", "Italy", "Brazil"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel dessert doit son nom à une ville du Derbyshire, en Angleterre ?", "answer": "la tarte de Bakewell", "wrong": ["l'Eton Mess", "le sticky toffee pudding", "le tiramisu"] },
+    "en": { "text": "Which dessert is named after a town in Derbyshire, England?", "answer": "Bakewell Tart", "wrong": ["Eton Mess", "Sticky Toffee Pudding", "Tiramisu"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces surnoms désigne l'avocat, le fruit ?", "answer": "la poire d'alligator", "wrong": ["le fruit crocodile", "la banane serpent", "la pomme dragon"] },
+    "en": { "text": "Which of these is a nickname for the avocado?", "answer": "Alligator pear", "wrong": ["Crocodile fruit", "Snake banana", "Dragon apple"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel alcool précède « Mockingbird » dans le nom d'un cocktail ?", "answer": "la tequila", "wrong": ["la vodka", "le gin", "le whisky"] },
+    "en": { "text": "What liquor precedes 'mockingbird' in the name of a cocktail?", "answer": "Tequila", "wrong": ["Vodka", "Gin", "Whiskey"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Les pâtes calamarata sont façonnées en rondelles évoquant les anneaux de quel animal marin ?", "answer": "le calmar", "wrong": ["le poulpe", "la crevette", "la palourde"] },
+    "en": { "text": "Calamarata pasta is shaped to resemble rings of which sea creature?", "answer": "Squid", "wrong": ["Octopus", "Shrimp", "Clams"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel fromage anglais est poursuivi dans une course annuelle sur Cooper's Hill, dans le Gloucestershire ?", "answer": "le Double Gloucester", "wrong": ["le Cheddar", "le Stilton", "le Wensleydale"] },
+    "en": { "text": "Which English cheese is chased down Cooper's Hill in Gloucestershire in an annual race?", "answer": "Double Gloucester", "wrong": ["Cheddar", "Stilton", "Wensleydale"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelles pâtes ont un nom qui signifie « petites roues » ?", "answer": "rotelle", "wrong": ["gemelli", "orzo", "tagliatelle"] },
+    "en": { "text": "Which pasta's name means 'Little wheels'?", "answer": "Rotelle", "wrong": ["Gemelli", "Orzo", "Tagliatelle"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle liqueur entre dans la composition du cocktail « Snowball » ?", "answer": "l'advocaat", "wrong": ["la grappa", "le brandy", "le Grand Marnier"] },
+    "en": { "text": "What liqueur goes into making a 'snowball' cocktail?", "answer": "Advocaat", "wrong": ["Grappa", "Brandy", "Grand Marnier"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel légume est souvent appelé « navet mexicain » ?", "answer": "le jicama", "wrong": ["le manioc", "le plantain", "le tamarin"] },
+    "en": { "text": "Which vegetable is often known as a \"Mexican Turnip\"?", "answer": "Jicama", "wrong": ["Casava", "Plantain", "Tamarind"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Laquelle de ces boissons est populaire en Éthiopie ?", "answer": "le tej", "wrong": ["l'horilka", "le canelazo", "la sangria"] },
+    "en": { "text": "Which of these is a popular drink in Ethiopia?", "answer": "Tej", "wrong": ["Horilka", "Canelazo", "Sangria"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle pâte italienne signifie « coudes » ?", "answer": "gomiti", "wrong": ["rotelle", "bigoli", "campanelle"] },
+    "en": { "text": "Which pasta's name means 'Elbows'?", "answer": "Gomiti", "wrong": ["Rotelle", "Bigoli", "Campanelle"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Combien de bouteilles standard de 75 cl contient un jéroboam de champagne ?", "answer": "quatre", "wrong": ["deux", "six", "huit"] },
+    "en": { "text": "How many standard 75 cl bottles does a Champagne jeroboam hold?", "answer": "Four", "wrong": ["Two", "Six", "Eight"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "À quel pays associe-t-on les « lussekatter » ?", "answer": "la Suède", "wrong": ["le Danemark", "la Finlande", "la Norvège"] },
+    "en": { "text": "Which country does one associate with 'Lussekatter'?", "answer": "Sweden", "wrong": ["Denmark", "Finland", "Norway"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays mangerait-on le plus probablement de l'ambuyat ?", "answer": "le Brunéi", "wrong": ["le Cambodge", "l'Égypte", "la Barbade"] },
+    "en": { "text": "Where in the world would you most expect to be served Ambuyat?", "answer": "Brunei", "wrong": ["Cambodia", "Egypt", "Barbados"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays est le plus associé au plat « cou-cou et poisson volant » ?", "answer": "la Barbade", "wrong": ["le Bahreïn", "la Thaïlande", "le Bénin"] },
+    "en": { "text": "Cou Cou and Flying Fish is a dish that is most associated with which part of the world?", "answer": "Barbados", "wrong": ["Bahrain", "Thailand", "Benin"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel pays est associé à la boisson brennivín ?", "answer": "l'Islande", "wrong": ["la République tchèque", "l'Autriche", "le Népal"] },
+    "en": { "text": "Which country is associated with the drink brennivín?", "answer": "Iceland", "wrong": ["the Czech Republic", "Austria", "Nepal"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie le nom de la pâte italienne strozzapreti ?", "answer": "étrangle-curés", "wrong": ["petites oreilles", "cheveux fins", "anneaux"] },
+    "en": { "text": "The pasta strozzapreti has what meaning in Italian?", "answer": "Priest-chokers", "wrong": ["Little ears", "Fine hair", "Rings"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Le havarti danois est souvent aromatisé avec des graines utilisées dans le pain de seigle. Comment s'appellent-elles ?", "answer": "le carvi", "wrong": ["le sésame", "le pavot", "le tournesol"] },
+    "en": { "text": "Havarti cheese from Denmark is often flavored with seeds commonly used in rye bread. What are those seeds called?", "answer": "Caraway seeds", "wrong": ["Sesame seeds", "Poppy seeds", "Sunflower seeds"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel est un autre nom de la carambole ?", "answer": "un fruit étoile", "wrong": ["un durian", "une goyave", "un fruit du dragon"] },
+    "en": { "text": "What is another name for the carambola?", "answer": "Star Fruit", "wrong": ["Durian", "Guava", "Dragon Fruit"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Les capellini sont quel type de pâtes ?", "answer": "des pâtes longues", "wrong": ["des pâtes façonnées", "des pâtes à soupe", "des pâtes farcies"] },
+    "en": { "text": "What type of pasta is capellini?", "answer": "Strand pasta", "wrong": ["Shaped pasta", "Soup pasta", "Stuffed pasta"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel fruit existe en variétés « Tokay » et « Emperor » ?", "answer": "le raisin", "wrong": ["la pomme", "l'orange", "la banane"] },
+    "en": { "text": "Which fruit comes in Tokay and Emperor varieties?", "answer": "Grapes", "wrong": ["Apples", "Oranges", "Bananas"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelles pâtes tirent leur nom d'un mot signifiant « grands roseaux » ?", "answer": "les cannelloni", "wrong": ["les garganelli", "les bavettes", "les ziti"] },
+    "en": { "text": "Which pasta's name means 'Large reeds'?", "answer": "Cannelloni", "wrong": ["Garganelli", "Bavette", "Ziti"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Sur quel produit utilise-t-on le procédé de solera ?", "answer": "le xérès", "wrong": ["le gingembre", "la tomate", "le pain"] },
+    "en": { "text": "What would you use the solera process on?", "answer": "Sherry", "wrong": ["Ginger", "Tomatoes", "Bread"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat est le plus associé au Cambodge ?", "answer": "Amok trey", "wrong": ["Chawarma", "Dim sum", "Machboos au poulet"] },
+    "en": { "text": "Which of these dishes is most associated with Cambodia?", "answer": "Amok Trey", "wrong": ["Shawarma", "Dim Sum", "Chicken Machboos"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Que signifie le mot italien « bucatini » ?", "answer": "les petits trous", "wrong": ["les petits dés à coudre", "les pâtes faites maison", "les tire-bouchons"] },
+    "en": { "text": "The pasta bucatini has what meaning in Italian?", "answer": "Little holes", "wrong": ["Small thimbles", "homemade", "Corkscrews"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Le nom de quelle pâte italienne signifie « orge » ?", "answer": "orzo", "wrong": ["pastina", "strozzapreti", "bavette"] },
+    "en": { "text": "Which pasta's name means 'Barley'?", "answer": "Orzo", "wrong": ["Pastina", "Strozzapreti", "Bavette"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quel plat hawaïen traditionnel est une pâte de taro cuit, écrasé, qu'on mange avec les doigts ?", "answer": "le poi", "wrong": ["le lomi-lomi", "le huli-huli", "le kalua"] },
+    "en": { "text": "What traditional Hawaiian dish is made by pounding cooked taro root into a paste and is traditionally eaten with fingers?", "answer": "Poi", "wrong": ["Lomi-lomi", "Huli-huli", "Kalua"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Lequel de ces alcools est associé à la Hongrie ?", "answer": "l'Unicum", "wrong": ["le bourbon", "la Becherovka", "le pastis"] },
+    "en": { "text": "Which of these drinks would you associate with Hungary?", "answer": "Unicum", "wrong": ["Bourbon", "Becherovka", "Pastis"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Combien de bouteilles de champagne standard contient un Nabuchodonosor ?", "answer": "vingt", "wrong": ["deux", "six", "douze"] },
+    "en": { "text": "How many standard bottles of champagne are there in a Nebuchadnezzar?", "answer": "20", "wrong": ["2", "6", "12"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle est la boisson officielle de l'État de l'Ohio ?", "answer": "le jus de tomate", "wrong": ["la limonade", "le thé glacé", "le lait"] },
+    "en": { "text": "What is the state beverage of Ohio?", "answer": "Tomato juice", "wrong": ["Lemonade", "Iced tea", "Milk"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Dans quel pays mangerait-on le plus probablement de l'ema datshi ?", "answer": "le Bhoutan", "wrong": ["la Turquie", "la Thaïlande", "le Bahreïn"] },
+    "en": { "text": "Where in the world would you most expect to be served Ema Datshi?", "answer": "Bhutan", "wrong": ["Turkey", "Thailand", "Bahrain"] }
+  },
+  {
+    "level": 5, "source": "the-trivia-api",
+    "fr": { "text": "Quelle liqueur italienne donne au cocktail Harvey Wallbanger son goût caractéristique, avec la vodka et le jus d'orange ?", "answer": "la Galliano", "wrong": ["l'amaretto", "la sambuca", "le Campari"] },
+    "en": { "text": "Which Italian liqueur gives the Harvey Wallbanger cocktail its distinctive flavor, alongside vodka and orange juice?", "answer": "Galliano", "wrong": ["Amaretto", "Sambuca", "Campari"] }
+  }
+]

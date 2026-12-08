@@ -206,6 +206,9 @@ export const isOpen = ({ level, study, fr, en }: Question) =>
   !NEEDS_CHOICES.test(fr.text) &&
   !NEEDS_CHOICES.test(en?.text ?? "");
 
+/** The games played with questions. The others have themes. */
+export const ASKING: readonly GameId[] = ["quiz", "figure", "first"];
+
 /** The games the categories sort. */
 export const SORTED: readonly GameId[] = ["quiz", "first"];
 
@@ -240,17 +243,32 @@ export function playableCount(available: number, wanted: number) {
   return fits.length ? Math.max(...fits) : available;
 }
 
-/** Cards in the order to play them: one from each level in turn, the ones not seen yet first. */
-function pile<T extends Card>(cards: readonly T[], seen: ReadonlySet<Card>): T[] {
-  const piles = shuffle(LEVELS).map((level) =>
-    shuffle(cards.filter((c) => c.level === level)).sort(
-      (a, b) => Number(seen.has(a)) - Number(seen.has(b)),
-    ),
-  );
-  // A level that runs out is made up for by the others.
-  const longest = Math.max(...piles.map((p) => p.length));
+/** One from each pile in turn. A pile that runs out is made up for by the others. */
+function takeTurns<T>(piles: readonly (readonly T[])[]): T[] {
+  const longest = Math.max(0, ...piles.map((p) => p.length));
   return Array.from({ length: longest }, (_, i) => piles.flatMap((p) => p.slice(i, i + 1))).flat();
 }
+
+/** Shuffled, one from each category in turn: the big ones would leave no room for the small ones. */
+function mix<T extends Card>(cards: readonly T[]): T[] {
+  const piles = new Map<Category | null, T[]>();
+  for (const card of shuffle(cards)) {
+    const category = "category" in card ? card.category : null;
+    const pile = piles.get(category);
+    if (pile) pile.push(card);
+    else piles.set(category, [card]);
+  }
+  return takeTurns(shuffle([...piles.values()]));
+}
+
+/** Cards in the order to play them: one from each level in turn, the ones not seen yet first. */
+const pile = <T extends Card>(cards: readonly T[], seen: ReadonlySet<Card>): T[] =>
+  takeTurns(
+    shuffle(LEVELS).map((level) => {
+      const own = cards.filter((c) => c.level === level);
+      return [...mix(own.filter((c) => !seen.has(c))), ...mix(own.filter((c) => seen.has(c)))];
+    }),
+  );
 
 const toTurns = (deck: Deck, seen: ReadonlySet<Card>): Turn[] => {
   if (deck.game === "quiz")

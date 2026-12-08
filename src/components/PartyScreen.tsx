@@ -11,6 +11,7 @@ import { sea } from "@/lib/sea";
 import { allowSound, boom, tick } from "@/lib/sound";
 import { capitalize, tidy } from "@/lib/text";
 import { giveAnswer } from "./answer";
+import { IconTitle } from "./GameIcon";
 import { PickScreen } from "./PickScreen";
 import { TopBar } from "./TopBar";
 import { FitTitle, Screen, Ticks, Wet } from "./ui";
@@ -20,7 +21,7 @@ export type PartyTurn = Extract<Turn, { game: PartyId }>;
 /** The two elements the surface passes between, for each stake. */
 const GAPS: Record<number, [string, string]> = {
   5: [".top", "#who"],
-  4: ["#who", "#cat"],
+  4: ["#who", "#player"],
   3: ["#ask", ".acts"],
   2: ["#ask", ".acts"],
   1: [".acts", "#stake"],
@@ -84,9 +85,10 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
   const { color, ink } = LEVEL[card.level];
   const bright = ink === CREME ? CREME : color;
   const sips = stake(state);
-  let who = currentPlayer(state).name;
+  const { name } = currentPlayer(state);
+  let who = t.turnOf(name);
   if (isShared(turn)) who = t.everyone;
-  if (game === "potato") who = t.starts(who);
+  if (game === "potato") who = t.starts(name);
   let title = "";
   if (game === "figure") title = (card[state.lang] ?? card.fr).text;
   if (game === "bid") title = capitalize(card[state.lang]);
@@ -103,18 +105,24 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
       <div className="col">
         <TopBar state={state} ink={ink} dispatch={dispatch} />
         <FitTitle id="who">
-          <Wet dry={bright} wet={ink}>
-            {who}
-          </Wet>
+          <IconTitle game={game} dry={bright} wet={ink}>
+            <Wet dry={bright} wet={ink}>
+              {t.games[game].name}
+            </Wet>
+          </IconTitle>
         </FitTitle>
         <div className="ask" id="ask">
+          <p className="say" id="player">
+            <Wet dry={CREME} wet={ink}>
+              {who}
+            </Wet>
+          </p>
           <p id="cat">
             <b>
               <Wet dry={CREME} wet={ink}>
                 {t.levels[card.level]}
               </Wet>
             </b>
-            <Wet dry={CREME} wet={ink}>{`, ${t.games[game].name.toLowerCase()}`}</Wet>
           </p>
           {title && (
             <h2 id="qtext" className={title.length > 52 ? "long" : undefined}>
