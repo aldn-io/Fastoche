@@ -5,6 +5,7 @@ import { COPY } from "@/game/copy";
 import { type Deck, type GameId, GAMES } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { shake } from "@/lib/motion";
+import { GameIcon } from "./GameIcon";
 import { Sheet } from "./Sheet";
 
 /** The sheet where the games that make up the rounds are switched on and off. */
@@ -38,7 +39,10 @@ export function GamesDialog({
                   : dispatch({ type: "game", game })
               }
             >
-              <b className="big">{name}</b>
+              <b className="big">
+                <GameIcon game={game} />
+                {name}
+              </b>
               <span>{rule}</span>
             </button>
           );

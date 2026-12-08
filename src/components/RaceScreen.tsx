@@ -7,6 +7,7 @@ import { type Action, rivals, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 import { capitalize, tidy } from "@/lib/text";
+import { IconTitle } from "./GameIcon";
 import { TopBar } from "./TopBar";
 import { FitName, FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
@@ -55,9 +56,11 @@ function Call({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
       <div className="col">
         <TopBar state={state} ink={ink} dispatch={dispatch} />
         <FitTitle id="who">
-          <Wet dry={bright} wet={ink}>
-            {t.games.first.name}
-          </Wet>
+          <IconTitle game="first" dry={bright} wet={ink}>
+            <Wet dry={bright} wet={ink}>
+              {t.games.first.name}
+            </Wet>
+          </IconTitle>
         </FitTitle>
         <div className="ask" id="ask">
           <p id="among" className="say">
