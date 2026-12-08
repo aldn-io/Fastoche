@@ -30,7 +30,7 @@ They use the same levels and stakes.
 The screen fills up with what is at stake, so everyone sees it before reading the question.
 
 - 2 to 16 players, who answer in turn.
-- Games of 10, 20, 30 or 50 questions, spread evenly over the levels and the categories. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz and Qui le premier. No question or theme comes up twice in a game, and a replay starts with the ones not asked yet.
+- Games of 10, 20, 30 or 50 questions, spread evenly over the levels and the categories. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz and Qui le premier. No question or theme comes up twice in a game, and in a replay each category starts with the ones not asked yet.
 - About 10,000 questions with shuffled answers, across geography, history, science, film, food, sport and more.
 - On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
 - The game is played upright: a phone held sideways is asked to turn back.

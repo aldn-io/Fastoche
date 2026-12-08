@@ -243,75 +243,90 @@ export function playableCount(available: number, wanted: number) {
   return fits.length ? Math.max(...fits) : available;
 }
 
-/** One from each pile in turn. A pile that runs out is made up for by the others. */
-function takeTurns<T>(piles: readonly (readonly T[])[]): T[] {
-  const longest = Math.max(0, ...piles.map((p) => p.length));
-  return Array.from({ length: longest }, (_, i) => piles.flatMap((p) => p.slice(i, i + 1))).flat();
-}
+/** How many cards each category has given so far. */
+type Tally = Map<Category | null, number>;
 
-/** Shuffled, one from each category in turn: the big ones would leave no room for the small ones. */
-function mix<T extends Card>(cards: readonly T[]): T[] {
-  const piles = new Map<Category | null, T[]>();
+/**
+ * Cards in the order to play them, whatever is in `used` left out. Each comes from the category that
+ * has given the fewest, however small it is, then from the level that has, and is one not seen yet
+ * if there is any.
+ */
+function* pile<T extends Card>(
+  cards: readonly T[],
+  seen: ReadonlySet<Card>,
+  used: ReadonlySet<Card>,
+  given: Tally,
+): Generator<T> {
+  const groups = new Map<string, { category: Category | null; level: Level; cards: T[] }>();
   for (const card of shuffle(cards)) {
     const category = "category" in card ? card.category : null;
-    const pile = piles.get(category);
-    if (pile) pile.push(card);
-    else piles.set(category, [card]);
+    const key = `${card.level} ${category}`;
+    const group = groups.get(key);
+    if (group) group.cards.push(card);
+    else groups.set(key, { category, level: card.level, cards: [card] });
   }
-  return takeTurns(shuffle([...piles.values()]));
+  // Taken from the end: the ones not seen yet go last.
+  for (const group of groups.values())
+    group.cards.sort((a, b) => Number(seen.has(b)) - Number(seen.has(a)));
+  const levels = new Map<Level, number>();
+  for (;;) {
+    let best: { category: Category | null; level: Level; cards: T[] } | undefined;
+    let rank: number[] = [];
+    for (const group of shuffle([...groups.values()])) {
+      while (group.cards.length && used.has(group.cards.at(-1)!)) group.cards.pop();
+      const next = group.cards.at(-1);
+      if (!next) continue;
+      const own = [given.get(group.category) ?? 0, levels.get(group.level) ?? 0, Number(seen.has(next))];
+      const i = own.findIndex((n, k) => n !== rank[k]);
+      if (best && (i < 0 || own[i] > rank[i])) continue;
+      best = group;
+      rank = own;
+    }
+    if (!best) return;
+    given.set(best.category, rank[0] + 1);
+    levels.set(best.level, rank[1] + 1);
+    yield best.cards.pop()!;
+  }
 }
 
-/** Cards in the order to play them: one from each level in turn, the ones not seen yet first. */
-const pile = <T extends Card>(cards: readonly T[], seen: ReadonlySet<Card>): T[] =>
-  takeTurns(
-    shuffle(LEVELS).map((level) => {
-      const own = cards.filter((c) => c.level === level);
-      return [...mix(own.filter((c) => !seen.has(c))), ...mix(own.filter((c) => seen.has(c)))];
-    }),
-  );
-
-const toTurns = (deck: Deck, seen: ReadonlySet<Card>): Turn[] => {
+function* toTurns(deck: Deck, seen: ReadonlySet<Card>, used: ReadonlySet<Card>, given: Tally): Generator<Turn> {
   if (deck.game === "quiz")
-    return pile(deck.cards, seen).map((card) => ({
-      game: "quiz",
-      card,
-      choices: shuffle([RIGHT, ...card.fr.wrong.map((_, i) => i + 1)]),
-    }));
-  if (deck.game === "first")
-    return pile(deck.cards, seen).map((card) => ({
-      game: "first",
-      card,
-      order: shuffle(Array.from({ length: MAX_PLAYERS }, (_, i) => i)),
-      crowd: Math.random(),
-    }));
-  if (deck.game === "figure")
-    return pile(deck.cards, seen).map((card) => ({ game: "figure", card }));
-  const { game } = deck;
-  return pile(deck.cards, seen).map((card) => ({ game, card }));
-};
+    for (const card of pile(deck.cards, seen, used, given))
+      yield { game: "quiz", card, choices: shuffle([RIGHT, ...card.fr.wrong.map((_, i) => i + 1)]) };
+  else if (deck.game === "first")
+    for (const card of pile(deck.cards, seen, used, given))
+      yield {
+        game: "first",
+        card,
+        order: shuffle(Array.from({ length: MAX_PLAYERS }, (_, i) => i)),
+        crowd: Math.random(),
+      };
+  else if (deck.game === "figure")
+    for (const card of pile(deck.cards, seen, used, given)) yield { game: "figure", card };
+  else for (const card of pile(deck.cards, seen, used, given)) yield { game: deck.game, card };
+}
 
-/** A game's rounds: as many of each game, spread evenly over the levels, no card twice. */
+/** A game's rounds: as many of each game, spread evenly over the categories and levels, no card twice. */
 export function deal(
   from: readonly Deck[],
   count: number,
   seen: ReadonlySet<Card> = new Set(),
 ): Turn[] {
-  const piles = shuffle(from).map((deck) => toTurns(deck, seen)[Symbol.iterator]());
   const used = new Set<Card>();
+  // The games the categories sort share a tally, so that the whole game is even.
+  const sorted: Tally = new Map();
+  const piles = shuffle(from).map((deck) =>
+    toTurns(deck, seen, used, SORTED.includes(deck.game) ? sorted : new Map()),
+  );
   const picked: Turn[] = [];
-  /** The next round of this pile whose card is still free. */
-  const draw = (turns: Iterator<Turn>) => {
-    for (let next = turns.next(); !next.done; next = turns.next())
-      if (!used.has(next.value.card)) return next.value;
-  };
   for (let found = true; found && picked.length < count; ) {
     found = false;
     for (const turns of piles) {
-      const turn = picked.length < count ? draw(turns) : undefined;
-      if (!turn) continue;
+      const next = picked.length < count ? turns.next() : undefined;
+      if (!next || next.done) continue;
       found = true;
-      used.add(turn.card);
-      picked.push(turn);
+      used.add(next.value.card);
+      picked.push(next.value);
     }
   }
   return shuffle(picked);
