@@ -2,13 +2,13 @@
 
 import { type Dispatch, useRef } from "react";
 import { choiceText, COPY, wording } from "@/game/copy";
-import { type Choice, CREME, LEVEL, MODES, MUTE, RIGHT } from "@/game/rules";
+import { CREME, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
 import { type Action, currentPlayer, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
-import { later } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { capitalize, tidy } from "@/lib/text";
-import { Flag } from "./Flag";
+import { giveAnswer } from "./answer";
+import { TopBar } from "./TopBar";
 import { FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
 const nth = (n: number) => `.answers button:nth-child(${n})`;
@@ -22,16 +22,22 @@ const gaps = (answers: number): Record<number, [string, string]> => ({
   1: [nth(answers), "#stake"],
 });
 
-export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Dispatch<Action> }) {
+export function QuestionScreen({
+  state,
+  turn: { card: question, choices },
+  dispatch,
+}: {
+  state: State;
+  turn: Extract<Turn, { game: "quiz" }>;
+  dispatch: Dispatch<Action>;
+}) {
   const screen = useRef<HTMLElement>(null);
-  const { question, choices } = state.turns[state.turn];
   const { lang } = state;
   const t = COPY[lang];
   const words = wording(question, lang);
   const { color, ink } = LEVEL[question.level];
   /** The level's colour as a text on the night blue; cassis is too dark for that. */
   const bright = ink === CREME ? CREME : color;
-  const other = lang === "fr" ? "en" : "fr";
   const sips = stake(state);
   const answered = state.picked !== null;
 
@@ -43,54 +49,11 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
     sea.pour(color, between(node, mark(node, sips), above, below));
   });
 
-  /** The button reacts first. On a miss the liquid then drowns the question, before the verdict. */
-  function answer(choice: Choice) {
-    if (answered) return;
-    dispatch({ type: "answer", choice });
-    const reveal = () => dispatch({ type: "reveal" });
-    if (choice !== RIGHT) {
-      later(260, () => {
-        sea.flood(color);
-        later(430, reveal);
-      });
-      return;
-    }
-    if (!MODES[state.mode].gives) sea.drain();
-    later(320, reveal);
-  }
-
   return (
     <Screen ref={screen} id="play" lang={lang} className={`s${sips}`} inert={answered}>
       <Ticks dry={MUTE} wet={ink} without={sips} />
       <div className="col">
-        <div className="top">
-          <span>
-            <Wet dry={CREME} wet={ink}>
-              {t.progress(state.turn + 1, state.turns.length)}
-            </Wet>
-          </span>
-          <button
-            className="link"
-            type="button"
-            data-flat
-            data-dry={CREME}
-            data-wet={ink}
-            onClick={() => dispatch({ type: "stop" })}
-          >
-            {t.stop}
-          </button>
-          {/* Last, against the edge: it stays put whatever the length of the words. */}
-          <button
-            className="flag"
-            id="lang"
-            type="button"
-            lang={other}
-            aria-label={other === "en" ? "Switch to English" : "Passer en français"}
-            onClick={() => dispatch({ type: "lang", lang: other })}
-          >
-            <Flag lang={other} />
-          </button>
-        </div>
+        <TopBar state={state} ink={ink} dispatch={dispatch} />
         <FitTitle id="who">
           <Wet dry={bright} wet={ink}>
             {currentPlayer(state).name}
@@ -120,7 +83,7 @@ export function QuestionScreen({ state, dispatch }: { state: State; dispatch: Di
                 choice !== state.picked ? undefined : choice === RIGHT ? "pick good" : "pick bad"
               }
               style={vars({ "--i": i })}
-              onClick={() => answer(choice)}
+              onClick={() => giveAnswer(state, dispatch, choice)}
             >
               {tidy(capitalize(choiceText(words, choice)))}
             </button>

@@ -1,6 +1,6 @@
 # Fastoche
 
-A French-language quiz for a group, played by passing one phone around.
+A French-language party game, a quiz above all, for a group, played by passing one phone around.
 
 There are five levels of question and two modes, which set what a question is worth:
 
@@ -15,10 +15,21 @@ There are five levels of question and two modes, which set what a question is wo
 - **Fastoche**: the easier the question, the more it costs to get it wrong. A right answer costs nothing.
 - **Balèze**: the harder the question, the more a miss costs, but a right answer lets you hand out that amount to the other players.
 
+A game is a quiz by default. Under Jeux on the home screen, four other games can be mixed in or replace it; the ones switched on share the rounds equally:
+
+| Game | How it goes |
+| --- | --- |
+| 7 secondes | Name a few things that fit a theme before the clock runs out. The others judge. |
+| Patate chaude | Name something that fits the theme and pass the phone, which blows up after 15 to 40 seconds. Whoever holds it loses the round. |
+| Juste chiffre | Everyone calls out a number or a year. The furthest off loses the round. |
+| Enchères | Bet on how many things you can name in 30 seconds. The highest bid plays, and a bet won always hands out the stake. |
+
+They use the same levels and stakes.
+
 The screen fills up with what is at stake, so everyone sees it before reading the question.
 
 - 2 to 16 players, who answer in turn.
-- Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. No question comes up twice in a game, and a replay starts with the ones not asked yet.
+- Games of 10, 20, 30 or 50 questions, spread evenly over the levels. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz. No question or theme comes up twice in a game, and a replay starts with the ones not asked yet.
 - About 1500 questions with shuffled answers, across geography, history, science, film, food, sport and more.
 - On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
 - The game is played upright: a phone held sideways is asked to turn back.
@@ -73,6 +84,18 @@ The ones from Eurostat, at the end of the file, are written by a script, so don'
 `source` is only there for a question taken from a quiz API (see [Credits](#credits)). Its name is shown under the answer.
 
 `npm test` checks that every question has a known level and category and different answers, as many in each language, that none is there twice, and that each level has enough for the longest game.
+
+## Add themes
+
+The themes of 7 secondes, Patate chaude and Enchères are in `src/game/themes.json`:
+
+```json
+{"level": 3, "n": 3, "fr": "fromages qui puent", "en": "smelly cheeses"}
+```
+
+`n` is how many to name in 7 seconds. Write them to read after a number ("Cite 3 fromages qui puent"), and choose ones with plenty of answers: Patate chaude goes round the whole group.
+
+Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`).
 
 ## Credits
 

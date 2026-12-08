@@ -1,5 +1,19 @@
 import type { Lang } from "./copy";
-import { CATEGORIES, type Category, type Choice, type Level, LEVELS, MAX_PLAYERS, MODES, type ModeId, type Question, RIGHT, type Turn } from "./rules";
+import {
+  type Card,
+  CATEGORIES,
+  type Category,
+  type Choice,
+  type GameId,
+  GAMES,
+  type Level,
+  LEVELS,
+  MAX_PLAYERS,
+  MODES,
+  type ModeId,
+  RIGHT,
+  type Turn,
+} from "./rules";
 
 export interface Player {
   name: string;
@@ -9,13 +23,15 @@ export interface Player {
   asked: number;
 }
 
-export type Screen = "setup" | "question" | "miss" | "win" | "give" | "end";
+export type Screen = "setup" | "play" | "miss" | "win" | "give" | "end";
 
 export interface State {
   screen: Screen;
   lang: Lang;
   names: readonly string[];
   mode: ModeId;
+  /** What the rounds can be: at least one. */
+  games: readonly GameId[];
   /** The levels played: at least one. */
   levels: readonly Level[];
   categories: readonly Category[];
@@ -23,10 +39,12 @@ export interface State {
   players: readonly Player[];
   turns: readonly Turn[];
   turn: number;
-  /** The answer given to the current question, or null while it is open. */
+  /** Who plays this round: each in turn, or whoever won the bidding. */
+  player: number;
+  /** The answer given in the current round, or null while it is open. A dare has only two: RIGHT and 1. */
   picked: Choice | null;
-  /** Asked in earlier games since the page was opened. */
-  seen: ReadonlySet<Question>;
+  /** Played in earlier games since the page was opened. */
+  seen: ReadonlySet<Card>;
 }
 
 export type Action =
@@ -34,11 +52,14 @@ export type Action =
   | { type: "add"; name: string }
   | { type: "remove"; name: string }
   | { type: "mode"; mode: ModeId }
+  | { type: "game"; game: GameId }
   | { type: "level"; level: Level }
   | { type: "categories"; categories: readonly Category[] }
   | { type: "count"; count: number }
   | { type: "start"; turns: readonly Turn[] }
   | { type: "answer"; choice: Choice }
+  | { type: "bidder"; player: number }
+  | { type: "losers"; players: readonly number[] }
   | { type: "lang"; lang: Lang }
   | { type: "reveal" }
   | { type: "next" }
@@ -51,20 +72,23 @@ export const INITIAL: State = {
   lang: "fr",
   names: [],
   mode: "fastoche",
+  games: ["quiz"],
   levels: LEVELS,
   categories: CATEGORIES,
   count: 20,
   players: [],
   turns: [],
   turn: 0,
+  player: 0,
   picked: null,
   seen: new Set(),
 };
 
-export const currentQuestion = (s: State) => s.turns[s.turn].question;
-export const currentIndex = (s: State) => s.turn % s.players.length;
-export const currentPlayer = (s: State) => s.players[currentIndex(s)];
-export const stake = (s: State) => MODES[s.mode].sips(currentQuestion(s).level);
+export const currentTurn = (s: State) => s.turns[s.turn];
+export const currentPlayer = (s: State) => s.players[s.player];
+export const stake = (s: State) => MODES[s.mode].sips(currentTurn(s).card.level);
+/** Whether succeeding hands sips out. A bid always does: nobody would raise for nothing. */
+export const gives = (s: State) => MODES[s.mode].gives || currentTurn(s).game === "bid";
 export const isRight = (s: State) => s.picked === RIGHT;
 
 export function canAdd(names: readonly string[], name: string) {
@@ -76,13 +100,14 @@ export function canAdd(names: readonly string[], name: string) {
 }
 
 function finish(s: State): State {
-  const asked = s.turns.slice(0, s.turn + 1).map((t) => t.question);
+  const asked = s.turns.slice(0, s.turn + 1).map((t) => t.card);
   return { ...s, screen: "end", seen: new Set([...s.seen, ...asked]) };
 }
 
 function advance(s: State): State {
   if (s.turn + 1 >= s.turns.length) return finish(s);
-  return { ...s, screen: "question", turn: s.turn + 1, picked: null };
+  const turn = s.turn + 1;
+  return { ...s, screen: "play", turn, player: turn % s.players.length, picked: null };
 }
 
 /** The whole game. An action that does not fit the current screen (a double tap) changes nothing. */
@@ -96,6 +121,10 @@ export function reducer(s: State, action: Action): State {
       return { ...s, names: s.names.filter((n) => n !== action.name) };
     case "mode":
       return { ...s, mode: action.mode };
+    case "game": {
+      const games = GAMES.filter((g) => s.games.includes(g) !== (g === action.game));
+      return games.length ? { ...s, games } : s;
+    }
     case "level": {
       const levels = LEVELS.filter((l) => s.levels.includes(l) !== (l === action.level));
       return levels.length ? { ...s, levels } : s;
@@ -108,18 +137,18 @@ export function reducer(s: State, action: Action): State {
       if (!action.turns.length) return s;
       return {
         ...s,
-        screen: "question",
+        screen: "play",
         players: s.names.map((name) => ({ name, drunk: 0, given: 0, right: 0, asked: 0 })),
         turns: action.turns,
         turn: 0,
+        player: 0,
         picked: null,
       };
     case "answer": {
-      if (s.screen !== "question" || s.picked !== null) return s;
+      if (s.screen !== "play" || s.picked !== null) return s;
       const right = action.choice === RIGHT;
-      const me = currentIndex(s);
       const players = s.players.map((p, i) =>
-        i !== me
+        i !== s.player
           ? p
           : {
               ...p,
@@ -130,17 +159,29 @@ export function reducer(s: State, action: Action): State {
       );
       return { ...s, players, picked: action.choice };
     }
+    case "bidder":
+      if (s.screen !== "play" || s.picked !== null || currentTurn(s).game !== "bid") return s;
+      return { ...s, player: action.player };
+    case "losers": {
+      const { game } = currentTurn(s) ?? {};
+      if (s.screen !== "play" || !action.players.length) return s;
+      if (game !== "potato" && game !== "figure") return s;
+      const players = s.players.map((p, i) =>
+        action.players.includes(i) ? { ...p, drunk: p.drunk + stake(s) } : p,
+      );
+      return advance({ ...s, players });
+    }
     case "lang":
       return { ...s, lang: action.lang };
     case "reveal":
-      if (s.screen !== "question" || s.picked === null) return s;
+      if (s.screen !== "play" || s.picked === null) return s;
       if (!isRight(s)) return { ...s, screen: "miss" };
-      return { ...s, screen: MODES[s.mode].gives ? "give" : "win" };
+      return { ...s, screen: gives(s) ? "give" : "win" };
     case "next":
       return s.screen === "miss" || s.screen === "win" ? advance(s) : s;
     case "give": {
       const total = action.given.reduce((a, b) => a + b, 0);
-      const me = currentIndex(s);
+      const me = s.player;
       if (s.screen !== "give" || total !== stake(s) || action.given[me]) return s;
       const players = s.players.map((p, i) => ({
         ...p,
@@ -150,7 +191,7 @@ export function reducer(s: State, action: Action): State {
       return advance({ ...s, players });
     }
     case "stop":
-      return s.screen === "question" && s.picked === null ? finish(s) : s;
+      return s.screen === "play" && s.picked === null ? finish(s) : s;
     case "edit":
       // The home screen is in French only.
       return { ...s, screen: "setup", lang: "fr" };
