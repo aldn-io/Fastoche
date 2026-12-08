@@ -20,13 +20,14 @@ export function EndScreen({
   useLayoutEffect(() => sea.drain(), []);
   const t = COPY[state.lang];
   const ranking = state.players.toSorted((a, b) => b.drunk - a.drunk || b.right - a.right);
+  const given = MODES[state.mode].gives || ranking.some((p) => p.given);
   const most = ranking[0].drunk;
   const top = most ? ranking.filter((p) => p.drunk === most).map((p) => p.name) : [];
   const gap = Math.min(0.25, 1.2 / ranking.length);
   const drop = vars({ "--d": `${0.5 + gap * ranking.length}s` });
 
   return (
-    <Screen id="end" lang={state.lang} className={MODES[state.mode].gives ? undefined : "solo"}>
+    <Screen id="end" lang={state.lang} className={given ? undefined : "solo"}>
       <div className="col">
         <p className="lead">{top.length ? t.thirstiest(top.length) : t.nobody}</p>
         {top.length > 2 ? (
@@ -63,7 +64,7 @@ export function EndScreen({
                 </td>
                 <th scope="row">
                   <b className={p.name.length > 8 ? "long" : undefined}>{p.name}</b>
-                  <small>{t.score(p.right, p.asked)}</small>
+                  {p.asked > 0 && <small>{t.score(p.right, p.asked)}</small>}
                 </th>
                 <td className="num drunk">{p.drunk}</td>
                 <td className="num given">{p.given}</td>

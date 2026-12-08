@@ -22,3 +22,12 @@ export function drip(color: string, x: number, from: number, to: number, done?: 
     done?.();
   };
 }
+
+/** Says no: what was tapped cannot change. */
+export function shake(node: HTMLElement) {
+  if (isCalm()) return;
+  node.animate(
+    [0, -6, 6, -6, 0].map((x) => ({ transform: `translateX(${x}px)` })),
+    260,
+  );
+}

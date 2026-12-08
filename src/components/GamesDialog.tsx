@@ -1,0 +1,50 @@
+"use client";
+
+import type { Dispatch, RefObject } from "react";
+import { COPY } from "@/game/copy";
+import { type Deck, type GameId, GAMES } from "@/game/rules";
+import type { Action } from "@/game/state";
+import { shake } from "@/lib/motion";
+import { Sheet } from "./Sheet";
+
+/** The sheet where the games that make up the rounds are switched on and off. */
+export function GamesDialog({
+  ref,
+  games,
+  decks,
+  dispatch,
+}: {
+  ref: RefObject<HTMLDialogElement | null>;
+  games: readonly GameId[];
+  decks: readonly Deck[];
+  dispatch: Dispatch<Action>;
+}) {
+  const empty = decks.filter((d) => !d.cards.length).map((d) => COPY.fr.games[d.game].name);
+  return (
+    <Sheet ref={ref} id="games" title="Jeux">
+      <div className="games">
+        {GAMES.map((game) => {
+          const { name, rule } = COPY.fr.games[game];
+          const on = games.includes(game);
+          return (
+            <button
+              key={game}
+              type="button"
+              aria-pressed={on}
+              // The last one stays on.
+              onClick={(e) =>
+                on && games.length === 1
+                  ? shake(e.currentTarget)
+                  : dispatch({ type: "game", game })
+              }
+            >
+              <b className="big">{name}</b>
+              <span>{rule}</span>
+            </button>
+          );
+        })}
+      </div>
+      {empty.length > 0 && <p>Rien à jouer avec ces choix&nbsp;: {empty.join(", ")}.</p>}
+    </Sheet>
+  );
+}

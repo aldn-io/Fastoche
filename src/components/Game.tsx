@@ -3,12 +3,14 @@
 import { useEffect, useReducer } from "react";
 import { COPY } from "@/game/copy";
 import { QUESTIONS } from "@/game/questions";
-import { choose, deal, NUIT, playableCount } from "@/game/rules";
-import { INITIAL, reducer } from "@/game/state";
+import { countCards, deal, decks, NUIT, playableCount } from "@/game/rules";
+import { currentTurn, INITIAL, reducer } from "@/game/state";
+import { THEMES } from "@/game/themes";
 import { loadNames, saveNames } from "@/lib/names";
 import { followTilt } from "@/lib/tilt";
 import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
+import { PartyScreen } from "./PartyScreen";
 import { QuestionScreen } from "./QuestionScreen";
 import { SetupScreen } from "./SetupScreen";
 import { Glass } from "./ui";
@@ -25,11 +27,13 @@ export function Game() {
     if (names !== INITIAL.names) saveNames(names);
   }, [names]);
 
-  const pool = choose(QUESTIONS, state.levels, state.categories);
-  const count = playableCount(pool.length, state.count);
+  const chosen = decks(state.games, QUESTIONS, THEMES, state.levels, state.categories);
+  const available = countCards(chosen);
+  const count = playableCount(available, state.count);
+  const turn = screen === "play" ? currentTurn(state) : null;
   const start = () => {
     followTilt();
-    dispatch({ type: "start", turns: deal(pool, count, state.seen) });
+    dispatch({ type: "start", turns: deal(chosen, count, state.seen) });
   };
   const next = () => dispatch({ type: "next" });
 
@@ -46,16 +50,21 @@ export function Game() {
         <SetupScreen
           names={names}
           mode={state.mode}
+          games={state.games}
+          decks={chosen}
           levels={state.levels}
           count={count}
           categories={state.categories}
-          available={pool.length}
+          available={available}
           focus={state.players.length > 0}
           dispatch={dispatch}
           onStart={start}
         />
       )}
-      {screen === "question" && <QuestionScreen state={state} dispatch={dispatch} />}
+      {turn?.game === "quiz" && <QuestionScreen state={state} turn={turn} dispatch={dispatch} />}
+      {turn && turn.game !== "quiz" && (
+        <PartyScreen key={state.turn} state={state} turn={turn} dispatch={dispatch} />
+      )}
       {screen === "miss" && <MissScreen state={state} onNext={next} />}
       {screen === "win" && <WinScreen state={state} onNext={next} />}
       {screen === "give" && (

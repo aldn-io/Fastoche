@@ -1,14 +1,14 @@
 "use client";
 
 import { type MouseEvent, useRef, useState } from "react";
-import { COPY, wording } from "@/game/copy";
+import { COPY } from "@/game/copy";
 import { CREME, LEVEL, MUTE } from "@/game/rules";
-import { currentIndex, currentPlayer, currentQuestion, stake, type State } from "@/game/state";
+import { currentPlayer, currentTurn, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { drip } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { reveal, squeeze } from "@/lib/squeeze";
-import { tidy } from "@/lib/text";
+import { outcome } from "./outcome";
 import { Source } from "./Source";
 import { Cta, FitName, FitTitle, Screen, Ticks, vars, Wet } from "./ui";
 
@@ -23,10 +23,11 @@ export function GiveScreen({
   const screen = useRef<HTMLElement>(null);
   const list = useRef<HTMLUListElement>(null);
   useMeasure(() => squeeze(list.current!));
-  const question = currentQuestion(state);
+  const { game, card } = currentTurn(state);
+  const { before, bold, after } = outcome(state);
   const t = COPY[state.lang];
-  const { color, ink } = LEVEL[question.level];
-  const me = currentIndex(state);
+  const { color, ink } = LEVEL[card.level];
+  const me = state.player;
   const total = stake(state);
   // With two players there is no choice to make: the other one gets it all.
   const [given, setGiven] = useState<readonly number[]>(() =>
@@ -68,18 +69,19 @@ export function GiveScreen({
         </FitTitle>
         <p className="sub" id="giveA">
           <Wet dry={CREME} wet={ink}>
-            {t.itWasIndeed}
+            {before}
           </Wet>
           <b>
             <Wet dry={CREME} wet={ink}>
-              {tidy(wording(question, state.lang).answer)}
+              {bold}
             </Wet>
           </b>
-          .{"\n"}
+          {after}
+          {"\n"}
           <Wet dry={CREME} wet={ink}>
             {t.whoDrinks}
           </Wet>
-          <Source question={question} lang={state.lang} dry={CREME} wet={ink} />
+          {game === "quiz" && <Source question={card} lang={state.lang} dry={CREME} wet={ink} />}
         </p>
         <ul
           ref={list}

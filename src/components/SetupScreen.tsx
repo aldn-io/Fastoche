@@ -6,6 +6,9 @@ import {
   CATEGORIES,
   type Category,
   COUNTS,
+  type Deck,
+  type GameId,
+  GAMES,
   type Level,
   LEVEL,
   LEVELS,
@@ -16,14 +19,17 @@ import {
   type ModeId,
 } from "@/game/rules";
 import { type Action, canAdd } from "@/game/state";
-import { isCalm } from "@/lib/motion";
+import { shake } from "@/lib/motion";
 import { plural } from "@/lib/text";
 import { CategoriesDialog } from "./CategoriesDialog";
+import { GamesDialog } from "./GamesDialog";
 import { Cta, Glass, Logo, Screen, vars } from "./ui";
 
 export function SetupScreen({
   names,
   mode,
+  games,
+  decks,
   levels,
   count,
   categories,
@@ -34,24 +40,31 @@ export function SetupScreen({
 }: {
   names: readonly string[];
   mode: ModeId;
+  games: readonly GameId[];
+  /** What each of these games can be played with. */
+  decks: readonly Deck[];
   levels: readonly Level[];
   count: number;
   categories: readonly Category[];
-  /** Questions left with the levels and categories chosen. */
+  /** Rounds there can be with the choices made. */
   available: number;
   focus: boolean;
   dispatch: Dispatch<Action>;
   onStart: () => void;
 }) {
   const input = useRef<HTMLInputElement>(null);
-  const dialog = useRef<HTMLDialogElement>(null);
+  const categoriesDialog = useRef<HTMLDialogElement>(null);
+  const gamesDialog = useRef<HTMLDialogElement>(null);
   const [added, setAdded] = useState("");
   const missing = MIN_PLAYERS - names.length;
+  const quiz = decks.find((d) => d.game === "quiz");
+  /** A round of the quiz alone is a question. */
+  const unit = quiz && games.length === 1 ? "question" : "tour";
   const all = categories.length === CATEGORIES.length;
   const full = names.length >= MAX_PLAYERS;
 
   let startLabel = "C'est parti";
-  if (!available) startLabel = "Aucune question";
+  if (!available) startLabel = "Rien à jouer";
   if (missing > 0) startLabel = `Ajoute ${plural(missing, "joueur")}`;
 
   function add(e: SubmitEvent<HTMLFormElement>) {
@@ -68,11 +81,7 @@ export function SetupScreen({
   /** A tap on a glass takes its level out of the game, or back in. The last one only shakes. */
   function toggle(e: MouseEvent<HTMLButtonElement>, level: Level) {
     if (levels.length > 1 || levels[0] !== level) dispatch({ type: "level", level });
-    else if (!isCalm())
-      e.currentTarget.animate(
-        [0, -6, 6, -6, 0].map((x) => ({ transform: `translateX(${x}px)` })),
-        260,
-      );
+    else shake(e.currentTarget);
   }
 
   return (
@@ -159,7 +168,7 @@ export function SetupScreen({
 
         <div className="block">
           <span className="lab" id="countLab">
-            Combien de questions ?
+            Combien de {unit}s ?
           </span>
           <div className="seg" id="seg" role="group" aria-labelledby="countLab">
             {COUNTS.map((c) => (
@@ -174,18 +183,36 @@ export function SetupScreen({
               </button>
             ))}
           </div>
-          <button
-            className="open"
-            id="openCats"
-            type="button"
-            aria-haspopup="dialog"
-            onClick={() => dialog.current!.showModal()}
-          >
-            Catégories
-            <span>{all ? "toutes" : `${categories.length} sur ${CATEGORIES.length}`}</span>
-          </button>
+          <div className="opens">
+            <button
+              className="open"
+              id="openGames"
+              type="button"
+              aria-haspopup="dialog"
+              onClick={() => gamesDialog.current!.showModal()}
+            >
+              Jeux
+              <span>
+                {games.length > 1
+                  ? `${games.length} sur ${GAMES.length}`
+                  : COPY.fr.games[games[0]].name.toLowerCase()}
+              </span>
+            </button>
+            {quiz && (
+              <button
+                className="open"
+                id="openCats"
+                type="button"
+                aria-haspopup="dialog"
+                onClick={() => categoriesDialog.current!.showModal()}
+              >
+                Catégories
+                <span>{all ? "toutes" : `${categories.length} sur ${CATEGORIES.length}`}</span>
+              </button>
+            )}
+          </div>
           {available < COUNTS[0] && available > 0 && (
-            <p>Seulement {plural(available, "question")} avec ces choix.</p>
+            <p>Seulement {plural(available, unit)} avec ces choix.</p>
           )}
         </div>
 
@@ -194,11 +221,12 @@ export function SetupScreen({
         </Cta>
       </div>
       <CategoriesDialog
-        ref={dialog}
+        ref={categoriesDialog}
         categories={categories}
-        available={available}
+        available={quiz?.cards.length ?? 0}
         dispatch={dispatch}
       />
+      <GamesDialog ref={gamesDialog} games={games} decks={decks} dispatch={dispatch} />
     </Screen>
   );
 }
