@@ -11,7 +11,7 @@ import { sea } from "@/lib/sea";
 import { allowSound, boom, tick } from "@/lib/sound";
 import { capitalize, tidy } from "@/lib/text";
 import { giveAnswer } from "./answer";
-import { IconTitle } from "./GameIcon";
+import { GameIcon } from "./GameIcon";
 import { PickScreen } from "./PickScreen";
 import { TopBar } from "./TopBar";
 import { FitTitle, Screen, Ticks, Wet } from "./ui";
@@ -105,11 +105,10 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
       <div className="col">
         <TopBar state={state} ink={ink} dispatch={dispatch} />
         <FitTitle id="who">
-          <IconTitle game={game} dry={bright} wet={ink}>
-            <Wet dry={bright} wet={ink}>
-              {t.games[game].name}
-            </Wet>
-          </IconTitle>
+          <GameIcon game={game} dry={bright} wet={ink} />
+          <Wet dry={bright} wet={ink}>
+            {t.games[game].name}
+          </Wet>
         </FitTitle>
         <div className="ask" id="ask">
           <p className="say" id="player">
