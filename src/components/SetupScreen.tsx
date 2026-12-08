@@ -86,137 +86,140 @@ export function SetupScreen({
 
   return (
     <Screen id="setup" focus={focus}>
-      <div className="col">
-        <div>
-          <Logo />
-          <p className="lead">{MODES[mode].lead}</p>
-        </div>
-
-        <div className="block" style={{ gap: 18 }}>
-          <div className="seg two" id="modes" role="group" aria-label="Mode de jeu">
-            {MODE_IDS.map((id) => (
-              <button
-                key={id}
-                type="button"
-                aria-pressed={id === mode}
-                onClick={() => dispatch({ type: "mode", mode: id })}
-              >
-                {MODES[id].name}
-              </button>
-            ))}
+      <div className="scroll">
+        <div className="col">
+          <div>
+            <Logo />
+            <p className="lead">{MODES[mode].lead}</p>
           </div>
-          <ol className="levels" aria-label="Niveaux des questions">
-            {LEVELS.map((level, i) => {
-              const sips = MODES[mode].sips(level);
-              const on = levels.includes(level);
-              return (
-                <li key={level} style={vars({ "--d": `${0.25 + i * 0.08}s` })}>
-                  <button type="button" aria-pressed={on} onClick={(e) => toggle(e, level)}>
-                    <Glass full={on ? sips / 5 : -0.1} color={LEVEL[level].color} height={60} />
-                    <b key={sips} className="bump">
-                      {sips}
-                    </b>
-                    <span>{COPY.fr.levels[level]}</span>
+
+          <div className="block" style={{ gap: 18 }}>
+            <div className="seg two" id="modes" role="group" aria-label="Mode de jeu">
+              {MODE_IDS.map((id) => (
+                <button
+                  key={id}
+                  type="button"
+                  aria-pressed={id === mode}
+                  onClick={() => dispatch({ type: "mode", mode: id })}
+                >
+                  {MODES[id].name}
+                </button>
+              ))}
+            </div>
+            <ol className="levels" aria-label="Niveaux des questions">
+              {LEVELS.map((level, i) => {
+                const sips = MODES[mode].sips(level);
+                const on = levels.includes(level);
+                return (
+                  <li key={level} style={vars({ "--d": `${0.25 + i * 0.08}s` })}>
+                    <button type="button" aria-pressed={on} onClick={(e) => toggle(e, level)}>
+                      <Glass full={on ? sips / 5 : -0.1} color={LEVEL[level].color} height={60} />
+                      <b key={sips} className="bump">
+                        {sips}
+                      </b>
+                      <span>{COPY.fr.levels[level]}</span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+
+          <div className="block">
+            <label className="lab" htmlFor="nameIn">
+              Qui joue ?
+            </label>
+            <form className="add" id="addForm" autoComplete="off" onSubmit={add}>
+              <input
+                ref={input}
+                id="nameIn"
+                type="text"
+                maxLength={16}
+                disabled={full}
+                placeholder={full ? "Complet" : "Prénom"}
+              />
+              <button type="submit">Ajouter</button>
+            </form>
+            <ul className="chips" id="chips">
+              {names.map((name) => (
+                <li key={name} className={name === added ? "new" : undefined}>
+                  <button
+                    type="button"
+                    aria-label={`Retirer ${name}`}
+                    onClick={() => dispatch({ type: "remove", name })}
+                  >
+                    {name}
+                    <svg
+                      aria-hidden
+                      width="12"
+                      height="12"
+                      viewBox="0 0 12 12"
+                      fill="none"
+                      stroke="var(--mute)"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                    >
+                      <path d="M2 2 L10 10 M10 2 L2 10" />
+                    </svg>
                   </button>
                 </li>
-              );
-            })}
-          </ol>
-        </div>
-
-        <div className="block">
-          <label className="lab" htmlFor="nameIn">
-            Qui joue ?
-          </label>
-          <form className="add" id="addForm" autoComplete="off" onSubmit={add}>
-            <input
-              ref={input}
-              id="nameIn"
-              type="text"
-              maxLength={16}
-              disabled={full}
-              placeholder={full ? "Complet" : "Prénom"}
-            />
-            <button type="submit">Ajouter</button>
-          </form>
-          <ul className="chips" id="chips">
-            {names.map((name) => (
-              <li key={name} className={name === added ? "new" : undefined}>
-                <button
-                  type="button"
-                  aria-label={`Retirer ${name}`}
-                  onClick={() => dispatch({ type: "remove", name })}
-                >
-                  {name}
-                  <svg
-                    aria-hidden
-                    width="12"
-                    height="12"
-                    viewBox="0 0 12 12"
-                    fill="none"
-                    stroke="var(--mute)"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                  >
-                    <path d="M2 2 L10 10 M10 2 L2 10" />
-                  </svg>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div className="block">
-          <span className="lab" id="countLab">
-            Combien de {unit}s ?
-          </span>
-          <div className="seg" id="seg" role="group" aria-labelledby="countLab">
-            {COUNTS.map((c) => (
-              <button
-                key={c}
-                type="button"
-                aria-pressed={c === count}
-                disabled={c > available}
-                onClick={() => dispatch({ type: "count", count: c })}
-              >
-                {c}
-              </button>
-            ))}
+              ))}
+            </ul>
           </div>
-          <div className="opens">
-            <button
-              className="open"
-              id="openGames"
-              type="button"
-              aria-haspopup="dialog"
-              onClick={() => gamesDialog.current!.showModal()}
-            >
-              Jeux
-              <span>
-                {games.length > 1
-                  ? `${games.length} sur ${GAMES.length}`
-                  : COPY.fr.games[games[0]].name.toLowerCase()}
-              </span>
-            </button>
-            {quiz && (
+
+          <div className="block">
+            <span className="lab" id="countLab">
+              Combien de {unit}s ?
+            </span>
+            <div className="seg" id="seg" role="group" aria-labelledby="countLab">
+              {COUNTS.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed={c === count}
+                  disabled={c > available}
+                  onClick={() => dispatch({ type: "count", count: c })}
+                >
+                  {c}
+                </button>
+              ))}
+            </div>
+            <div className="opens">
               <button
                 className="open"
-                id="openCats"
+                id="openGames"
                 type="button"
                 aria-haspopup="dialog"
-                onClick={() => categoriesDialog.current!.showModal()}
+                onClick={() => gamesDialog.current!.showModal()}
               >
-                Catégories
-                <span>{all ? "toutes" : `${categories.length} sur ${CATEGORIES.length}`}</span>
+                Jeux
+                <span>
+                  {games.length > 1
+                    ? `${games.length} sur ${GAMES.length}`
+                    : COPY.fr.games[games[0]].name.toLowerCase()}
+                </span>
               </button>
+              {quiz && (
+                <button
+                  className="open"
+                  id="openCats"
+                  type="button"
+                  aria-haspopup="dialog"
+                  onClick={() => categoriesDialog.current!.showModal()}
+                >
+                  Catégories
+                  <span>{all ? "toutes" : `${categories.length} sur ${CATEGORIES.length}`}</span>
+                </button>
+              )}
+            </div>
+            {available < COUNTS[0] && available > 0 && (
+              <p>Seulement {plural(available, unit)} avec ces choix.</p>
             )}
           </div>
-          {available < COUNTS[0] && available > 0 && (
-            <p>Seulement {plural(available, unit)} avec ces choix.</p>
-          )}
         </div>
-
-        <Cta id="go" className="push" disabled={missing > 0 || !available} onClick={onStart}>
+      </div>
+      <div className="dock">
+        <Cta id="go" disabled={missing > 0 || !available} onClick={onStart}>
           {startLabel}
         </Cta>
       </div>
