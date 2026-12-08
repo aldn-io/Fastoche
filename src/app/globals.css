@@ -75,7 +75,7 @@ dialog.closing::backdrop{animation:vanish .15s forwards}
 .ticks{position:absolute;top:0;bottom:0;left:50%;width:min(100%,480px);transform:translateX(-50%);pointer-events:none}
 .ticks span{position:absolute;right:0;display:flex;align-items:center;gap:6px;transform:translateY(-50%);font-size:14px;font-weight:700;line-height:1}
 .ticks span::after{content:"";width:16px;height:3px;background:currentColor}
-.wet{-webkit-background-clip:text;background-clip:text}
+.wet{-webkit-background-clip:text;background-clip:text;background-repeat:no-repeat}
 
 /* Téléphone couché. Largeur minimale : debout avec le clavier ouvert, l'écran est aussi plus large que haut. */
 #upright{display:none}
