@@ -52,7 +52,10 @@ html:has(#setup){overscroll-behavior:none}
 #setup .scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
 #setup .col{min-height:0;padding-bottom:20px}
 .dock{position:relative;flex:none;width:100%;max-width:480px;margin:0 auto;padding:0 24px calc(24px + env(safe-area-inset-bottom))}
-.dock::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:20px;background:linear-gradient(transparent,var(--nuit));pointer-events:none}
+/* Ce qui défile s'estompe en haut et au ras du bouton. */
+#setup>div::before,.dock::before{content:"";position:absolute;z-index:1;left:0;right:0;height:22px;background:linear-gradient(var(--nuit),transparent);pointer-events:none}
+#setup>div::before{top:0}
+.dock::before{bottom:100%;height:20px;transform:scaleY(-1)}
 
 /* Catégories */
 dialog{width:100%;max-width:480px;max-height:90dvh;margin:auto auto 0;padding:0;border:0;border-radius:28px 28px 0 0;background:var(--creme);color:var(--nuit);overflow-y:auto}
