@@ -1,6 +1,6 @@
 "use client";
 
-import { type ComponentProps, type CSSProperties, Fragment, type Ref, useEffect, useRef } from "react";
+import { type ComponentProps, type CSSProperties, Fragment, type ReactNode, type Ref, useEffect, useRef } from "react";
 import { CREME, NUIT, PASTIS } from "@/game/rules";
 import { fit, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
@@ -41,9 +41,10 @@ export function FitTitle({ className = "", ...props }: ComponentProps<"h1">) {
   return <h1 ref={ref} className={`big fit ${className}`} tabIndex={-1} {...props} />;
 }
 
-export function FitName({ children }: { children: string }) {
+/** A name on one line, shrunk down to `min` pixels if needed. */
+export function FitName({ min = 14, children }: { min?: number; children: ReactNode }) {
   const ref = useRef<HTMLSpanElement>(null);
-  useMeasure(() => fit(ref.current!, 14));
+  useMeasure(() => fit(ref.current!, min));
   return (
     <span ref={ref} className="nm fit">
       {children}

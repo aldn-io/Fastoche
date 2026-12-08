@@ -7,7 +7,7 @@ export function outcome(state: State): { before: string; bold: string; after: st
   const t = COPY[state.lang];
   const right = isRight(state);
   const turn = currentTurn(state);
-  if (turn.game === "quiz") {
+  if (turn.game === "quiz" || turn.game === "first") {
     const words = wording(turn.card, state.lang);
     return {
       before: right ? t.itWasIndeed : t.itWas,

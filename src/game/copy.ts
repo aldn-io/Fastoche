@@ -3,8 +3,8 @@ import type { Category, Choice, GameId, Level, Question, Wording } from "./rules
 /** A game is played in French; the flag on a question switches it to English and back. */
 export type Lang = "fr" | "en";
 
-/** The games that are not the quiz. */
-export type PartyId = Exclude<GameId, "quiz">;
+/** The games played on PartyScreen. */
+export type PartyId = Exclude<GameId, "quiz" | "first">;
 
 interface Copy {
   levels: Record<Level, string>;
@@ -14,6 +14,13 @@ interface Copy {
   games: Record<GameId, { name: string; rule: string }>;
   /** The button that starts each game. */
   go: Record<PartyId, string>;
+  /** « Qui le premier »: who races, up to the question, then the question as the end of that sentence. */
+  among: string;
+  canTell: string;
+  goesOn: (question: string) => string;
+  goOn: string;
+  passPhone: string;
+  noOne: string;
   name: (n: number, theme: string) => string;
   done: string;
   failed: string;
@@ -85,8 +92,15 @@ export const COPY: Record<Lang, Copy> = {
       potato: { name: "Patate chaude", rule: "Cite un truc du thème, passe le téléphone. S'il explose dans tes mains, tu bois." },
       figure: { name: "Juste chiffre", rule: "Chacun annonce un chiffre. Le plus loin boit." },
       bid: { name: "Enchères", rule: "Pariez sur combien vous pouvez en citer en 30\u00a0secondes. Le plus gros pari joue." },
+      first: { name: "Qui le premier", rule: "Un joueur lit la question. Le premier qui trouve distribue. Dès 3\u00a0joueurs." },
     },
     go: { seconds: "Vas-y", potato: "Allume la mèche", figure: "Voir la réponse", bid: "Adjugé" },
+    among: "entre",
+    canTell: "peut me dire…",
+    goesOn: (question) => question[0].toLowerCase() + question.slice(1),
+    goOn: "Suite",
+    passPhone: "Dans la liste ? Passe le téléphone.",
+    noOne: "Personne",
     name: (n, theme) => `Cite ${n} ${theme}`,
     done: "Réussi",
     failed: "Raté",
@@ -139,8 +153,16 @@ export const COPY: Record<Lang, Copy> = {
       potato: { name: "Hot potato", rule: "Name something that fits, pass the phone. If it blows up in your hands, you drink." },
       figure: { name: "Best guess", rule: "Everyone calls out a number. The furthest off drinks." },
       bid: { name: "Bidding", rule: "Bet on how many you can name in 30\u00a0seconds. The highest bid plays." },
+      first: { name: "Who's first", rule: "One player reads the question. The first to get it hands out sips. From 3\u00a0players." },
     },
     go: { seconds: "Go", potato: "Light the fuse", figure: "See the answer", bid: "Sold" },
+    among: "between",
+    canTell: "can tell me…",
+    // Some do not start with the question itself: "Rubeus is the first name of which character?"
+    goesOn: (question) => question.replace(/^(Wh|How|In w|On w|Of w|To w|From w|At w|By w)/, (w) => w.toLowerCase()),
+    goOn: "Go on",
+    passPhone: "On the list? Pass the phone.",
+    noOne: "Nobody",
     name: (n, theme) => `Name ${n} ${theme}`,
     done: "Done",
     failed: "Missed",

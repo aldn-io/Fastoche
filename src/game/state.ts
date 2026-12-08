@@ -10,6 +10,7 @@ import {
   type Level,
   LEVELS,
   MAX_PLAYERS,
+  MAX_RIVALS,
   MODES,
   type ModeId,
   RIGHT,
@@ -40,7 +41,7 @@ export interface State {
   players: readonly Player[];
   turns: readonly Turn[];
   turn: number;
-  /** Who plays this round: each in turn, or whoever won the bidding. In a shared round, who is next. */
+  /** Who plays this round: each in turn, or whoever won the bidding or the race. In a shared round, who is next. */
   player: number;
   /** The answer given in the current round, or null while it is open. A dare has only two: RIGHT and 1. */
   picked: Choice | null;
@@ -61,6 +62,8 @@ export type Action =
   | { type: "answer"; choice: Choice }
   | { type: "bidder"; player: number }
   | { type: "losers"; players: readonly number[] }
+  /** Who was first to say the answer; null when nobody was. */
+  | { type: "first"; player: number | null }
   | { type: "lang"; lang: Lang }
   | { type: "reveal" }
   | { type: "next" }
@@ -88,8 +91,8 @@ export const INITIAL: State = {
 export const currentTurn = (s: State) => s.turns[s.turn];
 export const currentPlayer = (s: State) => s.players[s.player];
 export const stake = (s: State) => MODES[s.mode].sips(currentTurn(s).card.level);
-/** Whether succeeding hands sips out. A bid always does: nobody would raise for nothing. */
-export const gives = (s: State) => MODES[s.mode].gives || currentTurn(s).game === "bid";
+/** Whether succeeding hands sips out. A bid always does: nobody would raise for nothing. A race too. */
+export const gives = (s: State) => MODES[s.mode].gives || ["bid", "first"].includes(currentTurn(s).game);
 export const isRight = (s: State) => s.picked === RIGHT;
 
 export function canAdd(names: readonly string[], name: string) {
@@ -103,6 +106,26 @@ export function canAdd(names: readonly string[], name: string) {
 /** Whose turn it is at a round. The shared ones before it took nobody's turn. */
 export const playerAt = ({ turns, players }: Pick<State, "turns" | "players">, turn: number) =>
   turns.slice(0, turn).filter((t) => !isShared(t)).length % players.length;
+
+/**
+ * Who races at a round of « Qui le premier »: drawn among those who have raced the least so far, and
+ * not whoever has just played, who still holds the phone and can read.
+ */
+export function rivals({ turns, players }: Pick<State, "turns" | "players">, turn: number) {
+  const races = players.map(() => 0);
+  const most = Math.min(MAX_RIVALS, players.length - 1);
+  let drawn: readonly number[] = [];
+  for (const [at, t] of turns.slice(0, turn + 1).entries()) {
+    if (t.game !== "first") continue;
+    const holder = at && !isShared(turns[at - 1]) ? playerAt({ turns, players }, at - 1) : -1;
+    drawn = t.order
+      .filter((i) => i < players.length && i !== holder)
+      .sort((a, b) => races[a] - races[b])
+      .slice(0, 2 + Math.floor(t.crowd * (most - 1)));
+    for (const i of drawn) races[i]++;
+  }
+  return drawn;
+}
 
 function finish(s: State): State {
   const asked = s.turns.slice(0, s.turn + 1).map((t) => t.card);
@@ -175,6 +198,12 @@ export function reducer(s: State, action: Action): State {
         action.players.includes(i) ? { ...p, drunk: p.drunk + stake(s) } : p,
       );
       return advance({ ...s, players });
+    }
+    case "first": {
+      const { player } = action;
+      if (s.screen !== "play" || currentTurn(s).game !== "first") return s;
+      if (player === null) return advance(s);
+      return rivals(s, s.turn).includes(player) ? { ...s, screen: "give", player, picked: RIGHT } : s;
     }
     case "lang":
       return { ...s, lang: action.lang };
