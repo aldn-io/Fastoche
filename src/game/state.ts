@@ -6,6 +6,7 @@ import {
   type Choice,
   type GameId,
   GAMES,
+  isShared,
   type Level,
   LEVELS,
   MAX_PLAYERS,
@@ -39,7 +40,7 @@ export interface State {
   players: readonly Player[];
   turns: readonly Turn[];
   turn: number;
-  /** Who plays this round: each in turn, or whoever won the bidding. */
+  /** Who plays this round: each in turn, or whoever won the bidding. In a shared round, who is next. */
   player: number;
   /** The answer given in the current round, or null while it is open. A dare has only two: RIGHT and 1. */
   picked: Choice | null;
@@ -99,6 +100,10 @@ export function canAdd(names: readonly string[], name: string) {
   );
 }
 
+/** Whose turn it is at a round. The shared ones before it took nobody's turn. */
+export const playerAt = ({ turns, players }: Pick<State, "turns" | "players">, turn: number) =>
+  turns.slice(0, turn).filter((t) => !isShared(t)).length % players.length;
+
 function finish(s: State): State {
   const asked = s.turns.slice(0, s.turn + 1).map((t) => t.card);
   return { ...s, screen: "end", seen: new Set([...s.seen, ...asked]) };
@@ -107,7 +112,7 @@ function finish(s: State): State {
 function advance(s: State): State {
   if (s.turn + 1 >= s.turns.length) return finish(s);
   const turn = s.turn + 1;
-  return { ...s, screen: "play", turn, player: turn % s.players.length, picked: null };
+  return { ...s, screen: "play", turn, player: playerAt(s, turn), picked: null };
 }
 
 /** The whole game. An action that does not fit the current screen (a double tap) changes nothing. */

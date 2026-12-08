@@ -2,16 +2,19 @@
 
 import { useLayoutEffect } from "react";
 import { COPY } from "@/game/copy";
-import { CREME, LEVEL, NUIT } from "@/game/rules";
-import { currentPlayer, currentTurn, stake, type State } from "@/game/state";
+import { CREME, isShared, LEVEL, NUIT } from "@/game/rules";
+import { currentPlayer, currentTurn, playerAt, stake, type State } from "@/game/state";
 import { sea } from "@/lib/sea";
 import { outcome } from "./outcome";
 import { Source } from "./Source";
 import { Cta, FitTitle, Glass, Logo, Screen } from "./ui";
 
-function nextLabel({ turn, turns, players, lang }: State) {
-  if (turn + 1 >= turns.length) return COPY[lang].results;
-  return COPY[lang].turnOf(players[(turn + 1) % players.length].name);
+function nextLabel(state: State) {
+  const t = COPY[state.lang];
+  const next = state.turn + 1;
+  if (next >= state.turns.length) return t.results;
+  if (isShared(state.turns[next])) return t.everyonesTurn;
+  return t.turnOf(state.players[playerAt(state, next)].name);
 }
 
 interface Props {

@@ -36,6 +36,9 @@ interface Copy {
   source: string;
   spared: (name: string) => string;
   turnOf: (name: string) => string;
+  everyone: string;
+  everyonesTurn: string;
+  starts: (name: string) => string;
   results: string;
   gives: (name: string) => string;
   whoDrinks: string;
@@ -103,6 +106,9 @@ export const COPY: Record<Lang, Copy> = {
     source: "Source\u00a0: ",
     spared: (name) => `${name} ne boit pas.`,
     turnOf: (name) => `Au tour de ${name}`,
+    everyone: "Tout le monde",
+    everyonesTurn: "Au tour de tous",
+    starts: (name) => `${name} commence`,
     results: "Voir le bilan",
     gives: (name) => `${name} distribue`,
     whoDrinks: "Qui boit\u00a0?",
@@ -154,6 +160,9 @@ export const COPY: Record<Lang, Copy> = {
     source: "Source: ",
     spared: (name) => `${name} doesn't drink.`,
     turnOf: (name) => `${name}'s turn`,
+    everyone: "Everyone",
+    everyonesTurn: "Everyone's turn",
+    starts: (name) => `${name} starts`,
     results: "See the results",
     gives: (name) => `${name} gives`,
     whoDrinks: "Who drinks?",
