@@ -2,7 +2,9 @@ import { expect, test } from "vitest";
 import { loadQuestions } from "./questions";
 import {
   CATEGORIES,
+  type Category,
   choose,
+  COUNTS,
   countCards,
   deal,
   decks,
@@ -229,9 +231,19 @@ test("a question to race on makes sense without its choices", () => {
   for (const q of open) expect(q.fr.text).not.toMatch(/ ces |parmi|lequel|laquelle|vrai ou faux|-t-il/i);
 });
 
-test("a small category comes up as often as a big one", () => {
-  const asked = Array.from({ length: 60 }, () => deal(quiz(QUESTIONS), 50)).flat();
-  const share = (c: string) => asked.filter((t) => t.game === "quiz" && t.card.category === c).length / 3000;
-  expect(share("Société")).toBeGreaterThan(0.04);
-  expect(share("Sciences")).toBeLessThan(0.13);
+test("the categories chosen share a game evenly, however small they are and whatever was seen", () => {
+  const spread = (turns: ReturnType<typeof deal>, categories: readonly Category[]) => {
+    const counts = categories.map((c) => turns.filter((t) => "category" in t.card && t.card.category === c).length);
+    return Math.max(...counts) - Math.min(...counts);
+  };
+  const two: Category[] = ["Société", "Sciences"];
+  const seen = new Set(QUESTIONS.filter((q) => q.category === "Société"));
+  for (const old of [new Set<Question>(), seen])
+    expect(spread(deal(quiz(choose(QUESTIONS, LEVELS, two)), 30, old), two)).toBe(0);
+  for (const count of COUNTS) {
+    expect(spread(deal(all("quiz"), count), CATEGORIES)).toBeLessThan(2);
+    const three: Category[] = ["Arts", "Sciences", "Sport"];
+    const both = decks(["quiz", "first"], QUESTIONS, THEMES, LEVELS, three);
+    expect(spread(deal(both, count), three)).toBeLessThan(2);
+  }
 });
