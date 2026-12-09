@@ -18,7 +18,9 @@ test("« Qui est-ce ? » names someone else of the same family and sex, never tw
   const questions = whoIs(ALL);
   expect(questions.length).toBeGreaterThan(ALL.people.length * 0.9);
   // Two can share a name: any of them will do.
-  const families = (name: string) => ALL.people.filter((p) => p.name === name).map((p) => p.family);
+  const byName = new Map<string, string[]>();
+  for (const p of ALL.people) byName.set(p.name, [...(byName.get(p.name) ?? []), p.family]);
+  const families = (name: string) => byName.get(name) ?? [];
   for (const q of questions) {
     expect(new Set([q.fr.answer, ...q.fr.wrong]).size, q.fr.answer).toBe(4);
     for (const name of q.fr.wrong)
