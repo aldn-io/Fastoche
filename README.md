@@ -19,7 +19,7 @@ A game is a quiz by default. Under Jeux on the home screen, six other games can 
 
 | Game | How it goes |
 | --- | --- |
-| Images | A flag, a country's outline or a famous face, and four answers to choose from. |
+| Images | A flag, a country's outline, a famous face or an animal, and four answers to choose from. |
 | 7 secondes | Name a few things that fit a theme before the clock runs out. The others judge. |
 | Patate chaude | Name something that fits the theme and pass the phone, which blows up after 15 to 40 seconds. Whoever holds it loses the round. |
 | Juste chiffre | Everyone calls out a number or a year. The furthest off loses the round. |
@@ -102,7 +102,7 @@ The themes of 7 secondes, Patate chaude and Enchères are in `src/game/themes.js
 
 The flags of Images are fetched by `node scripts/flags.mjs`, in their real proportions. Then `node scripts/pictures.mjs` draws the outlines and writes the questions, into `public/pictures` and `src/game/questions/images.json`: change the levels, the names or the wrong answers in the script, not in the JSON. A picture question is a question with an `image`, and its own `category`; the other games never play it.
 
-The famous people are written by `node scripts/people.mjs` into `src/game/questions/people.json`: everyone with a photo on Wikidata and an article on French Wikipedia, ranked by how much French readers looked them up since 2020; the wrong answers share their sex, their trade and their era. Their photos are shown straight from Wikimedia Commons. What the script fetches is kept in `node_modules/.cache/people`: delete it to fetch afresh.
+The famous people are written by `node scripts/people.mjs` into `src/game/questions/people.json`: everyone with a photo on Wikidata and an article on French Wikipedia, ranked by how much French readers looked them up since 2020; the wrong answers share their sex, their trade and their era. Their photos are shown straight from Wikimedia Commons. The animals are written the same way by `node scripts/animals.mjs` into `src/game/questions/animals.json`: species with a French name, ranked by how much their article was read over the last year, the wrong answers of the same class. What the script fetches is kept in `node_modules/.cache/people`: delete it to fetch afresh.
 
 Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`). Qui le premier takes the ones that can follow « peut me dire… » and make sense without their choices, up to Difficile (`isOpen`).
 
@@ -114,7 +114,7 @@ Questions with a `source` in `src/game/questions` were translated, sorted and so
 - `the-trivia-api`: [The Trivia API](https://the-trivia-api.com/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - `quizapi`: Quiz API v2 - Jonathan Moreschi (https://quizzapi.jomoreschi.fr/), under its [terms of use](https://github.com/Eromnoj/quizzAPIv2/blob/HEAD/TERMS.md), for non-commercial use.
 
-Flags come from [Wikimedia Commons](https://commons.wikimedia.org/), the file Wikidata gives for each country; they are in the public domain but for Oman's, whose licence is shown under the answer. Photos of people come from Wikimedia Commons too, each with its author and licence under the answer. Outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain) through [world-atlas](https://github.com/topojson/world-atlas) (ISC).
+Flags come from [Wikimedia Commons](https://commons.wikimedia.org/), the file Wikidata gives for each country; they are in the public domain but for Oman's, whose licence is shown under the answer. Photos of people and animals come from Wikimedia Commons too, each with its author and licence under the answer. Outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain) through [world-atlas](https://github.com/topojson/world-atlas) (ISC).
 
 Fastoche is free and without ads. The last two do not allow commercial use.
 

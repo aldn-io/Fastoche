@@ -18,8 +18,8 @@ const FILES: Record<Topic, () => Promise<{ default: unknown }>> = {
 
 /** All the questions, and the pictures to name: too heavy to come with the page. */
 export async function loadQuestions(): Promise<readonly Question[]> {
-  // Each says its category, one of the albums: Drapeaux, Pays, Personnalités.
-  const images = Promise.all([import("./images.json"), import("./people.json")]).then((files) =>
+  // Each says its category, one of the albums: Drapeaux, Pays, Personnalités, Animaux.
+  const images = Promise.all([import("./images.json"), import("./people.json"), import("./animals.json")]).then((files) =>
     files.flatMap((file) => file.default as unknown as Question[]),
   );
   const files = await Promise.all(
