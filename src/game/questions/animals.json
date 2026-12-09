@@ -377,7 +377,7 @@
    "answer": "Komodo dragon",
    "wrong": [
     "Bird",
-    "Aspic viper",
+    "Asp Viper",
     "Snake"
    ]
   }
@@ -1335,7 +1335,7 @@
    "text": "What animal is this?",
    "answer": "Bird",
    "wrong": [
-    "Aspic viper",
+    "Asp Viper",
     "Komodo dragon",
     "Snake"
    ]
@@ -2195,7 +2195,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Aspic viper",
+   "answer": "Asp Viper",
    "wrong": [
     "Bird",
     "Snake",
@@ -3121,9 +3121,9 @@
    "text": "What animal is this?",
    "answer": "Jellyfish",
    "wrong": [
-    "Cuboméduse d'Australie",
-    "Hydre",
-    "Méduse commune"
+    "Australian box jellyfish",
+    "Hydra",
+    "Common jellyfish"
    ]
   }
  },
@@ -3279,7 +3279,7 @@
    "text": "What animal is this?",
    "answer": "Seahorse",
    "wrong": [
-    "Maigre",
+    "Croaker",
     "Ocean sunfish",
     "Haddock"
    ]
@@ -3661,7 +3661,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Maigre",
+   "answer": "Croaker",
    "wrong": [
     "Ocean sunfish",
     "Seahorse",
@@ -3791,7 +3791,7 @@
    "text": "What animal is this?",
    "answer": "Ocean sunfish",
    "wrong": [
-    "Maigre",
+    "Croaker",
     "Seahorse",
     "Haddock"
    ]
@@ -3951,9 +3951,9 @@
    "text": "What animal is this?",
    "answer": "Black widow spider",
    "wrong": [
-    "Babouk",
-    "Épeire diadème",
-    "Argiope frelon"
+    "King baboon spider",
+    "Garden spider",
+    "Wasp spider"
    ]
   }
  },
@@ -4496,7 +4496,7 @@
    "answer": "Tsetse fly",
    "wrong": [
     "Mosquito",
-    "European mantis",
+    "Praying mantis",
     "Bumblebee"
    ]
   }
@@ -4751,8 +4751,8 @@
    "answer": "Mosquito",
    "wrong": [
     "Tsetse fly",
-    "European mantis",
-    "Mite des vêtements"
+    "Praying mantis",
+    "Clothing moth"
    ]
   }
  },
@@ -4880,7 +4880,7 @@
    "wrong": [
     "Black panther",
     "Common genet",
-    "Chimpanzé"
+    "Chimpanzee"
    ]
   }
  },
@@ -4911,7 +4911,7 @@
    "answer": "Common genet",
    "wrong": [
     "Mule",
-    "Chimpanzé",
+    "Chimpanzee",
     "Black panther"
    ]
   }
@@ -4940,7 +4940,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Chimpanzé",
+   "answer": "Chimpanzee",
    "wrong": [
     "Common genet",
     "Mule",
@@ -5038,7 +5038,7 @@
    "text": "What animal is this?",
    "answer": "Red squirrel",
    "wrong": [
-    "Chimpanzé",
+    "Chimpanzee",
     "Common genet",
     "Least weasel"
    ]
@@ -5132,9 +5132,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "European mantis",
+   "answer": "Praying mantis",
    "wrong": [
-    "Mite des vêtements",
+    "Clothing moth",
     "Wasp",
     "Mosquito"
    ]
@@ -5318,8 +5318,8 @@
    "answer": "Aiglefin",
    "wrong": [
     "Sériole couronnée",
-    "Môle",
-    "Tilapia"
+    "Tilapia",
+    "Môle"
    ]
   },
   "en": {
@@ -5327,8 +5327,8 @@
    "answer": "Haddock",
    "wrong": [
     "Greater amberjack",
-    "Ocean sunfish",
-    "Tilapia"
+    "Tilapia",
+    "Ocean sunfish"
    ]
   }
  },
@@ -5388,10 +5388,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Mite des vêtements",
+   "answer": "Clothing moth",
    "wrong": [
     "Wasp",
-    "European mantis",
+    "Praying mantis",
     "Mosquito"
    ]
   }
@@ -5422,8 +5422,8 @@
    "text": "What animal is this?",
    "answer": "Wasp",
    "wrong": [
-    "Mite des vêtements",
-    "European mantis",
+    "Clothing moth",
+    "Praying mantis",
     "Mosquito"
    ]
   }
@@ -5484,9 +5484,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Tarente de Maurétanie",
+   "answer": "Common wall gecko",
    "wrong": [
-    "Lézard des murailles",
+    "Common wall lizard",
     "Black mamba",
     "King cobra"
    ]
@@ -5702,7 +5702,7 @@
    "wrong": [
     "Hippopotame",
     "Ocelot",
-    "Australopithèque"
+    "Dugong"
    ]
   },
   "en": {
@@ -5711,7 +5711,7 @@
    "wrong": [
     "Hippopotamus",
     "Ocelot",
-    "Australopithèque"
+    "Dugong"
    ]
   }
  },
@@ -5733,7 +5733,7 @@
    "answer": "Ocelot",
    "wrong": [
     "Bouquetin des Alpes",
-    "Australopithèque",
+    "Dugong",
     "Hippopotame"
    ]
   },
@@ -5742,39 +5742,8 @@
    "answer": "Ocelot",
    "wrong": [
     "Alpine ibex",
-    "Australopithèque",
+    "Dugong",
     "Hippopotamus"
-   ]
-  }
- },
- {
-  "level": 2,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Australopithecus_couple.jpg/500px-Australopithecus_couple.jpg",
-   "kind": "photo",
-   "ratio": 1.272,
-   "credit": {
-    "licence": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Australopithecus_couple.jpg"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Australopithèque",
-   "wrong": [
-    "Ocelot",
-    "Dugong",
-    "Bouquetin des Alpes"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Australopithèque",
-   "wrong": [
-    "Ocelot",
-    "Dugong",
-    "Alpine ibex"
    ]
   }
  },
@@ -5795,18 +5764,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Dugong",
    "wrong": [
-    "Australopithèque",
     "Ocelot",
-    "Bouquetin des Alpes"
+    "Bouquetin des Alpes",
+    "Hippopotame"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Dugong",
    "wrong": [
-    "Australopithèque",
     "Ocelot",
-    "Alpine ibex"
+    "Alpine ibex",
+    "Hippopotamus"
    ]
   }
  },
@@ -5861,7 +5830,7 @@
    "wrong": [
     "Héron cendré",
     "Épervier d'Europe",
-    "Foulque macroule"
+    "Émeu d'Australie"
    ]
   },
   "en": {
@@ -5870,7 +5839,7 @@
    "wrong": [
     "Grey heron",
     "Eurasian sparrowhawk",
-    "Eurasian coot"
+    "Emu"
    ]
   }
  },
@@ -5898,9 +5867,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Lézard des murailles",
+   "answer": "Common wall lizard",
    "wrong": [
-    "Tarente de Maurétanie",
+    "Common wall gecko",
     "King cobra",
     "Green whip snake"
    ]
@@ -6253,7 +6222,7 @@
    "answer": "Cow",
    "wrong": [
     "Muskrat",
-    "Alpaga",
+    "Alpaca",
     "Hare"
    ]
   }
@@ -6314,7 +6283,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Alpaga",
+   "answer": "Alpaca",
    "wrong": [
     "Monkey",
     "Cow",
@@ -6348,7 +6317,7 @@
    "text": "What animal is this?",
    "answer": "Monkey",
    "wrong": [
-    "Alpaga",
+    "Alpaca",
     "Arctic fox",
     "Cow"
    ]
@@ -6412,7 +6381,7 @@
    "answer": "Arctic fox",
    "wrong": [
     "Monkey",
-    "Alpaga",
+    "Alpaca",
     "Llama"
    ]
   }
@@ -6443,7 +6412,7 @@
    "text": "What animal is this?",
    "answer": "Monarch butterfly",
    "wrong": [
-    "Machaon",
+    "Old World swallowtail",
     "Fly",
     "Crab louse"
    ]
@@ -6473,7 +6442,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Machaon",
+   "answer": "Old World swallowtail",
    "wrong": [
     "Monarch butterfly",
     "Fly",
@@ -6732,8 +6701,8 @@
    "answer": "King cobra",
    "wrong": [
     "Green whip snake",
-    "Lézard des murailles",
-    "Tarente de Maurétanie"
+    "Common wall lizard",
+    "Common wall gecko"
    ]
   }
  },
@@ -6829,7 +6798,7 @@
    "wrong": [
     "Black kite",
     "Vulture",
-    "Cigogne"
+    "Stork"
    ]
   }
  },
@@ -6893,7 +6862,7 @@
    "wrong": [
     "Snail",
     "Oyster",
-    "Dragon bleu"
+    "Blue dragon"
    ]
   }
  },
@@ -6983,7 +6952,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cigogne",
+   "answer": "Stork",
    "wrong": [
     "White stork",
     "European honey buzzard",
@@ -7017,7 +6986,7 @@
    "text": "What animal is this?",
    "answer": "White stork",
    "wrong": [
-    "Cigogne",
+    "Stork",
     "European honey buzzard",
     "Secretarybird"
    ]
@@ -7050,7 +7019,7 @@
    "answer": "European honey buzzard",
    "wrong": [
     "White stork",
-    "Cigogne",
+    "Stork",
     "Secretarybird"
    ]
   }
@@ -7083,7 +7052,7 @@
    "wrong": [
     "Crab louse",
     "Drone",
-    "Sphinx tête de mort"
+    "Greater death's head hawkmoth"
    ]
   }
  },
@@ -7114,7 +7083,7 @@
    "wrong": [
     "Fly",
     "Drone",
-    "Sphinx tête de mort"
+    "Greater death's head hawkmoth"
    ]
   }
  },
@@ -7178,7 +7147,7 @@
    "wrong": [
     "European honey buzzard",
     "White stork",
-    "Cigogne"
+    "Stork"
    ]
   }
  },
@@ -7210,7 +7179,7 @@
    "wrong": [
     "Crab louse",
     "Fly",
-    "Sphinx tête de mort"
+    "Greater death's head hawkmoth"
    ]
   }
  },
@@ -7432,7 +7401,7 @@
    "wrong": [
     "King cobra",
     "Leatherback sea turtle",
-    "Lézard des murailles"
+    "Common wall lizard"
    ]
   }
  },
@@ -7590,8 +7559,8 @@
    "text": "What animal is this?",
    "answer": "Koi",
    "wrong": [
-    "Pollock",
-    "Poisson-pierre",
+    "Saithe",
+    "Stonefish",
     "Wels catfish"
    ]
   }
@@ -7620,7 +7589,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sphinx tête de mort",
+   "answer": "Greater death's head hawkmoth",
    "wrong": [
     "Drone",
     "Dung beetle",
@@ -7875,10 +7844,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Pollock",
+   "answer": "Saithe",
    "wrong": [
     "Koi",
-    "Poisson-pierre",
+    "Stonefish",
     "Wels catfish"
    ]
   }
@@ -7948,7 +7917,7 @@
   }
  },
  {
-  "level": 3,
+  "level": 2,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Domestic_Goose.jpg/500px-Domestic_Goose.jpg",
@@ -8003,11 +7972,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Babouk",
+   "answer": "King baboon spider",
    "wrong": [
-    "Épeire diadème",
+    "Garden spider",
     "Black widow spider",
-    "Argiope frelon"
+    "Wasp spider"
    ]
   }
  },
@@ -8134,7 +8103,7 @@
    "answer": "Dung beetle",
    "wrong": [
     "Colorado potato beetle",
-    "Sphinx tête de mort",
+    "Greater death's head hawkmoth",
     "Common furniture beetle"
    ]
   }
@@ -8163,9 +8132,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Poisson-pierre",
+   "answer": "Stonefish",
    "wrong": [
-    "Pollock",
+    "Saithe",
     "Koi",
     "John Dory"
    ]
@@ -8390,7 +8359,7 @@
    "wrong": [
     "Dung beetle",
     "Common furniture beetle",
-    "Sphinx tête de mort"
+    "Greater death's head hawkmoth"
    ]
   }
  },
@@ -8420,7 +8389,7 @@
    "text": "What animal is this?",
    "answer": "Coconut crab",
    "wrong": [
-    "Homard",
+    "True Lobsters",
     "Shrimp",
     "Crab"
    ]
@@ -8482,7 +8451,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Homard",
+   "answer": "True Lobsters",
    "wrong": [
     "Coconut crab",
     "Shrimp",
@@ -8708,7 +8677,7 @@
    "answer": "Leatherback sea turtle",
    "wrong": [
     "Inland taipan",
-    "Couleuvre de Montpellier",
+    "Montpellier snake",
     "Nile crocodile"
    ]
   }
@@ -8739,7 +8708,7 @@
    "text": "What animal is this?",
    "answer": "Shrimp",
    "wrong": [
-    "Homard",
+    "True Lobsters",
     "Coconut crab",
     "Crab"
    ]
@@ -8963,7 +8932,7 @@
    "text": "What animal is this?",
    "answer": "Inland taipan",
    "wrong": [
-    "Couleuvre de Montpellier",
+    "Montpellier snake",
     "Leatherback sea turtle",
     "Nile crocodile"
    ]
@@ -9185,7 +9154,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Couleuvre de Montpellier",
+   "answer": "Montpellier snake",
    "wrong": [
     "Inland taipan",
     "Nile crocodile",
@@ -9251,8 +9220,8 @@
    "text": "What animal is this?",
    "answer": "Oyster",
    "wrong": [
-    "Dragon bleu",
-    "Ormeau",
+    "Blue dragon",
+    "Abalone",
     "Clam"
    ]
   }
@@ -9315,9 +9284,9 @@
    "text": "What animal is this?",
    "answer": "John Dory",
    "wrong": [
-    "Merlu commun",
+    "Cornish Salmon",
     "Siamese fighting fish",
-    "Poisson-pierre"
+    "Stonefish"
    ]
   }
  },
@@ -9348,8 +9317,8 @@
    "answer": "Western honey bee",
    "wrong": [
     "Phylloxera",
-    "Lucane cerf-volant",
-    "European mole cricket"
+    "Stag beetle",
+    "Mole cricket"
    ]
   }
  },
@@ -9379,8 +9348,8 @@
    "answer": "Phylloxera",
    "wrong": [
     "Western honey bee",
-    "Lucane cerf-volant",
-    "European mole cricket"
+    "Stag beetle",
+    "Mole cricket"
    ]
   }
  },
@@ -9472,11 +9441,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Merlu commun",
+   "answer": "Cornish Salmon",
    "wrong": [
     "John Dory",
     "Siamese fighting fish",
-    "Arapaïma"
+    "Pirarucu"
    ]
   }
  },
@@ -9536,10 +9505,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Dragon bleu",
+   "answer": "Blue dragon",
    "wrong": [
     "Oyster",
-    "Ormeau",
+    "Abalone",
     "Clam"
    ]
   }
@@ -9567,11 +9536,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Lucane cerf-volant",
+   "answer": "Stag beetle",
    "wrong": [
     "Phylloxera",
     "Western honey bee",
-    "European mole cricket"
+    "Mole cricket"
    ]
   }
  },
@@ -9602,8 +9571,8 @@
    "answer": "Nile crocodile",
    "wrong": [
     "Cobra",
-    "Boa titan",
-    "Couleuvre de Montpellier"
+    "Titan boa",
+    "Montpellier snake"
    ]
   }
  },
@@ -9730,7 +9699,7 @@
    "answer": "Cobra",
    "wrong": [
     "Nile crocodile",
-    "Boa titan",
+    "Titan boa",
     "Adder"
    ]
   }
@@ -9762,7 +9731,7 @@
    "answer": "Crab",
    "wrong": [
     "Shrimp",
-    "Homard",
+    "True Lobsters",
     "Coconut crab"
    ]
   }
@@ -9854,10 +9823,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "European mole cricket",
+   "answer": "Mole cricket",
    "wrong": [
-    "Coccinelle asiatique",
-    "Lucane cerf-volant",
+    "Asian lady beetle",
+    "Stag beetle",
     "Phylloxera"
    ]
   }
@@ -9885,7 +9854,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Boa titan",
+   "answer": "Titan boa",
    "wrong": [
     "Cobra",
     "Nile crocodile",
@@ -9980,11 +9949,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Coccinelle asiatique",
+   "answer": "Asian lady beetle",
    "wrong": [
-    "European mole cricket",
-    "Lucane cerf-volant",
-    "Cétoine dorée"
+    "Mole cricket",
+    "Stag beetle",
+    "Rose Chafer"
    ]
   }
  },
@@ -10078,8 +10047,8 @@
    "text": "What animal is this?",
    "answer": "Siamese fighting fish",
    "wrong": [
-    "Arapaïma",
-    "Merlu commun",
+    "Pirarucu",
+    "Cornish Salmon",
     "John Dory"
    ]
   }
@@ -10207,7 +10176,7 @@
    "wrong": [
     "Ball python",
     "Reticulated python",
-    "Boa titan"
+    "Titan boa"
    ]
   }
  },
@@ -10238,7 +10207,7 @@
    "wrong": [
     "European herring gull",
     "Indian peafowl",
-    "Pygargue"
+    "Sea eagles"
    ]
   }
  },
@@ -10270,7 +10239,7 @@
    "wrong": [
     "Partridge",
     "Indian peafowl",
-    "Pygargue"
+    "Sea eagles"
    ]
   }
  },
@@ -10330,10 +10299,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Ormeau",
+   "answer": "Abalone",
    "wrong": [
     "Clam",
-    "Dragon bleu",
+    "Blue dragon",
     "Oyster"
    ]
   }
@@ -10394,7 +10363,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Pygargue",
+   "answer": "Sea eagles",
    "wrong": [
     "Great cormorant",
     "European herring gull",
@@ -10457,11 +10426,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Arapaïma",
+   "answer": "Pirarucu",
    "wrong": [
     "Siamese fighting fish",
     "Electric eel",
-    "Merlu commun"
+    "Cornish Salmon"
    ]
   }
  },
@@ -10491,7 +10460,7 @@
    "text": "What animal is this?",
    "answer": "Great cormorant",
    "wrong": [
-    "Pygargue",
+    "Sea eagles",
     "Great auk",
     "Rooster"
    ]
@@ -10553,11 +10522,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cétoine dorée",
+   "answer": "Rose Chafer",
    "wrong": [
     "German cockroach",
-    "Coccinelle asiatique",
-    "European mole cricket"
+    "Asian lady beetle",
+    "Mole cricket"
    ]
   }
  },
@@ -10873,9 +10842,9 @@
    "text": "What animal is this?",
    "answer": "German cockroach",
    "wrong": [
-    "Cétoine dorée",
-    "Coccinelle asiatique",
-    "European mole cricket"
+    "Rose Chafer",
+    "Asian lady beetle",
+    "Mole cricket"
    ]
   }
  },
@@ -10969,9 +10938,9 @@
    "text": "What animal is this?",
    "answer": "Clam",
    "wrong": [
-    "Ormeau",
-    "Nautile",
-    "Dragon bleu"
+    "Abalone",
+    "Nautilus",
+    "Blue dragon"
    ]
   }
  },
@@ -11160,7 +11129,7 @@
    "text": "What animal is this?",
    "answer": "Electric eel",
    "wrong": [
-    "Arapaïma",
+    "Pirarucu",
     "Atlantic wolffish",
     "Siamese fighting fish"
    ]
@@ -11605,11 +11574,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Nautile",
+   "answer": "Nautilus",
    "wrong": [
     "Clam",
     "Slug",
-    "Ormeau"
+    "Abalone"
    ]
   }
  },
@@ -11639,9 +11608,9 @@
    "text": "What animal is this?",
    "answer": "Pterodactyl",
    "wrong": [
-    "Allosaure",
+    "Allosaurus",
     "Gharial",
-    "Mocassin d'eau"
+    "Cottonmouth"
    ]
   }
  },
@@ -11769,7 +11738,7 @@
    "wrong": [
     "Giant golden-crowned flying fox",
     "European edible dormouse",
-    "Ouistiti"
+    "Marmoset"
    ]
   }
  },
@@ -11829,11 +11798,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Épeire diadème",
+   "answer": "Garden spider",
    "wrong": [
-    "Argiope frelon",
-    "Tarentule",
-    "Babouk"
+    "Wasp spider",
+    "Tarantula wolf spider",
+    "King baboon spider"
    ]
   }
  },
@@ -11863,7 +11832,7 @@
    "text": "What animal is this?",
    "answer": "European edible dormouse",
    "wrong": [
-    "Ouistiti",
+    "Marmoset",
     "Black rat",
     "Black-footed cat"
    ]
@@ -11893,7 +11862,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Ouistiti",
+   "answer": "Marmoset",
    "wrong": [
     "European edible dormouse",
     "Black-footed cat",
@@ -11928,7 +11897,7 @@
    "wrong": [
     "Electric eel",
     "Merlangius",
-    "Lieu jaune"
+    "Callagh"
    ]
   }
  },
@@ -11958,7 +11927,7 @@
    "text": "What animal is this?",
    "answer": "Black-footed cat",
    "wrong": [
-    "Ouistiti",
+    "Marmoset",
     "Asian elephant",
     "European edible dormouse"
    ]
@@ -11987,10 +11956,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Allosaure",
+   "answer": "Allosaurus",
    "wrong": [
     "Pterodactyl",
-    "Mocassin d'eau",
+    "Cottonmouth",
     "Corn snake"
    ]
   }
@@ -12023,7 +11992,7 @@
    "wrong": [
     "Black-footed cat",
     "American bison",
-    "Ouistiti"
+    "Marmoset"
    ]
   }
  },
@@ -12119,7 +12088,7 @@
    "wrong": [
     "Gazelle",
     "Asian elephant",
-    "Panthères"
+    "Big cats"
    ]
   }
  },
@@ -12146,11 +12115,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cuboméduse d'Australie",
+   "answer": "Australian box jellyfish",
    "wrong": [
-    "Hydre",
-    "Méduse commune",
-    "Méduse pélagique"
+    "Hydra",
+    "Common jellyfish",
+    "Mauve stinger"
    ]
   }
  },
@@ -12180,7 +12149,7 @@
    "text": "What animal is this?",
    "answer": "Gazelle",
    "wrong": [
-    "Panthères",
+    "Big cats",
     "American bison",
     "Barbary macaque"
    ]
@@ -12210,7 +12179,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Panthères",
+   "answer": "Big cats",
    "wrong": [
     "Gazelle",
     "Barbary macaque",
@@ -12244,7 +12213,7 @@
    "text": "What animal is this?",
    "answer": "Barbary macaque",
    "wrong": [
-    "Panthères",
+    "Big cats",
     "Spotted hyena",
     "Gazelle"
    ]
@@ -12277,7 +12246,7 @@
    "answer": "Spotted hyena",
    "wrong": [
     "Barbary macaque",
-    "Panthères",
+    "Big cats",
     "Gazelle"
    ]
   }
@@ -12337,11 +12306,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Mocassin d'eau",
+   "answer": "Cottonmouth",
    "wrong": [
     "Corn snake",
     "Red-eared slider",
-    "Allosaure"
+    "Allosaurus"
    ]
   }
  },
@@ -12371,9 +12340,9 @@
    "text": "What animal is this?",
    "answer": "Corn snake",
    "wrong": [
-    "Mocassin d'eau",
+    "Cottonmouth",
     "Red-eared slider",
-    "Allosaure"
+    "Allosaurus"
    ]
   }
  },
@@ -12434,7 +12403,7 @@
    "text": "What animal is this?",
    "answer": "Slug",
    "wrong": [
-    "Nautile",
+    "Nautilus",
     "Common octopus",
     "Clam"
    ]
@@ -12467,8 +12436,8 @@
    "answer": "Red-eared slider",
    "wrong": [
     "Corn snake",
-    "Mocassin d'eau",
-    "Allosaure"
+    "Cottonmouth",
+    "Allosaurus"
    ]
   }
  },
@@ -12562,9 +12531,9 @@
    "text": "What animal is this?",
    "answer": "Hylotrupes",
    "wrong": [
-    "Grand paon de nuit",
-    "Drosophile",
-    "Anophèle"
+    "Gaint peacock moth",
+    "Fruit fly",
+    "Anopheles mosquito"
    ]
   }
  },
@@ -12650,8 +12619,8 @@
    "answer": "Pygargue à queue blanche",
    "wrong": [
     "Tétras lyre",
-    "Bihoreau gris",
-    "Dindon sauvage"
+    "Dindon sauvage",
+    "Engoulevent d'Europe"
    ]
   },
   "en": {
@@ -12659,8 +12628,8 @@
    "answer": "White-tailed eagle",
    "wrong": [
     "Black grouse",
-    "Black-crowned night heron",
-    "Wild turkey"
+    "Wild turkey",
+    "European nightjar"
    ]
   }
  },
@@ -12682,8 +12651,8 @@
    "answer": "Tétras lyre",
    "wrong": [
     "Pygargue à queue blanche",
-    "Bihoreau gris",
-    "Dindon sauvage"
+    "Dindon sauvage",
+    "Engoulevent d'Europe"
    ]
   },
   "en": {
@@ -12691,8 +12660,8 @@
    "answer": "Black grouse",
    "wrong": [
     "White-tailed eagle",
-    "Black-crowned night heron",
-    "Wild turkey"
+    "Wild turkey",
+    "European nightjar"
    ]
   }
  },
@@ -12713,8 +12682,8 @@
    "text": "Quel est cet animal ?",
    "answer": "Mandrill",
    "wrong": [
-    "Chameau de Bactriane",
     "Rorqual commun",
+    "Chameau de Bactriane",
     "Nasique"
    ]
   },
@@ -12722,41 +12691,9 @@
    "text": "What animal is this?",
    "answer": "Mandrill",
    "wrong": [
-    "Bactrian camel",
     "Fin whale",
+    "Bactrian camel",
     "Proboscis monkey"
-   ]
-  }
- },
- {
-  "level": 3,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nycticorax-nycticorax-004.jpg/500px-Nycticorax-nycticorax-004.jpg",
-   "kind": "photo",
-   "ratio": 0.617,
-   "credit": {
-    "licence": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Nycticorax-nycticorax-004.jpg",
-    "author": "Mdf at English Wikipedia"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Bihoreau gris",
-   "wrong": [
-    "Tétras lyre",
-    "Pygargue à queue blanche",
-    "Dindon sauvage"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Black-crowned night heron",
-   "wrong": [
-    "Black grouse",
-    "White-tailed eagle",
-    "Wild turkey"
    ]
   }
  },
@@ -12784,11 +12721,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Argiope frelon",
+   "answer": "Wasp spider",
    "wrong": [
-    "Épeire diadème",
-    "Tarentule",
-    "Babouk"
+    "Garden spider",
+    "Tarantula wolf spider",
+    "King baboon spider"
    ]
   }
  },
@@ -12811,7 +12748,7 @@
    "wrong": [
     "Mandrill",
     "Chameau de Bactriane",
-    "Gayal"
+    "Nasique"
    ]
   },
   "en": {
@@ -12820,7 +12757,7 @@
    "wrong": [
     "Mandrill",
     "Bactrian camel",
-    "Gaur"
+    "Proboscis monkey"
    ]
   }
  },
@@ -12850,7 +12787,7 @@
    "text": "What animal is this?",
    "answer": "Merlangius",
    "wrong": [
-    "Lieu jaune",
+    "Callagh",
     "Pumpkinseed",
     "European conger"
    ]
@@ -12874,8 +12811,8 @@
    "answer": "Dindon sauvage",
    "wrong": [
     "Engoulevent d'Europe",
-    "Bihoreau gris",
-    "Tétras lyre"
+    "Tétras lyre",
+    "Pygargue à queue blanche"
    ]
   },
   "en": {
@@ -12883,8 +12820,8 @@
    "answer": "Wild turkey",
    "wrong": [
     "European nightjar",
-    "Black-crowned night heron",
-    "Black grouse"
+    "Black grouse",
+    "White-tailed eagle"
    ]
   }
  },
@@ -12939,7 +12876,7 @@
    "wrong": [
     "Dindon sauvage",
     "Faisan de Colchide",
-    "Bihoreau gris"
+    "Tétras lyre"
    ]
   },
   "en": {
@@ -12948,7 +12885,7 @@
    "wrong": [
     "Wild turkey",
     "Common pheasant",
-    "Black-crowned night heron"
+    "Black grouse"
    ]
   }
  },
@@ -12975,7 +12912,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Lieu jaune",
+   "answer": "Callagh",
    "wrong": [
     "Pumpkinseed",
     "Merlangius",
@@ -13074,7 +13011,7 @@
    "answer": "Pumpkinseed",
    "wrong": [
     "European conger",
-    "Lieu jaune",
+    "Callagh",
     "Merlangius"
    ]
   }
@@ -13097,8 +13034,8 @@
    "answer": "Faisan de Colchide",
    "wrong": [
     "Engoulevent d'Europe",
-    "Canard mandarin",
-    "Dindon sauvage"
+    "Dindon sauvage",
+    "Canard mandarin"
    ]
   },
   "en": {
@@ -13106,8 +13043,8 @@
    "answer": "Common pheasant",
    "wrong": [
     "European nightjar",
-    "Mandarin duck",
-    "Wild turkey"
+    "Wild turkey",
+    "Mandarin duck"
    ]
   }
  },
@@ -13137,7 +13074,7 @@
    "answer": "European conger",
    "wrong": [
     "Pumpkinseed",
-    "Lieu jaune",
+    "Callagh",
     "Merlangius"
    ]
   }
@@ -13166,11 +13103,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Hydre",
+   "answer": "Hydra",
    "wrong": [
-    "Cuboméduse d'Australie",
-    "Méduse commune",
-    "Méduse pélagique"
+    "Australian box jellyfish",
+    "Common jellyfish",
+    "Mauve stinger"
    ]
   }
  },
@@ -13200,7 +13137,7 @@
    "text": "What animal is this?",
    "answer": "Pilot whale",
    "wrong": [
-    "Pyrenean chamois",
+    "Abruzzo Chamois",
     "Onager",
     "Gaur"
    ]
@@ -13242,6 +13179,38 @@
   "level": 3,
   "category": "Animaux",
   "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Scyliorhinus_canicula.jpg/500px-Scyliorhinus_canicula.jpg",
+   "kind": "photo",
+   "ratio": 1.333,
+   "credit": {
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Scyliorhinus_canicula.jpg",
+    "author": "Hans Hillewaert"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Petite Roussette",
+   "wrong": [
+    "Requin-lutin",
+    "Grand requin-marteau",
+    "Requin à pointes noires"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Small-spotted catshark",
+   "wrong": [
+    "Goblin shark",
+    "Great hammerhead",
+    "Blacktip reef shark"
+   ]
+  }
+ },
+ {
+  "level": 3,
+  "category": "Animaux",
+  "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Isards_vers_le_Lac_Bleu_d%27Ilh%C3%A9ou_1.jpg/500px-Isards_vers_le_Lac_Bleu_d%27Ilh%C3%A9ou_1.jpg",
    "kind": "photo",
    "ratio": 1.502,
@@ -13262,7 +13231,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Pyrenean chamois",
+   "answer": "Abruzzo Chamois",
    "wrong": [
     "Pilot whale",
     "Tigon",
@@ -13297,7 +13266,7 @@
    "answer": "Mandarin duck",
    "wrong": [
     "Eurasian tree sparrow",
-    "Bouvreuil",
+    "Bullfinch",
     "Domestic canary"
    ]
   }
@@ -13329,7 +13298,7 @@
    "answer": "Eurasian tree sparrow",
    "wrong": [
     "Mandarin duck",
-    "Bouvreuil",
+    "Bullfinch",
     "Domestic canary"
    ]
   }
@@ -13358,7 +13327,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Bouvreuil",
+   "answer": "Bullfinch",
    "wrong": [
     "Eurasian tree sparrow",
     "Domestic canary",
@@ -13391,7 +13360,7 @@
    "text": "What animal is this?",
    "answer": "Domestic canary",
    "wrong": [
-    "Bouvreuil",
+    "Bullfinch",
     "Eurasian tree sparrow",
     "Mandarin duck"
    ]
@@ -13456,7 +13425,7 @@
    "answer": "Tigon",
    "wrong": [
     "Eastern gray squirrel",
-    "Pyrenean chamois",
+    "Abruzzo Chamois",
     "Mink"
    ]
   }
@@ -13485,10 +13454,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Grand paon de nuit",
+   "answer": "Gaint peacock moth",
    "wrong": [
-    "Drosophile",
-    "Anophèle",
+    "Fruit fly",
+    "Anopheles mosquito",
     "Hylotrupes"
    ]
   }
@@ -13649,7 +13618,7 @@
    "wrong": [
     "European conger",
     "Pumpkinseed",
-    "Lieu jaune"
+    "Callagh"
    ]
   }
  },
@@ -13807,7 +13776,7 @@
    "answer": "Common octopus",
    "wrong": [
     "Slug",
-    "Nautile",
+    "Nautilus",
     "Giant Pacific octopus"
    ]
   }
@@ -13900,10 +13869,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Drosophile",
+   "answer": "Fruit fly",
    "wrong": [
-    "Anophèle",
-    "Grand paon de nuit",
+    "Anopheles mosquito",
+    "Gaint peacock moth",
     "Mealworm"
    ]
   }
@@ -14028,11 +13997,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Anophèle",
+   "answer": "Anopheles mosquito",
    "wrong": [
-    "Drosophile",
+    "Fruit fly",
     "Mealworm",
-    "Grand paon de nuit"
+    "Gaint peacock moth"
    ]
   }
  },
@@ -14255,7 +14224,7 @@
    "wrong": [
     "Alligator snapping turtle",
     "Ocellated lizard",
-    "Fer de lance commun"
+    "Fer-de-lance"
    ]
   }
  },
@@ -14287,7 +14256,7 @@
    "wrong": [
     "Gila monster",
     "Alligator snapping turtle",
-    "Fer de lance commun"
+    "Fer-de-lance"
    ]
   }
  },
@@ -14475,7 +14444,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Fer de lance commun",
+   "answer": "Fer-de-lance",
    "wrong": [
     "Ocellated lizard",
     "Yellow-lipped sea krait",
@@ -14540,9 +14509,9 @@
    "text": "What animal is this?",
    "answer": "Mealworm",
    "wrong": [
-    "Paon-du-jour",
+    "Peacock butterfly",
     "European rhinoceros beetle",
-    "Anophèle"
+    "Anopheles mosquito"
    ]
   }
  },
@@ -14668,7 +14637,7 @@
    "text": "What animal is this?",
    "answer": "Yellow-lipped sea krait",
    "wrong": [
-    "Fer de lance commun",
+    "Fer-de-lance",
     "Green sea turtle",
     "Puff adder"
    ]
@@ -14698,11 +14667,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Paon-du-jour",
+   "answer": "Peacock butterfly",
    "wrong": [
     "European rhinoceros beetle",
     "Mealworm",
-    "Anophèle"
+    "Anopheles mosquito"
    ]
   }
  },
@@ -14764,7 +14733,7 @@
    "text": "What animal is this?",
    "answer": "European rhinoceros beetle",
    "wrong": [
-    "Paon-du-jour",
+    "Peacock butterfly",
     "Mealworm",
     "Stable fly"
    ]
@@ -14921,10 +14890,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Crabe bleu",
+   "answer": "Blue Crab",
    "wrong": [
     "Crab",
-    "Squille multicolore",
+    "Peacock mantis shrimp",
     "Shrimp"
    ]
   }
@@ -15082,7 +15051,7 @@
    "text": "What animal is this?",
    "answer": "European mink",
    "wrong": [
-    "Gigantopithèque",
+    "Gigantopithecus",
     "North American beaver",
     "House mouse"
    ]
@@ -15302,11 +15271,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Méduse commune",
+   "answer": "Common jellyfish",
    "wrong": [
-    "Hydre",
-    "Cuboméduse d'Australie",
-    "Méduse pélagique"
+    "Hydra",
+    "Australian box jellyfish",
+    "Mauve stinger"
    ]
   }
  },
@@ -15334,7 +15303,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Gigantopithèque",
+   "answer": "Gigantopithecus",
    "wrong": [
     "American black bear",
     "European mink",
@@ -15391,18 +15360,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Requin-lutin",
    "wrong": [
+    "Pastenague",
     "Requin bleu",
-    "Requin-renard",
-    "Grand requin-marteau"
+    "Requin-renard"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Goblin shark",
    "wrong": [
+    "Common stingray",
     "Blue shark",
-    "Thresher shark",
-    "Great hammerhead"
+    "Thresher shark"
    ]
   }
  },
@@ -15489,7 +15458,7 @@
    "wrong": [
     "Iguana iguana",
     "Coronelle lisse",
-    "Couleuvre d'Esculape"
+    "Mamba vert de l'Est"
    ]
   },
   "en": {
@@ -15498,7 +15467,7 @@
    "wrong": [
     "Green iguana",
     "Smooth snake",
-    "Aesculapian snake"
+    "Eastern green mamba"
    ]
   }
  },
@@ -15526,11 +15495,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Tarentule",
+   "answer": "Tarantula wolf spider",
    "wrong": [
-    "Sarcopte",
-    "Argiope frelon",
-    "Épeire diadème"
+    "Scabies mite",
+    "Wasp spider",
+    "Garden spider"
    ]
   }
  },
@@ -15584,8 +15553,8 @@
    "answer": "Iguana iguana",
    "wrong": [
     "Tortue géante des Galápagos",
-    "Couleuvre d'Esculape",
-    "Coronelle lisse"
+    "Coronelle lisse",
+    "Couleuvre d'Esculape"
    ]
   },
   "en": {
@@ -15593,8 +15562,40 @@
    "answer": "Green iguana",
    "wrong": [
     "Galápagos tortoise",
-    "Aesculapian snake",
-    "Smooth snake"
+    "Smooth snake",
+    "Aesculapian snake"
+   ]
+  }
+ },
+ {
+  "level": 3,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Black_sea_fauna_stingray_01.jpg/500px-Black_sea_fauna_stingray_01.jpg",
+   "kind": "photo",
+   "ratio": 1.33,
+   "credit": {
+    "licence": "domaine public",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_sea_fauna_stingray_01.jpg",
+    "author": "Florin DUMITRESCU"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Pastenague",
+   "wrong": [
+    "Requin-lutin",
+    "Requin bleu",
+    "Requin-renard"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Common stingray",
+   "wrong": [
+    "Goblin shark",
+    "Blue shark",
+    "Thresher shark"
    ]
   }
  },
@@ -15615,8 +15616,8 @@
    "text": "Quel est cet animal ?",
    "answer": "Margay",
    "wrong": [
-    "Ours noir d'Amérique",
     "Daman de rocher",
+    "Ours noir d'Amérique",
     "Hyène rayée"
    ]
   },
@@ -15624,8 +15625,8 @@
    "text": "What animal is this?",
    "answer": "Margay",
    "wrong": [
-    "American black bear",
     "Rock hyrax",
+    "American black bear",
     "Striped hyena"
    ]
   }
@@ -15648,8 +15649,8 @@
    "answer": "Martin triste",
    "wrong": [
     "Mésange à tête noire",
-    "Gobemouche gris",
-    "Cigogne noire"
+    "Cigogne noire",
+    "Bruant jaune"
    ]
   },
   "en": {
@@ -15657,8 +15658,8 @@
    "answer": "Common myna",
    "wrong": [
     "Black-capped chickadee",
-    "Spotted flycatcher",
-    "Black stork"
+    "Black stork",
+    "Yellowhammer"
    ]
   }
  },
@@ -15806,50 +15807,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Mésange à tête noire",
    "wrong": [
-    "Gobemouche gris",
     "Cigogne noire",
-    "Martin triste"
+    "Martin triste",
+    "Bruant jaune"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Black-capped chickadee",
    "wrong": [
-    "Spotted flycatcher",
     "Black stork",
-    "Common myna"
-   ]
-  }
- },
- {
-  "level": 3,
-  "category": "Animaux",
-  "image": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/SpottedFlycatcheronfence.jpg",
-   "kind": "photo",
-   "ratio": 0.789,
-   "credit": {
-    "licence": "Attribution",
-    "url": "https://commons.wikimedia.org/wiki/File:SpottedFlycatcheronfence.jpg",
-    "author": "Andrew Easton"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Gobemouche gris",
-   "wrong": [
-    "Mésange à tête noire",
-    "Cigogne noire",
-    "Martin triste"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Spotted flycatcher",
-   "wrong": [
-    "Black-capped chickadee",
-    "Black stork",
-    "Common myna"
+    "Common myna",
+    "Yellowhammer"
    ]
   }
  },
@@ -15913,12 +15882,12 @@
    "wrong": [
     "Maggot",
     "Stable fly",
-    "Grande sauterelle verte"
+    "Great green bushcricket"
    ]
   }
  },
  {
-  "level": 4,
+  "level": 3,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ciconia_nigra_-Kruger_National_Park-8.jpg/500px-Ciconia_nigra_-Kruger_National_Park-8.jpg",
@@ -15934,18 +15903,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Cigogne noire",
    "wrong": [
-    "Gobemouche gris",
     "Mésange à tête noire",
-    "Bruant jaune"
+    "Bruant jaune",
+    "Cincle plongeur"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Black stork",
    "wrong": [
-    "Spotted flycatcher",
     "Black-capped chickadee",
-    "Yellowhammer"
+    "Yellowhammer",
+    "White-throated dipper"
    ]
   }
  },
@@ -16000,7 +15969,7 @@
    "wrong": [
     "Cerf de Virginie",
     "Ours à lunettes",
-    "Lynx pardelle"
+    "Chien des buissons"
    ]
   },
   "en": {
@@ -16009,7 +15978,7 @@
    "wrong": [
     "White-tailed deer",
     "Spectacled bear",
-    "Iberian lynx"
+    "Bush dog"
    ]
   }
  },
@@ -16222,7 +16191,7 @@
    "wrong": [
     "Vison d'Amérique",
     "Ours à lunettes",
-    "Springbok"
+    "Phalanger volant"
    ]
   },
   "en": {
@@ -16231,7 +16200,7 @@
    "wrong": [
     "American mink",
     "Spectacled bear",
-    "Springbok"
+    "Sugar glider"
    ]
   }
  },
@@ -16350,7 +16319,7 @@
    "wrong": [
     "Aigle de Bonelli",
     "Martin-chasseur géant",
-    "Plongeon imbrin"
+    "Pipit farlouse"
    ]
   },
   "en": {
@@ -16359,39 +16328,7 @@
    "wrong": [
     "Bonelli's eagle",
     "Laughing kookaburra",
-    "Common loon"
-   ]
-  }
- },
- {
-  "level": 4,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Water_Monitor_%28about_1.5m_long%29.jpg/500px-Water_Monitor_%28about_1.5m_long%29.jpg",
-   "kind": "photo",
-   "ratio": 1.333,
-   "credit": {
-    "licence": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Water_Monitor_(about_1.5m_long).jpg",
-    "author": "Rob and Stephanie Levy from Townsville, Australia"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Varan malais",
-   "wrong": [
-    "Tortue imbriquée",
-    "Caïman noir",
-    "Gecko léopard"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Asian water monitor",
-   "wrong": [
-    "Hawksbill sea turtle",
-    "Black caiman",
-    "Leopard gecko"
+    "Meadow pipit"
    ]
   }
  },
@@ -16421,8 +16358,8 @@
    "text": "What animal is this?",
    "answer": "Giant Pacific octopus",
    "wrong": [
-    "Poulpe",
-    "Escargot de bourgogne",
+    "Octopus",
+    "Roman snail",
     "Common octopus"
    ]
   }
@@ -16446,16 +16383,16 @@
    "wrong": [
     "Lion des cavernes eurasiatique",
     "Vison d'Amérique",
-    "Lapin domestique"
+    "Lynx pardelle"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Sugar glider",
    "wrong": [
-    "Lion des cavernes eurasiatique",
+    "Eurasian cave lion",
     "American mink",
-    "Domestic rabbit"
+    "Iberian lynx"
    ]
   }
  },
@@ -16477,8 +16414,8 @@
    "answer": "Requin bleu",
    "wrong": [
     "Requin-renard",
-    "Requin-lutin",
-    "Grand requin-marteau"
+    "Pastenague",
+    "Requin-lutin"
    ]
   },
   "en": {
@@ -16486,8 +16423,8 @@
    "answer": "Blue shark",
    "wrong": [
     "Thresher shark",
-    "Goblin shark",
-    "Great hammerhead"
+    "Common stingray",
+    "Goblin shark"
    ]
   }
  },
@@ -16510,16 +16447,16 @@
    "wrong": [
     "Phalanger volant",
     "Lapin domestique",
-    "Loutre commune"
+    "Vison d'Amérique"
    ]
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Lion des cavernes eurasiatique",
+   "answer": "Eurasian cave lion",
    "wrong": [
     "Sugar glider",
     "Domestic rabbit",
-    "Eurasian otter"
+    "American mink"
    ]
   }
  },
@@ -16549,7 +16486,7 @@
    "text": "What animal is this?",
    "answer": "Meadow pipit",
    "wrong": [
-    "Pie-grièche",
+    "Shrike",
     "Mute swan",
     "Bonelli's eagle"
    ]
@@ -16573,17 +16510,17 @@
    "answer": "Pie-grièche",
    "wrong": [
     "Pipit farlouse",
-    "Cygne noir",
-    "Cygne tuberculé"
+    "Cygne tuberculé",
+    "Cygne noir"
    ]
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Pie-grièche",
+   "answer": "Shrike",
    "wrong": [
     "Meadow pipit",
-    "Black swan",
-    "Mute swan"
+    "Mute swan",
+    "Black swan"
    ]
   }
  },
@@ -16605,8 +16542,8 @@
    "answer": "Requin-renard",
    "wrong": [
     "Requin bleu",
-    "Requin-lutin",
-    "Requin griset"
+    "Pastenague",
+    "Requin-lutin"
    ]
   },
   "en": {
@@ -16614,8 +16551,8 @@
    "answer": "Thresher shark",
    "wrong": [
     "Blue shark",
-    "Goblin shark",
-    "Bluntnose sixgill shark"
+    "Common stingray",
+    "Goblin shark"
    ]
   }
  },
@@ -16646,7 +16583,7 @@
    "answer": "Domestic rabbit",
    "wrong": [
     "Eurasian otter",
-    "Lion des cavernes eurasiatique",
+    "Eurasian cave lion",
     "Sugar glider"
    ]
   }
@@ -16669,8 +16606,8 @@
    "answer": "Tortue imbriquée",
    "wrong": [
     "Caïman noir",
-    "Varan malais",
-    "Tortue serpentine"
+    "Tortue serpentine",
+    "Vipère du Gabon"
    ]
   },
   "en": {
@@ -16678,8 +16615,8 @@
    "answer": "Hawksbill sea turtle",
    "wrong": [
     "Black caiman",
-    "Asian water monitor",
-    "Common snapping turtle"
+    "Common snapping turtle",
+    "Gaboon viper"
    ]
   }
  },
@@ -16707,9 +16644,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Grande sauterelle verte",
+   "answer": "Great green bushcricket",
    "wrong": [
-    "Cossus gâte-bois",
+    "Goat moth",
     "Common blue",
     "Scarce swallowtail"
    ]
@@ -16773,7 +16710,7 @@
    "answer": "Black swan",
    "wrong": [
     "Mourning dove",
-    "Pie-grièche",
+    "Shrike",
     "Little bustard"
    ]
   }
@@ -16796,8 +16733,8 @@
    "answer": "Caïman noir",
    "wrong": [
     "Tortue imbriquée",
-    "Varan malais",
-    "Tortue serpentine"
+    "Tortue serpentine",
+    "Vipère du Gabon"
    ]
   },
   "en": {
@@ -16805,8 +16742,8 @@
    "answer": "Black caiman",
    "wrong": [
     "Hawksbill sea turtle",
-    "Asian water monitor",
-    "Common snapping turtle"
+    "Common snapping turtle",
+    "Gaboon viper"
    ]
   }
  },
@@ -16866,9 +16803,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cossus gâte-bois",
+   "answer": "Goat moth",
    "wrong": [
-    "Grande sauterelle verte",
+    "Great green bushcricket",
     "Scarce swallowtail",
     "Common blue"
    ]
@@ -17506,8 +17443,8 @@
    "text": "What animal is this?",
    "answer": "Scarce swallowtail",
    "wrong": [
-    "Piéride du chou",
-    "Cossus gâte-bois",
+    "Cabbage butterfly",
+    "Goat moth",
     "Housefly"
    ]
   }
@@ -17631,9 +17568,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Poulpe",
+   "answer": "Octopus",
    "wrong": [
-    "Escargot de bourgogne",
+    "Roman snail",
     "Giant Pacific octopus",
     "Vampire squid"
    ]
@@ -17891,7 +17828,7 @@
    "wrong": [
     "Atlantic bluefin tuna",
     "Garfish",
-    "Sébaste"
+    "Rockcod"
    ]
   }
  },
@@ -17951,7 +17888,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Piéride du chou",
+   "answer": "Cabbage butterfly",
    "wrong": [
     "Housefly",
     "Scarce swallowtail",
@@ -17985,7 +17922,7 @@
    "text": "What animal is this?",
    "answer": "Greek tortoise",
    "wrong": [
-    "Vipère à cornes",
+    "Horned desert viper",
     "Gaboon viper",
     "Common snapping turtle"
    ]
@@ -18015,9 +17952,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Escargot de bourgogne",
+   "answer": "Roman snail",
    "wrong": [
-    "Poulpe",
+    "Octopus",
     "Vampire squid",
     "Common cuttlefish"
    ]
@@ -18050,7 +17987,7 @@
    "wrong": [
     "Atlantic blue marlin",
     "Garfish",
-    "Sébaste"
+    "Rockcod"
    ]
   }
  },
@@ -18078,7 +18015,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Vipère à cornes",
+   "answer": "Horned desert viper",
    "wrong": [
     "Greek tortoise",
     "Gaboon viper",
@@ -18110,11 +18047,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sarcopte",
+   "answer": "Scabies mite",
    "wrong": [
-    "Tarentule",
-    "Vatia",
-    "Argiope frelon"
+    "Tarantula wolf spider",
+    "Crab spider",
+    "Wasp spider"
    ]
   }
  },
@@ -18136,8 +18073,8 @@
    "answer": "Muscardin",
    "wrong": [
     "Chat viverrin",
-    "Paranthrope",
-    "Buffle d'Afrique"
+    "Buffle d'Afrique",
+    "Mulot sylvestre"
    ]
   },
   "en": {
@@ -18145,8 +18082,8 @@
    "answer": "Hazel dormouse",
    "wrong": [
     "Fishing cat",
-    "Paranthrope",
-    "African buffalo"
+    "African buffalo",
+    "Wood mouse"
    ]
   }
  },
@@ -18168,8 +18105,8 @@
    "answer": "Chat viverrin",
    "wrong": [
     "Muscardin",
-    "Paranthrope",
-    "Buffle d'Afrique"
+    "Buffle d'Afrique",
+    "Mulot sylvestre"
    ]
   },
   "en": {
@@ -18177,8 +18114,8 @@
    "answer": "Fishing cat",
    "wrong": [
     "Hazel dormouse",
-    "Paranthrope",
-    "African buffalo"
+    "African buffalo",
+    "Wood mouse"
    ]
   }
  },
@@ -18208,41 +18145,9 @@
    "text": "What animal is this?",
    "answer": "Housefly",
    "wrong": [
-    "Piéride du chou",
+    "Cabbage butterfly",
     "Red imported fire ant",
-    "Charançon rouge des palmiers"
-   ]
-  }
- },
- {
-  "level": 4,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Paranthropus-boisei-Nairobi.JPG/500px-Paranthropus-boisei-Nairobi.JPG",
-   "kind": "photo",
-   "ratio": 0.962,
-   "credit": {
-    "licence": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Paranthropus-boisei-Nairobi.JPG",
-    "author": "Bjørn Christian Tørrissen"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Paranthrope",
-   "wrong": [
-    "Chat viverrin",
-    "Muscardin",
-    "Buffle d'Afrique"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Paranthrope",
-   "wrong": [
-    "Fishing cat",
-    "Hazel dormouse",
-    "African buffalo"
+    "Red palm weevil"
    ]
   }
  },
@@ -18327,8 +18232,8 @@
    "text": "Quel est cet animal ?",
    "answer": "Buffle d'Afrique",
    "wrong": [
-    "Paranthrope",
     "Chat viverrin",
+    "Muscardin",
     "Mulot sylvestre"
    ]
   },
@@ -18336,8 +18241,8 @@
    "text": "What animal is this?",
    "answer": "African buffalo",
    "wrong": [
-    "Paranthrope",
     "Fishing cat",
+    "Hazel dormouse",
     "Wood mouse"
    ]
   }
@@ -18461,7 +18366,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sébaste",
+   "answer": "Rockcod",
    "wrong": [
     "Salema porgy",
     "Albacore",
@@ -18495,7 +18400,7 @@
    "text": "What animal is this?",
    "answer": "Wood mouse",
    "wrong": [
-    "Potamochère",
+    "Red river hog",
     "African buffalo",
     "South American coati"
    ]
@@ -18525,7 +18430,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Potamochère",
+   "answer": "Red river hog",
    "wrong": [
     "Wood mouse",
     "South American coati",
@@ -18559,9 +18464,9 @@
    "text": "What animal is this?",
    "answer": "Salema porgy",
    "wrong": [
-    "Sébaste",
+    "Rockcod",
     "Albacore",
-    "Rascasse rouge"
+    "Bigscale Scorpionfish"
    ]
   }
  },
@@ -18655,8 +18560,8 @@
    "text": "What animal is this?",
    "answer": "South American coati",
    "wrong": [
-    "Spermophile",
-    "Potamochère",
+    "Ground squirrel",
+    "Red river hog",
     "Wood mouse"
    ]
   }
@@ -18686,9 +18591,9 @@
    "text": "What animal is this?",
    "answer": "Red imported fire ant",
    "wrong": [
-    "Charançon rouge des palmiers",
-    "Bourdon terrestre",
-    "Cantharide officinale"
+    "Red palm weevil",
+    "Buff-tailed bumblebee",
+    "Lytta spanishfly"
    ]
   }
  },
@@ -18718,7 +18623,7 @@
    "answer": "Albacore",
    "wrong": [
     "Salema porgy",
-    "Rascasse rouge",
+    "Bigscale Scorpionfish",
     "Mediterranean moray"
    ]
   }
@@ -18746,11 +18651,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Spermophile",
+   "answer": "Ground squirrel",
    "wrong": [
     "South American coati",
     "Common pipistrelle",
-    "Potamochère"
+    "Red river hog"
    ]
   }
  },
@@ -18782,7 +18687,7 @@
    "wrong": [
     "Lesser spotted woodpecker",
     "Greater rhea",
-    "Æpyornis"
+    "Elephant bird"
    ]
   }
  },
@@ -18810,11 +18715,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Charançon rouge des palmiers",
+   "answer": "Red palm weevil",
    "wrong": [
-    "Bourdon terrestre",
+    "Buff-tailed bumblebee",
     "Red imported fire ant",
-    "Cantharide officinale"
+    "Lytta spanishfly"
    ]
   }
  },
@@ -18842,11 +18747,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Bourdon terrestre",
+   "answer": "Buff-tailed bumblebee",
    "wrong": [
-    "Charançon rouge des palmiers",
+    "Red palm weevil",
     "Red imported fire ant",
-    "Cantharide officinale"
+    "Lytta spanishfly"
    ]
   }
  },
@@ -18875,7 +18780,7 @@
    "text": "What animal is this?",
    "answer": "Common pipistrelle",
    "wrong": [
-    "Spermophile",
+    "Ground squirrel",
     "Sumatran tiger",
     "South American coati"
    ]
@@ -18905,7 +18810,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Rascasse rouge",
+   "answer": "Bigscale Scorpionfish",
    "wrong": [
     "Mediterranean moray",
     "Albacore",
@@ -18939,7 +18844,7 @@
    "text": "What animal is this?",
    "answer": "Mediterranean moray",
    "wrong": [
-    "Rascasse rouge",
+    "Bigscale Scorpionfish",
     "Albacore",
     "Humphead wrasse"
    ]
@@ -18969,7 +18874,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Æpyornis",
+   "answer": "Elephant bird",
    "wrong": [
     "Blue-footed booby",
     "Stock dove",
@@ -19033,10 +18938,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cantharide officinale",
+   "answer": "Lytta spanishfly",
    "wrong": [
-    "Bourdon terrestre",
-    "Charançon rouge des palmiers",
+    "Buff-tailed bumblebee",
+    "Red palm weevil",
     "Red imported fire ant"
    ]
   }
@@ -19069,7 +18974,7 @@
    "wrong": [
     "Common cuttlefish",
     "Giant clam",
-    "Escargot de bourgogne"
+    "Roman snail"
    ]
   }
  },
@@ -19162,9 +19067,9 @@
    "text": "What animal is this?",
    "answer": "Humphead wrasse",
    "wrong": [
-    "Poisson tigre goliath",
+    "Goliath tigerfish",
     "Mediterranean moray",
-    "Rascasse rouge"
+    "Bigscale Scorpionfish"
    ]
   }
  },
@@ -19186,7 +19091,7 @@
    "answer": "Pigeon colombin",
    "wrong": [
     "Grand Héron",
-    "Grive mauvis",
+    "Cisticole des joncs",
     "Æpyornis"
    ]
   },
@@ -19195,8 +19100,8 @@
    "answer": "Stock dove",
    "wrong": [
     "Great blue heron",
-    "Redwing",
-    "Æpyornis"
+    "Zitting cisticola",
+    "Elephant bird"
    ]
   }
  },
@@ -19250,8 +19155,8 @@
    "answer": "Grand Héron",
    "wrong": [
     "Pigeon colombin",
-    "Grive mauvis",
-    "Cisticole des joncs"
+    "Cisticole des joncs",
+    "Grand-duc d'Amérique"
    ]
   },
   "en": {
@@ -19259,8 +19164,8 @@
    "answer": "Great blue heron",
    "wrong": [
     "Stock dove",
-    "Redwing",
-    "Zitting cisticola"
+    "Zitting cisticola",
+    "Great horned owl"
    ]
   }
  },
@@ -19288,7 +19193,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Poisson tigre goliath",
+   "answer": "Goliath tigerfish",
    "wrong": [
     "Humphead wrasse",
     "European smelt",
@@ -19325,38 +19230,6 @@
     "Indian cobra",
     "Aldabra giant tortoise",
     "Central African rock python"
-   ]
-  }
- },
- {
-  "level": 4,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Redwing_Turdus_iliacus.jpg/500px-Redwing_Turdus_iliacus.jpg",
-   "kind": "photo",
-   "ratio": 1.502,
-   "credit": {
-    "licence": "CC BY-SA 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:Redwing_Turdus_iliacus.jpg",
-    "author": "Andreas Trepte"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Grive mauvis",
-   "wrong": [
-    "Cisticole des joncs",
-    "Grand Héron",
-    "Grand-duc d'Amérique"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Redwing",
-   "wrong": [
-    "Zitting cisticola",
-    "Great blue heron",
-    "Great horned owl"
    ]
   }
  },
@@ -19408,18 +19281,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Cisticole des joncs",
    "wrong": [
-    "Grive mauvis",
     "Grand-duc d'Amérique",
-    "Grand Héron"
+    "Grand Héron",
+    "Pigeon colombin"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Zitting cisticola",
    "wrong": [
-    "Redwing",
     "Great horned owl",
-    "Great blue heron"
+    "Great blue heron",
+    "Stock dove"
    ]
   }
  },
@@ -19449,9 +19322,9 @@
    "text": "What animal is this?",
    "answer": "Pharaoh ant",
    "wrong": [
-    "Citron",
+    "Common brimstone",
     "Locust",
-    "Cantharide officinale"
+    "Lytta spanishfly"
    ]
   }
  },
@@ -19473,8 +19346,8 @@
    "answer": "Grand-duc d'Amérique",
    "wrong": [
     "Cisticole des joncs",
-    "Grive mauvis",
-    "Cassenoix moucheté"
+    "Cassenoix moucheté",
+    "Grand Héron"
    ]
   },
   "en": {
@@ -19482,8 +19355,8 @@
    "answer": "Great horned owl",
    "wrong": [
     "Zitting cisticola",
-    "Redwing",
-    "Northern nutcracker"
+    "Northern nutcracker",
+    "Great blue heron"
    ]
   }
  },
@@ -19515,7 +19388,7 @@
    "wrong": [
     "Vampire squid",
     "Giant clam",
-    "Escargot de bourgogne"
+    "Roman snail"
    ]
   }
  },
@@ -19543,11 +19416,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Citron",
+   "answer": "Common brimstone",
    "wrong": [
     "Pharaoh ant",
     "Locust",
-    "Cantharide officinale"
+    "Lytta spanishfly"
    ]
   }
  },
@@ -19609,7 +19482,7 @@
    "text": "What animal is this?",
    "answer": "European smelt",
    "wrong": [
-    "Poisson tigre goliath",
+    "Goliath tigerfish",
     "Humphead wrasse",
     "Barramundi"
    ]
@@ -19642,7 +19515,7 @@
    "answer": "Northern nutcracker",
    "wrong": [
     "Barred owl",
-    "Marabout",
+    "Marabou stork",
     "Kea"
    ]
   }
@@ -19673,9 +19546,9 @@
    "text": "What animal is this?",
    "answer": "Locust",
    "wrong": [
-    "Citron",
+    "Common brimstone",
     "Pharaoh ant",
-    "Cantharide officinale"
+    "Lytta spanishfly"
    ]
   }
  },
@@ -19705,7 +19578,7 @@
    "text": "What animal is this?",
    "answer": "Barred owl",
    "wrong": [
-    "Marabout",
+    "Marabou stork",
     "Northern nutcracker",
     "Kea"
    ]
@@ -19735,7 +19608,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Marabout",
+   "answer": "Marabou stork",
    "wrong": [
     "Barred owl",
     "Kea",
@@ -19769,7 +19642,7 @@
    "text": "What animal is this?",
    "answer": "Kea",
    "wrong": [
-    "Marabout",
+    "Marabou stork",
     "Domestic pigeon",
     "Barred owl"
    ]
@@ -19802,7 +19675,7 @@
    "answer": "Domestic pigeon",
    "wrong": [
     "Kea",
-    "Marabout",
+    "Marabou stork",
     "Barred owl"
    ]
   }
@@ -19826,7 +19699,7 @@
    "wrong": [
     "Atèle",
     "Chaus",
-    "Hexaprotodon liberiensis"
+    "Hippopotame Pygmée"
    ]
   },
   "en": {
@@ -19835,7 +19708,7 @@
    "wrong": [
     "Spider monkey",
     "Jungle cat",
-    "Pygmy hippopotamus"
+    "Pygmy Hippopotamus"
    ]
   }
  },
@@ -19863,11 +19736,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Méduse pélagique",
+   "answer": "Mauve stinger",
    "wrong": [
-    "Méduse commune",
+    "Common jellyfish",
     "Precious coral",
-    "Hydre"
+    "Hydra"
    ]
   }
  },
@@ -19962,7 +19835,7 @@
    "wrong": [
     "Common cuttlefish",
     "Vampire squid",
-    "Escargot de bourgogne"
+    "Roman snail"
    ]
   }
  },
@@ -20058,7 +19931,7 @@
    "wrong": [
     "Flathead grey mullet",
     "Turbot",
-    "Merou Brun"
+    "Dusky grouper"
    ]
   }
  },
@@ -20090,7 +19963,7 @@
    "wrong": [
     "Barramundi",
     "Turbot",
-    "Merou Brun"
+    "Dusky grouper"
    ]
   }
  },
@@ -20207,7 +20080,7 @@
    "text": "Quel est cet animal ?",
    "answer": "Chaus",
    "wrong": [
-    "Hexaprotodon liberiensis",
+    "Hippopotame Pygmée",
     "Girafe du Nord",
     "Ours noir d'Asie"
    ]
@@ -20216,7 +20089,7 @@
    "text": "What animal is this?",
    "answer": "Jungle cat",
    "wrong": [
-    "Pygmy hippopotamus",
+    "Pygmy Hippopotamus",
     "Northern giraffe",
     "Asian black bear"
    ]
@@ -20312,7 +20185,7 @@
    "text": "What animal is this?",
    "answer": "Turbot",
    "wrong": [
-    "Merou Brun",
+    "Dusky grouper",
     "Flathead grey mullet",
     "Barramundi"
    ]
@@ -20364,7 +20237,7 @@
   },
   "fr": {
    "text": "Quel est cet animal ?",
-   "answer": "Hexaprotodon liberiensis",
+   "answer": "Hippopotame Pygmée",
    "wrong": [
     "Chaus",
     "Girafe du Nord",
@@ -20373,7 +20246,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Pygmy hippopotamus",
+   "answer": "Pygmy Hippopotamus",
    "wrong": [
     "Jungle cat",
     "Northern giraffe",
@@ -20469,7 +20342,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Merou Brun",
+   "answer": "Dusky grouper",
    "wrong": [
     "Turbot",
     "Flathead grey mullet",
@@ -20527,8 +20400,8 @@
    "answer": "Girafe du Nord",
    "wrong": [
     "Ours des cavernes",
-    "Phoque gris",
-    "Ouistiti pygmée"
+    "Ouistiti pygmée",
+    "Hippopotame Pygmée"
    ]
   },
   "en": {
@@ -20536,8 +20409,8 @@
    "answer": "Northern giraffe",
    "wrong": [
     "Cave bear",
-    "Grey seal",
-    "Western pygmy marmoset"
+    "Western pygmy marmoset",
+    "Pygmy Hippopotamus"
    ]
   }
  },
@@ -20560,7 +20433,7 @@
    "wrong": [
     "Traquet motteux",
     "Bécasse des bois",
-    "Faisan doré"
+    "Quiscale bronzé"
    ]
   },
   "en": {
@@ -20569,7 +20442,7 @@
    "wrong": [
     "Northern wheatear",
     "Eurasian woodcock",
-    "Golden pheasant"
+    "Common grackle"
    ]
   }
  },
@@ -20590,50 +20463,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Ours des cavernes",
    "wrong": [
-    "Phoque gris",
+    "Ouistiti pygmée",
     "Girafe du Nord",
-    "Ouistiti pygmée"
+    "Hippopotame Pygmée"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Cave bear",
    "wrong": [
-    "Grey seal",
-    "Northern giraffe",
-    "Western pygmy marmoset"
-   ]
-  }
- },
- {
-  "level": 4,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Two_seals_in_the_water.jpg/500px-Two_seals_in_the_water.jpg",
-   "kind": "photo",
-   "ratio": 1.458,
-   "credit": {
-    "licence": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Two_seals_in_the_water.jpg",
-    "author": "Lucc77"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Phoque gris",
-   "wrong": [
-    "Ours des cavernes",
-    "Ouistiti pygmée",
-    "Girafe du Nord"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Grey seal",
-   "wrong": [
-    "Cave bear",
     "Western pygmy marmoset",
-    "Northern giraffe"
+    "Northern giraffe",
+    "Pygmy Hippopotamus"
    ]
   }
  },
@@ -20654,18 +20495,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Ouistiti pygmée",
    "wrong": [
-    "Phoque gris",
     "Ours des cavernes",
-    "Girafe du Nord"
+    "Girafe du Nord",
+    "Hippopotame Pygmée"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Western pygmy marmoset",
    "wrong": [
-    "Grey seal",
     "Cave bear",
-    "Northern giraffe"
+    "Northern giraffe",
+    "Pygmy Hippopotamus"
    ]
   }
  },
@@ -20885,11 +20726,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Squille multicolore",
+   "answer": "Peacock mantis shrimp",
    "wrong": [
-    "Cloporte commun",
+    "Pill woodlouse",
     "Antarctic krill",
-    "Crabe bleu"
+    "Blue Crab"
    ]
   }
  },
@@ -20909,7 +20750,7 @@
    "text": "Quel est cet animal ?",
    "answer": "Phalanger Blanchâtre",
    "wrong": [
-    "Macaque japonais",
+    "Macaque À Face Rouge",
     "Loup rouge",
     "Ouistiti pygmée"
    ]
@@ -21066,7 +20907,7 @@
   },
   "fr": {
    "text": "Quel est cet animal ?",
-   "answer": "Macaque japonais",
+   "answer": "Macaque À Face Rouge",
    "wrong": [
     "Loup rouge",
     "Éléphant de forêt d'Afrique",
@@ -21133,7 +20974,7 @@
    "answer": "Loup rouge",
    "wrong": [
     "Éléphant de forêt d'Afrique",
-    "Macaque japonais",
+    "Macaque À Face Rouge",
     "Léopard d'Afrique"
    ]
   },
@@ -21165,7 +21006,7 @@
    "answer": "Éléphant de forêt d'Afrique",
    "wrong": [
     "Loup rouge",
-    "Macaque japonais",
+    "Macaque À Face Rouge",
     "Léopard d'Afrique"
    ]
   },
@@ -21683,7 +21524,7 @@
    "text": "What animal is this?",
    "answer": "Indo-Pacific sailfish",
    "wrong": [
-    "Merou Brun",
+    "Dusky grouper",
     "Turbot",
     "Flathead grey mullet"
    ]
@@ -21813,7 +21654,7 @@
    "wrong": [
     "Stallion",
     "Eastern wolf",
-    "Common opossum"
+    "Black-eared Opossum"
    ]
   }
  },
@@ -21937,7 +21778,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Common opossum",
+   "answer": "Black-eared Opossum",
    "wrong": [
     "Indian rhinoceros",
     "Javan rhinoceros",
@@ -22762,11 +22603,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Vatia",
+   "answer": "Crab spider",
    "wrong": [
-    "Sarcopte",
-    "Tarentule",
-    "Araignée rouge"
+    "Scabies mite",
+    "Tarantula wolf spider",
+    "Red spider mite"
    ]
   }
  },
@@ -22798,7 +22639,7 @@
    "wrong": [
     "Tamarin",
     "Eurasian wolf",
-    "Kangourou roux"
+    "Red kangaroo"
    ]
   }
  },
@@ -22829,7 +22670,7 @@
    "wrong": [
     "Howler monkey",
     "Eurasian wolf",
-    "Kangourou roux"
+    "Red kangaroo"
    ]
   }
  },
@@ -22861,7 +22702,7 @@
    "wrong": [
     "Tamarin",
     "Howler monkey",
-    "Kangourou roux"
+    "Red kangaroo"
    ]
   }
  },
@@ -22984,7 +22825,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Kangourou roux",
+   "answer": "Red kangaroo",
    "wrong": [
     "Eurasian wolf",
     "Tamarin",
@@ -23148,7 +22989,7 @@
    "wrong": [
     "Africanized bee",
     "Codling moth",
-    "Grand sphinx de la vigne"
+    "Elephant hawk-moth"
    ]
   }
  },
@@ -23434,7 +23275,7 @@
    "wrong": [
     "Codling moth",
     "Desert locust",
-    "Grand sphinx de la vigne"
+    "Elephant hawk-moth"
    ]
   }
  },
@@ -23561,7 +23402,7 @@
    "wrong": [
     "Africanized bee",
     "Desert locust",
-    "Grand sphinx de la vigne"
+    "Elephant hawk-moth"
    ]
   }
  },
@@ -24197,10 +24038,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Grand sphinx de la vigne",
+   "answer": "Elephant hawk-moth",
    "wrong": [
     "American cockroach",
-    "Moustique typique domestique",
+    "Northern house mosquito",
     "Codling moth"
    ]
   }
@@ -24295,8 +24136,8 @@
    "text": "What animal is this?",
    "answer": "American cockroach",
    "wrong": [
-    "Grand sphinx de la vigne",
-    "Moustique typique domestique",
+    "Elephant hawk-moth",
+    "Northern house mosquito",
     "Luna moth"
    ]
   }
@@ -24352,7 +24193,7 @@
    "wrong": [
     "Colibri d'Elena",
     "Cormoran huppé",
-    "Tarier pâtre"
+    "Chevalier gambette"
    ]
   },
   "en": {
@@ -24361,7 +24202,7 @@
    "wrong": [
     "Bee hummingbird",
     "European shag",
-    "European stonechat"
+    "Common redshank"
    ]
   }
  },
@@ -24384,7 +24225,7 @@
    "wrong": [
     "Requin pointe blanche",
     "Requin gris de récif",
-    "Maraîche"
+    "Ange"
    ]
   },
   "en": {
@@ -24393,7 +24234,7 @@
    "wrong": [
     "Silvertip shark",
     "Grey reef shark",
-    "Porbeagle"
+    "Angel shark"
    ]
   }
  },
@@ -24416,7 +24257,7 @@
    "wrong": [
     "Squalelet féroce",
     "Requin gris de récif",
-    "Maraîche"
+    "Ange"
    ]
   },
   "en": {
@@ -24425,7 +24266,7 @@
    "wrong": [
     "Cookiecutter shark",
     "Grey reef shark",
-    "Porbeagle"
+    "Angel shark"
    ]
   }
  },
@@ -24453,10 +24294,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Moustique typique domestique",
+   "answer": "Northern house mosquito",
    "wrong": [
     "American cockroach",
-    "Grand sphinx de la vigne",
+    "Elephant hawk-moth",
     "Luna moth"
    ]
   }
@@ -24522,6 +24363,38 @@
     "American lion",
     "Grévy's zebra",
     "European hamster"
+   ]
+  }
+ },
+ {
+  "level": 4,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Squatina_squatina_tenerife.jpg/500px-Squatina_squatina_tenerife.jpg",
+   "kind": "photo",
+   "ratio": 1.767,
+   "credit": {
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Squatina_squatina_tenerife.jpg",
+    "author": "Philippe Guillaume"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Ange",
+   "wrong": [
+    "Requin pointe blanche",
+    "Squalelet féroce",
+    "Requin gris de récif"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Angel shark",
+   "wrong": [
+    "Silvertip shark",
+    "Cookiecutter shark",
+    "Grey reef shark"
    ]
   }
  },
@@ -24681,7 +24554,7 @@
    "wrong": [
     "Eastern diamondback rattlesnake",
     "Nile monitor",
-    "Vipère d'Orsini"
+    "Meadow viper"
    ]
   }
  },
@@ -24838,8 +24711,8 @@
    "text": "What animal is this?",
    "answer": "Luna moth",
    "wrong": [
-    "Fourmi rousse des bois",
-    "Moustique typique domestique",
+    "Southern wood ant",
+    "Northern house mosquito",
     "Black garden ant"
    ]
   }
@@ -24868,10 +24741,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Fourmi rousse des bois",
+   "answer": "Southern wood ant",
    "wrong": [
     "Luna moth",
-    "Moustique typique domestique",
+    "Northern house mosquito",
     "Black garden ant"
    ]
   }
@@ -25000,7 +24873,7 @@
    "wrong": [
     "Nile monitor",
     "American crocodile",
-    "Vipère d'Orsini"
+    "Meadow viper"
    ]
   }
  },
@@ -25096,7 +24969,7 @@
    "wrong": [
     "Eastern diamondback rattlesnake",
     "American crocodile",
-    "Vipère d'Orsini"
+    "Meadow viper"
    ]
   }
  },
@@ -25288,7 +25161,7 @@
    "wrong": [
     "Muskellunge",
     "Grey triggerfish",
-    "Sargo"
+    "White Seabream"
    ]
   }
  },
@@ -25320,7 +25193,7 @@
    "wrong": [
     "Paracanthurus",
     "Grey triggerfish",
-    "Sargo"
+    "White Seabream"
    ]
   }
  },
@@ -25351,7 +25224,7 @@
    "answer": "Black garden ant",
    "wrong": [
     "Peppered moth",
-    "Bête à Bon Dieu",
+    "Seven-spot Ladybird",
     "Wheat weevil"
    ]
   }
@@ -25447,7 +25320,7 @@
    "answer": "Ruffed grouse",
    "wrong": [
     "Curlew",
-    "Scarlet ibis",
+    "Scarlet Ibis",
     "Great white pelican"
    ]
   }
@@ -25478,7 +25351,7 @@
    "text": "What animal is this?",
    "answer": "Peppered moth",
    "wrong": [
-    "Bête à Bon Dieu",
+    "Seven-spot Ladybird",
     "Black garden ant",
     "Wheat weevil"
    ]
@@ -25507,7 +25380,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Bête à Bon Dieu",
+   "answer": "Seven-spot Ladybird",
    "wrong": [
     "Peppered moth",
     "Black garden ant",
@@ -25541,9 +25414,9 @@
    "text": "What animal is this?",
    "answer": "Precious coral",
    "wrong": [
-    "Méduse pélagique",
-    "Méduse commune",
-    "Hydre"
+    "Mauve stinger",
+    "Common jellyfish",
+    "Hydra"
    ]
   }
  },
@@ -25571,7 +25444,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Vipère d'Orsini",
+   "answer": "Meadow viper",
    "wrong": [
     "Nile monitor",
     "Eastern diamondback rattlesnake",
@@ -25603,7 +25476,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Scarlet ibis",
+   "answer": "Scarlet Ibis",
    "wrong": [
     "Pileated woodpecker",
     "Tufted duck",
@@ -25637,7 +25510,7 @@
    "text": "What animal is this?",
    "answer": "Pileated woodpecker",
    "wrong": [
-    "Scarlet ibis",
+    "Scarlet Ibis",
     "Tufted duck",
     "Little penguin"
    ]
@@ -25670,7 +25543,7 @@
    "answer": "Tufted duck",
    "wrong": [
     "Pileated woodpecker",
-    "Scarlet ibis",
+    "Scarlet Ibis",
     "Little penguin"
    ]
   }
@@ -25701,7 +25574,7 @@
    "text": "What animal is this?",
    "answer": "Wheat weevil",
    "wrong": [
-    "Bête à Bon Dieu",
+    "Seven-spot Ladybird",
     "Peppered moth",
     "Black garden ant"
    ]
@@ -25731,11 +25604,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cloporte commun",
+   "answer": "Pill woodlouse",
    "wrong": [
     "Antarctic krill",
-    "Langoustine commune",
-    "Crevette grise"
+    "Norway Lobster",
+    "Common shrimp"
    ]
   }
  },
@@ -25859,9 +25732,9 @@
    "text": "What animal is this?",
    "answer": "Antarctic krill",
    "wrong": [
-    "Cloporte commun",
-    "Langoustine commune",
-    "Crevette grise"
+    "Pill woodlouse",
+    "Norway Lobster",
+    "Common shrimp"
    ]
   }
  },
@@ -26176,7 +26049,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sargo",
+   "answer": "White Seabream",
    "wrong": [
     "Red porgy",
     "Grass carp",
@@ -26211,7 +26084,7 @@
    "wrong": [
     "Common garter snake",
     "Marine iguana",
-    "Vipère d'Orsini"
+    "Meadow viper"
    ]
   }
  },
@@ -26232,18 +26105,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Junco ardoisé",
    "wrong": [
-    "Pouillot fitis",
     "Bécassine des marais",
-    "Rousserolle effarvatte"
+    "Rousserolle effarvatte",
+    "Héron pourpré"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Dark-eyed junco",
    "wrong": [
-    "Willow warbler",
     "Common snipe",
-    "Common reed warbler"
+    "Common reed warbler",
+    "Purple heron"
    ]
   }
  },
@@ -26271,10 +26144,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cicindèle champêtre",
+   "answer": "Green tiger beetle",
    "wrong": [
     "Hercules beetle",
-    "Sphinx du liseron",
+    "Convolvulus hawk moth",
     "Wheat weevil"
    ]
   }
@@ -26297,8 +26170,8 @@
    "answer": "Hippotrague noir",
    "wrong": [
     "Saïmiri",
-    "Chat à tête plate",
-    "Gélada"
+    "Gélada",
+    "Chat à tête plate"
    ]
   },
   "en": {
@@ -26306,40 +26179,8 @@
    "answer": "Sable antelope",
    "wrong": [
     "Squirrel monkey",
-    "Flat-headed cat",
-    "Gelada"
-   ]
-  }
- },
- {
-  "level": 4,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Willow_Warbler_Phylloscopus_trochilus.jpg/500px-Willow_Warbler_Phylloscopus_trochilus.jpg",
-   "kind": "photo",
-   "ratio": 1,
-   "credit": {
-    "licence": "CC BY-SA 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:Willow_Warbler_Phylloscopus_trochilus.jpg",
-    "author": "Andreas Trepte"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Pouillot fitis",
-   "wrong": [
-    "Rousserolle effarvatte",
-    "Junco ardoisé",
-    "Bécassine des marais"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Willow warbler",
-   "wrong": [
-    "Common reed warbler",
-    "Dark-eyed junco",
-    "Common snipe"
+    "Gelada",
+    "Flat-headed cat"
    ]
   }
  },
@@ -26360,8 +26201,8 @@
    "text": "Quel est cet animal ?",
    "answer": "Couleuvre rayée",
    "wrong": [
-    "Iguane marin des Galapagos",
     "Caméléon panthère",
+    "Iguane marin des Galapagos",
     "Cobra égyptien"
    ]
   },
@@ -26369,8 +26210,8 @@
    "text": "What animal is this?",
    "answer": "Common garter snake",
    "wrong": [
-    "Marine iguana",
     "Panther chameleon",
+    "Marine iguana",
     "Egyptian cobra"
    ]
   }
@@ -26392,18 +26233,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Rousserolle effarvatte",
    "wrong": [
-    "Pouillot fitis",
     "Junco ardoisé",
-    "Bécassine des marais"
+    "Bécassine des marais",
+    "Héron pourpré"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Common reed warbler",
    "wrong": [
-    "Willow warbler",
     "Dark-eyed junco",
-    "Common snipe"
+    "Common snipe",
+    "Purple heron"
    ]
   }
  },
@@ -26433,8 +26274,8 @@
    "text": "What animal is this?",
    "answer": "Hercules beetle",
    "wrong": [
-    "Cicindèle champêtre",
-    "Sphinx du liseron",
+    "Green tiger beetle",
+    "Convolvulus hawk moth",
     "Wheat weevil"
    ]
   }
@@ -26531,7 +26372,7 @@
    "wrong": [
     "Squirrel monkey",
     "Philippine tarsier",
-    "Virginia opossum"
+    "Virginia Opossum"
    ]
   }
  },
@@ -26624,7 +26465,7 @@
    "text": "What animal is this?",
    "answer": "Philippine tarsier",
    "wrong": [
-    "Virginia opossum",
+    "Virginia Opossum",
     "Gelada",
     "Squirrel monkey"
    ]
@@ -26686,7 +26527,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Virginia opossum",
+   "answer": "Virginia Opossum",
    "wrong": [
     "Philippine tarsier",
     "Alpine marmot",
@@ -26782,10 +26623,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sphinx du liseron",
+   "answer": "Convolvulus hawk moth",
    "wrong": [
     "Hercules beetle",
-    "Cicindèle champêtre",
+    "Green tiger beetle",
     "European spruce bark beetle"
    ]
   }
@@ -26817,7 +26658,7 @@
    "answer": "Alpine marmot",
    "wrong": [
     "Sea otter",
-    "Virginia opossum",
+    "Virginia Opossum",
     "Guianan squirrel monkey"
    ]
   }
@@ -26850,7 +26691,7 @@
    "wrong": [
     "Alpine marmot",
     "Guianan squirrel monkey",
-    "Virginia opossum"
+    "Virginia Opossum"
    ]
   }
  },
@@ -27073,7 +26914,7 @@
    "wrong": [
     "Saddled seabream",
     "Giant grouper",
-    "Lompe"
+    "Lumpsucker"
    ]
   }
  },
@@ -27137,7 +26978,7 @@
    "wrong": [
     "Common sole",
     "Giant grouper",
-    "Lompe"
+    "Lumpsucker"
    ]
   }
  },
@@ -27389,7 +27230,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Lompe",
+   "answer": "Lumpsucker",
    "wrong": [
     "Saddled seabream",
     "Common sole",
@@ -27423,7 +27264,7 @@
    "answer": "European spruce bark beetle",
    "wrong": [
     "Chigoe flea",
-    "Grillon des champs",
+    "Field cricket",
     "Rosalia longicorn"
    ]
   }
@@ -27455,7 +27296,7 @@
    "answer": "Chigoe flea",
    "wrong": [
     "European spruce bark beetle",
-    "Grillon des champs",
+    "Field cricket",
     "Rosalia longicorn"
    ]
   }
@@ -27708,7 +27549,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Grillon des champs",
+   "answer": "Field cricket",
    "wrong": [
     "Rosalia longicorn",
     "Blue bottle fly",
@@ -27742,7 +27583,7 @@
    "text": "What animal is this?",
    "answer": "Rosalia longicorn",
    "wrong": [
-    "Grillon des champs",
+    "Field cricket",
     "Blue bottle fly",
     "Chigoe flea"
    ]
@@ -27772,11 +27613,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Langoustine commune",
+   "answer": "Norway Lobster",
    "wrong": [
-    "Crevette grise",
+    "Common shrimp",
     "Antarctic krill",
-    "Cloporte commun"
+    "Pill woodlouse"
    ]
   }
  },
@@ -27838,8 +27679,8 @@
    "answer": "Blue bottle fly",
    "wrong": [
     "Rosalia longicorn",
-    "Grillon des champs",
-    "Zeuzère du poirier"
+    "Field cricket",
+    "Leopard moth"
    ]
   }
  },
@@ -28185,9 +28026,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Zeuzère du poirier",
+   "answer": "Leopard moth",
    "wrong": [
-    "Sphinx du troène",
+    "Privet hawk-moth",
     "Blue bottle fly",
     "Rosalia longicorn"
    ]
@@ -28345,9 +28186,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sphinx du troène",
+   "answer": "Privet hawk-moth",
    "wrong": [
-    "Zeuzère du poirier",
+    "Leopard moth",
     "Body louse",
     "Southern hawker"
    ]
@@ -28572,7 +28413,7 @@
    "wrong": [
     "Big-scale sand smelt",
     "Common dentex",
-    "Lampris"
+    "Arokura"
    ]
   }
  },
@@ -28603,7 +28444,7 @@
    "answer": "Big-scale sand smelt",
    "wrong": [
     "Atlantic goliath grouper",
-    "Lampris",
+    "Arokura",
     "Common dentex"
    ]
   }
@@ -28641,7 +28482,7 @@
   }
  },
  {
-  "level": 5,
+  "level": 4,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Geopelia_striata_1_crop_-_Chinese_Garden.jpg/500px-Geopelia_striata_1_crop_-_Chinese_Garden.jpg",
@@ -28672,7 +28513,7 @@
   }
  },
  {
-  "level": 5,
+  "level": 4,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Salamandra_atra_on_Triglav.jpg/500px-Salamandra_atra_on_Triglav.jpg",
@@ -28704,7 +28545,7 @@
   }
  },
  {
-  "level": 5,
+  "level": 4,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Body_lice.jpg/500px-Body_lice.jpg",
@@ -28730,13 +28571,13 @@
    "answer": "Body louse",
    "wrong": [
     "Southern hawker",
-    "Sphinx du troène",
-    "Zeuzère du poirier"
+    "Privet hawk-moth",
+    "Leopard moth"
    ]
   }
  },
  {
-  "level": 5,
+  "level": 4,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Eastern_Imperial_Eagle_cr.jpg/500px-Eastern_Imperial_Eagle_cr.jpg",
@@ -28768,7 +28609,7 @@
   }
  },
  {
-  "level": 5,
+  "level": 4,
   "category": "Animaux",
   "image": {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/XenicusInsularisKeulemans.jpg/500px-XenicusInsularisKeulemans.jpg",
@@ -28826,8 +28667,8 @@
    "answer": "Southern hawker",
    "wrong": [
     "Body louse",
-    "Sphinx du troène",
-    "Zeuzère du poirier"
+    "Privet hawk-moth",
+    "Leopard moth"
    ]
   }
  },
@@ -28919,7 +28760,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Lampris",
+   "answer": "Arokura",
    "wrong": [
     "Big-scale sand smelt",
     "Atlantic goliath grouper",
@@ -29430,9 +29271,9 @@
    "text": "What animal is this?",
    "answer": "Greenland halibut",
    "wrong": [
-    "Alose",
-    "Goujon",
-    "Lampris"
+    "Shad",
+    "Gudgeon",
+    "Arokura"
    ]
   }
  },
@@ -29492,11 +29333,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Alose",
+   "answer": "Shad",
    "wrong": [
     "Greenland halibut",
-    "Goujon",
-    "Lampris"
+    "Gudgeon",
+    "Arokura"
    ]
   }
  },
@@ -29555,10 +29396,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Crevette grise",
+   "answer": "Common shrimp",
    "wrong": [
-    "Langoustine commune",
-    "Crevette géante tigrée",
+    "Norway Lobster",
+    "Black tiger shrimp",
     "Antarctic krill"
    ]
   }
@@ -29614,7 +29455,7 @@
    "wrong": [
     "Tamarin-lion doré",
     "Orang-outan de Sumatra",
-    "Cerf axis"
+    "Bubale"
    ]
   },
   "en": {
@@ -29623,7 +29464,7 @@
    "wrong": [
     "Golden lion tamarin",
     "Sumatran orangutan",
-    "Chital"
+    "Hartebeest"
    ]
   }
  },
@@ -29747,11 +29588,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Goujon",
+   "answer": "Gudgeon",
    "wrong": [
-    "Alose",
+    "Shad",
     "Greenland halibut",
-    "Lampris"
+    "Arokura"
    ]
   }
  },
@@ -29772,18 +29613,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Orang-outan de Sumatra",
    "wrong": [
-    "Cerf axis",
     "Bubale",
-    "Porte-musc de Sibérie"
+    "Porte-musc de Sibérie",
+    "Hamster de Roborovski"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Sumatran orangutan",
    "wrong": [
-    "Chital",
     "Hartebeest",
-    "Siberian musk deer"
+    "Siberian musk deer",
+    "Roborovski dwarf hamster"
    ]
   }
  },
@@ -29811,43 +29652,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Mante orchidée",
+   "answer": "Orchid mantis",
    "wrong": [
     "Small tortoiseshell",
     "Southern hawker",
-    "Morio"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Spotted_deer_%28Axis_axis%29_female.jpg/500px-Spotted_deer_%28Axis_axis%29_female.jpg",
-   "kind": "photo",
-   "ratio": 1.502,
-   "credit": {
-    "licence": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Spotted_deer_(Axis_axis)_female.jpg",
-    "author": "Charles J. Sharp"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Cerf axis",
-   "wrong": [
-    "Bubale",
-    "Orang-outan de Sumatra",
-    "Porte-musc de Sibérie"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Chital",
-   "wrong": [
-    "Hartebeest",
-    "Sumatran orangutan",
-    "Siberian musk deer"
+    "Mourning cloak"
    ]
   }
  },
@@ -29868,18 +29677,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Bubale",
    "wrong": [
-    "Cerf axis",
     "Porte-musc de Sibérie",
-    "Orang-outan de Sumatra"
+    "Orang-outan de Sumatra",
+    "Otarie de Californie"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Hartebeest",
    "wrong": [
-    "Chital",
     "Siberian musk deer",
-    "Sumatran orangutan"
+    "Sumatran orangutan",
+    "California sea lion"
    ]
   }
  },
@@ -29900,8 +29709,8 @@
    "answer": "Porte-musc de Sibérie",
    "wrong": [
     "Bubale",
-    "Cerf axis",
-    "Otarie de Californie"
+    "Otarie de Californie",
+    "Orang-outan de Sumatra"
    ]
   },
   "en": {
@@ -29909,8 +29718,8 @@
    "answer": "Siberian musk deer",
    "wrong": [
     "Hartebeest",
-    "Chital",
-    "California sea lion"
+    "California sea lion",
+    "Sumatran orangutan"
    ]
   }
  },
@@ -30292,8 +30101,8 @@
    "text": "What animal is this?",
    "answer": "Small tortoiseshell",
    "wrong": [
-    "Mante orchidée",
-    "Morio",
+    "Orchid mantis",
+    "Mourning cloak",
     "Butterfly"
    ]
   }
@@ -30642,7 +30451,7 @@
    "text": "What animal is this?",
    "answer": "Rüppell's vulture",
    "wrong": [
-    "Tadorne",
+    "Shelduck",
     "Spotless starling",
     "Great eared nightjar"
    ]
@@ -30671,7 +30480,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Tadorne",
+   "answer": "Shelduck",
    "wrong": [
     "Rüppell's vulture",
     "Keel-billed toucan",
@@ -30767,11 +30576,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Araignée rouge",
+   "answer": "Red spider mite",
    "wrong": [
     "Zebra spider",
-    "Vatia",
-    "Sarcopte"
+    "Crab spider",
+    "Scabies mite"
    ]
   }
  },
@@ -30833,9 +30642,9 @@
    "text": "What animal is this?",
    "answer": "Keel-billed toucan",
    "wrong": [
-    "Glossy ibis",
+    "Glossy Ibis",
     "Little bittern",
-    "Tadorne"
+    "Shelduck"
    ]
   }
  },
@@ -30863,7 +30672,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Morio",
+   "answer": "Mourning cloak",
    "wrong": [
     "Butterfly",
     "Head louse",
@@ -30894,7 +30703,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Glossy ibis",
+   "answer": "Glossy Ibis",
    "wrong": [
     "Keel-billed toucan",
     "Little bittern",
@@ -30960,7 +30769,7 @@
    "text": "What animal is this?",
    "answer": "Little bittern",
    "wrong": [
-    "Glossy ibis",
+    "Glossy Ibis",
     "Keel-billed toucan",
     "Martial eagle"
    ]
@@ -30992,7 +30801,7 @@
    "text": "What animal is this?",
    "answer": "Butterfly",
    "wrong": [
-    "Morio",
+    "Mourning cloak",
     "Head louse",
     "Small tortoiseshell"
    ]
@@ -31048,7 +30857,7 @@
    "wrong": [
     "Python vert",
     "Cobra cracheur noir",
-    "Correlophus ciliatus"
+    "Matamata"
    ]
   },
   "en": {
@@ -31057,7 +30866,7 @@
    "wrong": [
     "Green tree python",
     "Black-necked spitting cobra",
-    "Crested gecko"
+    "Amazon mata mata"
    ]
   }
  },
@@ -31175,8 +30984,8 @@
    "answer": "Python vert",
    "wrong": [
     "Lézard vivipare",
-    "Correlophus ciliatus",
-    "Cobra cracheur noir"
+    "Cobra cracheur noir",
+    "Matamata"
    ]
   },
   "en": {
@@ -31184,8 +30993,8 @@
    "answer": "Green tree python",
    "wrong": [
     "Viviparous lizard",
-    "Crested gecko",
-    "Black-necked spitting cobra"
+    "Black-necked spitting cobra",
+    "Amazon mata mata"
    ]
   }
  },
@@ -31312,7 +31121,7 @@
    "answer": "Head louse",
    "wrong": [
     "Butterfly",
-    "Morio",
+    "Mourning cloak",
     "Small tortoiseshell"
    ]
   }
@@ -31663,7 +31472,7 @@
    "answer": "South American tapir",
    "wrong": [
     "Egyptian mongoose",
-    "Tamisa",
+    "Chipmunk",
     "Arabian leopard"
    ]
   }
@@ -31687,7 +31496,7 @@
    "wrong": [
     "Bruant des neiges",
     "Ara chloroptère",
-    "Gorfou sauteur"
+    "Courlis corlieu"
    ]
   },
   "en": {
@@ -31696,39 +31505,7 @@
    "wrong": [
     "Snow bunting",
     "Red-and-green macaw",
-    "Western rockhopper penguin"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Gekkoninae_Rhacodactylus_ciliatus_tete.png",
-   "kind": "photo",
-   "ratio": 1.116,
-   "credit": {
-    "licence": "domaine public",
-    "url": "https://commons.wikimedia.org/wiki/File:Gekkoninae_Rhacodactylus_ciliatus_tete.png",
-    "author": "annakilljoy, moderator of geckoleo.com/forum"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Correlophus ciliatus",
-   "wrong": [
-    "Python vert",
-    "Lézard vivipare",
-    "Tortue peinte"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Crested gecko",
-   "wrong": [
-    "Green tree python",
-    "Viviparous lizard",
-    "Painted turtle"
+    "Eurasian whimbrel"
    ]
   }
  },
@@ -31756,10 +31533,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Crevette géante tigrée",
+   "answer": "Black tiger shrimp",
    "wrong": [
-    "Crevette grise",
-    "Écrevisse à pattes rouges",
+    "Common shrimp",
+    "Noble crayfish",
     "American lobster"
    ]
   }
@@ -31782,17 +31559,17 @@
    "answer": "Mangouste d'Egypte",
    "wrong": [
     "Tamisa",
-    "Oryx d'Arabie",
-    "Tapir du Brésil"
+    "Tapir du Brésil",
+    "Oryx d'Arabie"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Egyptian mongoose",
    "wrong": [
-    "Tamisa",
-    "Arabian oryx",
-    "South American tapir"
+    "Chipmunk",
+    "South American tapir",
+    "Arabian oryx"
    ]
   }
  },
@@ -31820,7 +31597,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Tamisa",
+   "answer": "Chipmunk",
    "wrong": [
     "Egyptian mongoose",
     "Arabian oryx",
@@ -31886,7 +31663,7 @@
    "text": "What animal is this?",
    "answer": "Arabian oryx",
    "wrong": [
-    "Tamisa",
+    "Chipmunk",
     "Egyptian mongoose",
     "Tapanuli orangutan"
    ]
@@ -32357,16 +32134,16 @@
    "wrong": [
     "Pou de tête",
     "Éristale gluante",
-    "Azuré du serpolet"
+    "Rhopalocères"
    ]
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Bousier sacré",
+   "answer": "Sacred scarab",
    "wrong": [
     "Head louse",
-    "Éristale gluante",
-    "Large blue"
+    "Drone fly",
+    "Butterfly"
    ]
   }
  },
@@ -33064,7 +32841,7 @@
    "answer": "Mediterranean gull",
    "wrong": [
     "Roseate spoonbill",
-    "Grive",
+    "Thrush",
     "Magellanic penguin"
    ]
   }
@@ -33096,7 +32873,7 @@
    "answer": "Roseate spoonbill",
    "wrong": [
     "Mediterranean gull",
-    "Grive",
+    "Thrush",
     "Magellanic penguin"
    ]
   }
@@ -33157,7 +32934,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Grive",
+   "answer": "Thrush",
    "wrong": [
     "Magellanic penguin",
     "Roseate spoonbill",
@@ -33190,7 +32967,7 @@
    "text": "What animal is this?",
    "answer": "Magellanic penguin",
    "wrong": [
-    "Grive",
+    "Thrush",
     "Roseate spoonbill",
     "Takahē"
    ]
@@ -33287,7 +33064,7 @@
    "wrong": [
     "Java sparrow",
     "Magellanic penguin",
-    "Grive"
+    "Thrush"
    ]
   }
  },
@@ -33571,11 +33348,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Éristale gluante",
+   "answer": "Drone fly",
    "wrong": [
     "Large blue",
     "Migratory locust",
-    "Bousier sacré"
+    "Sacred scarab"
    ]
   }
  },
@@ -33701,7 +33478,7 @@
    "text": "What animal is this?",
    "answer": "Large blue",
    "wrong": [
-    "Éristale gluante",
+    "Drone fly",
     "Migratory locust",
     "Great diving beetle"
    ]
@@ -33989,7 +33766,7 @@
    "answer": "Migratory locust",
    "wrong": [
     "Large blue",
-    "Éristale gluante",
+    "Drone fly",
     "Great diving beetle"
    ]
   }
@@ -34011,18 +33788,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Chèvre sauvage",
    "wrong": [
-    "Ardipithèque",
+    "Colobe à épaules blanches",
     "Dik-dik de Kirk",
-    "Colobe à épaules blanches"
+    "Agouti"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Wild goat",
    "wrong": [
-    "Ardipithèque",
+    "Mantled guereza",
     "Kirk's dik-dik",
-    "Mantled guereza"
+    "Lowland paca"
    ]
   }
  },
@@ -34043,8 +33820,8 @@
    "text": "Quel est cet animal ?",
    "answer": "Alón Volador",
    "wrong": [
-    "Grande Vive",
     "Poisson-sabre commun",
+    "Grande Vive",
     "Baliste à tête jaune"
    ]
   },
@@ -34052,8 +33829,8 @@
    "text": "What animal is this?",
    "answer": "Flying gurnard",
    "wrong": [
-    "Greater weever",
     "Largehead hairtail",
+    "Greater weever",
     "Titan triggerfish"
    ]
   }
@@ -34075,50 +33852,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Crécerelle d'Amérique",
    "wrong": [
-    "Talève sultane",
     "Flamant des Caraïbes",
-    "Hirondelle de rivage"
+    "Talève sultane",
+    "Canard siffleur"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "American kestrel",
    "wrong": [
-    "Western swamphen",
     "American flamingo",
-    "Sand martin"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ardi.jpg",
-   "kind": "photo",
-   "ratio": 1,
-   "credit": {
-    "licence": "CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Ardi.jpg",
-    "author": "T. Michael Keesey"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Ardipithèque",
-   "wrong": [
-    "Chèvre sauvage",
-    "Colobe à épaules blanches",
-    "Pteropus giganteus"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Ardipithèque",
-   "wrong": [
-    "Wild goat",
-    "Mantled guereza",
-    "Indian flying fox"
+    "Western swamphen",
+    "Eurasian wigeon"
    ]
   }
  },
@@ -34267,50 +34012,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Colobe à épaules blanches",
    "wrong": [
-    "Pteropus giganteus",
-    "Ardipithèque",
-    "Agouti"
+    "Agouti",
+    "Roussette de Malaisie",
+    "Chèvre sauvage"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Mantled guereza",
    "wrong": [
-    "Indian flying fox",
-    "Ardipithèque",
-    "Lowland paca"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/500px-047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
-   "kind": "photo",
-   "ratio": 0.667,
-   "credit": {
-    "licence": "CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:047_Indian_flying_fox_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
-    "author": "Giles Laurent"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Pteropus giganteus",
-   "wrong": [
-    "Colobe à épaules blanches",
-    "Agouti",
-    "Ardipithèque"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Indian flying fox",
-   "wrong": [
-    "Mantled guereza",
     "Lowland paca",
-    "Ardipithèque"
+    "Large flying fox",
+    "Wild goat"
    ]
   }
  },
@@ -34342,7 +34055,7 @@
    "wrong": [
     "Eurasian wigeon",
     "American flamingo",
-    "Moluccan eclectus"
+    "Eclectus Parrot"
    ]
   }
  },
@@ -34401,11 +34114,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Écrevisse à pattes rouges",
+   "answer": "Noble crayfish",
    "wrong": [
     "American lobster",
-    "Crevette géante tigrée",
-    "Langouste rouge"
+    "Black tiger shrimp",
+    "Common Spiny Lobster"
    ]
   }
  },
@@ -34428,7 +34141,7 @@
    "wrong": [
     "Roussette de Malaisie",
     "Chat marbré",
-    "Pteropus giganteus"
+    "Colobe à épaules blanches"
    ]
   },
   "en": {
@@ -34437,7 +34150,7 @@
    "wrong": [
     "Large flying fox",
     "Marbled cat",
-    "Indian flying fox"
+    "Mantled guereza"
    ]
   }
  },
@@ -34465,7 +34178,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Moluccan eclectus",
+   "answer": "Eclectus Parrot",
    "wrong": [
     "Crested lark",
     "American crow",
@@ -34879,7 +34592,7 @@
    "answer": "Great diving beetle",
    "wrong": [
     "Apollo",
-    "Pique-prune",
+    "Hermit beetle",
     "Emperor dragonfly"
    ]
   }
@@ -34975,7 +34688,7 @@
    "answer": "Apollo",
    "wrong": [
     "Great diving beetle",
-    "Pique-prune",
+    "Hermit beetle",
     "Emperor dragonfly"
    ]
   }
@@ -35164,10 +34877,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Pique-prune",
+   "answer": "Hermit beetle",
    "wrong": [
     "Emperor dragonfly",
-    "Petit paon de nuit",
+    "Emperor moth",
     "Apollo"
    ]
   }
@@ -35230,8 +34943,8 @@
    "text": "What animal is this?",
    "answer": "Emperor dragonfly",
    "wrong": [
-    "Pique-prune",
-    "Petit paon de nuit",
+    "Hermit beetle",
+    "Emperor moth",
     "Apollo"
    ]
   }
@@ -35324,10 +35037,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Petit paon de nuit",
+   "answer": "Emperor moth",
    "wrong": [
     "Emperor dragonfly",
-    "Pique-prune",
+    "Hermit beetle",
     "House cricket"
    ]
   }
@@ -35358,9 +35071,9 @@
    "text": "What animal is this?",
    "answer": "American lobster",
    "wrong": [
-    "Écrevisse à pattes rouges",
-    "Langouste rouge",
-    "Crevette géante tigrée"
+    "Noble crayfish",
+    "Common Spiny Lobster",
+    "Black tiger shrimp"
    ]
   }
  },
@@ -35486,7 +35199,7 @@
    "text": "What animal is this?",
    "answer": "Wood frog",
    "wrong": [
-    "Red-eyed tree frog",
+    "Red-eyed Leaf frog",
     "African clawed frog",
     "Northern crested newt"
    ]
@@ -35616,7 +35329,7 @@
    "wrong": [
     "Honey bee",
     "Speckled wood",
-    "Petit paon de nuit"
+    "Emperor moth"
    ]
   }
  },
@@ -35679,7 +35392,7 @@
    "wrong": [
     "House cricket",
     "Speckled wood",
-    "Petit paon de nuit"
+    "Emperor moth"
    ]
   }
  },
@@ -35743,7 +35456,7 @@
    "wrong": [
     "Honey bee",
     "House cricket",
-    "Petit paon de nuit"
+    "Emperor moth"
    ]
   }
  },
@@ -35901,7 +35614,7 @@
    "text": "What animal is this?",
    "answer": "Green swordtail",
    "wrong": [
-    "Castagnole noire",
+    "Damselfish",
     "Largehead hairtail",
     "Flying gurnard"
    ]
@@ -35957,7 +35670,7 @@
    "answer": "Martre des pins",
    "wrong": [
     "Jharal",
-    "Caracal auratus",
+    "Chat doré d'Afrique",
     "Globicéphale tropical"
    ]
   },
@@ -35989,7 +35702,7 @@
    "answer": "Jharal",
    "wrong": [
     "Martre des pins",
-    "Caracal auratus",
+    "Chat doré d'Afrique",
     "Globicéphale tropical"
    ]
   },
@@ -36018,7 +35731,7 @@
   },
   "fr": {
    "text": "Quel est cet animal ?",
-   "answer": "Caracal auratus",
+   "answer": "Chat doré d'Afrique",
    "wrong": [
     "Jharal",
     "Globicéphale tropical",
@@ -36052,7 +35765,7 @@
    "text": "Quel est cet animal ?",
    "answer": "Globicéphale tropical",
    "wrong": [
-    "Caracal auratus",
+    "Chat doré d'Afrique",
     "Jharal",
     "Éléphant de Bornéo"
    ]
@@ -36117,7 +35830,7 @@
    "answer": "Éléphant de Bornéo",
    "wrong": [
     "Globicéphale tropical",
-    "Caracal auratus",
+    "Chat doré d'Afrique",
     "Jharal"
    ]
   },
@@ -36250,7 +35963,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Red-eyed tree frog",
+   "answer": "Red-eyed Leaf frog",
    "wrong": [
     "African clawed frog",
     "Wood frog",
@@ -36474,7 +36187,7 @@
    "text": "What animal is this?",
    "answer": "African clawed frog",
    "wrong": [
-    "Red-eyed tree frog",
+    "Red-eyed Leaf frog",
     "Wood frog",
     "Australian green tree frog"
    ]
@@ -36538,9 +36251,9 @@
    "text": "What animal is this?",
    "answer": "Ruddy darter",
    "wrong": [
-    "Ecaille chinée",
+    "Jersey Tiger",
     "Speckled wood",
-    "Bourdon des champs"
+    "Common carder bumblebee"
    ]
   }
  },
@@ -36562,7 +36275,7 @@
    "answer": "Cerf cochon",
    "wrong": [
     "Panthère nébuleuse de Bornéo",
-    "Eutamias sibiricus",
+    "Tamia strié, tamia de sibérie",
     "Hyène brune"
    ]
   },
@@ -36654,7 +36367,7 @@
    "text": "Quel est cet animal ?",
    "answer": "Panthère nébuleuse de Bornéo",
    "wrong": [
-    "Eutamias sibiricus",
+    "Tamia strié, tamia de sibérie",
     "Cerf cochon",
     "Hyène brune"
    ]
@@ -36684,7 +36397,7 @@
   },
   "fr": {
    "text": "Quel est cet animal ?",
-   "answer": "Eutamias sibiricus",
+   "answer": "Tamia strié, tamia de sibérie",
    "wrong": [
     "Panthère nébuleuse de Bornéo",
     "Hyène brune",
@@ -36750,7 +36463,7 @@
    "text": "Quel est cet animal ?",
    "answer": "Hyène brune",
    "wrong": [
-    "Eutamias sibiricus",
+    "Tamia strié, tamia de sibérie",
     "Putois à pieds noirs",
     "Panthère nébuleuse de Bornéo"
    ]
@@ -36789,7 +36502,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Castagnole noire",
+   "answer": "Damselfish",
    "wrong": [
     "Green swordtail",
     "Atlantic bonito",
@@ -37108,9 +36821,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Ecaille chinée",
+   "answer": "Jersey Tiger",
    "wrong": [
-    "Bourdon des champs",
+    "Common carder bumblebee",
     "Holly blue",
     "Ruddy darter"
    ]
@@ -37237,9 +36950,9 @@
    "text": "What animal is this?",
    "answer": "Zebra spider",
    "wrong": [
-    "Araignée rouge",
-    "Vatia",
-    "Sarcopte"
+    "Red spider mite",
+    "Crab spider",
+    "Scabies mite"
    ]
   }
  },
@@ -37331,10 +37044,10 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Bourdon des champs",
+   "answer": "Common carder bumblebee",
    "wrong": [
     "Holly blue",
-    "Ecaille chinée",
+    "Jersey Tiger",
     "Ruddy darter"
    ]
   }
@@ -37365,8 +37078,8 @@
    "text": "What animal is this?",
    "answer": "Holly blue",
    "wrong": [
-    "Bourdon des champs",
-    "Ecaille chinée",
+    "Common carder bumblebee",
+    "Jersey Tiger",
     "Ruddy darter"
    ]
   }
@@ -38193,11 +37906,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Langouste rouge",
+   "answer": "Common Spiny Lobster",
    "wrong": [
     "American lobster",
-    "Écrevisse à pattes rouges",
-    "Crevette géante tigrée"
+    "Noble crayfish",
+    "Black tiger shrimp"
    ]
   }
  },
@@ -39181,11 +38894,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Abeille asiatique",
+   "answer": "Asian honey bee",
    "wrong": [
-    "Bombyx disparate",
+    "Gypsy Moth",
     "Holly blue",
-    "Bourdon des champs"
+    "Common carder bumblebee"
    ]
   }
  },
@@ -40011,7 +39724,7 @@
    "text": "What animal is this?",
    "answer": "Sand steenbras",
    "wrong": [
-    "Thon",
+    "Tuna",
     "Omul",
     "Nile tilapia"
    ]
@@ -40264,7 +39977,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Thon",
+   "answer": "Tuna",
    "wrong": [
     "Sand steenbras",
     "Omul",
@@ -40648,8 +40361,8 @@
    "text": "What animal is this?",
    "answer": "Venomous snake",
    "wrong": [
-    "Poisson de sable",
-    "Vipère de Schlegel",
+    "Common sandfish",
+    "Eyelash viper",
     "Western green mamba"
    ]
   }
@@ -40678,11 +40391,11 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Bombyx disparate",
+   "answer": "Gypsy Moth",
    "wrong": [
     "Silver Y",
     "Marsh fritillary",
-    "Abeille asiatique"
+    "Asian honey bee"
    ]
   }
  },
@@ -40742,9 +40455,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Poisson de sable",
+   "answer": "Common sandfish",
    "wrong": [
-    "Vipère de Schlegel",
+    "Eyelash viper",
     "Venomous snake",
     "Western green mamba"
    ]
@@ -40774,9 +40487,9 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Vipère de Schlegel",
+   "answer": "Eyelash viper",
    "wrong": [
-    "Poisson de sable",
+    "Common sandfish",
     "Venomous snake",
     "Western green mamba"
    ]
@@ -40801,7 +40514,7 @@
    "wrong": [
     "Pitohui bicolore",
     "Oie rieuse",
-    "Podarge gris"
+    "Cormoran à aigrettes"
    ]
   },
   "en": {
@@ -40810,7 +40523,7 @@
    "wrong": [
     "Hooded pitohui",
     "Greater white-fronted goose",
-    "Tawny frogmouth"
+    "Double-crested cormorant"
    ]
   }
  },
@@ -40864,8 +40577,8 @@
    "answer": "Pitohui bicolore",
    "wrong": [
     "Puffin des Anglais",
-    "Podarge gris",
-    "Cormoran à aigrettes"
+    "Cormoran à aigrettes",
+    "Cacatoès noir"
    ]
   },
   "en": {
@@ -40873,8 +40586,8 @@
    "answer": "Hooded pitohui",
    "wrong": [
     "Manx shearwater",
-    "Tawny frogmouth",
-    "Double-crested cormorant"
+    "Double-crested cormorant",
+    "Palm cockatoo"
    ]
   }
  },
@@ -40895,8 +40608,8 @@
    "text": "Quel est cet animal ?",
    "answer": "Dorade grise",
    "wrong": [
-    "Thon",
     "Chanos",
+    "Thon",
     "Marbré"
    ]
   },
@@ -40904,40 +40617,9 @@
    "text": "What animal is this?",
    "answer": "Black seabream",
    "wrong": [
-    "Thon",
     "Milkfish",
+    "Tuna",
     "Sand steenbras"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Podargus_strigoides_Bonorong.jpg/500px-Podargus_strigoides_Bonorong.jpg",
-   "kind": "photo",
-   "ratio": 0.667,
-   "credit": {
-    "licence": "CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_Bonorong.jpg"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Podarge gris",
-   "wrong": [
-    "Cormoran à aigrettes",
-    "Pitohui bicolore",
-    "Cacatoès noir"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Tawny frogmouth",
-   "wrong": [
-    "Double-crested cormorant",
-    "Hooded pitohui",
-    "Palm cockatoo"
    ]
   }
  },
@@ -40958,18 +40640,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Cormoran à aigrettes",
    "wrong": [
-    "Podarge gris",
+    "Pitohui bicolore",
     "Cacatoès noir",
-    "Pitohui bicolore"
+    "Puffin des Anglais"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Double-crested cormorant",
    "wrong": [
-    "Tawny frogmouth",
+    "Hooded pitohui",
     "Palm cockatoo",
-    "Hooded pitohui"
+    "Manx shearwater"
    ]
   }
  },
@@ -40991,8 +40673,8 @@
    "answer": "Dauphin de Commerson",
    "wrong": [
     "Panthère de Ceylan",
-    "Kangourou gris",
-    "Échidné de Bruijn"
+    "Échidné de Bruijn",
+    "Huemul"
    ]
   },
   "en": {
@@ -41000,8 +40682,8 @@
    "answer": "Commerson's dolphin",
    "wrong": [
     "Sri Lankan leopard",
-    "Western grey kangaroo",
-    "Western long-beaked echidna"
+    "Western long-beaked echidna",
+    "South Andean deer"
    ]
   }
  },
@@ -41024,7 +40706,7 @@
    "wrong": [
     "Cormoran à aigrettes",
     "Bateleur des savanes",
-    "Podarge gris"
+    "Pitohui bicolore"
    ]
   },
   "en": {
@@ -41033,7 +40715,7 @@
    "wrong": [
     "Double-crested cormorant",
     "Bateleur",
-    "Tawny frogmouth"
+    "Hooded pitohui"
    ]
   }
  },
@@ -41063,7 +40745,7 @@
    "text": "What animal is this?",
    "answer": "Silver Y",
    "wrong": [
-    "Bombyx disparate",
+    "Gypsy Moth",
     "Marsh fritillary",
     "Broad-bodied Chaser"
    ]
@@ -41088,7 +40770,7 @@
    "wrong": [
     "Cacatoès noir",
     "Vautour africain",
-    "Cormoran à aigrettes"
+    "Chouette de l'Oural"
    ]
   },
   "en": {
@@ -41097,7 +40779,7 @@
    "wrong": [
     "Palm cockatoo",
     "White-backed vulture",
-    "Double-crested cormorant"
+    "Ural owl"
    ]
   }
  },
@@ -41118,50 +40800,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Panthère de Ceylan",
    "wrong": [
-    "Kangourou gris",
     "Dauphin de Commerson",
-    "Échidné de Bruijn"
+    "Échidné de Bruijn",
+    "Hyène des cavernes"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Sri Lankan leopard",
    "wrong": [
-    "Western grey kangaroo",
     "Commerson's dolphin",
-    "Western long-beaked echidna"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bramera_Cemetery_Kangaroos-1_%2814987013563%29.jpg/500px-Bramera_Cemetery_Kangaroos-1_%2814987013563%29.jpg",
-   "kind": "photo",
-   "ratio": 1.558,
-   "credit": {
-    "licence": "CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Bramera_Cemetery_Kangaroos-1_(14987013563).jpg",
-    "author": "Sheba_Also 43,000 photos"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Kangourou gris",
-   "wrong": [
-    "Panthère de Ceylan",
-    "Dauphin de Commerson",
-    "Échidné de Bruijn"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Western grey kangaroo",
-   "wrong": [
-    "Sri Lankan leopard",
-    "Commerson's dolphin",
-    "Western long-beaked echidna"
+    "Western long-beaked echidna",
+    "Cave hyena"
    ]
   }
  },
@@ -41183,8 +40833,8 @@
    "answer": "Vautour africain",
    "wrong": [
     "Chouette de l'Oural",
-    "Bécasseau variable",
-    "Bateleur des savanes"
+    "Bateleur des savanes",
+    "Bécasseau variable"
    ]
   },
   "en": {
@@ -41192,8 +40842,8 @@
    "answer": "White-backed vulture",
    "wrong": [
     "Ural owl",
-    "Dunlin",
-    "Bateleur"
+    "Bateleur",
+    "Dunlin"
    ]
   }
  },
@@ -41374,18 +41024,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Échidné de Bruijn",
    "wrong": [
-    "Kangourou gris",
+    "Panthère de Ceylan",
     "Hyène des cavernes",
-    "Panthère de Ceylan"
+    "Écureuil géant de l'Inde"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Western long-beaked echidna",
    "wrong": [
-    "Western grey kangaroo",
+    "Sri Lankan leopard",
     "Cave hyena",
-    "Sri Lankan leopard"
+    "Indian giant squirrel"
    ]
   }
  },
@@ -41513,7 +41163,7 @@
    "wrong": [
     "Moor frog",
     "African clawed frog",
-    "Red-eyed tree frog"
+    "Red-eyed Leaf frog"
    ]
   }
  },
@@ -41544,7 +41194,7 @@
    "answer": "Marsh fritillary",
    "wrong": [
     "Silver Y",
-    "Bombyx disparate",
+    "Gypsy Moth",
     "Broad-bodied Chaser"
    ]
   }
@@ -42207,8 +41857,8 @@
    "answer": "Requin soyeux",
    "wrong": [
     "Requin-corail",
-    "Chimère monstrueuse",
-    "Requin-marteau halicorne"
+    "Requin féroce",
+    "Chimère monstrueuse"
    ]
   },
   "en": {
@@ -42216,8 +41866,8 @@
    "answer": "Silky shark",
    "wrong": [
     "Whitetip reef shark",
-    "Rabbit fish",
-    "Scalloped hammerhead"
+    "Smalltooth sand tiger",
+    "Rabbit fish"
    ]
   }
  },
@@ -42364,7 +42014,7 @@
   },
   "fr": {
    "text": "Quel est cet animal ?",
-   "answer": "Cnephaeus serotinus",
+   "answer": "Grande Sérotine",
    "wrong": [
     "Vervet vert",
     "Chat marsupial à queue tachetée",
@@ -42630,7 +42280,7 @@
    "text": "What animal is this?",
    "answer": "Broad-bodied Chaser",
    "wrong": [
-    "Cuivré commun",
+    "Small copper",
     "Marsh fritillary",
     "Silver-washed fritillary"
    ]
@@ -42727,7 +42377,7 @@
    "wrong": [
     "Mediterranean rainbow wrasse",
     "European anchovy",
-    "Sérioles"
+    "Amberfishes"
    ]
   }
  },
@@ -42982,7 +42632,7 @@
    "answer": "Mediterranean rainbow wrasse",
    "wrong": [
     "Dwarf gourami",
-    "Sérioles",
+    "Amberfishes",
     "White sturgeon"
    ]
   }
@@ -43047,7 +42697,7 @@
    "wrong": [
     "Algerian nuthatch",
     "Marsh warbler",
-    "Rollier"
+    "Roller"
    ]
   }
  },
@@ -43109,7 +42759,7 @@
    "text": "What animal is this?",
    "answer": "Algerian nuthatch",
    "wrong": [
-    "Rollier",
+    "Roller",
     "Downy woodpecker",
     "Hairy woodpecker"
    ]
@@ -43139,7 +42789,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Rollier",
+   "answer": "Roller",
    "wrong": [
     "Algerian nuthatch",
     "Hairy woodpecker",
@@ -43173,7 +42823,7 @@
    "text": "What animal is this?",
    "answer": "Hairy woodpecker",
    "wrong": [
-    "Rollier",
+    "Roller",
     "Little black cormorant",
     "Algerian nuthatch"
    ]
@@ -43206,7 +42856,7 @@
    "answer": "Little black cormorant",
    "wrong": [
     "Hairy woodpecker",
-    "Rollier",
+    "Roller",
     "Algerian nuthatch"
    ]
   }
@@ -43228,8 +42878,8 @@
    "answer": "Requin-corail",
    "wrong": [
     "Requin soyeux",
-    "Chimère monstrueuse",
-    "Requin-marteau halicorne"
+    "Requin féroce",
+    "Chimère monstrueuse"
    ]
   },
   "en": {
@@ -43237,8 +42887,8 @@
    "answer": "Whitetip reef shark",
    "wrong": [
     "Silky shark",
-    "Rabbit fish",
-    "Scalloped hammerhead"
+    "Smalltooth sand tiger",
+    "Rabbit fish"
    ]
   }
  },
@@ -43457,7 +43107,7 @@
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Sérioles",
+   "answer": "Amberfishes",
    "wrong": [
     "White sturgeon",
     "Mediterranean rainbow wrasse",
@@ -43484,16 +43134,16 @@
    "wrong": [
     "Tabac d'Espagne",
     "Libellule déprimée",
-    "Damier de la succise"
+    "Sauteriau"
    ]
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cuivré commun",
+   "answer": "Small copper",
    "wrong": [
     "Silver-washed fritillary",
     "Broad-bodied Chaser",
-    "Marsh fritillary"
+    "Grasshopper"
    ]
   }
  },
@@ -43546,18 +43196,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Crotale cascabelle",
    "wrong": [
-    "Macrovipera lebetinus",
     "Cœlophysis",
-    "Caïman nain de Cuvier"
+    "Caïman nain de Cuvier",
+    "Tortue olivâtre"
    ]
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Crotale cascabelle",
+   "answer": "Cascabel Rattlesnake",
    "wrong": [
-    "Macrovipera lebetinus",
-    "Cœlophysis",
-    "Cuvier's dwarf caiman"
+    "Coelophysis",
+    "Cuvier's dwarf caiman",
+    "Olive ridley sea turtle"
    ]
   }
  },
@@ -43587,7 +43237,7 @@
    "text": "What animal is this?",
    "answer": "White sturgeon",
    "wrong": [
-    "Sérioles",
+    "Amberfishes",
     "Atlantic stargazer",
     "Stone moroko"
    ]
@@ -43898,7 +43548,7 @@
    "wrong": [
     "Tucuxi",
     "Rorqual de Bryde",
-    "Bison des steppes"
+    "Lion de mer de Nouvelle-Zélande"
    ]
   },
   "en": {
@@ -43907,7 +43557,7 @@
    "wrong": [
     "Tucuxi",
     "Bryde's whale",
-    "Steppe bison"
+    "New Zealand sea lion"
    ]
   }
  },
@@ -43929,8 +43579,8 @@
    "answer": "Uranoscope",
    "wrong": [
     "Goujon asiatique, pseudorasbora",
-    "Huso ruthenus",
-    "Esturgeon blanc"
+    "Esturgeon blanc",
+    "Achigan à petite bouche"
    ]
   },
   "en": {
@@ -43938,8 +43588,8 @@
    "answer": "Atlantic stargazer",
    "wrong": [
     "Stone moroko",
-    "Sterlet",
-    "White sturgeon"
+    "White sturgeon",
+    "Smallmouth bass"
    ]
   }
  },
@@ -43960,8 +43610,8 @@
    "answer": "Goujon asiatique, pseudorasbora",
    "wrong": [
     "Uranoscope",
-    "Huso ruthenus",
-    "Esturgeon blanc"
+    "Esturgeon blanc",
+    "Achigan à petite bouche"
    ]
   },
   "en": {
@@ -43969,8 +43619,8 @@
    "answer": "Stone moroko",
    "wrong": [
     "Atlantic stargazer",
-    "Sterlet",
-    "White sturgeon"
+    "White sturgeon",
+    "Smallmouth bass"
    ]
   }
  },
@@ -43993,7 +43643,7 @@
    "wrong": [
     "Engoulevent d'Amérique",
     "Harelde kakawi",
-    "Harle huppé"
+    "Perruche de Bourke"
    ]
   },
   "en": {
@@ -44002,7 +43652,7 @@
    "wrong": [
     "Common nighthawk",
     "Long-tailed duck",
-    "Red-breasted merganser"
+    "Bourke's parrot"
    ]
   }
  },
@@ -44056,17 +43706,17 @@
    "answer": "Tabac d'Espagne",
    "wrong": [
     "Cuivré commun",
-    "Libellule déprimée",
-    "Damier de la succise"
+    "Sauteriau",
+    "Mégère"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Silver-washed fritillary",
    "wrong": [
-    "Cuivré commun",
-    "Broad-bodied Chaser",
-    "Marsh fritillary"
+    "Small copper",
+    "Grasshopper",
+    "Wall brown"
    ]
   }
  },
@@ -44087,82 +43737,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Harelde kakawi",
    "wrong": [
+    "Perruche de Bourke",
     "Engoulevent d'Amérique",
-    "Bernache de Hutchins",
-    "Perruche de Bourke"
+    "Bernache de Hutchins"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Long-tailed duck",
    "wrong": [
+    "Bourke's parrot",
     "Common nighthawk",
-    "Cackling goose",
-    "Bourke's parrot"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Macrovipera_lebetina_obtusa03.jpg/500px-Macrovipera_lebetina_obtusa03.jpg",
-   "kind": "photo",
-   "ratio": 1.333,
-   "credit": {
-    "licence": "CC BY-SA 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:Macrovipera_lebetina_obtusa03.jpg",
-    "author": "Václav Gvoždík"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Macrovipera lebetinus",
-   "wrong": [
-    "Cœlophysis",
-    "Crotale cascabelle",
-    "Caïman nain de Cuvier"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Macrovipera lebetinus",
-   "wrong": [
-    "Cœlophysis",
-    "Crotale cascabelle",
-    "Cuvier's dwarf caiman"
-   ]
-  }
- },
- {
-  "level": 5,
-  "category": "Animaux",
-  "image": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Acipenser_ruthenus_Prague_Vltava_1.jpg/500px-Acipenser_ruthenus_Prague_Vltava_1.jpg",
-   "kind": "photo",
-   "ratio": 1.502,
-   "credit": {
-    "licence": "domaine public",
-    "url": "https://commons.wikimedia.org/wiki/File:Acipenser_ruthenus_Prague_Vltava_1.jpg",
-    "author": "Karelj"
-   }
-  },
-  "fr": {
-   "text": "Quel est cet animal ?",
-   "answer": "Huso ruthenus",
-   "wrong": [
-    "Goujon asiatique, pseudorasbora",
-    "Uranoscope",
-    "Achigan à petite bouche"
-   ]
-  },
-  "en": {
-   "text": "What animal is this?",
-   "answer": "Sterlet",
-   "wrong": [
-    "Stone moroko",
-    "Atlantic stargazer",
-    "Smallmouth bass"
+    "Cackling goose"
    ]
   }
  },
@@ -44183,18 +43769,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Perruche de Bourke",
    "wrong": [
-    "Fournier roux",
     "Harelde kakawi",
-    "Araponga blanc"
+    "Fournier roux",
+    "Engoulevent d'Amérique"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Bourke's parrot",
    "wrong": [
-    "Rufous hornero",
     "Long-tailed duck",
-    "White bellbird"
+    "Rufous hornero",
+    "Common nighthawk"
    ]
   }
  },
@@ -44215,18 +43801,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Lion de mer de Nouvelle-Zélande",
    "wrong": [
+    "Pécari à lèvres blanches",
     "Wombat Commun",
-    "Antilope du Tibet",
-    "Pécari à lèvres blanches"
+    "Tucuxi"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "New Zealand sea lion",
    "wrong": [
+    "White-lipped peccary",
     "Common wombat",
-    "Tibetan antelope",
-    "White-lipped peccary"
+    "Tucuxi"
    ]
   }
  },
@@ -44249,7 +43835,7 @@
    "wrong": [
     "Araponga blanc",
     "Perruche de Bourke",
-    "Hypolaïs polyglotte"
+    "Harelde kakawi"
    ]
   },
   "en": {
@@ -44258,7 +43844,7 @@
    "wrong": [
     "White bellbird",
     "Bourke's parrot",
-    "Melodious warbler"
+    "Long-tailed duck"
    ]
   }
  },
@@ -44280,8 +43866,8 @@
    "answer": "Araponga blanc",
    "wrong": [
     "Fournier roux",
-    "Hypolaïs polyglotte",
-    "Perruche de Bourke"
+    "Perruche de Bourke",
+    "Hypolaïs polyglotte"
    ]
   },
   "en": {
@@ -44289,8 +43875,8 @@
    "answer": "White bellbird",
    "wrong": [
     "Rufous hornero",
-    "Melodious warbler",
-    "Bourke's parrot"
+    "Bourke's parrot",
+    "Melodious warbler"
    ]
   }
  },
@@ -44311,18 +43897,50 @@
    "text": "Quel est cet animal ?",
    "answer": "Cœlophysis",
    "wrong": [
-    "Macrovipera lebetinus",
+    "Hémidactyle turc",
     "Crotale cascabelle",
-    "Caïman nain de Cuvier"
+    "Varan des savanes"
    ]
   },
   "en": {
    "text": "What animal is this?",
-   "answer": "Cœlophysis",
+   "answer": "Coelophysis",
    "wrong": [
-    "Macrovipera lebetinus",
-    "Crotale cascabelle",
-    "Cuvier's dwarf caiman"
+    "Mediterranean house gecko",
+    "Cascabel Rattlesnake",
+    "Savannah monitor"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Odontaspis_ferox_3.jpg",
+   "kind": "photo",
+   "ratio": 1.466,
+   "credit": {
+    "licence": "domaine public",
+    "url": "https://commons.wikimedia.org/wiki/File:Odontaspis_ferox_3.jpg",
+    "author": "Dr. Ken Sulak, U.S. Geological Survey"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Requin féroce",
+   "wrong": [
+    "Requin-corail",
+    "Requin soyeux",
+    "Chimère monstrueuse"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Smalltooth sand tiger",
+   "wrong": [
+    "Whitetip reef shark",
+    "Silky shark",
+    "Rabbit fish"
    ]
   }
  },
@@ -44377,7 +43995,7 @@
    "wrong": [
     "Hypolaïs polyglotte",
     "Araponga blanc",
-    "Fournier roux"
+    "Colin de Californie"
    ]
   },
   "en": {
@@ -44386,7 +44004,7 @@
    "wrong": [
     "Melodious warbler",
     "White bellbird",
-    "Rufous hornero"
+    "California quail"
    ]
   }
  },
@@ -44407,18 +44025,18 @@
    "text": "Quel est cet animal ?",
    "answer": "Achigan à petite bouche",
    "wrong": [
-    "Huso ruthenus",
+    "Goujon asiatique, pseudorasbora",
     "Bis",
-    "Goujon asiatique, pseudorasbora"
+    "Uranoscope"
    ]
   },
   "en": {
    "text": "What animal is this?",
    "answer": "Smallmouth bass",
    "wrong": [
-    "Sterlet",
+    "Stone moroko",
     "Chub mackerel",
-    "Stone moroko"
+    "Atlantic stargazer"
    ]
   }
  },
@@ -44822,8 +44440,8 @@
    "answer": "Bis",
    "wrong": [
     "Achigan à petite bouche",
-    "Huso ruthenus",
-    "Goujon asiatique, pseudorasbora"
+    "Goujon asiatique, pseudorasbora",
+    "Uranoscope"
    ]
   },
   "en": {
@@ -44831,8 +44449,8 @@
    "answer": "Chub mackerel",
    "wrong": [
     "Smallmouth bass",
-    "Sterlet",
-    "Stone moroko"
+    "Stone moroko",
+    "Atlantic stargazer"
    ]
   }
  },
@@ -44863,7 +44481,7 @@
    "wrong": [
     "Australian green tree frog",
     "African clawed frog",
-    "Red-eyed tree frog"
+    "Red-eyed Leaf frog"
    ]
   }
  },
@@ -44885,8 +44503,8 @@
    "answer": "Astrild ondulé",
    "wrong": [
     "Roitelet à couronne dorée",
-    "Ara militaire",
-    "Calao rhinocéros"
+    "Jacana noir",
+    "Puffin fuligineux"
    ]
   },
   "en": {
@@ -44894,8 +44512,295 @@
    "answer": "Common waxbill",
    "wrong": [
     "Golden-crowned kinglet",
-    "Military macaw",
-    "Rhinoceros hornbill"
+    "Wattled jacana",
+    "Sooty shearwater"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mediterranean_house_gecko_%282%29.jpg/500px-Mediterranean_house_gecko_%282%29.jpg",
+   "kind": "photo",
+   "ratio": 0.935,
+   "credit": {
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mediterranean_house_gecko_(2).jpg",
+    "author": "Kadı"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Hémidactyle turc",
+   "wrong": [
+    "Varan des savanes",
+    "Trachémyde écrite",
+    "Cœlophysis"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Mediterranean house gecko",
+   "wrong": [
+    "Savannah monitor",
+    "Pond slider",
+    "Coelophysis"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Oxya_yezoensis_November_2007_WUXGA.jpg/500px-Oxya_yezoensis_November_2007_WUXGA.jpg",
+   "kind": "photo",
+   "ratio": 1.597,
+   "credit": {
+    "licence": "domaine public",
+    "url": "https://commons.wikimedia.org/wiki/File:Oxya_yezoensis_November_2007_WUXGA.jpg",
+    "author": "Laitche"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Sauteriau",
+   "wrong": [
+    "Mégère",
+    "Tabac d'Espagne",
+    "Cuivré commun"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Grasshopper",
+   "wrong": [
+    "Wall brown",
+    "Silver-washed fritillary",
+    "Small copper"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Acana_jacana_-near_Yarina_Lodge%2C_Napo_Province%2C_Ecuador_-adult-8_cropped.jpg/500px-Acana_jacana_-near_Yarina_Lodge%2C_Napo_Province%2C_Ecuador_-adult-8_cropped.jpg",
+   "kind": "photo",
+   "ratio": 0.891,
+   "credit": {
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Acana_jacana_-near_Yarina_Lodge,_Napo_Province,_Ecuador_-adult-8_cropped.jpg",
+    "author": "Geoff Gallice from Gainesville"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Jacana noir",
+   "wrong": [
+    "Puffin fuligineux",
+    "Astrild ondulé",
+    "Chouette épervière"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Wattled jacana",
+   "wrong": [
+    "Sooty shearwater",
+    "Common waxbill",
+    "Northern hawk-owl"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sooty_Shearwater.jpg/500px-Sooty_Shearwater.jpg",
+   "kind": "photo",
+   "ratio": 1,
+   "credit": {
+    "licence": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sooty_Shearwater.jpg",
+    "author": "Mike Baird from Morro Bay, USA"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Puffin fuligineux",
+   "wrong": [
+    "Jacana noir",
+    "Astrild ondulé",
+    "Chouette épervière"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Sooty shearwater",
+   "wrong": [
+    "Wattled jacana",
+    "Common waxbill",
+    "Northern hawk-owl"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Varanus_exanthematicus_at_beijingzoo.jpg/500px-Varanus_exanthematicus_at_beijingzoo.jpg",
+   "kind": "photo",
+   "ratio": 1.333,
+   "credit": {
+    "licence": "CC BY 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Varanus_exanthematicus_at_beijingzoo.jpg",
+    "author": "Shizhao"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Varan des savanes",
+   "wrong": [
+    "Trachémyde écrite",
+    "Hémidactyle turc",
+    "Cœlophysis"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Savannah monitor",
+   "wrong": [
+    "Pond slider",
+    "Mediterranean house gecko",
+    "Coelophysis"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Red-eared_Slider_Thailand.JPG/500px-Red-eared_Slider_Thailand.JPG",
+   "kind": "photo",
+   "ratio": 1.333,
+   "credit": {
+    "licence": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Red-eared_Slider_Thailand.JPG",
+    "author": "Happyswissman"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Trachémyde écrite",
+   "wrong": [
+    "Varan des savanes",
+    "Hémidactyle turc",
+    "Cœlophysis"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Pond slider",
+   "wrong": [
+    "Savannah monitor",
+    "Mediterranean house gecko",
+    "Coelophysis"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%28MHNT%29_Lasiommata_megera_-_Foret_de_Bouconne%2C_France_-_male.jpg/500px-%28MHNT%29_Lasiommata_megera_-_Foret_de_Bouconne%2C_France_-_male.jpg",
+   "kind": "photo",
+   "ratio": 0.642,
+   "credit": {
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:(MHNT)_Lasiommata_megera_-_Foret_de_Bouconne,_France_-_male.jpg",
+    "author": "Didier Descouens"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Mégère",
+   "wrong": [
+    "Sauteriau",
+    "Tabac d'Espagne",
+    "Cuivré commun"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Wall brown",
+   "wrong": [
+    "Grasshopper",
+    "Silver-washed fritillary",
+    "Small copper"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Surnia-ulula-002.jpg/500px-Surnia-ulula-002.jpg",
+   "kind": "photo",
+   "ratio": 0.566,
+   "credit": {
+    "licence": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Surnia-ulula-002.jpg"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Chouette épervière",
+   "wrong": [
+    "Nestor superbe",
+    "Puffin fuligineux",
+    "Jacana noir"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Northern hawk-owl",
+   "wrong": [
+    "Kākā",
+    "Sooty shearwater",
+    "Wattled jacana"
+   ]
+  }
+ },
+ {
+  "level": 5,
+  "category": "Animaux",
+  "image": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nestor_meridionalis_-Karori_Wildlife_Sanctuary%2C_Wellington%2C_New_Zealand-8.jpg/500px-Nestor_meridionalis_-Karori_Wildlife_Sanctuary%2C_Wellington%2C_New_Zealand-8.jpg",
+   "kind": "photo",
+   "ratio": 1,
+   "credit": {
+    "licence": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nestor_meridionalis_-Karori_Wildlife_Sanctuary,_Wellington,_New_Zealand-8.jpg",
+    "author": "Rosino"
+   }
+  },
+  "fr": {
+   "text": "Quel est cet animal ?",
+   "answer": "Nestor superbe",
+   "wrong": [
+    "Chouette épervière",
+    "Puffin fuligineux",
+    "Jacana noir"
+   ]
+  },
+  "en": {
+   "text": "What animal is this?",
+   "answer": "Kākā",
+   "wrong": [
+    "Northern hawk-owl",
+    "Sooty shearwater",
+    "Wattled jacana"
    ]
   }
  }

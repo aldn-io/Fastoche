@@ -164,29 +164,31 @@ const capital = (s) => s[0].toUpperCase() + s.slice(1);
 
 // Many articles are under the Latin name, « Canis lupus »: then the label, « loup », or the common
 // name Wikidata gives, « hippopotame ».
-const common = await kept("common.json", async () => {
+const common = await kept("common2.json", async () => {
   const out = {};
   const ids = taxa.map((t) => t.id);
   const batches = [];
   for (let i = 0; i < ids.length; i += 50) batches.push(ids.slice(i, i + 50));
   await each(batches, async (batch) => {
     const r = await get(
-      `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${batch.join("|")}`,
+      `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=${batch.join("|")}`,
     );
     for (const [q, e] of Object.entries(r?.entities ?? {})) {
       const fr = (e.claims?.P1843 ?? [])
         .map((c) => c.mainsnak.datavalue?.value)
         .find((v) => v?.language === "fr");
-      if (fr) out[q] = fr.text;
+      const en = (e.claims?.P1843 ?? []).map((c) => c.mainsnak.datavalue?.value).find((v) => v?.language === "en");
+      out[q] = { fr: fr?.text, en: en?.text, label: e.labels?.en?.value };
     }
   });
   return out;
 });
-const latin = (t, s) => !s || (t.latin && s.toLowerCase() === t.latin.toLowerCase());
-const french = (t) => [t.title, t.fr, common[t.id]].map(plain).find((s) => !latin(t, s));
+const latin = (t, s) =>
+  !s || (t.latin && s.toLowerCase() === t.latin.toLowerCase()) || /^[A-Z][a-z]+ [a-z]+$/.test(s) && /[a-z]us$|[a-z]um$|[a-z]is$/.test(s);
+const french = (t) => [t.title, t.fr, common[t.id]?.fr].map(plain).find((s) => !latin(t, s));
 // Our own kind, Neanderthal and the others, are not animals to name in a party game.
 const named = taxa.filter(
-  (t) => french(t) && kind(t) && !/^Homo\b/.test(t.latin ?? "") && !/^Homme\b/.test(french(t)),
+  (t) => french(t) && kind(t) && !/^(Homo|Australopithecus|Paranthropus|Ardipithecus)\b/.test(t.latin ?? "") && !/^Homme\b/.test(french(t)),
 );
 
 // How much each article was read: saved as it goes, as the API slows down whoever asks too fast.
@@ -294,8 +296,22 @@ function wrongs(t, rank) {
     .slice(0, 3)
     .map(([o]) => o);
 }
+/** Where Wikidata only has the Latin name in English, mostly for genera. */
+const ENGLISH = {
+  Chimpanzé: "Chimpanzee", Cigogne: "Stork", "Poisson-pierre": "Stonefish", "Coccinelle asiatique": "Asian lady beetle",
+  Ormeau: "Abalone", Nautile: "Nautilus", Allosaure: "Allosaurus", "Cuboméduse d'Australie": "Australian box jellyfish",
+  "Argiope frelon": "Wasp spider", Hydre: "Hydra", Bouvreuil: "Bullfinch", Drosophile: "Fruit fly",
+  Anophèle: "Anopheles mosquito", "Fer de lance commun": "Fer-de-lance", Gigantopithèque: "Gigantopithecus",
+  "Lion des cavernes eurasiatique": "Eurasian cave lion", "Pie-grièche": "Shrike", Poulpe: "Octopus",
+  "Escargot de bourgogne": "Roman snail", Sarcopte: "Scabies mite", Potamochère: "Red river hog",
+  Spermophile: "Ground squirrel", Æpyornis: "Elephant bird", Marabout: "Marabou stork",
+  "Squille multicolore": "Peacock mantis shrimp", Alose: "Shad", Tadorne: "Shelduck", "Bousier sacré": "Sacred scarab",
+  Rollier: "Roller", Thon: "Tuna", "Vipère de Schlegel": "Eyelash viper", Cœlophysis: "Coelophysis",
+  Babouk: "King baboon spider", "Mante orchidée": "Orchid mantis", "Pieuvre mimétique": "Mimic octopus",
+};
 const english = (t) =>
-  capital([t.enwiki && plain(t.enwiki), t.en].find((s) => !latin(t, s)) ?? french(t));
+  ENGLISH[capital(french(t))] ??
+  capital([t.enwiki, common[t.id]?.en, t.en, common[t.id]?.label].map(plain).find((s) => !latin(t, s)) ?? french(t));
 
 const questions = [];
 animals.forEach((t, rank) => {
