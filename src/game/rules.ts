@@ -17,7 +17,7 @@ export const CATEGORIES = [
 /** The categories of questions. */
 export type Topic = (typeof CATEGORIES)[number];
 /** What « Images » shows: sorted like the questions, under them. */
-export const ALBUMS = ["Drapeaux", "Pays", "Personnalités"] as const;
+export const ALBUMS = ["Drapeaux", "Pays", "Personnalités", "Animaux"] as const;
 export type Album = (typeof ALBUMS)[number];
 export type Category = Topic | Album;
 /** Every category, the questions' first. */
