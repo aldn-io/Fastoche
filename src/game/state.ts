@@ -58,7 +58,8 @@ export type Action =
   | { type: "level"; level: Level }
   | { type: "categories"; categories: readonly Category[] }
   | { type: "count"; count: number }
-  | { type: "start"; turns: readonly Turn[] }
+  /** In the language chosen in the settings, when one is given. */
+  | { type: "start"; turns: readonly Turn[]; lang?: Lang }
   | { type: "answer"; choice: Choice }
   | { type: "bidder"; player: number }
   | { type: "losers"; players: readonly number[] }
@@ -176,6 +177,7 @@ export function reducer(s: State, action: Action): State {
       return {
         ...s,
         screen: "play",
+        lang: action.lang ?? s.lang,
         players: s.names.map((name) => ({ name, drunk: 0, given: 0, right: 0, asked: 0 })),
         turns: action.turns,
         turn: 0,

@@ -5,7 +5,8 @@ const BLUE = "#3B62C4";
 const RED = "#FF5A4F";
 
 /** Reduced to a few thick shapes in the game's colours, outlined like its glasses. */
-export function Flag({ lang }: { lang: Lang }) {
+/** `edge` outlines it: cream on the dark screens, ink on a light sheet. */
+export function Flag({ lang, edge = CREME }: { lang: Lang; edge?: string }) {
   return (
     <svg aria-hidden width="32" height="24" viewBox="0 0 32 24">
       <clipPath id="cloth">
@@ -26,7 +27,7 @@ export function Flag({ lang }: { lang: Lang }) {
           </>
         )}
       </g>
-      <rect x="1.25" y="1.25" width="29.5" height="21.5" rx="6" fill="none" stroke={CREME} strokeWidth="2.5" />
+      <rect x="1.25" y="1.25" width="29.5" height="21.5" rx="6" fill="none" stroke={edge} strokeWidth="2.5" />
     </svg>
   );
 }

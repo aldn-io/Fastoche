@@ -25,6 +25,7 @@ import { shake } from "@/lib/motion";
 import { plural } from "@/lib/text";
 import { CategoriesDialog } from "./CategoriesDialog";
 import { GamesDialog } from "./GamesDialog";
+import { SettingsDialog } from "./SettingsDialog";
 import { openSheet } from "./Sheet";
 import { Cta, Glass, Logo, Screen, vars } from "./ui";
 
@@ -61,6 +62,7 @@ export function SetupScreen({
   const input = useRef<HTMLInputElement>(null);
   const categoriesDialog = useRef<HTMLDialogElement>(null);
   const gamesDialog = useRef<HTMLDialogElement>(null);
+  const settingsDialog = useRef<HTMLDialogElement>(null);
   const [added, setAdded] = useState("");
   const missing = MIN_PLAYERS - names.length;
   const sorted = decks.filter((d) => SORTED.includes(d.game));
@@ -222,6 +224,15 @@ export function SetupScreen({
             {!loading && available < COUNTS[0] && available > 0 && (
               <p>Seulement {plural(available, unit)} avec ces choix.</p>
             )}
+            <button
+              className="link more"
+              id="openSettings"
+              type="button"
+              aria-haspopup="dialog"
+              onClick={() => openSheet(settingsDialog.current!)}
+            >
+              Plus de réglages
+            </button>
           </div>
         </div>
       </div>
@@ -236,6 +247,7 @@ export function SetupScreen({
         available={loading ? null : countCards(sorted)}
         dispatch={dispatch}
       />
+      <SettingsDialog ref={settingsDialog} />
       <GamesDialog ref={gamesDialog} games={games} decks={loading ? [] : decks} dispatch={dispatch} />
     </Screen>
   );
