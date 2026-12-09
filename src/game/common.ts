@@ -43,12 +43,17 @@ export function groups<M extends Member>(
 ): Question[] {
   const out: Question[] = [];
   const keys = Object.keys(traits);
+  // The same few can share two traits (the G7 are in NATO): shown once.
+  const seen = new Set<string>();
   for (const [key, trait] of Object.entries(traits))
     for (const level of LEVELS) {
       const n = shown[level];
       const all = shuffle(members.filter((m) => pool(m, level) && has(m, key)));
       for (let i = 0; i + n <= all.length && i < GROUPS * n; i += n) {
         const group = all.slice(i, i + n);
+        const id = group.map((m) => m.picture.src).sort().join();
+        if (seen.has(id)) continue;
+        seen.add(id);
         const held = new Set(group.flatMap((m) => [...m.traits, ...m.also]));
         const kin = (k: string) => Number(traits[k].family === trait.family);
         const wrong = shuffle(keys.filter((k) => !held.has(k)))
