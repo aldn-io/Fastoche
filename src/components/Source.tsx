@@ -4,7 +4,7 @@ import { Wet } from "./ui";
 
 /** Under the answer: the study the figure comes from, the quiz site the question does, or who to credit for its picture. */
 export function Source({
-  question: { study, source, image },
+  question: { study, source, image, images },
   lang,
   dry,
   wet,
@@ -15,6 +15,22 @@ export function Source({
   dry: string;
   wet: string;
 }) {
+  // « Point commun »: each face, and its own link.
+  if (images)
+    return (
+      <span className="source">
+        <Wet dry={dry} wet={wet}>
+          {COPY[lang].source}
+        </Wet>
+        {images.map(({ credit }, i) => (
+          <a key={i} href={credit?.url} target="_blank" rel="noopener noreferrer">
+            <Wet dry={dry} wet={wet}>
+              {`${credit?.author ?? "Wikimedia Commons"}, ${credit?.licence}${i < images.length - 1 ? " ; " : ""}`}
+            </Wet>
+          </a>
+        ))}
+      </span>
+    );
   const credit = image?.credit;
   const name = study
     ? `${study.by}, ${study.year}`

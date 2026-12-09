@@ -43,7 +43,8 @@ export function Game() {
     followTilt();
     const turns = deal(chosen, count, state.seen);
     // Fetched now, so that none is still loading when its question shows.
-    for (const { card } of turns) if ("image" in card && card.image) new Image().src = card.image.src;
+    for (const { card } of turns)
+      if ("category" in card) for (const image of card.images ?? (card.image ? [card.image] : [])) new Image().src = image.src;
     dispatch({ type: "start", turns, lang: settings().lang });
   };
   const next = () => dispatch({ type: "next" });
