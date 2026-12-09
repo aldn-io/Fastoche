@@ -3,7 +3,7 @@
 import { type Dispatch, useEffect, useRef, useState } from "react";
 import { COPY, type PartyId } from "@/game/copy";
 import { CLOCK, CREME, isShared, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
-import { type Action, currentPlayer, stake, type State } from "@/game/state";
+import { type Action, currentPlayer, opener, stake, type State } from "@/game/state";
 import { useAwake, useClock } from "@/lib/clock";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { later } from "@/lib/motion";
@@ -89,6 +89,7 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
   let who = t.turnOf(name);
   if (isShared(turn)) who = t.everyone;
   if (game === "potato") who = t.starts(name);
+  if (game === "bid") who = t.starts(state.players[opener(state, state.turn)].name);
   let title = "";
   if (game === "figure") title = (card[state.lang] ?? card.fr).text;
   if (game === "bid") title = capitalize(card[state.lang]);

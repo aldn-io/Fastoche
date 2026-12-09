@@ -108,6 +108,16 @@ export const playerAt = ({ turns, players }: Pick<State, "turns" | "players">, t
   turns.slice(0, turn).filter((t) => !isShared(t)).length % players.length;
 
 /**
+ * Who opens the bidding at a round of Enchères; the others raise in turn, around the circle. Whoever
+ * would play next, moved one seat on for each bidding just before, so that bids in a row change hands.
+ */
+export function opener({ turns, players }: Pick<State, "turns" | "players">, turn: number) {
+  let before = 0;
+  while (before < turn && turns[turn - 1 - before].game === "bid") before++;
+  return (playerAt({ turns, players }, turn) + before) % players.length;
+}
+
+/**
  * Who races at a round of « Qui le premier »: drawn among those who have raced the least so far, and
  * not whoever has just played, who still holds the phone and can read.
  */
