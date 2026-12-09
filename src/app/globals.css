@@ -170,8 +170,8 @@ dialog::backdrop{display:none}
 /* Un liseré crème : un drapeau rouge reste lisible sur un liquide rouge. */
 .pic{container-type:size}
 .pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((var(--h) - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
-/* Le Népal : le liseré suit sa forme. */
-.pic img.bare{width:min(100cqw - 8px,(var(--h) - 8px) * var(--r));border:0;border-radius:0;background:none;filter:drop-shadow(4px 0 0 var(--creme)) drop-shadow(-4px 0 0 var(--creme)) drop-shadow(0 4px 0 var(--creme)) drop-shadow(0 -4px 0 var(--creme))}
+/* Le Népal : son liseré est dans l'image (scripts/flags.mjs). */
+.pic img.bare{width:min(100cqw,var(--h) * var(--r));border:0;border-radius:0;background:none}
 /* Sans no-repeat, les dégradés de soak.ts se répètent à gauche et coupent la forme. */
 .pic .outline{aspect-ratio:1;background:currentColor no-repeat;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}

@@ -6,6 +6,7 @@
  * proportions, and who to credit when the flag is not in the public domain. Run pictures.mjs after.
  */
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { PNG } from "pngjs";
 import { COUNTRIES } from "./countries.mjs";
 
 const root = new URL("../", import.meta.url).pathname;
@@ -68,8 +69,39 @@ for (let i = 0; i < codes.length; i += 40) {
 const dir = root + "public/pictures/flags/";
 rmSync(dir, { recursive: true, force: true });
 mkdirSync(dir, { recursive: true });
+/** Not a rectangle: CSS cannot frame it, so the frame is drawn into the picture. */
+const BARE = ["np"];
+/** The frame, in the picture's pixels: about the 6 CSS pixels of the others' once shown. */
+const RIM = 19;
+const CREME = [0xf6, 0xf3, 0xea];
+
+/** Grows the shape by RIM pixels all round, in cream, its corners rounded, and draws it on top. */
+function rim(bytes) {
+  const src = PNG.sync.read(bytes);
+  const out = new PNG({ width: src.width + 2 * RIM, height: src.height + 2 * RIM });
+  const alpha = (x, y) =>
+    x < 0 || y < 0 || x >= src.width || y >= src.height ? 0 : src.data[(y * src.width + x) * 4 + 3];
+  for (let y = 0; y < out.height; y++)
+    for (let x = 0; x < out.width; x++) {
+      // How far the nearest solid pixel is, for an edge that fades over one pixel.
+      let near = Infinity;
+      for (let dy = -RIM - 1; dy <= RIM + 1; dy++)
+        for (let dx = -RIM - 1; dx <= RIM + 1; dx++)
+          if (dx * dx + dy * dy < near && alpha(x - RIM + dx, y - RIM + dy) > 127) near = dx * dx + dy * dy;
+      const cover = Math.max(0, Math.min(1, RIM + 0.5 - Math.sqrt(near)));
+      const i = (y * out.width + x) * 4;
+      const a = alpha(x - RIM, y - RIM) / 255;
+      const j = ((y - RIM) * src.width + (x - RIM)) * 4;
+      for (let k = 0; k < 3; k++) out.data[i + k] = a ? src.data[j + k] * a + CREME[k] * (1 - a) : CREME[k];
+      out.data[i + 3] = Math.round(255 * Math.max(a, cover));
+    }
+  return { bytes: PNG.sync.write(out), ratio: Math.round((out.width / out.height) * 1000) / 1000 };
+}
+
 for (const c of codes) {
-  writeFileSync(dir + `${c}.png`, await get(flags[c].thumb, "bytes"));
+  let bytes = await get(flags[c].thumb, "bytes");
+  if (BARE.includes(c)) ({ bytes, ratio: flags[c].ratio } = rim(bytes));
+  writeFileSync(dir + `${c}.png`, bytes);
   delete flags[c].thumb;
 }
 writeFileSync(root + "scripts/flags.json", JSON.stringify(flags, null, 2) + "\n");
