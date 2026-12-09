@@ -1,3 +1,4 @@
+import { type Countries, inCommon as countriesInCommon, pictures } from "../countries";
 import { inCommon, type People, whoIs } from "../people";
 import type { Category, Question, Topic } from "../rules";
 
@@ -19,10 +20,12 @@ const FILES: Record<Topic, () => Promise<{ default: unknown }>> = {
 
 /** All the questions, and the pictures to name: too heavy to come with the page. */
 export async function loadQuestions(): Promise<readonly Question[]> {
-  // Each says its category, one of the albums: Drapeaux, Pays, Animaux.
-  const images = Promise.all([import("./images.json"), import("./animals.json")]).then((files) =>
-    files.flatMap((file) => file.default as unknown as Question[]),
-  );
+  const animals = import("./animals.json").then((file) => file.default as unknown as Question[]);
+  // Drapeaux and Pays: the countries, made into questions here.
+  const countries = import("./countries.json").then((file) => {
+    const all = file.default as unknown as Countries;
+    return [...pictures(all), ...countriesInCommon(all)];
+  });
   // Personnalités: the people, made into questions here, with other wrong names each time.
   const people = import("./people.json").then((file) => {
     const all = file.default as unknown as People;
@@ -35,5 +38,5 @@ export async function loadQuestions(): Promise<readonly Question[]> {
       return questions.map((q) => ({ ...q, category: category as Category }));
     }),
   );
-  return [...files.flat(), ...(await images), ...(await people)];
+  return [...files.flat(), ...(await countries), ...(await animals), ...(await people)];
 }

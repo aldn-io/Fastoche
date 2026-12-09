@@ -53,7 +53,7 @@ export function QuestionScreen({
   });
 
   return (
-    <Screen ref={screen} id="play" lang={lang} className={pictured ? `s${sips} picture` : `s${sips}`} inert={answered}>
+    <Screen ref={screen} id="play" lang={lang} className={`s${sips}${pictured ? " picture" : ""}${question.images ? " common" : ""}`} inert={answered}>
       <Ticks dry={MUTE} wet={ink} without={sips} />
       <div className="col">
         <TopBar state={state} ink={ink} dispatch={dispatch} />

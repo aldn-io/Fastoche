@@ -1,0 +1,38 @@
+import { existsSync } from "node:fs";
+import { expect, test } from "vitest";
+import data from "./questions/countries.json";
+import { type Countries, inCommon, pictures, SHOWN } from "./countries";
+import { LEVELS } from "./rules";
+
+const ALL = data as unknown as Countries;
+
+test("every country has a name, a flag on disk, and traits that have a name", () => {
+  expect(ALL.countries.length).toBeGreaterThan(190);
+  for (const c of ALL.countries) {
+    expect(c.fr, c.code).toMatch(/\S/);
+    expect(c.en, c.code).toMatch(/\S/);
+    if (c.flag) expect(existsSync(`public${c.flag.src}`), c.code).toBe(true);
+    if (c.shape) expect(existsSync(`public${c.shape.src}`), c.code).toBe(true);
+    for (const t of [...c.traits, ...c.also]) expect(ALL.traits[t], `${c.code}: ${t}`).toBeDefined();
+  }
+});
+
+test("flags and outlines name three other countries", () => {
+  const questions = pictures(ALL);
+  expect(questions.length).toBeGreaterThan(340);
+  for (const q of questions) expect(new Set([q.fr.answer, ...q.fr.wrong]).size, q.fr.answer).toBe(4);
+});
+
+test("« Point commun »: the answer is true of every flag, the wrong ones of none", () => {
+  const questions = inCommon(ALL);
+  for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(10);
+  const of = (label: string) => Object.keys(ALL.traits).filter((k) => ALL.traits[k].fr.includes(label));
+  const by = new Map(ALL.countries.map((c) => [c.flag?.src, c]));
+  for (const q of questions) {
+    const shown = q.images!.map((i) => by.get(i.src)!);
+    expect(shown).toHaveLength(SHOWN[q.level]);
+    expect(of(q.fr.answer).some((k) => shown.every((c) => c.traits.includes(k))), q.fr.answer).toBe(true);
+    for (const wrong of q.fr.wrong)
+      for (const k of of(wrong)) expect(shown.some((c) => [...c.traits, ...c.also].includes(k)), wrong).toBe(false);
+  }
+});

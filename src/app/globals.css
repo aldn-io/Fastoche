@@ -166,16 +166,23 @@ dialog::backdrop{display:none}
 #play.picture .answers{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:18px}
 #play.picture .answers button{padding:8px 14px}
 #play.picture #stake{font-size:94px}
+/* « Point commun »: what they share takes more words than a name. */
+#play.common .answers button{font-size:17px}
+@media (max-width:359px){#play.common .answers button{min-height:50px;padding:6px 10px;font-size:15px}}
 .pic>*{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);height:var(--h);max-width:100%}
 /* Un liseré crème : un drapeau rouge reste lisible sur un liquide rouge. */
 .pic{container-type:size}
 .pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((var(--h) - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
 /* Le Népal : son liseré est dans l'image (scripts/flags.mjs). */
 .pic img.bare{width:min(100cqw,var(--h) * var(--r));border:0;border-radius:0;background:none}
-.faces>div{--c:var(--n);--rows:1;display:grid;gap:8px;grid-template-columns:repeat(var(--c),minmax(0,1fr));height:auto;width:min(100cqw,calc((var(--h) - (var(--rows) - 1) * 8px) * .8 * var(--c) / var(--rows) + (var(--c) - 1) * 8px))}
-.faces img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:.8;object-fit:cover;object-position:50% 20%;border:4px solid var(--creme);border-radius:12px;background:var(--creme)}
+.faces>div{--c:var(--n);--rows:1;--a:.8;display:grid;gap:8px;grid-template-columns:repeat(var(--c),minmax(0,1fr));height:auto;width:min(100cqw,calc((var(--h) - (var(--rows) - 1) * 8px) * var(--a) * var(--c) / var(--rows) + (var(--c) - 1) * 8px))}
+.faces img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:var(--a);object-fit:cover;object-position:50% 20%;border:4px solid var(--creme);border-radius:12px;background:var(--creme)}
+.flags>div{--a:1.5}
+.flags img{object-fit:contain;border:0;border-radius:4px;background:none}
 .faces>.n4{--c:2;--rows:2}
 @container (min-aspect-ratio:8/5){.faces>.n4{--c:4;--rows:1}}
+/* Flags are wide: two by two unless the room is very low. */
+@container (max-aspect-ratio:3/1){.flags>.n4{--c:2;--rows:2}}
 /* Sans no-repeat, les dégradés de soak.ts se répètent à gauche et coupent la forme. */
 .pic .outline{aspect-ratio:1;background:currentColor no-repeat;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}

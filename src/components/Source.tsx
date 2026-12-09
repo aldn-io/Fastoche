@@ -15,17 +15,18 @@ export function Source({
   dry: string;
   wet: string;
 }) {
-  // « Point commun »: each face, and its own link.
-  if (images)
+  // « Point commun »: each face or flag that asks for it, and its own link.
+  const credited = images?.filter((i) => i.credit);
+  if (credited?.length)
     return (
       <span className="source">
         <Wet dry={dry} wet={wet}>
           {COPY[lang].source}
         </Wet>
-        {images.map(({ credit }, i) => (
-          <a key={i} href={credit?.url} target="_blank" rel="noopener noreferrer">
+        {credited.map(({ credit }, i) => (
+          <a key={i} href={credit!.url} target="_blank" rel="noopener noreferrer">
             <Wet dry={dry} wet={wet}>
-              {`${credit?.author ?? "Wikimedia Commons"}, ${credit?.licence}${i < images.length - 1 ? " ; " : ""}`}
+              {`${credit!.author ?? "Wikimedia Commons"}, ${credit!.licence}${i < credited.length - 1 ? " ; " : ""}`}
             </Wet>
           </a>
         ))}

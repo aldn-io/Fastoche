@@ -1,4 +1,6 @@
-import { type Level, LEVELS, type Picture, type Question, shuffle } from "./rules";
+import { groups, type Trait } from "./common";
+import type { Level, Picture, Question } from "./rules";
+import { shuffle } from "./rules";
 
 /** Someone « Images » and « Point commun » show, as scripts/people.mjs writes them. */
 export interface Person {
@@ -16,13 +18,6 @@ export interface Person {
   /** Other things they did, by their occupations on Wikidata: never a wrong answer for them either. */
   also: readonly string[];
   photo: { src: string; ratio: number; credit: NonNullable<Picture["credit"]> };
-}
-
-/** What a group of people with a trait is called: men or mixed, then women only. */
-export interface Trait {
-  family: string;
-  fr: readonly [string, string];
-  en: string;
 }
 
 export interface People {
@@ -90,40 +85,17 @@ export function whoIs({ people }: People): Question[] {
 
 /** How many photos « Point commun » shows: fewer to go by, the harder. */
 export const SHOWN: Record<Level, number> = { 1: 4, 2: 4, 3: 4, 4: 3, 5: 2 };
-/** At most that many groups per trait and level: or actors and politicians would make up most of them. */
-const GROUPS = 8;
 
-/**
- * « Point commun »: a few people who share a trait, the answer, and three traits none of them has,
- * of the same family first (footballers against other sportsmen).
- */
-export function inCommon({ traits, people }: People): Question[] {
-  const out: Question[] = [];
-  const keys = Object.keys(traits);
-  for (const [key, trait] of Object.entries(traits))
-    for (const level of LEVELS) {
-      const n = SHOWN[level];
+/** « Point commun »: people known first for the same thing. */
+export const inCommon = ({ traits, people }: People): Question[] =>
+  groups(
+    people.map((p) => ({ ...p, picture: photo(p) })),
+    traits,
+    {
+      category: "Personnalités",
+      shown: SHOWN,
+      pool: (p, level) => p.level === level,
       // Known for it first: an actor who once sang is no singer.
-      const pool = shuffle(people.filter((p) => p.level === level && p.traits[0] === key));
-      for (let i = 0; i + n <= pool.length && i < GROUPS * n; i += n) {
-        const group = pool.slice(i, i + n);
-        const held = new Set(group.flatMap((p) => [...p.traits, ...p.also]));
-        const kin = (k: string) => Number(traits[k].family === trait.family);
-        const wrong = shuffle(keys.filter((k) => !held.has(k)))
-          .sort((a, b) => kin(b) - kin(a))
-          .slice(0, 3);
-        if (wrong.length < 3) continue;
-        const women = group.every((p) => p.woman);
-        const fr = (k: string) => traits[k].fr[women ? 1 : 0];
-        const en = (k: string) => traits[k].en;
-        out.push({
-          level,
-          category: "Personnalités",
-          images: group.map(photo),
-          fr: { text: "Quel est leur point commun ?", answer: fr(key), wrong: wrong.map(fr) as [string, ...string[]] },
-          en: { text: "What do they have in common?", answer: en(key), wrong: wrong.map(en) as [string, ...string[]] },
-        });
-      }
-    }
-  return out;
-}
+      has: (p, trait) => p.traits[0] === trait,
+    },
+  );
