@@ -1,7 +1,7 @@
 [
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/af.svg",
       "kind": "shape"
@@ -27,7 +27,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/al.png",
       "kind": "flag",
@@ -54,7 +54,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/al.svg",
       "kind": "shape"
@@ -80,7 +80,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/dz.png",
       "kind": "flag",
@@ -107,7 +107,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/dz.svg",
       "kind": "shape"
@@ -133,7 +133,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ad.png",
       "kind": "flag",
@@ -160,7 +160,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ao.png",
       "kind": "flag",
@@ -187,7 +187,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ao.svg",
       "kind": "shape"
@@ -213,7 +213,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ag.png",
       "kind": "flag",
@@ -240,7 +240,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ar.png",
       "kind": "flag",
@@ -267,7 +267,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ar.svg",
       "kind": "shape"
@@ -293,7 +293,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/am.png",
       "kind": "flag",
@@ -320,7 +320,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/am.svg",
       "kind": "shape"
@@ -346,7 +346,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/au.png",
       "kind": "flag",
@@ -373,7 +373,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/au.svg",
       "kind": "shape"
@@ -399,7 +399,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/at.png",
       "kind": "flag",
@@ -426,7 +426,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/at.svg",
       "kind": "shape"
@@ -452,7 +452,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/az.png",
       "kind": "flag",
@@ -479,7 +479,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/az.svg",
       "kind": "shape"
@@ -505,7 +505,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bs.png",
       "kind": "flag",
@@ -532,7 +532,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bh.png",
       "kind": "flag",
@@ -559,7 +559,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bd.png",
       "kind": "flag",
@@ -586,7 +586,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bd.svg",
       "kind": "shape"
@@ -612,7 +612,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bb.png",
       "kind": "flag",
@@ -639,7 +639,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/by.png",
       "kind": "flag",
@@ -666,7 +666,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/by.svg",
       "kind": "shape"
@@ -692,7 +692,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/be.png",
       "kind": "flag",
@@ -719,7 +719,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/be.svg",
       "kind": "shape"
@@ -745,7 +745,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bz.png",
       "kind": "flag",
@@ -772,7 +772,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bz.svg",
       "kind": "shape"
@@ -798,7 +798,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bj.png",
       "kind": "flag",
@@ -825,7 +825,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bj.svg",
       "kind": "shape"
@@ -851,7 +851,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bt.png",
       "kind": "flag",
@@ -878,7 +878,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bt.svg",
       "kind": "shape"
@@ -904,7 +904,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bo.png",
       "kind": "flag",
@@ -931,7 +931,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bo.svg",
       "kind": "shape"
@@ -957,7 +957,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ba.png",
       "kind": "flag",
@@ -984,7 +984,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ba.svg",
       "kind": "shape"
@@ -1010,7 +1010,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bw.png",
       "kind": "flag",
@@ -1037,7 +1037,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bw.svg",
       "kind": "shape"
@@ -1063,7 +1063,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/br.png",
       "kind": "flag",
@@ -1090,7 +1090,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/br.svg",
       "kind": "shape"
@@ -1116,7 +1116,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bn.png",
       "kind": "flag",
@@ -1143,7 +1143,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bg.png",
       "kind": "flag",
@@ -1170,7 +1170,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bg.svg",
       "kind": "shape"
@@ -1196,7 +1196,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bf.png",
       "kind": "flag",
@@ -1223,7 +1223,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bf.svg",
       "kind": "shape"
@@ -1249,7 +1249,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/bi.png",
       "kind": "flag",
@@ -1276,7 +1276,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/bi.svg",
       "kind": "shape"
@@ -1302,7 +1302,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cv.png",
       "kind": "flag",
@@ -1329,7 +1329,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kh.png",
       "kind": "flag",
@@ -1356,7 +1356,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/kh.svg",
       "kind": "shape"
@@ -1382,7 +1382,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cm.png",
       "kind": "flag",
@@ -1409,7 +1409,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cm.svg",
       "kind": "shape"
@@ -1435,7 +1435,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ca.png",
       "kind": "flag",
@@ -1462,7 +1462,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ca.svg",
       "kind": "shape"
@@ -1488,7 +1488,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cf.png",
       "kind": "flag",
@@ -1515,7 +1515,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cf.svg",
       "kind": "shape"
@@ -1541,7 +1541,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/td.png",
       "kind": "flag",
@@ -1568,7 +1568,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/td.svg",
       "kind": "shape"
@@ -1594,7 +1594,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cl.png",
       "kind": "flag",
@@ -1621,7 +1621,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cl.svg",
       "kind": "shape"
@@ -1647,7 +1647,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cn.png",
       "kind": "flag",
@@ -1674,7 +1674,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cn.svg",
       "kind": "shape"
@@ -1700,7 +1700,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/co.png",
       "kind": "flag",
@@ -1727,7 +1727,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/co.svg",
       "kind": "shape"
@@ -1753,7 +1753,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/km.png",
       "kind": "flag",
@@ -1780,7 +1780,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cg.png",
       "kind": "flag",
@@ -1807,7 +1807,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cg.svg",
       "kind": "shape"
@@ -1833,7 +1833,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cd.png",
       "kind": "flag",
@@ -1860,7 +1860,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cd.svg",
       "kind": "shape"
@@ -1886,7 +1886,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cr.png",
       "kind": "flag",
@@ -1913,7 +1913,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cr.svg",
       "kind": "shape"
@@ -1939,7 +1939,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ci.png",
       "kind": "flag",
@@ -1966,7 +1966,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ci.svg",
       "kind": "shape"
@@ -1992,7 +1992,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/hr.png",
       "kind": "flag",
@@ -2019,7 +2019,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/hr.svg",
       "kind": "shape"
@@ -2045,7 +2045,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cu.png",
       "kind": "flag",
@@ -2072,7 +2072,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cu.svg",
       "kind": "shape"
@@ -2098,7 +2098,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cy.png",
       "kind": "flag",
@@ -2125,7 +2125,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/cz.png",
       "kind": "flag",
@@ -2152,7 +2152,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/cz.svg",
       "kind": "shape"
@@ -2178,7 +2178,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/dk.png",
       "kind": "flag",
@@ -2205,7 +2205,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/dk.svg",
       "kind": "shape"
@@ -2231,7 +2231,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/dj.png",
       "kind": "flag",
@@ -2258,7 +2258,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/dj.svg",
       "kind": "shape"
@@ -2284,7 +2284,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/dm.png",
       "kind": "flag",
@@ -2311,7 +2311,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/do.png",
       "kind": "flag",
@@ -2338,7 +2338,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/do.svg",
       "kind": "shape"
@@ -2364,7 +2364,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ec.png",
       "kind": "flag",
@@ -2391,7 +2391,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ec.svg",
       "kind": "shape"
@@ -2417,7 +2417,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/eg.png",
       "kind": "flag",
@@ -2444,7 +2444,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/eg.svg",
       "kind": "shape"
@@ -2470,7 +2470,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sv.png",
       "kind": "flag",
@@ -2497,7 +2497,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sv.svg",
       "kind": "shape"
@@ -2523,7 +2523,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gq.png",
       "kind": "flag",
@@ -2550,7 +2550,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gq.svg",
       "kind": "shape"
@@ -2576,7 +2576,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/er.png",
       "kind": "flag",
@@ -2603,7 +2603,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/er.svg",
       "kind": "shape"
@@ -2629,7 +2629,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ee.png",
       "kind": "flag",
@@ -2656,7 +2656,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ee.svg",
       "kind": "shape"
@@ -2682,7 +2682,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sz.png",
       "kind": "flag",
@@ -2709,7 +2709,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sz.svg",
       "kind": "shape"
@@ -2735,7 +2735,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/et.png",
       "kind": "flag",
@@ -2762,7 +2762,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/et.svg",
       "kind": "shape"
@@ -2788,7 +2788,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/fj.png",
       "kind": "flag",
@@ -2815,7 +2815,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/fi.png",
       "kind": "flag",
@@ -2842,7 +2842,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/fi.svg",
       "kind": "shape"
@@ -2868,7 +2868,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/fr.png",
       "kind": "flag",
@@ -2895,7 +2895,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/fr.svg",
       "kind": "shape"
@@ -2921,7 +2921,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ga.png",
       "kind": "flag",
@@ -2948,7 +2948,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ga.svg",
       "kind": "shape"
@@ -2974,7 +2974,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gm.png",
       "kind": "flag",
@@ -3001,7 +3001,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gm.svg",
       "kind": "shape"
@@ -3027,7 +3027,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ge.png",
       "kind": "flag",
@@ -3054,7 +3054,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ge.svg",
       "kind": "shape"
@@ -3080,7 +3080,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/de.png",
       "kind": "flag",
@@ -3107,7 +3107,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/de.svg",
       "kind": "shape"
@@ -3133,7 +3133,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gh.png",
       "kind": "flag",
@@ -3160,7 +3160,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gh.svg",
       "kind": "shape"
@@ -3186,7 +3186,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gr.png",
       "kind": "flag",
@@ -3213,7 +3213,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gr.svg",
       "kind": "shape"
@@ -3239,7 +3239,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gd.png",
       "kind": "flag",
@@ -3266,7 +3266,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gt.png",
       "kind": "flag",
@@ -3293,7 +3293,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gt.svg",
       "kind": "shape"
@@ -3319,7 +3319,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gn.png",
       "kind": "flag",
@@ -3346,7 +3346,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gn.svg",
       "kind": "shape"
@@ -3372,7 +3372,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gw.png",
       "kind": "flag",
@@ -3399,7 +3399,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gw.svg",
       "kind": "shape"
@@ -3425,7 +3425,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gy.png",
       "kind": "flag",
@@ -3452,7 +3452,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gy.svg",
       "kind": "shape"
@@ -3478,7 +3478,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ht.png",
       "kind": "flag",
@@ -3505,7 +3505,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ht.svg",
       "kind": "shape"
@@ -3531,7 +3531,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/hn.png",
       "kind": "flag",
@@ -3558,7 +3558,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/hn.svg",
       "kind": "shape"
@@ -3584,7 +3584,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/hu.png",
       "kind": "flag",
@@ -3611,7 +3611,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/hu.svg",
       "kind": "shape"
@@ -3637,7 +3637,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/is.png",
       "kind": "flag",
@@ -3664,7 +3664,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/is.svg",
       "kind": "shape"
@@ -3690,7 +3690,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/in.png",
       "kind": "flag",
@@ -3717,7 +3717,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/in.svg",
       "kind": "shape"
@@ -3743,7 +3743,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/id.png",
       "kind": "flag",
@@ -3770,7 +3770,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/id.svg",
       "kind": "shape"
@@ -3796,7 +3796,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ir.png",
       "kind": "flag",
@@ -3823,7 +3823,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ir.svg",
       "kind": "shape"
@@ -3849,7 +3849,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/iq.png",
       "kind": "flag",
@@ -3876,7 +3876,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/iq.svg",
       "kind": "shape"
@@ -3902,7 +3902,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ie.png",
       "kind": "flag",
@@ -3929,7 +3929,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ie.svg",
       "kind": "shape"
@@ -3955,7 +3955,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/il.png",
       "kind": "flag",
@@ -3982,7 +3982,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/il.svg",
       "kind": "shape"
@@ -4008,7 +4008,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/it.png",
       "kind": "flag",
@@ -4035,7 +4035,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/it.svg",
       "kind": "shape"
@@ -4061,7 +4061,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/jm.png",
       "kind": "flag",
@@ -4088,7 +4088,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/jm.svg",
       "kind": "shape"
@@ -4114,7 +4114,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/jp.png",
       "kind": "flag",
@@ -4141,7 +4141,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/jp.svg",
       "kind": "shape"
@@ -4167,7 +4167,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/jo.png",
       "kind": "flag",
@@ -4194,7 +4194,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/jo.svg",
       "kind": "shape"
@@ -4220,7 +4220,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kz.png",
       "kind": "flag",
@@ -4247,7 +4247,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/kz.svg",
       "kind": "shape"
@@ -4273,7 +4273,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ke.png",
       "kind": "flag",
@@ -4300,7 +4300,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ke.svg",
       "kind": "shape"
@@ -4326,7 +4326,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ki.png",
       "kind": "flag",
@@ -4353,7 +4353,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kp.png",
       "kind": "flag",
@@ -4380,7 +4380,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/kp.svg",
       "kind": "shape"
@@ -4406,7 +4406,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kr.png",
       "kind": "flag",
@@ -4433,7 +4433,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/kr.svg",
       "kind": "shape"
@@ -4459,7 +4459,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kw.png",
       "kind": "flag",
@@ -4486,7 +4486,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/kw.svg",
       "kind": "shape"
@@ -4512,7 +4512,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kg.png",
       "kind": "flag",
@@ -4539,7 +4539,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/kg.svg",
       "kind": "shape"
@@ -4565,7 +4565,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/la.png",
       "kind": "flag",
@@ -4592,7 +4592,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/la.svg",
       "kind": "shape"
@@ -4618,7 +4618,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lv.png",
       "kind": "flag",
@@ -4645,7 +4645,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/lv.svg",
       "kind": "shape"
@@ -4671,7 +4671,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lb.png",
       "kind": "flag",
@@ -4698,7 +4698,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/lb.svg",
       "kind": "shape"
@@ -4724,7 +4724,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ls.png",
       "kind": "flag",
@@ -4751,7 +4751,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ls.svg",
       "kind": "shape"
@@ -4777,7 +4777,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lr.png",
       "kind": "flag",
@@ -4804,7 +4804,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/lr.svg",
       "kind": "shape"
@@ -4830,7 +4830,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ly.png",
       "kind": "flag",
@@ -4857,7 +4857,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ly.svg",
       "kind": "shape"
@@ -4883,7 +4883,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/li.png",
       "kind": "flag",
@@ -4910,7 +4910,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lt.png",
       "kind": "flag",
@@ -4937,7 +4937,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/lt.svg",
       "kind": "shape"
@@ -4963,7 +4963,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lu.png",
       "kind": "flag",
@@ -4990,7 +4990,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mg.png",
       "kind": "flag",
@@ -5017,7 +5017,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mg.svg",
       "kind": "shape"
@@ -5043,7 +5043,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mw.png",
       "kind": "flag",
@@ -5070,7 +5070,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mw.svg",
       "kind": "shape"
@@ -5096,7 +5096,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/my.png",
       "kind": "flag",
@@ -5123,7 +5123,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/my.svg",
       "kind": "shape"
@@ -5149,7 +5149,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mv.png",
       "kind": "flag",
@@ -5176,7 +5176,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ml.png",
       "kind": "flag",
@@ -5203,7 +5203,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ml.svg",
       "kind": "shape"
@@ -5229,7 +5229,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mt.png",
       "kind": "flag",
@@ -5256,7 +5256,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mh.png",
       "kind": "flag",
@@ -5283,7 +5283,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mr.png",
       "kind": "flag",
@@ -5310,7 +5310,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mr.svg",
       "kind": "shape"
@@ -5336,7 +5336,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mu.png",
       "kind": "flag",
@@ -5363,7 +5363,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mx.png",
       "kind": "flag",
@@ -5390,7 +5390,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mx.svg",
       "kind": "shape"
@@ -5416,7 +5416,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/fm.png",
       "kind": "flag",
@@ -5443,7 +5443,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/md.png",
       "kind": "flag",
@@ -5470,7 +5470,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/md.svg",
       "kind": "shape"
@@ -5496,7 +5496,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mc.png",
       "kind": "flag",
@@ -5523,7 +5523,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mn.png",
       "kind": "flag",
@@ -5550,7 +5550,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mn.svg",
       "kind": "shape"
@@ -5576,7 +5576,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/me.png",
       "kind": "flag",
@@ -5603,7 +5603,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/me.svg",
       "kind": "shape"
@@ -5629,7 +5629,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ma.png",
       "kind": "flag",
@@ -5656,7 +5656,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ma.svg",
       "kind": "shape"
@@ -5682,7 +5682,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mz.png",
       "kind": "flag",
@@ -5709,7 +5709,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mz.svg",
       "kind": "shape"
@@ -5735,7 +5735,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mm.png",
       "kind": "flag",
@@ -5762,7 +5762,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mm.svg",
       "kind": "shape"
@@ -5788,7 +5788,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/na.png",
       "kind": "flag",
@@ -5815,7 +5815,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/na.svg",
       "kind": "shape"
@@ -5841,7 +5841,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/nr.png",
       "kind": "flag",
@@ -5868,7 +5868,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/np.png",
       "kind": "flag",
@@ -5896,7 +5896,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/np.svg",
       "kind": "shape"
@@ -5922,7 +5922,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/nl.png",
       "kind": "flag",
@@ -5949,7 +5949,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/nl.svg",
       "kind": "shape"
@@ -5975,7 +5975,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/nz.png",
       "kind": "flag",
@@ -6002,7 +6002,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/nz.svg",
       "kind": "shape"
@@ -6028,7 +6028,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ni.png",
       "kind": "flag",
@@ -6055,7 +6055,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ni.svg",
       "kind": "shape"
@@ -6081,7 +6081,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ne.png",
       "kind": "flag",
@@ -6108,7 +6108,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ne.svg",
       "kind": "shape"
@@ -6134,7 +6134,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ng.png",
       "kind": "flag",
@@ -6161,7 +6161,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ng.svg",
       "kind": "shape"
@@ -6187,7 +6187,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/mk.png",
       "kind": "flag",
@@ -6214,7 +6214,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/mk.svg",
       "kind": "shape"
@@ -6240,7 +6240,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/no.png",
       "kind": "flag",
@@ -6267,7 +6267,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/no.svg",
       "kind": "shape"
@@ -6293,7 +6293,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/om.png",
       "kind": "flag",
@@ -6324,7 +6324,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/om.svg",
       "kind": "shape"
@@ -6350,7 +6350,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pk.png",
       "kind": "flag",
@@ -6377,7 +6377,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/pk.svg",
       "kind": "shape"
@@ -6403,7 +6403,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pw.png",
       "kind": "flag",
@@ -6430,7 +6430,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pa.png",
       "kind": "flag",
@@ -6457,7 +6457,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/pa.svg",
       "kind": "shape"
@@ -6483,7 +6483,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pg.png",
       "kind": "flag",
@@ -6510,7 +6510,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/pg.svg",
       "kind": "shape"
@@ -6536,7 +6536,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/py.png",
       "kind": "flag",
@@ -6563,7 +6563,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/py.svg",
       "kind": "shape"
@@ -6589,7 +6589,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pe.png",
       "kind": "flag",
@@ -6616,7 +6616,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/pe.svg",
       "kind": "shape"
@@ -6642,7 +6642,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ph.png",
       "kind": "flag",
@@ -6669,7 +6669,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ph.svg",
       "kind": "shape"
@@ -6695,7 +6695,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pl.png",
       "kind": "flag",
@@ -6722,7 +6722,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/pl.svg",
       "kind": "shape"
@@ -6748,7 +6748,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/pt.png",
       "kind": "flag",
@@ -6775,7 +6775,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/pt.svg",
       "kind": "shape"
@@ -6801,7 +6801,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/qa.png",
       "kind": "flag",
@@ -6828,7 +6828,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/qa.svg",
       "kind": "shape"
@@ -6854,7 +6854,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ro.png",
       "kind": "flag",
@@ -6881,7 +6881,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ro.svg",
       "kind": "shape"
@@ -6907,7 +6907,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ru.png",
       "kind": "flag",
@@ -6934,7 +6934,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ru.svg",
       "kind": "shape"
@@ -6960,7 +6960,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/rw.png",
       "kind": "flag",
@@ -6987,7 +6987,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/rw.svg",
       "kind": "shape"
@@ -7013,7 +7013,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/kn.png",
       "kind": "flag",
@@ -7040,7 +7040,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lc.png",
       "kind": "flag",
@@ -7067,7 +7067,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/vc.png",
       "kind": "flag",
@@ -7094,7 +7094,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ws.png",
       "kind": "flag",
@@ -7121,7 +7121,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sm.png",
       "kind": "flag",
@@ -7148,7 +7148,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/st.png",
       "kind": "flag",
@@ -7175,7 +7175,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sa.png",
       "kind": "flag",
@@ -7202,7 +7202,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sa.svg",
       "kind": "shape"
@@ -7228,7 +7228,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sn.png",
       "kind": "flag",
@@ -7255,7 +7255,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sn.svg",
       "kind": "shape"
@@ -7281,7 +7281,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/rs.png",
       "kind": "flag",
@@ -7308,7 +7308,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/rs.svg",
       "kind": "shape"
@@ -7334,7 +7334,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sc.png",
       "kind": "flag",
@@ -7361,7 +7361,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sl.png",
       "kind": "flag",
@@ -7388,7 +7388,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sl.svg",
       "kind": "shape"
@@ -7414,7 +7414,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sg.png",
       "kind": "flag",
@@ -7441,7 +7441,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sk.png",
       "kind": "flag",
@@ -7468,7 +7468,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sk.svg",
       "kind": "shape"
@@ -7494,7 +7494,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/si.png",
       "kind": "flag",
@@ -7521,7 +7521,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/si.svg",
       "kind": "shape"
@@ -7547,7 +7547,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sb.png",
       "kind": "flag",
@@ -7574,7 +7574,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/so.png",
       "kind": "flag",
@@ -7601,7 +7601,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/so.svg",
       "kind": "shape"
@@ -7627,7 +7627,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/za.png",
       "kind": "flag",
@@ -7654,7 +7654,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/za.svg",
       "kind": "shape"
@@ -7680,7 +7680,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ss.png",
       "kind": "flag",
@@ -7707,7 +7707,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ss.svg",
       "kind": "shape"
@@ -7733,7 +7733,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/es.png",
       "kind": "flag",
@@ -7760,7 +7760,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/es.svg",
       "kind": "shape"
@@ -7786,7 +7786,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/lk.png",
       "kind": "flag",
@@ -7813,7 +7813,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/lk.svg",
       "kind": "shape"
@@ -7839,7 +7839,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sd.png",
       "kind": "flag",
@@ -7866,7 +7866,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sd.svg",
       "kind": "shape"
@@ -7892,7 +7892,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sr.png",
       "kind": "flag",
@@ -7919,7 +7919,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sr.svg",
       "kind": "shape"
@@ -7945,7 +7945,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/se.png",
       "kind": "flag",
@@ -7972,7 +7972,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/se.svg",
       "kind": "shape"
@@ -7998,7 +7998,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ch.png",
       "kind": "flag",
@@ -8025,7 +8025,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ch.svg",
       "kind": "shape"
@@ -8051,7 +8051,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/sy.png",
       "kind": "flag",
@@ -8078,7 +8078,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/sy.svg",
       "kind": "shape"
@@ -8104,7 +8104,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tj.png",
       "kind": "flag",
@@ -8131,7 +8131,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tj.svg",
       "kind": "shape"
@@ -8157,7 +8157,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tz.png",
       "kind": "flag",
@@ -8184,7 +8184,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tz.svg",
       "kind": "shape"
@@ -8210,7 +8210,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/th.png",
       "kind": "flag",
@@ -8237,7 +8237,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/th.svg",
       "kind": "shape"
@@ -8263,7 +8263,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tl.png",
       "kind": "flag",
@@ -8290,7 +8290,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tl.svg",
       "kind": "shape"
@@ -8316,7 +8316,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tg.png",
       "kind": "flag",
@@ -8343,7 +8343,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tg.svg",
       "kind": "shape"
@@ -8369,7 +8369,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/to.png",
       "kind": "flag",
@@ -8396,7 +8396,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tt.png",
       "kind": "flag",
@@ -8423,7 +8423,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tn.png",
       "kind": "flag",
@@ -8450,7 +8450,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tn.svg",
       "kind": "shape"
@@ -8476,7 +8476,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tr.png",
       "kind": "flag",
@@ -8503,7 +8503,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tr.svg",
       "kind": "shape"
@@ -8529,7 +8529,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tm.png",
       "kind": "flag",
@@ -8556,7 +8556,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/tm.svg",
       "kind": "shape"
@@ -8582,7 +8582,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/tv.png",
       "kind": "flag",
@@ -8609,7 +8609,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ug.png",
       "kind": "flag",
@@ -8636,7 +8636,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ug.svg",
       "kind": "shape"
@@ -8662,7 +8662,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ua.png",
       "kind": "flag",
@@ -8689,7 +8689,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ua.svg",
       "kind": "shape"
@@ -8715,7 +8715,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ae.png",
       "kind": "flag",
@@ -8742,7 +8742,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ae.svg",
       "kind": "shape"
@@ -8768,7 +8768,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/gb.png",
       "kind": "flag",
@@ -8795,7 +8795,7 @@
   },
   {
     "level": 2,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/gb.svg",
       "kind": "shape"
@@ -8821,7 +8821,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/us.png",
       "kind": "flag",
@@ -8848,7 +8848,7 @@
   },
   {
     "level": 1,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/us.svg",
       "kind": "shape"
@@ -8874,7 +8874,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/uy.png",
       "kind": "flag",
@@ -8901,7 +8901,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/uy.svg",
       "kind": "shape"
@@ -8927,7 +8927,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/uz.png",
       "kind": "flag",
@@ -8954,7 +8954,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/uz.svg",
       "kind": "shape"
@@ -8980,7 +8980,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/vu.png",
       "kind": "flag",
@@ -9007,7 +9007,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ve.png",
       "kind": "flag",
@@ -9034,7 +9034,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ve.svg",
       "kind": "shape"
@@ -9060,7 +9060,7 @@
   },
   {
     "level": 3,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/vn.png",
       "kind": "flag",
@@ -9087,7 +9087,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/vn.svg",
       "kind": "shape"
@@ -9113,7 +9113,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/ye.png",
       "kind": "flag",
@@ -9140,7 +9140,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/ye.svg",
       "kind": "shape"
@@ -9166,7 +9166,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/zm.png",
       "kind": "flag",
@@ -9193,7 +9193,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/zm.svg",
       "kind": "shape"
@@ -9219,7 +9219,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/zw.png",
       "kind": "flag",
@@ -9246,7 +9246,7 @@
   },
   {
     "level": 5,
-    "category": "Géographie",
+    "category": "Pays",
     "image": {
       "src": "/pictures/shapes/zw.svg",
       "kind": "shape"
@@ -9272,7 +9272,7 @@
   },
   {
     "level": 4,
-    "category": "Géographie",
+    "category": "Drapeaux",
     "image": {
       "src": "/pictures/flags/va.png",
       "kind": "flag",

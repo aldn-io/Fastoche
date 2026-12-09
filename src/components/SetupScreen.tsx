@@ -3,7 +3,7 @@
 import { type Dispatch, type MouseEvent, type SubmitEvent, useRef, useState } from "react";
 import { COPY } from "@/game/copy";
 import {
-  CATEGORIES,
+  sorting,
   type Category,
   countCards,
   COUNTS,
@@ -68,7 +68,9 @@ export function SetupScreen({
   const sorted = decks.filter((d) => SORTED.includes(d.game));
   /** A round of the quiz alone is a question. */
   const unit = games.every((g) => g === "quiz" || g === "picture") ? "question" : "tour";
-  const all = categories.length === CATEGORIES.length;
+  const shown = sorting(games);
+  const on = shown.filter((c) => categories.includes(c)).length;
+  const all = on === shown.length;
   const full = names.length >= MAX_PLAYERS;
 
   let startLabel = "C'est parti";
@@ -217,7 +219,7 @@ export function SetupScreen({
                   onClick={() => openSheet(categoriesDialog.current!)}
                 >
                   Catégories
-                  <span>{all ? "toutes" : `${categories.length} sur ${CATEGORIES.length}`}</span>
+                  <span>{all ? "toutes" : `${on} sur ${shown.length}`}</span>
                 </button>
               )}
             </div>
@@ -244,6 +246,7 @@ export function SetupScreen({
       <CategoriesDialog
         ref={categoriesDialog}
         categories={categories}
+        shown={shown}
         available={loading ? null : countCards(sorted)}
         dispatch={dispatch}
       />

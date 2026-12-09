@@ -78,6 +78,8 @@ const ENGLISH_CATEGORY: Record<Category, string> = {
   Jeux: "games",
   Société: "society",
   Sport: "sport",
+  Drapeaux: "flags",
+  Pays: "countries",
 };
 
 export const COPY: Record<Lang, Copy> = {

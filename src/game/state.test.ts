@@ -2,6 +2,7 @@ import { expect, test } from "vitest";
 import { loadQuestions } from "./questions";
 import {
   CATEGORIES,
+  EVERY,
   type Category,
   choose,
   COUNTS,
@@ -26,7 +27,7 @@ const QUESTIONS = await loadQuestions();
 
 const play = (s: State, ...actions: Action[]) => actions.reduce(reducer, s);
 const quiz = (cards: readonly Question[]) => [{ game: "quiz" as const, cards }];
-const all = (...games: GameId[]) => decks(games, QUESTIONS, THEMES, LEVELS, CATEGORIES);
+const all = (...games: GameId[]) => decks(games, QUESTIONS, THEMES, LEVELS, EVERY);
 const start = (mode: ModeId, names = ["Alice", "Bob", "Chloé"], game: GameId = "quiz") =>
   play(
     INITIAL,

@@ -14,7 +14,20 @@ export const CATEGORIES = [
   "Société",
   "Sport",
 ] as const;
-export type Category = (typeof CATEGORIES)[number];
+/** The categories of questions. */
+export type Topic = (typeof CATEGORIES)[number];
+/** What « Images » shows: sorted like the questions, under them. */
+export const ALBUMS = ["Drapeaux", "Pays"] as const;
+export type Album = (typeof ALBUMS)[number];
+export type Category = Topic | Album;
+/** Every category, the questions' first. */
+export const EVERY: readonly Category[] = [...CATEGORIES, ...ALBUMS];
+
+/** The categories that sort these games: the questions', and the albums when Images is on. */
+export const sorting = (games: readonly GameId[]): readonly Category[] => [
+  ...(games.some((g) => g === "quiz" || g === "first") ? CATEGORIES : []),
+  ...(games.includes("picture") ? ALBUMS : []),
+];
 
 /** Quiz APIs some questions come from, with the credit each one's licence asks for. `short` goes under the answer. */
 export const SOURCES = {

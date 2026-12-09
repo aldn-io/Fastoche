@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
 import { loadQuestions } from "./questions";
-import { CATEGORIES, COUNTS, LEVELS, SOURCES } from "./rules";
+import { COUNTS, EVERY, LEVELS, SOURCES } from "./rules";
 
 const QUESTIONS = await loadQuestions();
 
@@ -9,7 +9,7 @@ test("every question has a known level and category, and different answers, as m
   for (const q of QUESTIONS) {
     const label = q.fr?.text ?? JSON.stringify(q);
     expect(LEVELS, label).toContain(q.level);
-    expect(CATEGORIES, label).toContain(q.category);
+    expect(EVERY, label).toContain(q.category);
     if (q.source) expect(Object.keys(SOURCES), label).toContain(q.source);
     if (q.category === "Société") expect(q.study, label).toBeDefined();
     if (q.study) {
