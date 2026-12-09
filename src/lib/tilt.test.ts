@@ -30,5 +30,5 @@ test("held still, the accelerometer leans the liquid like the tilt does", () => 
 test("stopped hard after a move to the right, the liquid runs on to the right", () => {
   // Upright and level, braking at 6 m/s²: the accelerometer reads the braking, to the left.
   const { px, py } = pull(-6, 9.81);
-  expect(slope(px, py, 0, 0.7)).toBeGreaterThan(0.5);
+  expect(slope(px, py, 0, 0.6)).toBeGreaterThan(0.5);
 });

@@ -2,9 +2,9 @@ import { isCalm } from "./motion";
 import { sea } from "./sea";
 import { settings } from "./settings";
 
-/** Past this the liquid stops leaning: about 24 degrees held still, 35 in a jolt. */
+/** Past this the liquid stops leaning: about 24 degrees held still, 31 in a jolt. */
 const MAX = 0.45;
-const JOLT = 0.7;
+const JOLT = 0.6;
 const G = 9.81;
 
 /**
