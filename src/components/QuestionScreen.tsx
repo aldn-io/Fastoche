@@ -6,7 +6,7 @@ import { CREME, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
 import { type Action, currentPlayer, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
-import { capitalize, tidy } from "@/lib/text";
+import { bare, capitalize, tidy } from "@/lib/text";
 import { giveAnswer } from "./answer";
 import { TopBar } from "./TopBar";
 import { FitTitle, Picture, Screen, Ticks, vars, Wet } from "./ui";
@@ -86,7 +86,7 @@ export function QuestionScreen({
               style={vars({ "--i": i })}
               onClick={() => giveAnswer(state, dispatch, choice)}
             >
-              {tidy(capitalize(choiceText(words, choice)))}
+              {tidy(capitalize(question.image ? bare(choiceText(words, choice)) : choiceText(words, choice)))}
             </button>
           ))}
         </div>
