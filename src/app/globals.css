@@ -160,7 +160,8 @@ dialog::backdrop{display:none}
 #play.picture .answers button{padding:8px 14px}
 #play.picture #stake{font-size:94px}
 .pic>*{position:absolute;top:0;left:50%;transform:translateX(-50%);height:100%;max-width:100%}
-.pic img{aspect-ratio:4/3;object-fit:contain;border-radius:8px}
+/* Un liseré crème : un drapeau rouge reste lisible sur un liquide rouge. */
+.pic img{box-sizing:content-box;height:calc(100% - 12px);aspect-ratio:4/3;object-fit:cover;border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
 .pic .outline{aspect-ratio:1;background:currentColor;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}
 #stake{margin-top:clamp(22px,4vh,36px);font:400 130px/.8 var(--display)}
