@@ -31,8 +31,10 @@ test("every picture is there, and one of the right kind", () => {
   const pictures = QUESTIONS.filter((q) => q.image);
   expect(pictures.length).toBeGreaterThan(300);
   for (const { image } of pictures) {
-    expect(["flag", "shape"]).toContain(image!.kind);
-    expect(existsSync(`public${image!.src}`), image!.src).toBe(true);
+    expect(["flag", "shape", "photo"]).toContain(image!.kind);
+    // Photos are shown from Commons.
+    if (image!.kind === "photo") expect(image!.src).toMatch(/^https:\/\/(upload|thumb)\.wikimedia\.org\//);
+    else expect(existsSync(`public${image!.src}`), image!.src).toBe(true);
   }
 });
 

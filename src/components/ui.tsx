@@ -153,7 +153,7 @@ export function Picture({ image: { src, kind, ratio = 1, bare }, ink }: { image:
   const url = `url("${src}")`;
   return (
     <div className="pic" id="pic">
-      {kind === "flag" ? (
+      {kind !== "shape" ? (
         // eslint-disable-next-line @next/next/no-img-element -- an SVG, already its own size
         <img src={src} alt="" className={bare ? "bare" : undefined} style={vars({ "--r": ratio })} />
       ) : (

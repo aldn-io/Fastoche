@@ -44,9 +44,11 @@ test("the two modes' scales", () => {
 });
 
 test("a game has as many questions from each level, unseen ones first", () => {
-  const first = deal(quiz(QUESTIONS), 30).map((t) => t.card);
+  // As in a game, the quiz deals no pictures: those are the Images'.
+  const plain = QUESTIONS.filter((q) => !q.image);
+  const first = deal(quiz(plain), 30).map((t) => t.card);
   for (const level of LEVELS) expect(first.filter((q) => q.level === level)).toHaveLength(6);
-  const second = deal(quiz(QUESTIONS), 30, new Set(first)).map((t) => t.card);
+  const second = deal(quiz(plain), 30, new Set(first)).map((t) => t.card);
   expect(second.filter((q) => first.includes(q))).toEqual([]);
 });
 
@@ -262,4 +264,17 @@ test("the categories chosen share a game evenly, however small they are and what
     const both = decks(["quiz", "first"], QUESTIONS, THEMES, LEVELS, three);
     expect(spread(deal(both, count), three)).toBeLessThan(2);
   }
+});
+
+test("alone, only the games one can play alone deal, and nothing is handed out", () => {
+  const alone = decks(GAMES, QUESTIONS, THEMES, LEVELS, EVERY, 1);
+  expect(alone.filter((d) => d.cards.length).map((d) => d.game)).toEqual(["quiz", "picture", "seconds"]);
+  const s = play(
+    INITIAL,
+    { type: "add", name: "Alice" },
+    { type: "mode", mode: "baleze" },
+    { type: "start", turns: deal(alone.slice(0, 1), 10) },
+  );
+  // In Balèze, a right answer hands sips out, but there is nobody to hand them to.
+  expect(play(s, right, { type: "reveal" }).screen).toBe("win");
 });

@@ -17,7 +17,7 @@ export const CATEGORIES = [
 /** The categories of questions. */
 export type Topic = (typeof CATEGORIES)[number];
 /** What « Images » shows: sorted like the questions, under them. */
-export const ALBUMS = ["Drapeaux", "Pays"] as const;
+export const ALBUMS = ["Drapeaux", "Pays", "Personnalités"] as const;
 export type Album = (typeof ALBUMS)[number];
 export type Category = Topic | Album;
 /** Every category, the questions' first. */
@@ -72,8 +72,8 @@ export interface Study {
 /** What « Images » shows above the answers: a flag, or a country's outline in the text's colour. */
 export interface Picture {
   src: string;
-  kind: "flag" | "shape";
-  /** A flag's width over its height. */
+  kind: "flag" | "shape" | "photo";
+  /** A flag's or a photo's width over its height. */
   ratio?: number;
   /** Not a rectangle: shown without a frame. */
   bare?: boolean;
@@ -184,7 +184,9 @@ export const MODE_IDS: readonly ModeId[] = ["fastoche", "baleze"];
 
 /** Game lengths: multiples of 5, so a quiz has as many questions from each level. */
 export const COUNTS: readonly number[] = [10, 20, 30, 50];
-export const MIN_PLAYERS = 2;
+export const MIN_PLAYERS = 1;
+/** The games one can play alone; the others need someone to pass the phone to, or to beat. */
+export const SOLO: readonly GameId[] = ["quiz", "picture", "seconds"];
 export const MAX_PLAYERS = 16;
 
 export function shuffle<T>(items: readonly T[]): T[] {
@@ -244,7 +246,7 @@ export const isChoice = (turn: Turn): turn is Extract<Turn, { game: "quiz" | "pi
 /** The games the categories sort. */
 export const SORTED: readonly GameId[] = ["quiz", "picture", "first"];
 
-/** What each game switched on is played with. A race takes two rivals and a reader. */
+/** What each game switched on is played with. A race takes two rivals and a reader; alone, only SOLO. */
 export const decks = (
   games: readonly GameId[],
   questions: readonly Question[],
@@ -256,12 +258,13 @@ export const decks = (
   const pictures = questions.filter((q) => q.image);
   const plain = questions.filter((q) => !q.image);
   return games.map((game) => {
+    if (players === 1 && !SOLO.includes(game)) return { game, cards: [] };
     if (game === "quiz") return { game, cards: choose(plain, levels, categories) };
     if (game === "picture") return { game, cards: choose(pictures, levels, categories) };
     if (game === "first")
       return {
         game,
-        cards: players === MIN_PLAYERS ? [] : choose(plain, levels, categories).filter(isOpen),
+        cards: players <= 2 ? [] : choose(plain, levels, categories).filter(isOpen),
       };
     if (game === "figure")
       return { game, cards: choose(plain, levels, CATEGORIES).filter(isFigure) };
