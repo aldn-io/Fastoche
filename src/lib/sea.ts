@@ -12,9 +12,16 @@ interface Liquid {
   gone: boolean;
 }
 
+/** Columns of water across the screen. */
+const COLUMNS = 64;
+/** How fast a wave crosses the screen, in screen widths a second. */
+const SPEED = 2.4;
+
 /**
- * The liquid behind (or over) every screen, drawn on one canvas. Its surface sloshes the way it
- * does in a glass: a few damped standing waves, kicked by pours, taps and bubbles.
+ * The liquid behind (or over) every screen, drawn on one canvas. Its surface is shallow water: side
+ * by side, columns of water push on each other, so a wave runs across the screen, hits the side and
+ * comes back, and the water piles up against the side it is thrown to. Pours, taps and bubbles
+ * disturb it; the phone's tilt and jolts pull it sideways.
  */
 class Sea {
   private canvas: HTMLCanvasElement | null = null;
@@ -22,10 +29,13 @@ class Sea {
   private width = 0;
   private height = 0;
   private liquid: Liquid | null = null;
-  private waves = [1, 2, 3, 4, 5].map((n) => ({ n, a: 0, v: 0 }));
+  /** How far the surface is above its mean, in each column; it always sums to nothing. */
+  private rise = new Float64Array(COLUMNS);
+  /** How fast water flows between two columns; the first and last are the sides of the glass. */
+  private flow = new Float64Array(COLUMNS + 1);
   private bubbles = Array.from({ length: 10 }, (_, i) => ({ x: 0.5, y: 0, r: 2 + i / 2 }));
-  /** How much the surface leans, springing to what the phone's tilt asks for. */
-  private tilt = { now: 0, v: 0, to: 0 };
+  /** The slope the pull on the liquid asks for: positive when the right side is down. */
+  private slant = 0;
   private frame = 0;
   private last = 0;
   private time = 0;
@@ -60,7 +70,7 @@ class Sea {
   /** Brings the liquid to the height `y` while it turns to this colour. */
   pour(color: string, y: number) {
     const tint = toLight(color);
-    const m = (this.liquid ??= { color: tint, tint, y: this.height + 20 + Math.abs(this.tilt.now * this.width) / 2, v: 0, to: y, gone: false });
+    const m = (this.liquid ??= { color: tint, tint, y: this.height + 20 + this.highest(), v: 0, to: y, gone: false });
     if (m.gone) {
       m.gone = false;
       m.v = 0;
@@ -88,43 +98,78 @@ class Sea {
     this.canvas?.classList.remove("over");
   }
 
-  /** Disturbs the surface at `x` (0 to 1). */
+  /** Pushes the surface down around `x` (0 to 1); the water it moves rises around. */
   kick(x: number, force: number) {
     if (isCalm()) return;
-    for (const w of this.waves) w.v += (force * Math.cos(w.n * Math.PI * x)) / w.n;
+    const { rise } = this;
+    let total = 0;
+    const bump = rise.map((_, i) => {
+      const d = ((i + 0.5) / COLUMNS - x) / 0.12;
+      const h = (force / 5) * Math.exp(-d * d);
+      total += h;
+      return h;
+    });
+    for (let i = 0; i < COLUMNS; i++) rise[i] += total / COLUMNS - bump[i];
   }
 
   /**
-   * Leans the surface: the slope it has on the screen, positive when the right side is down. A sudden
-   * change, a jolt, also throws the liquid against the side it runs to.
+   * Pulls the liquid sideways: the slope its surface would come to rest at, positive when the right
+   * side is down. The water flows there, overshoots and swings back.
    */
   lean(slope: number) {
-    const jump = slope - this.tilt.to;
-    this.tilt.to = slope;
-    if (Math.abs(jump) > 0.03) this.kick(jump > 0 ? 0 : 1, Math.min(120, Math.abs(jump) * 400));
+    this.slant = slope;
+    if (slope) this.wake();
+  }
+
+  /** The highest the surface is above its mean. */
+  private highest() {
+    return Math.max(0, ...this.rise);
   }
 
   surface() {
     return Math.min(this.height, this.liquid?.y ?? this.height);
   }
 
+  /** How far below its mean the surface is at `x` (0 to 1), in pixels. */
   private ripple(x: number) {
     const t = this.time;
     const swell = 6 * Math.sin(x * 2 * Math.PI + t * 1.3) + 2 * Math.sin(x * 5 * Math.PI - t * 2);
-    const flat = swell - this.tilt.now * (x - 0.5) * this.width;
-    return this.waves.reduce((h, w) => h + w.a * Math.cos(w.n * Math.PI * x), flat);
+    // Between the middles of the two nearest columns.
+    const at = Math.max(0, Math.min(COLUMNS - 1, x * COLUMNS - 0.5));
+    const i = Math.min(COLUMNS - 2, Math.floor(at));
+    const { rise } = this;
+    return swell - (rise[i] + (rise[i + 1] - rise[i]) * (at - i));
+  }
+
+  /**
+   * Linear shallow water. Each wall between two columns lets water through, faster the more one
+   * stands above the other, against the pull sideways; each column rises by what flows in.
+   */
+  private water(dt: number) {
+    const { rise, flow } = this;
+    const dx = this.width / COLUMNS;
+    const c = SPEED * this.width;
+    // The longest waves swing on for a while, the short ones die out fast.
+    const drag = 2;
+    const smooth = 25;
+    for (let i = 1; i < COLUMNS; i++) {
+      const steep = (rise[i] - rise[i - 1]) / dx;
+      // Water runs down the surface, to where the pull would have it rest.
+      flow[i] += (c * c * (this.slant - steep) - drag * flow[i]) * dt;
+    }
+    for (let i = 0; i < COLUMNS; i++) rise[i] -= ((flow[i + 1] - flow[i]) / dx) * dt;
+    // Smooths what the columns are too coarse to carry, and keeps it from ringing.
+    const before = rise.slice();
+    for (let i = 0; i < COLUMNS; i++) {
+      const l = before[Math.max(0, i - 1)];
+      const r = before[Math.min(COLUMNS - 1, i + 1)];
+      rise[i] += smooth * (l - 2 * before[i] + r) * dt;
+    }
   }
 
   private step(dt: number) {
     this.time += dt;
-    for (const w of this.waves) {
-      w.v -= (34 * w.n * w.a + 4 * Math.sqrt(w.n) * w.v) * dt;
-      w.a += w.v * dt;
-    }
-    const t = this.tilt;
-    // Lightly damped: after a jolt the liquid swings back and forth a few times.
-    t.v += (70 * (t.to - t.now) - 4 * t.v) * dt;
-    t.now += t.v * dt;
+    if (this.width) this.water(dt);
     const m = this.liquid;
     if (!m) return;
     m.v += (m.gone ? 3500 : 90 * (m.to - m.y) - 16 * m.v) * dt;
@@ -185,10 +230,12 @@ class Sea {
 
   private run = (now: number) => {
     this.frame = 0;
-    // 1/15 s at most, in small steps: a slow phone slows down, it does not jump.
+    // 1/15 s at most: a slow phone slows down, it does not jump. In steps short enough that a wave
+    // never crosses more than half a column in one.
     const dt = Math.max(0, Math.min(1 / 15, (now - this.last) / 1000));
     this.last = now;
-    for (let i = 0; i < 4; i++) this.step(dt / 4);
+    const steps = Math.max(4, Math.ceil(dt * SPEED * COLUMNS * 2));
+    for (let i = 0; i < steps; i++) this.step(dt / steps);
     this.draw();
     if (this.liquid) this.frame = requestAnimationFrame(this.run);
   };
