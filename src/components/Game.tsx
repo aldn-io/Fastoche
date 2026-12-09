@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useReducer } from "react";
 import { COPY } from "@/game/copy";
-import { ASKING, countCards, deal, decks, NUIT, playableCount } from "@/game/rules";
+import { ASKING, countCards, deal, decks, isChoice, NUIT, playableCount } from "@/game/rules";
 import { currentTurn, INITIAL, reducer } from "@/game/state";
 import { THEMES } from "@/game/themes";
 import { loadNames, saveNames } from "@/lib/names";
@@ -41,7 +41,10 @@ export function Game() {
   const turn = screen === "play" ? currentTurn(state) : null;
   const start = () => {
     followTilt();
-    dispatch({ type: "start", turns: deal(chosen, count, state.seen), lang: settings().lang });
+    const turns = deal(chosen, count, state.seen);
+    // Fetched now, so that none is still loading when its question shows.
+    for (const { card } of turns) if ("image" in card && card.image) new Image().src = card.image.src;
+    dispatch({ type: "start", turns, lang: settings().lang });
   };
   const next = () => dispatch({ type: "next" });
 
@@ -70,11 +73,11 @@ export function Game() {
           onStart={start}
         />
       )}
-      {turn?.game === "quiz" && <QuestionScreen state={state} turn={turn} dispatch={dispatch} />}
+      {turn && isChoice(turn) && <QuestionScreen state={state} turn={turn} dispatch={dispatch} />}
       {turn?.game === "first" && (
         <RaceScreen key={state.turn} state={state} turn={turn} dispatch={dispatch} />
       )}
-      {turn && turn.game !== "quiz" && turn.game !== "first" && (
+      {turn && !isChoice(turn) && turn.game !== "first" && (
         <PartyScreen key={state.turn} state={state} turn={turn} dispatch={dispatch} />
       )}
       {screen === "miss" && <MissScreen state={state} onNext={next} />}

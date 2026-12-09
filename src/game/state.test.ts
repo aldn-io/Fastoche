@@ -126,9 +126,9 @@ test("names: no duplicate, 16 at most", () => {
 });
 
 test("the games switched on share the rounds, and no card comes up twice", () => {
-  const turns = deal(all(...GAMES), 60);
+  const turns = deal(all(...GAMES), 10 * GAMES.length);
   for (const game of GAMES) expect(turns.filter((t) => t.game === game)).toHaveLength(10);
-  expect(new Set(turns.map((t) => t.card)).size).toBe(60);
+  expect(new Set(turns.map((t) => t.card)).size).toBe(10 * GAMES.length);
 });
 
 test("every game alone is enough for the longest game, and mixes can use all their cards", () => {
@@ -136,7 +136,7 @@ test("every game alone is enough for the longest game, and mixes can use all the
   const themed = all("seconds", "potato", "bid");
   expect(countCards(themed)).toBe(THEMES.length);
   expect(deal(themed, 1000)).toHaveLength(THEMES.length);
-  expect(deal(all("quiz", "figure"), 50_000)).toHaveLength(QUESTIONS.length);
+  expect(deal(all("quiz", "picture", "figure"), 50_000)).toHaveLength(QUESTIONS.length);
 });
 
 test("a game always stays on", () => {

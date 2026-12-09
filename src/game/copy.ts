@@ -4,7 +4,7 @@ import type { Category, Choice, GameId, Level, Question, Wording } from "./rules
 export type Lang = "fr" | "en";
 
 /** The games played on PartyScreen. */
-export type PartyId = Exclude<GameId, "quiz" | "first">;
+export type PartyId = Exclude<GameId, "quiz" | "picture" | "first">;
 
 interface Copy {
   levels: Record<Level, string>;
@@ -88,6 +88,7 @@ export const COPY: Record<Lang, Copy> = {
     round: (n, total) => `Tour ${n} sur ${total}`,
     games: {
       quiz: { name: "Quiz", rule: "Une question, des réponses au choix." },
+      picture: { name: "Images", rule: "Un drapeau, un pays\u00a0: trouve ce que c'est." },
       seconds: { name: "7\u00a0secondes", rule: "Un thème s'affiche. Tu as 7\u00a0secondes pour citer ce qu'il demande." },
       potato: { name: "Patate chaude", rule: "Cite un truc du thème, passe le téléphone. S'il explose dans tes mains, tu bois." },
       figure: { name: "Juste chiffre", rule: "Chacun annonce un chiffre. Le plus loin boit." },
@@ -149,6 +150,7 @@ export const COPY: Record<Lang, Copy> = {
     round: (n, total) => `Round ${n} of ${total}`,
     games: {
       quiz: { name: "Quiz", rule: "A question, and answers to choose from." },
+      picture: { name: "Pictures", rule: "A flag, a country: tell what it is." },
       seconds: { name: "7\u00a0seconds", rule: "A theme shows up. You have 7\u00a0seconds to name what it asks for." },
       potato: { name: "Hot potato", rule: "Name something that fits, pass the phone. If it blows up in your hands, you drink." },
       figure: { name: "Best guess", rule: "Everyone calls out a number. The furthest off drinks." },

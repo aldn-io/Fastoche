@@ -4,6 +4,8 @@ import type { GameId } from "@/game/rules";
 const ICONS: Record<GameId, string> = {
   // A speech bubble with a question mark.
   quiz: `<path d="M4 3.5H20V17H12L7 21.5V17H4Z"/><path d="M9.6 8.3a2.4 2.4 0 1 1 3.4 2.2q-1 .5-1 1.4M12 14.2v.01" stroke-width="2.2"/>`,
+  // A framed picture: a mountain under the sun.
+  picture: `<rect x="2.8" y="4.2" width="18.4" height="15.6" rx="2.6"/><path d="M3.5 17.8L9.3 11.6L13.4 15.6L15.6 13.5L20.5 18.3" /><circle cx="16" cy="8.9" r="1.7" fill="#000" stroke-width="1.6"/>`,
   // A stopwatch.
   seconds: `<circle cx="12" cy="14" r="7.8"/><path d="M12 14V9.8M9.5 2.2H14.5M18.6 6.2L20 4.8"/>`,
   // A bomb, its fuse lit.

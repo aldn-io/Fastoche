@@ -16,8 +16,10 @@ const FILES: Record<Category, () => Promise<{ default: unknown }>> = {
   Sport: () => import("./sport.json"),
 };
 
-/** All the questions: too heavy to come with the page. */
+/** All the questions, and the pictures to name: too heavy to come with the page. */
 export async function loadQuestions(): Promise<readonly Question[]> {
+  // Each says its category: a flag is geography, a painting art.
+  const images = import("./images.json").then((file) => file.default as unknown as Question[]);
   const files = await Promise.all(
     Object.entries(FILES).map(async ([category, load]) => {
       // TypeScript cannot check what is in the JSON: questions.test.ts does.
@@ -25,5 +27,5 @@ export async function loadQuestions(): Promise<readonly Question[]> {
       return questions.map((q) => ({ ...q, category: category as Category }));
     }),
   );
-  return files.flat();
+  return [...files.flat(), ...(await images)];
 }

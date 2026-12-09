@@ -15,10 +15,11 @@ There are five levels of question and two modes, which set what a question is wo
 - **Fastoche**: the easier the question, the more it costs to get it wrong. A right answer costs nothing.
 - **Balèze**: the harder the question, the more a miss costs, but a right answer lets you hand out that amount to the other players.
 
-A game is a quiz by default. Under Jeux on the home screen, five other games can be mixed in or replace it; the ones switched on share the rounds equally:
+A game is a quiz by default. Under Jeux on the home screen, six other games can be mixed in or replace it; the ones switched on share the rounds equally:
 
 | Game | How it goes |
 | --- | --- |
+| Images | A flag or a country's outline, and four countries to choose from. |
 | 7 secondes | Name a few things that fit a theme before the clock runs out. The others judge. |
 | Patate chaude | Name something that fits the theme and pass the phone, which blows up after 15 to 40 seconds. Whoever holds it loses the round. |
 | Juste chiffre | Everyone calls out a number or a year. The furthest off loses the round. |
@@ -97,6 +98,10 @@ The themes of 7 secondes, Patate chaude and Enchères are in `src/game/themes.js
 
 `n` is how many to name in 7 seconds. Write them to read after a number ("Cite 3 fromages qui puent"), and choose ones with plenty of answers: Patate chaude goes round the whole group.
 
+## Add pictures
+
+The flags and outlines of Images are written by `node scripts/pictures.mjs`, into `public/pictures` and `src/game/questions/images.json`: change the levels, the names or the wrong answers in the script, not in the JSON. A picture question is a question with an `image`, and its own `category`; the other games never play it.
+
 Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`). Qui le premier takes the ones that can follow « peut me dire… » and make sense without their choices, up to Difficile (`isOpen`).
 
 ## Credits
@@ -106,6 +111,8 @@ Questions with a `source` in `src/game/questions` were translated, sorted and so
 - `opentdb`: [Open Trivia DB](https://opentdb.com/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and so are the adapted versions here.
 - `the-trivia-api`: [The Trivia API](https://the-trivia-api.com/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - `quizapi`: Quiz API v2 - Jonathan Moreschi (https://quizzapi.jomoreschi.fr/), under its [terms of use](https://github.com/Eromnoj/quizzAPIv2/blob/HEAD/TERMS.md), for non-commercial use.
+
+Flags come from [flag-icons](https://github.com/lipis/flag-icons) (MIT), outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain) through [world-atlas](https://github.com/topojson/world-atlas) (ISC).
 
 Fastoche is free and without ads. The last two do not allow commercial use.
 

@@ -56,6 +56,12 @@ export interface Study {
   url: string;
 }
 
+/** What « Images » shows above the answers: a flag, or a country's outline in the text's colour. */
+export interface Picture {
+  src: string;
+  kind: "flag" | "shape";
+}
+
 export interface Question {
   level: Level;
   category: Category;
@@ -63,6 +69,8 @@ export interface Question {
   source?: keyof typeof SOURCES;
   /** For a figure or an opinion: the study it was read in, linked under the answer. */
   study?: Study;
+  /** Only in « Images », which plays nothing else. */
+  image?: Picture;
   fr: Wording;
   /** As many wrong answers as in French, in the same order. Without it, the question stays in French. */
   en?: Wording;
@@ -82,7 +90,7 @@ export interface Theme {
 }
 
 /** What a round can be. */
-export const GAMES = ["quiz", "seconds", "potato", "figure", "bid", "first"] as const;
+export const GAMES = ["quiz", "picture", "seconds", "potato", "figure", "bid", "first"] as const;
 export type GameId = (typeof GAMES)[number];
 
 /** How long the clock runs, in seconds, for the games that show one. */
@@ -97,7 +105,7 @@ export const MAX_RIVALS = 7;
  * the ones possible to draw.
  */
 export type Turn =
-  | { game: "quiz"; card: Question; choices: readonly Choice[] }
+  | { game: "quiz" | "picture"; card: Question; choices: readonly Choice[] }
   | { game: "figure"; card: Question }
   | { game: "first"; card: Question; order: readonly number[]; crowd: number }
   | { game: "seconds"; card: Theme }
@@ -112,6 +120,7 @@ export const isShared = ({ game }: Turn) =>
 /** A game, and what it can be played with. */
 export type Deck =
   | { game: "quiz"; cards: readonly Question[] }
+  | { game: "picture"; cards: readonly Question[] }
   | { game: "figure"; cards: readonly Question[] }
   | { game: "first"; cards: readonly Question[] }
   | { game: "seconds" | "potato" | "bid"; cards: readonly Theme[] };
@@ -207,10 +216,14 @@ export const isOpen = ({ level, study, fr, en }: Question) =>
   !NEEDS_CHOICES.test(en?.text ?? "");
 
 /** The games played with questions. The others have themes. */
-export const ASKING: readonly GameId[] = ["quiz", "figure", "first"];
+export const ASKING: readonly GameId[] = ["quiz", "picture", "figure", "first"];
+
+/** The games where whoever plays picks one of the answers shown. */
+export const isChoice = (turn: Turn): turn is Extract<Turn, { game: "quiz" | "picture" }> =>
+  turn.game === "quiz" || turn.game === "picture";
 
 /** The games the categories sort. */
-export const SORTED: readonly GameId[] = ["quiz", "first"];
+export const SORTED: readonly GameId[] = ["quiz", "picture", "first"];
 
 /** What each game switched on is played with. A race takes two rivals and a reader. */
 export const decks = (
@@ -220,18 +233,22 @@ export const decks = (
   levels: readonly Level[],
   categories: readonly Category[],
   players = MAX_PLAYERS,
-): Deck[] =>
-  games.map((game) => {
-    if (game === "quiz") return { game, cards: choose(questions, levels, categories) };
+): Deck[] => {
+  const pictures = questions.filter((q) => q.image);
+  const plain = questions.filter((q) => !q.image);
+  return games.map((game) => {
+    if (game === "quiz") return { game, cards: choose(plain, levels, categories) };
+    if (game === "picture") return { game, cards: choose(pictures, levels, categories) };
     if (game === "first")
       return {
         game,
-        cards: players === MIN_PLAYERS ? [] : choose(questions, levels, categories).filter(isOpen),
+        cards: players === MIN_PLAYERS ? [] : choose(plain, levels, categories).filter(isOpen),
       };
     if (game === "figure")
-      return { game, cards: choose(questions, levels, CATEGORIES).filter(isFigure) };
+      return { game, cards: choose(plain, levels, CATEGORIES).filter(isFigure) };
     return { game, cards: themes.filter((t) => levels.includes(t.level)) };
   });
+};
 
 /** How many rounds these allow: a card is played once, whatever the game. */
 export const countCards = (from: readonly Deck[]) =>
@@ -290,9 +307,9 @@ function* pile<T extends Card>(
 }
 
 function* toTurns(deck: Deck, seen: ReadonlySet<Card>, used: ReadonlySet<Card>, given: Tally): Generator<Turn> {
-  if (deck.game === "quiz")
+  if (deck.game === "quiz" || deck.game === "picture")
     for (const card of pile(deck.cards, seen, used, given))
-      yield { game: "quiz", card, choices: shuffle([RIGHT, ...card.fr.wrong.map((_, i) => i + 1)]) };
+      yield { game: deck.game, card, choices: shuffle([RIGHT, ...card.fr.wrong.map((_, i) => i + 1)]) };
   else if (deck.game === "first")
     for (const card of pile(deck.cards, seen, used, given))
       yield {
