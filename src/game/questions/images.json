@@ -1,31 +1,5 @@
 [
   {
-    "level": 4,
-    "category": "Géographie",
-    "image": {
-      "src": "/pictures/flags/af.svg",
-      "kind": "flag"
-    },
-    "fr": {
-      "text": "Quel est ce drapeau ?",
-      "answer": "l'Afghanistan",
-      "wrong": [
-        "le Pakistan",
-        "le Tadjikistan",
-        "le Turkménistan"
-      ]
-    },
-    "en": {
-      "text": "Whose flag is this?",
-      "answer": "Afghanistan",
-      "wrong": [
-        "Pakistan",
-        "Tajikistan",
-        "Turkmenistan"
-      ]
-    }
-  },
-  {
     "level": 5,
     "category": "Géographie",
     "image": {
@@ -55,8 +29,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/al.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/al.png",
+      "kind": "flag",
+      "ratio": 1.4
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -107,8 +82,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/dz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/dz.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -159,8 +135,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ad.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ad.png",
+      "kind": "flag",
+      "ratio": 1.429
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -185,8 +162,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ao.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ao.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -237,8 +215,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ag.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ag.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -263,8 +242,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ar.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ar.png",
+      "kind": "flag",
+      "ratio": 1.6
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -315,8 +295,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/am.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/am.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -367,8 +348,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/au.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/au.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -419,8 +401,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/at.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/at.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -471,8 +454,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/az.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/az.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -523,8 +507,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bs.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bs.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -549,8 +534,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bh.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bh.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -575,8 +561,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bd.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bd.png",
+      "kind": "flag",
+      "ratio": 1.668
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -627,8 +614,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bb.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bb.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -653,8 +641,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/by.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/by.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -705,8 +694,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/be.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/be.png",
+      "kind": "flag",
+      "ratio": 1.154
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -757,8 +747,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bz.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -809,8 +800,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bj.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bj.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -861,8 +853,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bt.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bt.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -913,8 +906,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bo.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bo.png",
+      "kind": "flag",
+      "ratio": 1.467
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -965,8 +959,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ba.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ba.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1017,8 +1012,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bw.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1069,8 +1065,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/br.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/br.png",
+      "kind": "flag",
+      "ratio": 1.429
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1121,8 +1118,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bn.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1147,8 +1145,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bg.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1199,8 +1198,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bf.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bf.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1251,8 +1251,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/bi.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/bi.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1303,8 +1304,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cv.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cv.png",
+      "kind": "flag",
+      "ratio": 1.7
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1329,8 +1331,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kh.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kh.png",
+      "kind": "flag",
+      "ratio": 1.563
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1381,8 +1384,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cm.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1433,8 +1437,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ca.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ca.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1485,8 +1490,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cf.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cf.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1537,8 +1543,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/td.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/td.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1589,8 +1596,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cl.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cl.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1641,8 +1649,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cn.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1693,8 +1702,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/co.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/co.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1745,8 +1755,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/km.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/km.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1771,8 +1782,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cg.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1823,8 +1835,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cd.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cd.png",
+      "kind": "flag",
+      "ratio": 1.333
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1875,8 +1888,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cr.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1927,8 +1941,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ci.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ci.png",
+      "kind": "flag",
+      "ratio": 1.501
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -1979,8 +1994,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/hr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/hr.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2031,8 +2047,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cu.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cu.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2083,8 +2100,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cy.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cy.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2109,8 +2127,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/cz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/cz.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2161,8 +2180,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/dk.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/dk.png",
+      "kind": "flag",
+      "ratio": 1.323
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2213,8 +2233,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/dj.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/dj.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2265,8 +2286,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/dm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/dm.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2291,8 +2313,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/do.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/do.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2343,8 +2366,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ec.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ec.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2395,8 +2419,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/eg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/eg.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2447,8 +2472,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sv.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sv.png",
+      "kind": "flag",
+      "ratio": 1.772
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2499,8 +2525,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gq.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gq.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2551,8 +2578,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/er.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/er.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2603,8 +2631,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ee.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ee.png",
+      "kind": "flag",
+      "ratio": 1.571
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2655,8 +2684,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sz.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2707,8 +2737,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/et.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/et.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2759,8 +2790,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/fj.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/fj.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2785,8 +2817,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/fi.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/fi.png",
+      "kind": "flag",
+      "ratio": 1.636
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2837,8 +2870,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/fr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/fr.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2889,8 +2923,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ga.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ga.png",
+      "kind": "flag",
+      "ratio": 1.333
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2941,8 +2976,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gm.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -2993,8 +3029,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ge.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ge.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3045,8 +3082,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/de.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/de.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3097,8 +3135,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gh.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gh.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3149,8 +3188,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gr.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3201,8 +3241,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gd.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gd.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3227,8 +3268,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gt.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gt.png",
+      "kind": "flag",
+      "ratio": 1.6
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3279,8 +3321,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gn.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3331,8 +3374,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gw.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3383,8 +3427,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gy.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gy.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3435,8 +3480,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ht.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ht.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3487,8 +3533,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/hn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/hn.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3539,8 +3586,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/hu.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/hu.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3591,8 +3639,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/is.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/is.png",
+      "kind": "flag",
+      "ratio": 1.389
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3643,8 +3692,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/in.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/in.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3695,8 +3745,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/id.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/id.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3747,8 +3798,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ir.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ir.png",
+      "kind": "flag",
+      "ratio": 1.75
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3799,8 +3851,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/iq.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/iq.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3851,8 +3904,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ie.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ie.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3903,8 +3957,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/il.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/il.png",
+      "kind": "flag",
+      "ratio": 1.375
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -3955,8 +4010,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/it.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/it.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4007,8 +4063,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/jm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/jm.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4059,8 +4116,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/jp.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/jp.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4111,8 +4169,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/jo.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/jo.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4163,8 +4222,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kz.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4215,8 +4275,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ke.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ke.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4267,8 +4328,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ki.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ki.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4293,8 +4355,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kp.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kp.png",
+      "kind": "flag",
+      "ratio": 1.65
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4345,8 +4408,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kr.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4397,8 +4461,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kw.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4449,8 +4514,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kg.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4501,8 +4567,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/la.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/la.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4553,8 +4620,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lv.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lv.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4605,8 +4673,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lb.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lb.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4657,8 +4726,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ls.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ls.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4709,8 +4779,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lr.png",
+      "kind": "flag",
+      "ratio": 1.9
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4761,8 +4832,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ly.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ly.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4813,8 +4885,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/li.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/li.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4839,8 +4912,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lt.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lt.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4891,8 +4965,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lu.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lu.png",
+      "kind": "flag",
+      "ratio": 1.668
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4917,8 +4992,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mg.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -4969,8 +5045,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mw.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5021,8 +5098,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/my.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/my.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5073,8 +5151,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mv.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mv.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5099,8 +5178,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ml.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ml.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5151,8 +5231,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mt.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mt.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5177,8 +5258,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mh.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mh.png",
+      "kind": "flag",
+      "ratio": 1.9
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5203,8 +5285,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mr.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5255,8 +5338,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mu.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mu.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5281,8 +5365,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mx.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mx.png",
+      "kind": "flag",
+      "ratio": 1.75
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5333,8 +5418,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/fm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/fm.png",
+      "kind": "flag",
+      "ratio": 1.9
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5359,8 +5445,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/md.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/md.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5411,8 +5498,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mc.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mc.png",
+      "kind": "flag",
+      "ratio": 1.25
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5437,8 +5525,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mn.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5489,8 +5578,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/me.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/me.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5541,8 +5631,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ma.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ma.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5593,8 +5684,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mz.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5645,8 +5737,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mm.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5697,8 +5790,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/na.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/na.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5749,8 +5843,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/nr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/nr.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5775,8 +5870,10 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/np.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/np.png",
+      "kind": "flag",
+      "ratio": 0.82,
+      "bare": true
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5827,8 +5924,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/nl.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/nl.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5879,8 +5977,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/nz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/nz.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5931,8 +6030,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ni.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ni.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -5983,8 +6083,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ne.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ne.png",
+      "kind": "flag",
+      "ratio": 1.167
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6035,8 +6136,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ng.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ng.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6087,8 +6189,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/mk.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/mk.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6139,8 +6242,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/no.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/no.png",
+      "kind": "flag",
+      "ratio": 1.376
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6191,8 +6295,13 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/om.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/om.png",
+      "kind": "flag",
+      "ratio": 1.75,
+      "credit": {
+        "licence": "OGL-om 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg"
+      }
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6243,8 +6352,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pk.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pk.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6295,8 +6405,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pw.png",
+      "kind": "flag",
+      "ratio": 1.6
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6321,8 +6432,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pa.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pa.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6373,8 +6485,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pg.png",
+      "kind": "flag",
+      "ratio": 1.333
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6425,8 +6538,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/py.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/py.png",
+      "kind": "flag",
+      "ratio": 1.818
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6477,8 +6591,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pe.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pe.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6529,8 +6644,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ph.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ph.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6581,8 +6697,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pl.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pl.png",
+      "kind": "flag",
+      "ratio": 1.6
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6633,8 +6750,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/pt.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/pt.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6685,8 +6803,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/qa.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/qa.png",
+      "kind": "flag",
+      "ratio": 2.545
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6737,8 +6856,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ro.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ro.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6789,8 +6909,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ru.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ru.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6841,8 +6962,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/rw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/rw.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6893,8 +7015,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/kn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/kn.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6919,8 +7042,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lc.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lc.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6945,8 +7069,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/vc.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/vc.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6971,8 +7096,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ws.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ws.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -6997,8 +7123,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sm.png",
+      "kind": "flag",
+      "ratio": 1.333
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7023,8 +7150,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/st.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/st.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7049,8 +7177,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sa.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sa.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7101,8 +7230,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sn.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7153,8 +7283,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/rs.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/rs.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7205,8 +7336,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sc.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sc.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7231,8 +7363,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sl.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sl.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7283,8 +7416,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sg.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7309,8 +7443,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sk.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sk.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7361,8 +7496,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/si.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/si.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7413,8 +7549,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sb.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sb.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7439,8 +7576,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/so.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/so.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7491,8 +7629,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/za.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/za.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7543,8 +7682,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ss.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ss.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7595,8 +7735,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/es.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/es.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7647,8 +7788,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/lk.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/lk.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7699,8 +7841,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sd.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sd.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7751,8 +7894,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sr.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7803,8 +7947,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/se.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/se.png",
+      "kind": "flag",
+      "ratio": 1.6
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7855,8 +8000,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ch.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ch.png",
+      "kind": "flag",
+      "ratio": 1
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7907,8 +8053,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/sy.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/sy.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -7959,8 +8106,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tj.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tj.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8011,8 +8159,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tz.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8063,8 +8212,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/th.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/th.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8115,8 +8265,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tl.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tl.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8167,8 +8318,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tg.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tg.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8219,8 +8371,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/to.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/to.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8245,8 +8398,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tt.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tt.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8271,8 +8425,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tn.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8323,8 +8478,9 @@
     "level": 2,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tr.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tr.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8375,8 +8531,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tm.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8427,8 +8584,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/tv.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/tv.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8453,8 +8611,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ug.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ug.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8505,8 +8664,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ua.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ua.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8557,8 +8717,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ae.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ae.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8609,8 +8770,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/gb.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/gb.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8661,8 +8823,9 @@
     "level": 1,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/us.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/us.png",
+      "kind": "flag",
+      "ratio": 1.9
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8713,8 +8876,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/uy.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/uy.png",
+      "kind": "flag",
+      "ratio": 1.501
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8765,8 +8929,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/uz.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/uz.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8817,8 +8982,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/vu.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/vu.png",
+      "kind": "flag",
+      "ratio": 1.667
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8843,8 +9009,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ve.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ve.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8895,8 +9062,9 @@
     "level": 3,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/vn.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/vn.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8947,8 +9115,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/ye.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/ye.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -8999,8 +9168,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/zm.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/zm.png",
+      "kind": "flag",
+      "ratio": 1.5
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -9051,8 +9221,9 @@
     "level": 5,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/zw.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/zw.png",
+      "kind": "flag",
+      "ratio": 2
     },
     "fr": {
       "text": "Quel est ce drapeau ?",
@@ -9103,8 +9274,9 @@
     "level": 4,
     "category": "Géographie",
     "image": {
-      "src": "/pictures/flags/va.svg",
-      "kind": "flag"
+      "src": "/pictures/flags/va.png",
+      "kind": "flag",
+      "ratio": 1
     },
     "fr": {
       "text": "Quel est ce drapeau ?",

@@ -1,0 +1,780 @@
+{
+  "ad": {
+    "ratio": 1.429,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg"
+  },
+  "ae": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg"
+  },
+  "af": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg"
+  },
+  "ag": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg"
+  },
+  "al": {
+    "ratio": 1.4,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg"
+  },
+  "am": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+  },
+  "ao": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg"
+  },
+  "ar": {
+    "ratio": 1.6,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+  },
+  "at": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+  },
+  "au": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+  },
+  "az": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg"
+  },
+  "ba": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Bosnia_and_Herzegovina.svg"
+  },
+  "bb": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+  },
+  "bd": {
+    "ratio": 1.668,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg"
+  },
+  "be": {
+    "ratio": 1.154,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg"
+  },
+  "bf": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg"
+  },
+  "bg": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg"
+  },
+  "bh": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg"
+  },
+  "bi": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg"
+  },
+  "bj": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg"
+  },
+  "bn": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Brunei.svg"
+  },
+  "bo": {
+    "ratio": 1.467,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg"
+  },
+  "br": {
+    "ratio": 1.429,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+  },
+  "bs": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg"
+  },
+  "bt": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+  },
+  "bw": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg"
+  },
+  "by": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Belarus.svg"
+  },
+  "bz": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg"
+  },
+  "ca": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+  },
+  "cd": {
+    "ratio": 1.333,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg"
+  },
+  "cf": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg"
+  },
+  "cg": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg"
+  },
+  "ch": {
+    "ratio": 1,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg"
+  },
+  "ci": {
+    "ratio": 1.501,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg"
+  },
+  "cl": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg"
+  },
+  "cm": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg"
+  },
+  "cn": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg"
+  },
+  "co": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg"
+  },
+  "cr": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg"
+  },
+  "cu": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg"
+  },
+  "cv": {
+    "ratio": 1.7,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(10-17).svg"
+  },
+  "cy": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Cyprus.svg"
+  },
+  "cz": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg"
+  },
+  "de": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg"
+  },
+  "dj": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg"
+  },
+  "dk": {
+    "ratio": 1.323,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg"
+  },
+  "dm": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg"
+  },
+  "do": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg"
+  },
+  "dz": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg"
+  },
+  "ec": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg"
+  },
+  "ee": {
+    "ratio": 1.571,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg"
+  },
+  "eg": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg"
+  },
+  "er": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg"
+  },
+  "es": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg"
+  },
+  "et": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+  },
+  "fi": {
+    "ratio": 1.636,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg"
+  },
+  "fj": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg"
+  },
+  "fm": {
+    "ratio": 1.9,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg"
+  },
+  "fr": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg"
+  },
+  "ga": {
+    "ratio": 1.333,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg"
+  },
+  "gb": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg"
+  },
+  "gd": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg"
+  },
+  "ge": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg"
+  },
+  "gh": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg"
+  },
+  "gm": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg"
+  },
+  "gn": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg"
+  },
+  "gq": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg"
+  },
+  "gr": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+  },
+  "gt": {
+    "ratio": 1.6,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg"
+  },
+  "gw": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg"
+  },
+  "gy": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg"
+  },
+  "hn": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg"
+  },
+  "hr": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
+  },
+  "ht": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg"
+  },
+  "hu": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg"
+  },
+  "id": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg"
+  },
+  "ie": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg"
+  },
+  "il": {
+    "ratio": 1.375,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg"
+  },
+  "in": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg"
+  },
+  "iq": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg"
+  },
+  "ir": {
+    "ratio": 1.75,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran.svg"
+  },
+  "is": {
+    "ratio": 1.389,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+  },
+  "it": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg"
+  },
+  "jm": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg"
+  },
+  "jo": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg"
+  },
+  "jp": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+  },
+  "ke": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+  },
+  "kg": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Kyrgyzstan.svg"
+  },
+  "kh": {
+    "ratio": 1.563,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+  },
+  "ki": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg"
+  },
+  "km": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg"
+  },
+  "kn": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg"
+  },
+  "kp": {
+    "ratio": 1.65,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Korea_(Naenara_Oct_2026).svg"
+  },
+  "kr": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+  },
+  "kw": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuwait.svg"
+  },
+  "kz": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+  },
+  "la": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg"
+  },
+  "lb": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+  },
+  "lc": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg"
+  },
+  "li": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Liechtenstein.svg"
+  },
+  "lk": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+  },
+  "lr": {
+    "ratio": 1.9,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg"
+  },
+  "ls": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg"
+  },
+  "lt": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Lithuania.svg"
+  },
+  "lu": {
+    "ratio": 1.668,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg"
+  },
+  "lv": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg"
+  },
+  "ly": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg"
+  },
+  "ma": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
+  },
+  "mc": {
+    "ratio": 1.25,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg"
+  },
+  "md": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Moldova.svg"
+  },
+  "me": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Montenegro.svg"
+  },
+  "mg": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg"
+  },
+  "mh": {
+    "ratio": 1.9,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg"
+  },
+  "mk": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg"
+  },
+  "ml": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg"
+  },
+  "mm": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg"
+  },
+  "mn": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
+  },
+  "mr": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg"
+  },
+  "mt": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg"
+  },
+  "mu": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg"
+  },
+  "mv": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg"
+  },
+  "mw": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg"
+  },
+  "mx": {
+    "ratio": 1.75,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+  },
+  "my": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+  },
+  "mz": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg"
+  },
+  "na": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg"
+  },
+  "ne": {
+    "ratio": 1.167,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg"
+  },
+  "ng": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg"
+  },
+  "ni": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg"
+  },
+  "nl": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg"
+  },
+  "no": {
+    "ratio": 1.376,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+  },
+  "np": {
+    "ratio": 0.82,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+  },
+  "nr": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg"
+  },
+  "nz": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+  },
+  "om": {
+    "ratio": 1.75,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg",
+    "licence": "OGL-om 1.0",
+    "author": "See File history below for details."
+  },
+  "pa": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg"
+  },
+  "pe": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+  },
+  "pg": {
+    "ratio": 1.333,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+  },
+  "ph": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg"
+  },
+  "pk": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
+  },
+  "pl": {
+    "ratio": 1.6,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg"
+  },
+  "pt": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
+  },
+  "pw": {
+    "ratio": 1.6,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg"
+  },
+  "py": {
+    "ratio": 1.818,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg"
+  },
+  "qa": {
+    "ratio": 2.545,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
+  },
+  "ro": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg"
+  },
+  "rs": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg"
+  },
+  "ru": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg"
+  },
+  "rw": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg"
+  },
+  "sa": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg"
+  },
+  "sb": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg"
+  },
+  "sc": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg"
+  },
+  "sd": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg"
+  },
+  "se": {
+    "ratio": 1.6,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg"
+  },
+  "sg": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg"
+  },
+  "si": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovenia.svg"
+  },
+  "sk": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Slovakia.svg"
+  },
+  "sl": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg"
+  },
+  "sm": {
+    "ratio": 1.333,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg"
+  },
+  "sn": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg"
+  },
+  "so": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg"
+  },
+  "sr": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg"
+  },
+  "ss": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg"
+  },
+  "st": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg"
+  },
+  "sv": {
+    "ratio": 1.772,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg"
+  },
+  "sy": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Syria_(2025-).svg"
+  },
+  "sz": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg"
+  },
+  "td": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg"
+  },
+  "tg": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo_(3-2).svg"
+  },
+  "th": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+  },
+  "tj": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg"
+  },
+  "tl": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg"
+  },
+  "tm": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkmenistan.svg"
+  },
+  "tn": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg"
+  },
+  "to": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg"
+  },
+  "tr": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg"
+  },
+  "tt": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg"
+  },
+  "tv": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg"
+  },
+  "tz": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg"
+  },
+  "ua": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+  },
+  "ug": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+  },
+  "us": {
+    "ratio": 1.9,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+  },
+  "uy": {
+    "ratio": 1.501,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg"
+  },
+  "uz": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg"
+  },
+  "va": {
+    "ratio": 1,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_(2023%E2%80%93present).svg"
+  },
+  "vc": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg"
+  },
+  "ve": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg"
+  },
+  "vn": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg"
+  },
+  "vu": {
+    "ratio": 1.667,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg"
+  },
+  "ws": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg"
+  },
+  "ye": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Yemen.svg"
+  },
+  "za": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+  },
+  "zm": {
+    "ratio": 1.5,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg"
+  },
+  "zw": {
+    "ratio": 2,
+    "file": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg"
+  }
+}

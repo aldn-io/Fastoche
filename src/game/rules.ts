@@ -60,6 +60,12 @@ export interface Study {
 export interface Picture {
   src: string;
   kind: "flag" | "shape";
+  /** A flag's width over its height. */
+  ratio?: number;
+  /** Not a rectangle: shown without a frame. */
+  bare?: boolean;
+  /** When it is not in the public domain: shown as the source, linked to its page. */
+  credit?: { author?: string; licence: string; url: string };
 }
 
 export interface Question {

@@ -149,13 +149,13 @@ export function Ticks({ dry, wet, without }: { dry: string; wet: string; without
  * What « Images » asks to name, as large as the room left. Not described: that would give the
  * answer. An outline takes the text's colours (soak.ts), as a mask that soak.ts paints behind.
  */
-export function Picture({ image: { src, kind }, ink }: { image: Image; ink: string }) {
+export function Picture({ image: { src, kind, ratio = 1, bare }, ink }: { image: Image; ink: string }) {
   const url = `url("${src}")`;
   return (
     <div className="pic" id="pic">
       {kind === "flag" ? (
         // eslint-disable-next-line @next/next/no-img-element -- an SVG, already its own size
-        <img src={src} alt="" />
+        <img src={src} alt="" className={bare ? "bare" : undefined} style={vars({ "--r": ratio })} />
       ) : (
         <span
           className="outline"

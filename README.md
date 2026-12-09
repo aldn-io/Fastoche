@@ -100,7 +100,7 @@ The themes of 7 secondes, Patate chaude and Enchères are in `src/game/themes.js
 
 ## Add pictures
 
-The flags and outlines of Images are written by `node scripts/pictures.mjs`, into `public/pictures` and `src/game/questions/images.json`: change the levels, the names or the wrong answers in the script, not in the JSON. A picture question is a question with an `image`, and its own `category`; the other games never play it.
+The flags of Images are fetched by `node scripts/flags.mjs`, in their real proportions. Then `node scripts/pictures.mjs` draws the outlines and writes the questions, into `public/pictures` and `src/game/questions/images.json`: change the levels, the names or the wrong answers in the script, not in the JSON. A picture question is a question with an `image`, and its own `category`; the other games never play it.
 
 Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`). Qui le premier takes the ones that can follow « peut me dire… » and make sense without their choices, up to Difficile (`isOpen`).
 
@@ -112,7 +112,7 @@ Questions with a `source` in `src/game/questions` were translated, sorted and so
 - `the-trivia-api`: [The Trivia API](https://the-trivia-api.com/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - `quizapi`: Quiz API v2 - Jonathan Moreschi (https://quizzapi.jomoreschi.fr/), under its [terms of use](https://github.com/Eromnoj/quizzAPIv2/blob/HEAD/TERMS.md), for non-commercial use.
 
-Flags come from [flag-icons](https://github.com/lipis/flag-icons) (MIT), outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain) through [world-atlas](https://github.com/topojson/world-atlas) (ISC).
+Flags come from [Wikimedia Commons](https://commons.wikimedia.org/), the file Wikidata gives for each country; they are in the public domain but for Oman's, whose licence is shown under the answer. Outlines from [Natural Earth](https://www.naturalearthdata.com/) (public domain) through [world-atlas](https://github.com/topojson/world-atlas) (ISC).
 
 Fastoche is free and without ads. The last two do not allow commercial use.
 

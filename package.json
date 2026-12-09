@@ -30,7 +30,6 @@
     "d3-geo": "3.1.2",
     "eslint": "10.16.0",
     "eslint-config-next": "16.5.0",
-    "flag-icons": "7.7.0",
     "topojson-client": "3.1.0",
     "typescript": "5.9.3",
     "vitest": "5.1.2",

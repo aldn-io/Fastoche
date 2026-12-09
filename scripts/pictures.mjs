@@ -1,23 +1,16 @@
 /**
  * Builds the rounds of « Images » that need no photo: a flag, or a country's outline, to name.
  *   node scripts/pictures.mjs
- * Writes public/pictures/{flags,shapes}/<code>.svg and src/game/questions/images.json. Flags come
- * from flag-icons (MIT), outlines from world-atlas (Natural Earth, public domain).
+ * Writes public/pictures/shapes/<code>.svg and src/game/questions/images.json. Outlines come from
+ * world-atlas (Natural Earth, public domain). Flags are fetched beforehand by flags.mjs.
  */
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { geoArea, geoAzimuthalEqualArea, geoCentroid, geoDistance, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
+import { COUNTRIES } from "./countries.mjs";
 
 const root = new URL("../", import.meta.url).pathname;
 const read = (path) => JSON.parse(readFileSync(root + path, "utf8"));
-
-/** The UN's members, and the Vatican. */
-const COUNTRIES = `af al dz ad ao ag ar am au at az bs bh bd bb by be bz bj bt bo ba bw br bn bg bf bi cv kh cm ca cf
-  td cl cn co km cg cd cr ci hr cu cy cz dk dj dm do ec eg sv gq er ee sz et fj fi fr ga gm ge de gh gr gd gt gn gw gy ht
-  hn hu is in id ir iq ie il it jm jp jo kz ke ki kp kr kw kg la lv lb ls lr ly li lt lu mg mw my mv ml mt mh mr mu mx fm
-  md mc mn me ma mz mm na nr np nl nz ni ne ng mk no om pk pw pa pg py pe ph pl pt qa ro ru rw kn lc vc ws sm st sa sn rs
-  sc sl sg sk si sb so za ss es lk sd sr se ch sy tj tz th tl tg to tt tn tr tm tv ug ua ae gb us uy uz vu ve vn ye zm zw
-  va`.split(/\s+/);
 
 /** How well known a country is, from 1 (everyone) to 5. Its flag is played at that level. */
 const FAME = {
@@ -125,12 +118,10 @@ const out = (dir) => {
   mkdirSync(root + dir, { recursive: true });
   return root + dir;
 };
-const flags = out("public/pictures/flags/");
 const shapes = out("public/pictures/shapes/");
 const where = {};
 const outlines = {};
 for (const code of COUNTRIES) {
-  copyFileSync(root + `node_modules/flag-icons/flags/4x3/${code}.svg`, flags + `${code}.svg`);
   const o = outline(code);
   if (!o && !CENTERS[code]) console.warn(`No outline: ${code} ${enName(code)}`);
   where[code] = o?.center ?? CENTERS[code];
@@ -153,10 +144,23 @@ function wrongs(code, own) {
   return picked;
 }
 
+/** Its proportions, and its credit when it is not in the public domain. */
+const FLAGS = read("scripts/flags.json");
+/** Two flags claim it: the game takes no side. */
+const DISPUTED = ["af"];
+function flag(code) {
+  const { ratio, file, licence, author } = FLAGS[code];
+  // Commons fills it in with "see below" when the file has no single author.
+  const credit = licence && { licence, url: file, ...(/^see /i.test(author) ? {} : { author }) };
+  // Nepal's is not a rectangle: no frame around it.
+  const bare = code === "np" ? { bare: true } : {};
+  return { src: `/pictures/flags/${code}.png`, kind: "flag", ratio, ...bare, ...(credit && { credit }) };
+}
+
 const question = (code, kind, lvl, wrong) => ({
   level: lvl,
   category: "Géographie",
-  image: { src: `/pictures/${kind}s/${code}.svg`, kind },
+  image: kind === "flag" ? flag(code) : { src: `/pictures/shapes/${code}.svg`, kind },
   fr: {
     text: kind === "flag" ? "Quel est ce drapeau\u00a0?" : "Quel est ce pays\u00a0?",
     answer: article(code, frName(code)),
@@ -172,7 +176,7 @@ const question = (code, kind, lvl, wrong) => ({
 const questions = [];
 for (const code of COUNTRIES) {
   const own = LOOKALIKES.filter((g) => g.includes(code)).flat();
-  questions.push(question(code, "flag", level(code), wrongs(code, own)));
+  if (!DISPUTED.includes(code)) questions.push(question(code, "flag", level(code), wrongs(code, own)));
   if (outlines[code])
     questions.push(question(code, "shape", SHAPE_LEVEL[code] ?? Math.min(5, level(code) + 1), wrongs(code, [])));
 }
