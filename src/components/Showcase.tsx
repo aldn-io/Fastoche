@@ -21,7 +21,7 @@ const ORDER: readonly Level[] = [1, 4, 2, 5, 3];
 
 /** Real questions, one level after another. A level starts over once all of its own are seen. */
 function* samples(questions: readonly Question[]): Generator<Question, never> {
-  const short = questions.filter((q) => q.fr.text.length <= LONGEST);
+  const short = questions.filter((q) => !q.image && q.fr.text.length <= LONGEST);
   const piles = new Map<Level, Question[]>();
   // The page shows FIRST, a level 1, until this starts.
   for (let n = 1; ; n++) {
