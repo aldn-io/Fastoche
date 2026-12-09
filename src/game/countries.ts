@@ -1,0 +1,81 @@
+import { groups, type Trait } from "./common";
+import { type Level, type Picture, type Question, shuffle } from "./rules";
+
+/** A country, as scripts/pictures.mjs writes them. */
+export interface Country {
+  code: string;
+  /** As it reads after « C'était »: « la Norvège ». */
+  fr: string;
+  en: string;
+  /** How well known its flag is. */
+  level: Level;
+  /** Afghanistan's is disputed: none. */
+  flag?: Picture;
+  /** Too small or too scattered: none. */
+  shape?: { src: string; level: Level };
+  /** Flags told apart by a detail. */
+  lookalikes: readonly string[];
+  /** The nearest on the map, the nearest first. */
+  near: readonly string[];
+  traits: readonly string[];
+  also: readonly string[];
+  population?: number;
+  area?: number;
+  gdp?: number;
+  capital?: string;
+}
+
+export interface Countries {
+  traits: Readonly<Record<string, Trait>>;
+  countries: readonly Country[];
+}
+
+/** The nearest are drawn from that many, so that the wrong answers change from a game to the next. */
+const CLOSEST = 5;
+
+/** « Quel est ce drapeau ? », « Quel est ce pays ? »: the lookalikes first, then neighbours. */
+export function pictures({ countries }: Countries): Question[] {
+  const by = new Map(countries.map((c) => [c.code, c]));
+  const wrongs = (c: Country, own: readonly string[]) => {
+    const near = [...shuffle(c.near.slice(0, CLOSEST)), ...c.near.slice(CLOSEST)];
+    return [...new Set([...own, ...near])]
+      .filter((code) => code !== c.code && by.has(code))
+      .slice(0, 3)
+      .map((code) => by.get(code)!);
+  };
+  const ask = (c: Country, picture: Picture, level: Level, wrong: Country[], flag: boolean): Question => ({
+    level,
+    category: flag ? "Drapeaux" : "Pays",
+    image: picture,
+    fr: {
+      text: flag ? "Quel est ce drapeau ?" : "Quel est ce pays ?",
+      answer: c.fr,
+      wrong: wrong.map((w) => w.fr) as [string, ...string[]],
+    },
+    en: {
+      text: flag ? "Whose flag is this?" : "Which country is this?",
+      answer: c.en,
+      wrong: wrong.map((w) => w.en) as [string, ...string[]],
+    },
+  });
+  return countries.flatMap((c) => [
+    ...(c.flag ? [ask(c, c.flag, c.level, wrongs(c, c.lookalikes), true)] : []),
+    ...(c.shape ? [ask(c, { src: c.shape.src, kind: "shape" }, c.shape.level, wrongs(c, []), false)] : []),
+  ]);
+}
+
+/** How many flags « Point commun » shows. */
+export const SHOWN: Record<Level, number> = { 1: 4, 2: 4, 3: 4, 4: 3, 5: 3 };
+
+/** « Point commun »: flags that share a continent, a language, a money, a club. The well known go with the harder. */
+export const inCommon = ({ traits, countries }: Countries): Question[] =>
+  groups(
+    countries.flatMap((c) => (c.flag ? [{ ...c, picture: c.flag }] : [])),
+    traits,
+    {
+      category: "Drapeaux",
+      shown: SHOWN,
+      pool: (c, level) => c.level <= level && c.level >= level - 1,
+      has: (c, trait) => c.traits.includes(trait),
+    },
+  );
