@@ -125,3 +125,9 @@ CI (`.github/workflows/ci.yml`) runs the checks. On pull requests it also builds
 GitHub never reaches the Kubernetes cluster. Next to it, `npm run k8s:follow` runs every minute, sees the new image and rolls it out from `deploy/k8s`. The set-up commands are described at the top of `scripts/k8s.mjs`.
 
 `GET /version` returns the running image, its commit and when it was rolled out. Health checks use it too.
+
+## License
+
+The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE): you can read, use and change it for any non-commercial purpose, but not for commercial use.
+
+The questions, flags and photos that come from other sources keep the terms listed under Credits, and are not covered by it. All other text, and the name and icon, are all rights reserved.
