@@ -37,15 +37,14 @@ export function TopBar({
           </Wet>
         </span>
       </span>
-      <button
-        className="link"
-        type="button"
-        data-flat
-        data-dry={CREME}
-        data-wet={ink}
-        onClick={() => dispatch({ type: "stop" })}
-      >
-        {t.stop}
+      {/* Its underline is a bar of its own: the surface can cut through it like through the word. */}
+      <button className="stop" type="button" onClick={() => dispatch({ type: "stop" })}>
+        <span>
+          <Wet dry={CREME} wet={ink}>
+            {t.stop}
+          </Wet>
+        </span>
+        <span className="bar" aria-hidden data-dry={CREME} data-wet={ink} />
       </button>
       {/* Last, against the edge: it stays put whatever the length of the words. */}
       <button
