@@ -130,4 +130,6 @@ GitHub never reaches the Kubernetes cluster. Next to it, `npm run k8s:follow` ru
 
 The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE): you can read, use and change it for any non-commercial purpose, but not for commercial use.
 
+If you use it, please credit Antonin Laudon ([aldn.io](https://aldn.io)).
+
 The questions, flags and photos that come from other sources keep the terms listed under Credits, and are not covered by it. All other text, and the name and icon, are all rights reserved.
