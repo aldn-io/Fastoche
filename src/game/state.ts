@@ -92,8 +92,12 @@ export const INITIAL: State = {
 export const currentTurn = (s: State) => s.turns[s.turn];
 export const currentPlayer = (s: State) => s.players[s.player];
 export const stake = (s: State) => MODES[s.mode].sips(currentTurn(s).card.level);
-/** Whether succeeding hands sips out. A bid always does: nobody would raise for nothing. A race too. */
-export const gives = (s: State) => MODES[s.mode].gives || ["bid", "first"].includes(currentTurn(s).game);
+/**
+ * Whether succeeding hands sips out. A bid always does: nobody would raise for nothing. A race too.
+ * Alone, there is nobody to hand them to.
+ */
+export const gives = (s: State) =>
+  s.players.length > 1 && (MODES[s.mode].gives || ["bid", "first"].includes(currentTurn(s).game));
 export const isRight = (s: State) => s.picked === RIGHT;
 
 export function canAdd(names: readonly string[], name: string) {

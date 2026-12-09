@@ -40,6 +40,8 @@ export function QuestionScreen({
   const bright = ink === CREME ? CREME : color;
   const sips = stake(state);
   const answered = state.picked !== null;
+  // A country's article goes; a name like « Le Corbusier » keeps it.
+  const countries = question.image && question.image.kind !== "photo";
 
   useMeasure(() => {
     // Once answered, the liquid is already on its way to the next screen.
@@ -86,7 +88,7 @@ export function QuestionScreen({
               style={vars({ "--i": i })}
               onClick={() => giveAnswer(state, dispatch, choice)}
             >
-              {tidy(capitalize(question.image ? bare(choiceText(words, choice)) : choiceText(words, choice)))}
+              {tidy(capitalize(countries ? bare(choiceText(words, choice)) : choiceText(words, choice)))}
             </button>
           ))}
         </div>

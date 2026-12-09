@@ -75,6 +75,10 @@ dialog.closing::backdrop{animation:vanish .15s forwards}
 .cats{display:flex;flex-wrap:wrap;gap:8px}
 .album{margin:22px 0 10px}
 .album:first-child{margin-top:0}
+.cats.off,.games button.off{opacity:.35}
+.games button.off{cursor:default}
+.cats.off button{cursor:default}
+.why{margin-top:8px;font-size:12px;color:#5C6480}
 .cats button{height:46px;padding:0 16px;border:2px solid var(--nuit);border-radius:23px;font-weight:700;transition:background .15s,color .15s}
 .cats button[aria-pressed="true"]{background:var(--pastis)}
 .cats button[aria-pressed="false"]{border-color:#A9AEBB;color:#5C6480;text-decoration:line-through}

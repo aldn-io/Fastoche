@@ -2,7 +2,7 @@
 
 import type { Dispatch, RefObject } from "react";
 import { COPY } from "@/game/copy";
-import { type Deck, type GameId, GAMES } from "@/game/rules";
+import { type Deck, type GameId, GAMES, NEEDS } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { shake } from "@/lib/motion";
 import { GameIcon } from "./GameIcon";
@@ -13,24 +13,33 @@ export function GamesDialog({
   ref,
   games,
   decks,
+  players,
   dispatch,
 }: {
   ref: RefObject<HTMLDialogElement | null>;
   games: readonly GameId[];
   decks: readonly Deck[];
+  /** How many there are: the games that need more stay in sight, greyed. None yet, none greyed. */
+  players: number;
   dispatch: Dispatch<Action>;
 }) {
-  const empty = decks.filter((d) => !d.cards.length).map((d) => COPY.fr.games[d.game].name);
+  const few = (game: GameId) => players > 0 && players < NEEDS[game];
+  const empty = decks
+    .filter((d) => !d.cards.length && !few(d.game))
+    .map((d) => COPY.fr.games[d.game].name);
   return (
     <Sheet ref={ref} id="games" title="Jeux">
       <div className="games">
         {GAMES.map((game) => {
           const { name, rule } = COPY.fr.games[game];
           const on = games.includes(game);
+          const alone = few(game);
           return (
             <button
               key={game}
               type="button"
+              className={alone ? "off" : undefined}
+              disabled={alone}
               aria-pressed={on}
               // The last one stays on.
               onClick={(e) =>
@@ -48,6 +57,7 @@ export function GamesDialog({
           );
         })}
       </div>
+      {GAMES.some(few) && <p className="why">Les jeux grisés demandent plus de joueurs.</p>}
       {empty.length > 0 && <p>Rien à jouer avec ces choix&nbsp;: {empty.join(", ")}.</p>}
     </Sheet>
   );

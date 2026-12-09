@@ -1,6 +1,7 @@
 "use client";
 
 import { type Dispatch, Fragment, type RefObject } from "react";
+import { COPY } from "@/game/copy";
 import { ALBUMS, CATEGORIES, type Category, EVERY, SOURCES } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { plural } from "@/lib/text";
@@ -27,12 +28,28 @@ export function CategoriesDialog({
   const every = (on: boolean) => EVERY.filter((c) => (shown.includes(c) ? on : categories.includes(c)));
   const toggle = (c: Category) =>
     dispatch({ type: "categories", categories: EVERY.filter((x) => categories.includes(x) !== (x === c)) });
-  const buttons = (list: readonly Category[]) =>
-    list.map((c) => (
-      <button key={c} type="button" aria-pressed={categories.includes(c)} onClick={() => toggle(c)}>
-        {c}
-      </button>
-    ));
+  /** A section of the games switched off stays in sight, greyed, with why. */
+  const section = (list: readonly Category[], why: string) => {
+    const off = !shown.includes(list[0]);
+    return (
+      <>
+        <div className={off ? "cats off" : "cats"}>
+          {list.map((c) => (
+            <button
+              key={c}
+              type="button"
+              disabled={off}
+              aria-pressed={categories.includes(c)}
+              onClick={() => toggle(c)}
+            >
+              {c}
+            </button>
+          ))}
+        </div>
+        {off && <p className="why">{why}</p>}
+      </>
+    );
+  };
 
   return (
     <Sheet
@@ -64,11 +81,11 @@ export function CategoriesDialog({
           {shown.includes(ALBUMS[0]) && (
             <>
               {" "}
-              Drapeaux de{" "}
+              Drapeaux et photos de{" "}
               <a href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer">
                 Wikimedia Commons
               </a>
-              , cartes de{" "}
+              , avec l&apos;auteur et la licence de chaque photo sous sa réponse ; cartes de{" "}
               <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">
                 Natural Earth
               </a>{" "}
@@ -78,13 +95,9 @@ export function CategoriesDialog({
         </p>
       }
     >
-      {shown.includes(CATEGORIES[0]) && <div className="cats">{buttons(CATEGORIES)}</div>}
-      {shown.includes(ALBUMS[0]) && (
-        <>
-          <p className="lab album">Images</p>
-          <div className="cats">{buttons(ALBUMS)}</div>
-        </>
-      )}
+      {section(CATEGORIES, `Pour ${COPY.fr.games.quiz.name} et ${COPY.fr.games.first.name}, coupés dans Jeux.`)}
+      <p className="lab album">Images</p>
+      {section(ALBUMS, `Pour ${COPY.fr.games.picture.name}, coupé dans Jeux.`)}
       <p id="catCount" aria-live="polite">
         {available === null
           ? "Les questions arrivent…"

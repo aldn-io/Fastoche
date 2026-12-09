@@ -76,7 +76,8 @@ export function SetupScreen({
   let startLabel = "C'est parti";
   if (!available) startLabel = "Rien à jouer";
   if (loading) startLabel = "Ça arrive…";
-  if (missing > 0) startLabel = `Ajoute ${plural(missing, "joueur")}`;
+  else if (names.length === 1) startLabel = "Jouer en solo";
+  if (missing > 0) startLabel = "Ajoute un joueur";
 
   function add(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -251,7 +252,13 @@ export function SetupScreen({
         dispatch={dispatch}
       />
       <SettingsDialog ref={settingsDialog} />
-      <GamesDialog ref={gamesDialog} games={games} decks={loading ? [] : decks} dispatch={dispatch} />
+      <GamesDialog
+        ref={gamesDialog}
+        games={games}
+        decks={loading ? [] : decks}
+        players={names.length}
+        dispatch={dispatch}
+      />
     </Screen>
   );
 }

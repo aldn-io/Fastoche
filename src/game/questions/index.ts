@@ -18,8 +18,10 @@ const FILES: Record<Topic, () => Promise<{ default: unknown }>> = {
 
 /** All the questions, and the pictures to name: too heavy to come with the page. */
 export async function loadQuestions(): Promise<readonly Question[]> {
-  // Each says its category, one of the albums: Drapeaux, Pays.
-  const images = import("./images.json").then((file) => file.default as unknown as Question[]);
+  // Each says its category, one of the albums: Drapeaux, Pays, Personnalités.
+  const images = Promise.all([import("./images.json"), import("./people.json")]).then((files) =>
+    files.flatMap((file) => file.default as unknown as Question[]),
+  );
   const files = await Promise.all(
     Object.entries(FILES).map(async ([category, load]) => {
       // TypeScript cannot check what is in the JSON: questions.test.ts does.
