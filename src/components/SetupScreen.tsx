@@ -256,7 +256,7 @@ export function SetupScreen({
         ref={gamesDialog}
         games={games}
         decks={loading ? [] : decks}
-        solo={names.length === 1}
+        players={names.length}
         dispatch={dispatch}
       />
     </Screen>

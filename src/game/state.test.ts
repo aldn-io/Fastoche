@@ -268,7 +268,7 @@ test("the categories chosen share a game evenly, however small they are and what
 
 test("alone, only the games one can play alone deal, and nothing is handed out", () => {
   const alone = decks(GAMES, QUESTIONS, THEMES, LEVELS, EVERY, 1);
-  expect(alone.filter((d) => d.cards.length).map((d) => d.game)).toEqual(["quiz", "picture", "seconds"]);
+  expect(alone.filter((d) => d.cards.length).map((d) => d.game)).toEqual(["quiz", "picture"]);
   const s = play(
     INITIAL,
     { type: "add", name: "Alice" },
@@ -277,4 +277,10 @@ test("alone, only the games one can play alone deal, and nothing is handed out",
   );
   // In Balèze, a right answer hands sips out, but there is nobody to hand them to.
   expect(play(s, right, { type: "reveal" }).screen).toBe("win");
+});
+
+test("a race needs three players", () => {
+  const first = (n: number) => decks(["first"], QUESTIONS, THEMES, LEVELS, EVERY, n)[0].cards.length;
+  expect(first(2)).toBe(0);
+  expect(first(3)).toBeGreaterThan(0);
 });
