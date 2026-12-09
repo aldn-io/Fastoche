@@ -155,16 +155,17 @@ dialog::backdrop{display:none}
 .answers button{min-height:60px;padding:8px 20px;border-radius:18px;background:var(--creme);color:var(--nuit);font-size:19px;font-weight:700;line-height:1.2;text-align:left}
 #play.s4 .ask{margin-top:auto;padding-top:36px}
 /* Une image : la place qui reste, entre la question et les réponses. */
-.pic{position:relative;flex:1 1 0;min-height:110px;max-height:240px;margin-top:18px}
-#play.picture .answers{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* La boîte prend toute la place libre ; l'image, 240 px de haut au plus, s'y centre. */
+.pic{position:relative;flex:1 1 0;min-height:110px;margin-top:18px;--h:min(100cqh,240px)}
+#play.picture .answers{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:18px}
 #play.picture .answers button{padding:8px 14px}
 #play.picture #stake{font-size:94px}
-.pic>*{position:absolute;top:0;left:50%;transform:translateX(-50%);height:100%;max-width:100%}
+.pic>*{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);height:var(--h);max-width:100%}
 /* Un liseré crème : un drapeau rouge reste lisible sur un liquide rouge. */
 .pic{container-type:size}
-.pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((100cqh - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
+.pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((var(--h) - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
 /* Le Népal : le liseré suit sa forme. */
-.pic img.bare{width:min(100cqw - 8px,(100cqh - 8px) * var(--r));border:0;border-radius:0;background:none;margin-top:4px;filter:drop-shadow(4px 0 0 var(--creme)) drop-shadow(-4px 0 0 var(--creme)) drop-shadow(0 4px 0 var(--creme)) drop-shadow(0 -4px 0 var(--creme))}
+.pic img.bare{width:min(100cqw - 8px,(var(--h) - 8px) * var(--r));border:0;border-radius:0;background:none;filter:drop-shadow(4px 0 0 var(--creme)) drop-shadow(-4px 0 0 var(--creme)) drop-shadow(0 4px 0 var(--creme)) drop-shadow(0 -4px 0 var(--creme))}
 .pic .outline{aspect-ratio:1;background:currentColor;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}
 #stake{margin-top:clamp(22px,4vh,36px);font:400 130px/.8 var(--display)}
