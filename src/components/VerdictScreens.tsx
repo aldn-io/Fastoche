@@ -2,7 +2,7 @@
 
 import { useLayoutEffect } from "react";
 import { COPY } from "@/game/copy";
-import { CREME, isShared, LEVEL, NUIT } from "@/game/rules";
+import { CREME, isChoice, isShared, LEVEL, NUIT } from "@/game/rules";
 import { currentPlayer, currentTurn, playerAt, stake, type State } from "@/game/state";
 import { sea } from "@/lib/sea";
 import { outcome } from "./outcome";
@@ -24,7 +24,9 @@ interface Props {
 }
 
 export function MissScreen({ state, onNext }: Props) {
-  const { game, card } = currentTurn(state);
+  const turn = currentTurn(state);
+  const { card } = turn;
+  const choice = isChoice(turn);
   const { before, bold, after } = outcome(state);
   const { lang } = state;
   const t = COPY[lang];
@@ -36,11 +38,11 @@ export function MissScreen({ state, onNext }: Props) {
     <Screen id="miss" lang={lang} background={color} style={{ color: ink }}>
       <div className="col">
         <FitTitle>{t.missed(currentPlayer(state).name)}</FitTitle>
-        <p className={game === "quiz" ? "sub" : "sub long"}>
+        <p className={choice ? "sub" : "sub long"}>
           {before}
           <b>{bold}</b>
           {after}
-          {game === "quiz" && <Source question={card} lang={lang} dry={ink} wet={ink} />}
+          {isChoice(turn) && <Source question={turn.card} lang={lang} dry={ink} wet={ink} />}
         </p>
         <div className="mid">
           <span className="big" id="missN">
@@ -63,7 +65,9 @@ export function MissScreen({ state, onNext }: Props) {
 }
 
 export function WinScreen({ state, onNext }: Props) {
-  const { game, card } = currentTurn(state);
+  const turn = currentTurn(state);
+  const { card } = turn;
+  const choice = isChoice(turn);
   const { before, bold, after } = outcome(state);
   const { lang } = state;
   const t = COPY[lang];
@@ -71,13 +75,13 @@ export function WinScreen({ state, onNext }: Props) {
     <Screen id="win" lang={lang}>
       <div className="col">
         <Logo />
-        <p className={game === "quiz" ? "sub" : "sub long"}>
+        <p className={choice ? "sub" : "sub long"}>
           {before}
           <b>{bold}</b>
           {after}
           {"\n"}
           {t.spared(currentPlayer(state).name)}
-          {game === "quiz" && <Source question={card} lang={lang} dry={CREME} wet={CREME} />}
+          {isChoice(turn) && <Source question={turn.card} lang={lang} dry={CREME} wet={CREME} />}
         </p>
         <div className="mid">
           <Glass full={0.02} from={stake(state) / 5} color={LEVEL[card.level].color} height={312} />

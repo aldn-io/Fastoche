@@ -1,4 +1,5 @@
 import { choiceText, COPY, wording } from "@/game/copy";
+import { isChoice } from "@/game/rules";
 import { currentTurn, isRight, type State } from "@/game/state";
 import { capitalize, tidy } from "@/lib/text";
 
@@ -7,7 +8,7 @@ export function outcome(state: State): { before: string; bold: string; after: st
   const t = COPY[state.lang];
   const right = isRight(state);
   const turn = currentTurn(state);
-  if (turn.game === "quiz" || turn.game === "first") {
+  if (isChoice(turn) || turn.game === "first") {
     const words = wording(turn.card, state.lang);
     return {
       before: right ? t.itWasIndeed : t.itWas,

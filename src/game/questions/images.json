@@ -1,0 +1,9300 @@
+[
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/af.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Afghanistan",
+      "wrong": [
+        "le Pakistan",
+        "le Tadjikistan",
+        "le Turkménistan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Afghanistan",
+      "wrong": [
+        "Pakistan",
+        "Tajikistan",
+        "Turkmenistan"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/al.png",
+      "kind": "flag",
+      "ratio": 1.4
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Albanie",
+      "wrong": [
+        "la Macédoine du Nord",
+        "le Monténégro",
+        "la Grèce"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Albania",
+      "wrong": [
+        "North Macedonia",
+        "Montenegro",
+        "Greece"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/al.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Albanie",
+      "wrong": [
+        "la Macédoine du Nord",
+        "le Monténégro",
+        "la Grèce"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Albania",
+      "wrong": [
+        "North Macedonia",
+        "Montenegro",
+        "Greece"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/dz.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Algérie",
+      "wrong": [
+        "la Tunisie",
+        "le Maroc",
+        "le Mali"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Algeria",
+      "wrong": [
+        "Tunisia",
+        "Morocco",
+        "Mali"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/dz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Algérie",
+      "wrong": [
+        "la Tunisie",
+        "le Maroc",
+        "le Mali"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Algeria",
+      "wrong": [
+        "Tunisia",
+        "Morocco",
+        "Mali"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ad.png",
+      "kind": "flag",
+      "ratio": 1.429
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Andorre",
+      "wrong": [
+        "le Tchad",
+        "la Roumanie",
+        "la Moldavie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Andorra",
+      "wrong": [
+        "Chad",
+        "Romania",
+        "Moldova"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ao.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Angola",
+      "wrong": [
+        "la Namibie",
+        "la Zambie",
+        "la RD Congo"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Angola",
+      "wrong": [
+        "Namibia",
+        "Zambia",
+        "the DR Congo"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ao.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Angola",
+      "wrong": [
+        "la Namibie",
+        "la Zambie",
+        "la RD Congo"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Angola",
+      "wrong": [
+        "Namibia",
+        "Zambia",
+        "the DR Congo"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ag.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Antigua-et-Barbuda",
+      "wrong": [
+        "Saint-Christophe-et-Niévès",
+        "la Dominique",
+        "Sainte-Lucie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Antigua and Barbuda",
+      "wrong": [
+        "Saint Kitts and Nevis",
+        "Dominica",
+        "Saint Lucia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ar.png",
+      "kind": "flag",
+      "ratio": 1.6
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Argentine",
+      "wrong": [
+        "l'Uruguay",
+        "la Grèce",
+        "le Chili"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Argentina",
+      "wrong": [
+        "Uruguay",
+        "Greece",
+        "Chile"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ar.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Argentine",
+      "wrong": [
+        "le Chili",
+        "l'Uruguay",
+        "le Paraguay"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Argentina",
+      "wrong": [
+        "Chile",
+        "Uruguay",
+        "Paraguay"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/am.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Arménie",
+      "wrong": [
+        "l'Azerbaïdjan",
+        "la Géorgie",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Armenia",
+      "wrong": [
+        "Azerbaijan",
+        "Georgia",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/am.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Arménie",
+      "wrong": [
+        "l'Azerbaïdjan",
+        "la Géorgie",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Armenia",
+      "wrong": [
+        "Azerbaijan",
+        "Georgia",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/au.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Australie",
+      "wrong": [
+        "la Nouvelle-Zélande",
+        "le Timor oriental",
+        "la Papouasie-Nouvelle-Guinée"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Australia",
+      "wrong": [
+        "New Zealand",
+        "East Timor",
+        "Papua New Guinea"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/au.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Australie",
+      "wrong": [
+        "le Timor oriental",
+        "la Papouasie-Nouvelle-Guinée",
+        "l'Indonésie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Australia",
+      "wrong": [
+        "East Timor",
+        "Papua New Guinea",
+        "Indonesia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/at.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Autriche",
+      "wrong": [
+        "la Lettonie",
+        "le Liban",
+        "la Slovénie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Austria",
+      "wrong": [
+        "Latvia",
+        "Lebanon",
+        "Slovenia"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/at.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Autriche",
+      "wrong": [
+        "la Slovénie",
+        "la Tchéquie",
+        "la Croatie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Austria",
+      "wrong": [
+        "Slovenia",
+        "Czech Republic",
+        "Croatia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/az.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Azerbaïdjan",
+      "wrong": [
+        "l'Arménie",
+        "la Géorgie",
+        "l'Irak"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Azerbaijan",
+      "wrong": [
+        "Armenia",
+        "Georgia",
+        "Iraq"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/az.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Azerbaïdjan",
+      "wrong": [
+        "l'Arménie",
+        "la Géorgie",
+        "l'Irak"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Azerbaijan",
+      "wrong": [
+        "Armenia",
+        "Georgia",
+        "Iraq"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bs.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Bahamas",
+      "wrong": [
+        "Cuba",
+        "la Jamaïque",
+        "Haïti"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Bahamas",
+      "wrong": [
+        "Cuba",
+        "Jamaica",
+        "Haiti"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bh.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Bahreïn",
+      "wrong": [
+        "le Qatar",
+        "les Émirats arabes unis",
+        "le Koweït"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Bahrain",
+      "wrong": [
+        "Qatar",
+        "the United Arab Emirates",
+        "Kuwait"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bd.png",
+      "kind": "flag",
+      "ratio": 1.668
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Bangladesh",
+      "wrong": [
+        "le Japon",
+        "les Palaos",
+        "le Bhoutan"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Bangladesh",
+      "wrong": [
+        "Japan",
+        "Palau",
+        "Bhutan"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bd.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Bangladesh",
+      "wrong": [
+        "le Bhoutan",
+        "la Birmanie",
+        "le Népal"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Bangladesh",
+      "wrong": [
+        "Bhutan",
+        "Myanmar",
+        "Nepal"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bb.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Barbade",
+      "wrong": [
+        "Sainte-Lucie",
+        "Saint-Vincent-et-les Grenadines",
+        "la Grenade"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Barbados",
+      "wrong": [
+        "Saint Lucia",
+        "Saint Vincent and the Grenadines",
+        "Grenada"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/by.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Biélorussie",
+      "wrong": [
+        "la Lituanie",
+        "la Lettonie",
+        "l'Ukraine"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Belarus",
+      "wrong": [
+        "Lithuania",
+        "Latvia",
+        "Ukraine"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/by.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Biélorussie",
+      "wrong": [
+        "la Lituanie",
+        "la Lettonie",
+        "l'Ukraine"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Belarus",
+      "wrong": [
+        "Lithuania",
+        "Latvia",
+        "Ukraine"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/be.png",
+      "kind": "flag",
+      "ratio": 1.154
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Belgique",
+      "wrong": [
+        "l'Allemagne",
+        "le Luxembourg",
+        "les Pays-Bas"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Belgium",
+      "wrong": [
+        "Germany",
+        "Luxembourg",
+        "the Netherlands"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/be.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Belgique",
+      "wrong": [
+        "le Luxembourg",
+        "les Pays-Bas",
+        "l'Allemagne"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Belgium",
+      "wrong": [
+        "Luxembourg",
+        "the Netherlands",
+        "Germany"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bz.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Belize",
+      "wrong": [
+        "le Guatemala",
+        "le Honduras",
+        "le Salvador"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Belize",
+      "wrong": [
+        "Guatemala",
+        "Honduras",
+        "El Salvador"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Belize",
+      "wrong": [
+        "le Guatemala",
+        "le Honduras",
+        "le Salvador"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Belize",
+      "wrong": [
+        "Guatemala",
+        "Honduras",
+        "El Salvador"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bj.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Bénin",
+      "wrong": [
+        "le Togo",
+        "le Ghana",
+        "le Burkina Faso"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Benin",
+      "wrong": [
+        "Togo",
+        "Ghana",
+        "Burkina Faso"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bj.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Bénin",
+      "wrong": [
+        "le Togo",
+        "le Ghana",
+        "le Burkina Faso"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Benin",
+      "wrong": [
+        "Togo",
+        "Ghana",
+        "Burkina Faso"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bt.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Bhoutan",
+      "wrong": [
+        "le Bangladesh",
+        "le Népal",
+        "la Birmanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Bhutan",
+      "wrong": [
+        "Bangladesh",
+        "Nepal",
+        "Myanmar"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bt.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Bhoutan",
+      "wrong": [
+        "le Bangladesh",
+        "le Népal",
+        "la Birmanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Bhutan",
+      "wrong": [
+        "Bangladesh",
+        "Nepal",
+        "Myanmar"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bo.png",
+      "kind": "flag",
+      "ratio": 1.467
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Bolivie",
+      "wrong": [
+        "le Ghana",
+        "la Lituanie",
+        "l'Éthiopie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Bolivia",
+      "wrong": [
+        "Ghana",
+        "Lithuania",
+        "Ethiopia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bo.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Bolivie",
+      "wrong": [
+        "le Paraguay",
+        "le Pérou",
+        "le Brésil"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Bolivia",
+      "wrong": [
+        "Paraguay",
+        "Peru",
+        "Brazil"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ba.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Bosnie-Herzégovine",
+      "wrong": [
+        "la Croatie",
+        "le Monténégro",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Bosnia and Herzegovina",
+      "wrong": [
+        "Croatia",
+        "Montenegro",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ba.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Bosnie-Herzégovine",
+      "wrong": [
+        "la Croatie",
+        "le Monténégro",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Bosnia and Herzegovina",
+      "wrong": [
+        "Croatia",
+        "Montenegro",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bw.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Botswana",
+      "wrong": [
+        "la Namibie",
+        "le Zimbabwe",
+        "l'Afrique du Sud"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Botswana",
+      "wrong": [
+        "Namibia",
+        "Zimbabwe",
+        "South Africa"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bw.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Botswana",
+      "wrong": [
+        "la Namibie",
+        "le Zimbabwe",
+        "l'Afrique du Sud"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Botswana",
+      "wrong": [
+        "Namibia",
+        "Zimbabwe",
+        "South Africa"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/br.png",
+      "kind": "flag",
+      "ratio": 1.429
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Brésil",
+      "wrong": [
+        "la Bolivie",
+        "le Paraguay",
+        "le Suriname"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Brazil",
+      "wrong": [
+        "Bolivia",
+        "Paraguay",
+        "Suriname"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/br.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Brésil",
+      "wrong": [
+        "la Bolivie",
+        "le Paraguay",
+        "le Suriname"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Brazil",
+      "wrong": [
+        "Bolivia",
+        "Paraguay",
+        "Suriname"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bn.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Brunei",
+      "wrong": [
+        "la Malaisie",
+        "l'Indonésie",
+        "les Philippines"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Brunei",
+      "wrong": [
+        "Malaysia",
+        "Indonesia",
+        "the Philippines"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bg.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Bulgarie",
+      "wrong": [
+        "la Hongrie",
+        "l'Italie",
+        "l'Iran"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Bulgaria",
+      "wrong": [
+        "Hungary",
+        "Italy",
+        "Iran"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Bulgarie",
+      "wrong": [
+        "la Macédoine du Nord",
+        "la Roumanie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Bulgaria",
+      "wrong": [
+        "North Macedonia",
+        "Romania",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bf.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Burkina Faso",
+      "wrong": [
+        "le Ghana",
+        "le Togo",
+        "le Bénin"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Burkina Faso",
+      "wrong": [
+        "Ghana",
+        "Togo",
+        "Benin"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bf.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Burkina Faso",
+      "wrong": [
+        "le Ghana",
+        "le Togo",
+        "le Bénin"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Burkina Faso",
+      "wrong": [
+        "Ghana",
+        "Togo",
+        "Benin"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/bi.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Burundi",
+      "wrong": [
+        "le Rwanda",
+        "l'Ouganda",
+        "la Tanzanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Burundi",
+      "wrong": [
+        "Rwanda",
+        "Uganda",
+        "Tanzania"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/bi.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Burundi",
+      "wrong": [
+        "le Rwanda",
+        "l'Ouganda",
+        "la Tanzanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Burundi",
+      "wrong": [
+        "Rwanda",
+        "Uganda",
+        "Tanzania"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cv.png",
+      "kind": "flag",
+      "ratio": 1.7
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Cap-Vert",
+      "wrong": [
+        "la Gambie",
+        "le Sénégal",
+        "la Guinée-Bissau"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Cape Verde",
+      "wrong": [
+        "the Gambia",
+        "Senegal",
+        "Guinea-Bissau"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kh.png",
+      "kind": "flag",
+      "ratio": 1.563
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Cambodge",
+      "wrong": [
+        "le Vietnam",
+        "la Thaïlande",
+        "le Laos"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Cambodia",
+      "wrong": [
+        "Vietnam",
+        "Thailand",
+        "Laos"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/kh.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Cambodge",
+      "wrong": [
+        "le Vietnam",
+        "la Thaïlande",
+        "le Laos"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Cambodia",
+      "wrong": [
+        "Vietnam",
+        "Thailand",
+        "Laos"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cm.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Cameroun",
+      "wrong": [
+        "le Sénégal",
+        "le Mali",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Cameroon",
+      "wrong": [
+        "Senegal",
+        "Mali",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cm.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Cameroun",
+      "wrong": [
+        "la Guinée équatoriale",
+        "le Nigeria",
+        "le Gabon"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Cameroon",
+      "wrong": [
+        "Equatorial Guinea",
+        "Nigeria",
+        "Gabon"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ca.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Canada",
+      "wrong": [
+        "les États-Unis",
+        "l'Islande",
+        "le Mexique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Canada",
+      "wrong": [
+        "the United States",
+        "Iceland",
+        "Mexico"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ca.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Canada",
+      "wrong": [
+        "les États-Unis",
+        "l'Islande",
+        "le Mexique"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Canada",
+      "wrong": [
+        "the United States",
+        "Iceland",
+        "Mexico"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cf.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la République centrafricaine",
+      "wrong": [
+        "le Cameroun",
+        "le Tchad",
+        "le Congo"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Central African Republic",
+      "wrong": [
+        "Cameroon",
+        "Chad",
+        "the Congo"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cf.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la République centrafricaine",
+      "wrong": [
+        "le Cameroun",
+        "le Tchad",
+        "le Congo"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the Central African Republic",
+      "wrong": [
+        "Cameroon",
+        "Chad",
+        "the Congo"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/td.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Tchad",
+      "wrong": [
+        "la Roumanie",
+        "l'Andorre",
+        "la Moldavie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Chad",
+      "wrong": [
+        "Romania",
+        "Andorra",
+        "Moldova"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/td.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Tchad",
+      "wrong": [
+        "la République centrafricaine",
+        "le Niger",
+        "le Soudan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Chad",
+      "wrong": [
+        "the Central African Republic",
+        "Niger",
+        "Sudan"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cl.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Chili",
+      "wrong": [
+        "la Tchéquie",
+        "Cuba",
+        "l'Argentine"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Chile",
+      "wrong": [
+        "Czech Republic",
+        "Cuba",
+        "Argentina"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cl.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Chili",
+      "wrong": [
+        "l'Argentine",
+        "l'Uruguay",
+        "le Paraguay"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Chile",
+      "wrong": [
+        "Argentina",
+        "Uruguay",
+        "Paraguay"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cn.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Chine",
+      "wrong": [
+        "la Mongolie",
+        "le Bhoutan",
+        "la Birmanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "China",
+      "wrong": [
+        "Mongolia",
+        "Bhutan",
+        "Myanmar"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Chine",
+      "wrong": [
+        "la Mongolie",
+        "le Bhoutan",
+        "la Birmanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "China",
+      "wrong": [
+        "Mongolia",
+        "Bhutan",
+        "Myanmar"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/co.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Colombie",
+      "wrong": [
+        "l'Équateur",
+        "le Venezuela",
+        "le Panama"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Colombia",
+      "wrong": [
+        "Ecuador",
+        "Venezuela",
+        "Panama"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/co.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Colombie",
+      "wrong": [
+        "l'Équateur",
+        "le Venezuela",
+        "le Panama"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Colombia",
+      "wrong": [
+        "Ecuador",
+        "Venezuela",
+        "Panama"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/km.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Comores",
+      "wrong": [
+        "Madagascar",
+        "le Malawi",
+        "le Mozambique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Comoros",
+      "wrong": [
+        "Madagascar",
+        "Malawi",
+        "Mozambique"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cg.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Congo",
+      "wrong": [
+        "le Gabon",
+        "la Guinée équatoriale",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Congo",
+      "wrong": [
+        "Gabon",
+        "Equatorial Guinea",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Congo",
+      "wrong": [
+        "le Gabon",
+        "la Guinée équatoriale",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the Congo",
+      "wrong": [
+        "Gabon",
+        "Equatorial Guinea",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cd.png",
+      "kind": "flag",
+      "ratio": 1.333
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la RD Congo",
+      "wrong": [
+        "le Burundi",
+        "le Rwanda",
+        "le Congo"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the DR Congo",
+      "wrong": [
+        "Burundi",
+        "Rwanda",
+        "the Congo"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cd.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la RD Congo",
+      "wrong": [
+        "le Burundi",
+        "le Rwanda",
+        "le Congo"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the DR Congo",
+      "wrong": [
+        "Burundi",
+        "Rwanda",
+        "the Congo"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cr.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Costa Rica",
+      "wrong": [
+        "la Thaïlande",
+        "le Nicaragua",
+        "le Panama"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Costa Rica",
+      "wrong": [
+        "Thailand",
+        "Nicaragua",
+        "Panama"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Costa Rica",
+      "wrong": [
+        "le Nicaragua",
+        "le Panama",
+        "le Honduras"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Costa Rica",
+      "wrong": [
+        "Nicaragua",
+        "Panama",
+        "Honduras"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ci.png",
+      "kind": "flag",
+      "ratio": 1.501
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Côte d'Ivoire",
+      "wrong": [
+        "l'Irlande",
+        "l'Italie",
+        "le Liberia"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Ivory Coast",
+      "wrong": [
+        "Ireland",
+        "Italy",
+        "Liberia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ci.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Côte d'Ivoire",
+      "wrong": [
+        "le Liberia",
+        "le Ghana",
+        "le Burkina Faso"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Ivory Coast",
+      "wrong": [
+        "Liberia",
+        "Ghana",
+        "Burkina Faso"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/hr.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Croatie",
+      "wrong": [
+        "la Slovénie",
+        "la Slovaquie",
+        "la Russie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Croatia",
+      "wrong": [
+        "Slovenia",
+        "Slovakia",
+        "Russia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/hr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Croatie",
+      "wrong": [
+        "la Bosnie-Herzégovine",
+        "la Slovénie",
+        "la Hongrie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Croatia",
+      "wrong": [
+        "Bosnia and Herzegovina",
+        "Slovenia",
+        "Hungary"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cu.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Cuba",
+      "wrong": [
+        "le Chili",
+        "la Tchéquie",
+        "les Bahamas"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Cuba",
+      "wrong": [
+        "Chile",
+        "Czech Republic",
+        "the Bahamas"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cu.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "Cuba",
+      "wrong": [
+        "les Bahamas",
+        "la Jamaïque",
+        "Haïti"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Cuba",
+      "wrong": [
+        "the Bahamas",
+        "Jamaica",
+        "Haiti"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cy.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Chypre",
+      "wrong": [
+        "le Liban",
+        "Israël",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Cyprus",
+      "wrong": [
+        "Lebanon",
+        "Israel",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/cz.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Tchéquie",
+      "wrong": [
+        "le Chili",
+        "Cuba",
+        "l'Autriche"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Czech Republic",
+      "wrong": [
+        "Chile",
+        "Cuba",
+        "Austria"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/cz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Tchéquie",
+      "wrong": [
+        "l'Autriche",
+        "la Slovaquie",
+        "l'Allemagne"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Czech Republic",
+      "wrong": [
+        "Austria",
+        "Slovakia",
+        "Germany"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/dk.png",
+      "kind": "flag",
+      "ratio": 1.323
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Danemark",
+      "wrong": [
+        "la Norvège",
+        "l'Islande",
+        "la Finlande"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Denmark",
+      "wrong": [
+        "Norway",
+        "Iceland",
+        "Finland"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/dk.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Danemark",
+      "wrong": [
+        "les Pays-Bas",
+        "l'Allemagne",
+        "la Belgique"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Denmark",
+      "wrong": [
+        "the Netherlands",
+        "Germany",
+        "Belgium"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/dj.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Djibouti",
+      "wrong": [
+        "l'Éthiopie",
+        "l'Érythrée",
+        "le Yémen"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Djibouti",
+      "wrong": [
+        "Ethiopia",
+        "Eritrea",
+        "Yemen"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/dj.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "Djibouti",
+      "wrong": [
+        "l'Éthiopie",
+        "l'Érythrée",
+        "le Yémen"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Djibouti",
+      "wrong": [
+        "Ethiopia",
+        "Eritrea",
+        "Yemen"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/dm.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Dominique",
+      "wrong": [
+        "Sainte-Lucie",
+        "Antigua-et-Barbuda",
+        "Saint-Vincent-et-les Grenadines"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Dominica",
+      "wrong": [
+        "Saint Lucia",
+        "Antigua and Barbuda",
+        "Saint Vincent and the Grenadines"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/do.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la République dominicaine",
+      "wrong": [
+        "Haïti",
+        "la Jamaïque",
+        "Saint-Christophe-et-Niévès"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Dominican Republic",
+      "wrong": [
+        "Haiti",
+        "Jamaica",
+        "Saint Kitts and Nevis"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/do.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la République dominicaine",
+      "wrong": [
+        "Haïti",
+        "la Jamaïque",
+        "Saint-Christophe-et-Niévès"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the Dominican Republic",
+      "wrong": [
+        "Haiti",
+        "Jamaica",
+        "Saint Kitts and Nevis"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ec.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Équateur",
+      "wrong": [
+        "la Colombie",
+        "le Venezuela",
+        "le Pérou"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Ecuador",
+      "wrong": [
+        "Colombia",
+        "Venezuela",
+        "Peru"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ec.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Équateur",
+      "wrong": [
+        "la Colombie",
+        "le Pérou",
+        "le Panama"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Ecuador",
+      "wrong": [
+        "Colombia",
+        "Peru",
+        "Panama"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/eg.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Égypte",
+      "wrong": [
+        "le Yémen",
+        "la Syrie",
+        "l'Irak"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Egypt",
+      "wrong": [
+        "Yemen",
+        "Syria",
+        "Iraq"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/eg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Égypte",
+      "wrong": [
+        "Israël",
+        "la Jordanie",
+        "Chypre"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Egypt",
+      "wrong": [
+        "Israel",
+        "Jordan",
+        "Cyprus"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sv.png",
+      "kind": "flag",
+      "ratio": 1.772
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Salvador",
+      "wrong": [
+        "le Nicaragua",
+        "le Honduras",
+        "le Guatemala"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "El Salvador",
+      "wrong": [
+        "Nicaragua",
+        "Honduras",
+        "Guatemala"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sv.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Salvador",
+      "wrong": [
+        "le Guatemala",
+        "le Honduras",
+        "le Belize"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "El Salvador",
+      "wrong": [
+        "Guatemala",
+        "Honduras",
+        "Belize"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gq.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Guinée équatoriale",
+      "wrong": [
+        "le Gabon",
+        "Sao Tomé-et-Principe",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Equatorial Guinea",
+      "wrong": [
+        "Gabon",
+        "São Tomé and Príncipe",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gq.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Guinée équatoriale",
+      "wrong": [
+        "le Gabon",
+        "Sao Tomé-et-Principe",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Equatorial Guinea",
+      "wrong": [
+        "Gabon",
+        "São Tomé and Príncipe",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/er.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Érythrée",
+      "wrong": [
+        "Djibouti",
+        "l'Éthiopie",
+        "le Yémen"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Eritrea",
+      "wrong": [
+        "Djibouti",
+        "Ethiopia",
+        "Yemen"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/er.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Érythrée",
+      "wrong": [
+        "Djibouti",
+        "l'Éthiopie",
+        "le Yémen"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Eritrea",
+      "wrong": [
+        "Djibouti",
+        "Ethiopia",
+        "Yemen"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ee.png",
+      "kind": "flag",
+      "ratio": 1.571
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Estonie",
+      "wrong": [
+        "la Lettonie",
+        "la Lituanie",
+        "la Biélorussie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Estonia",
+      "wrong": [
+        "Latvia",
+        "Lithuania",
+        "Belarus"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ee.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Estonie",
+      "wrong": [
+        "la Lettonie",
+        "la Lituanie",
+        "la Biélorussie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Estonia",
+      "wrong": [
+        "Latvia",
+        "Lithuania",
+        "Belarus"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sz.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Eswatini",
+      "wrong": [
+        "le Lesotho",
+        "l'Afrique du Sud",
+        "le Zimbabwe"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Eswatini",
+      "wrong": [
+        "Lesotho",
+        "South Africa",
+        "Zimbabwe"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Eswatini",
+      "wrong": [
+        "le Lesotho",
+        "l'Afrique du Sud",
+        "le Zimbabwe"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Eswatini",
+      "wrong": [
+        "Lesotho",
+        "South Africa",
+        "Zimbabwe"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/et.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Éthiopie",
+      "wrong": [
+        "la Bolivie",
+        "le Ghana",
+        "la Lituanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Ethiopia",
+      "wrong": [
+        "Bolivia",
+        "Ghana",
+        "Lithuania"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/et.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Éthiopie",
+      "wrong": [
+        "Djibouti",
+        "l'Érythrée",
+        "la Somalie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Ethiopia",
+      "wrong": [
+        "Djibouti",
+        "Eritrea",
+        "Somalia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/fj.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Fidji",
+      "wrong": [
+        "les Tonga",
+        "Tuvalu",
+        "les Samoa"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Fiji",
+      "wrong": [
+        "Tonga",
+        "Tuvalu",
+        "Samoa"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/fi.png",
+      "kind": "flag",
+      "ratio": 1.636
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Finlande",
+      "wrong": [
+        "la Norvège",
+        "l'Islande",
+        "le Danemark"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Finland",
+      "wrong": [
+        "Norway",
+        "Iceland",
+        "Denmark"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/fi.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Finlande",
+      "wrong": [
+        "la Suède",
+        "l'Estonie",
+        "la Norvège"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Finland",
+      "wrong": [
+        "Sweden",
+        "Estonia",
+        "Norway"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/fr.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la France",
+      "wrong": [
+        "les Pays-Bas",
+        "le Luxembourg",
+        "la Russie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "France",
+      "wrong": [
+        "the Netherlands",
+        "Luxembourg",
+        "Russia"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/fr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la France",
+      "wrong": [
+        "la Suisse",
+        "le Luxembourg",
+        "l'Andorre"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "France",
+      "wrong": [
+        "Switzerland",
+        "Luxembourg",
+        "Andorra"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ga.png",
+      "kind": "flag",
+      "ratio": 1.333
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Gabon",
+      "wrong": [
+        "la Lituanie",
+        "le Rwanda",
+        "la Guinée équatoriale"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Gabon",
+      "wrong": [
+        "Lithuania",
+        "Rwanda",
+        "Equatorial Guinea"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ga.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Gabon",
+      "wrong": [
+        "la Guinée équatoriale",
+        "le Congo",
+        "Sao Tomé-et-Principe"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Gabon",
+      "wrong": [
+        "Equatorial Guinea",
+        "the Congo",
+        "São Tomé and Príncipe"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gm.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Gambie",
+      "wrong": [
+        "le Sénégal",
+        "la Guinée-Bissau",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Gambia",
+      "wrong": [
+        "Senegal",
+        "Guinea-Bissau",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gm.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Gambie",
+      "wrong": [
+        "le Sénégal",
+        "la Guinée-Bissau",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the Gambia",
+      "wrong": [
+        "Senegal",
+        "Guinea-Bissau",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ge.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Géorgie",
+      "wrong": [
+        "l'Arménie",
+        "l'Azerbaïdjan",
+        "la Turquie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Georgia",
+      "wrong": [
+        "Armenia",
+        "Azerbaijan",
+        "Turkey"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ge.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Géorgie",
+      "wrong": [
+        "l'Arménie",
+        "l'Azerbaïdjan",
+        "la Turquie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Georgia",
+      "wrong": [
+        "Armenia",
+        "Azerbaijan",
+        "Turkey"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/de.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Allemagne",
+      "wrong": [
+        "la Belgique",
+        "le Luxembourg",
+        "les Pays-Bas"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Germany",
+      "wrong": [
+        "Belgium",
+        "Luxembourg",
+        "the Netherlands"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/de.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Allemagne",
+      "wrong": [
+        "le Luxembourg",
+        "les Pays-Bas",
+        "la Tchéquie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Germany",
+      "wrong": [
+        "Luxembourg",
+        "the Netherlands",
+        "Czech Republic"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gh.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Ghana",
+      "wrong": [
+        "la Bolivie",
+        "la Lituanie",
+        "l'Éthiopie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Ghana",
+      "wrong": [
+        "Bolivia",
+        "Lithuania",
+        "Ethiopia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gh.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Ghana",
+      "wrong": [
+        "le Togo",
+        "le Bénin",
+        "la Côte d'Ivoire"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Ghana",
+      "wrong": [
+        "Togo",
+        "Benin",
+        "Ivory Coast"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gr.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Grèce",
+      "wrong": [
+        "l'Argentine",
+        "l'Uruguay",
+        "la Macédoine du Nord"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Greece",
+      "wrong": [
+        "Argentina",
+        "Uruguay",
+        "North Macedonia"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Grèce",
+      "wrong": [
+        "la Macédoine du Nord",
+        "l'Albanie",
+        "la Bulgarie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Greece",
+      "wrong": [
+        "North Macedonia",
+        "Albania",
+        "Bulgaria"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gd.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Grenade",
+      "wrong": [
+        "Saint-Vincent-et-les Grenadines",
+        "Trinité-et-Tobago",
+        "Sainte-Lucie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Grenada",
+      "wrong": [
+        "Saint Vincent and the Grenadines",
+        "Trinidad and Tobago",
+        "Saint Lucia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gt.png",
+      "kind": "flag",
+      "ratio": 1.6
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Guatemala",
+      "wrong": [
+        "le Salvador",
+        "le Nicaragua",
+        "le Honduras"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Guatemala",
+      "wrong": [
+        "El Salvador",
+        "Nicaragua",
+        "Honduras"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gt.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Guatemala",
+      "wrong": [
+        "le Belize",
+        "le Salvador",
+        "le Honduras"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Guatemala",
+      "wrong": [
+        "Belize",
+        "El Salvador",
+        "Honduras"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gn.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Guinée",
+      "wrong": [
+        "le Sénégal",
+        "le Mali",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Guinea",
+      "wrong": [
+        "Senegal",
+        "Mali",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Guinée",
+      "wrong": [
+        "la Sierra Leone",
+        "la Guinée-Bissau",
+        "le Liberia"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Guinea",
+      "wrong": [
+        "Sierra Leone",
+        "Guinea-Bissau",
+        "Liberia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gw.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Guinée-Bissau",
+      "wrong": [
+        "la Gambie",
+        "le Sénégal",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Guinea-Bissau",
+      "wrong": [
+        "the Gambia",
+        "Senegal",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gw.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Guinée-Bissau",
+      "wrong": [
+        "la Gambie",
+        "le Sénégal",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Guinea-Bissau",
+      "wrong": [
+        "the Gambia",
+        "Senegal",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gy.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Guyana",
+      "wrong": [
+        "le Suriname",
+        "Trinité-et-Tobago",
+        "le Venezuela"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Guyana",
+      "wrong": [
+        "Suriname",
+        "Trinidad and Tobago",
+        "Venezuela"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gy.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Guyana",
+      "wrong": [
+        "le Suriname",
+        "Trinité-et-Tobago",
+        "le Venezuela"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Guyana",
+      "wrong": [
+        "Suriname",
+        "Trinidad and Tobago",
+        "Venezuela"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ht.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Haïti",
+      "wrong": [
+        "le Liechtenstein",
+        "la République dominicaine",
+        "la Jamaïque"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Haiti",
+      "wrong": [
+        "Liechtenstein",
+        "the Dominican Republic",
+        "Jamaica"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ht.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "Haïti",
+      "wrong": [
+        "la République dominicaine",
+        "la Jamaïque",
+        "les Bahamas"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Haiti",
+      "wrong": [
+        "the Dominican Republic",
+        "Jamaica",
+        "the Bahamas"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/hn.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Honduras",
+      "wrong": [
+        "le Salvador",
+        "le Nicaragua",
+        "le Guatemala"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Honduras",
+      "wrong": [
+        "El Salvador",
+        "Nicaragua",
+        "Guatemala"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/hn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Honduras",
+      "wrong": [
+        "le Salvador",
+        "le Nicaragua",
+        "le Belize"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Honduras",
+      "wrong": [
+        "El Salvador",
+        "Nicaragua",
+        "Belize"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/hu.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Hongrie",
+      "wrong": [
+        "l'Italie",
+        "la Bulgarie",
+        "l'Iran"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Hungary",
+      "wrong": [
+        "Italy",
+        "Bulgaria",
+        "Iran"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/hu.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Hongrie",
+      "wrong": [
+        "la Slovaquie",
+        "la Croatie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Hungary",
+      "wrong": [
+        "Slovakia",
+        "Croatia",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/is.png",
+      "kind": "flag",
+      "ratio": 1.389
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Islande",
+      "wrong": [
+        "la Norvège",
+        "le Danemark",
+        "la Finlande"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Iceland",
+      "wrong": [
+        "Norway",
+        "Denmark",
+        "Finland"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/is.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Islande",
+      "wrong": [
+        "l'Irlande",
+        "la Norvège",
+        "le Royaume-Uni"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Iceland",
+      "wrong": [
+        "Ireland",
+        "Norway",
+        "the United Kingdom"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/in.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Inde",
+      "wrong": [
+        "le Niger",
+        "l'Irlande",
+        "le Népal"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "India",
+      "wrong": [
+        "Niger",
+        "Ireland",
+        "Nepal"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/in.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Inde",
+      "wrong": [
+        "le Népal",
+        "le Bangladesh",
+        "le Bhoutan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "India",
+      "wrong": [
+        "Nepal",
+        "Bangladesh",
+        "Bhutan"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/id.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Indonésie",
+      "wrong": [
+        "Monaco",
+        "la Pologne",
+        "Singapour"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Indonesia",
+      "wrong": [
+        "Monaco",
+        "Poland",
+        "Singapore"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/id.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Indonésie",
+      "wrong": [
+        "la Malaisie",
+        "le Brunei",
+        "le Timor oriental"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Indonesia",
+      "wrong": [
+        "Malaysia",
+        "Brunei",
+        "East Timor"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ir.png",
+      "kind": "flag",
+      "ratio": 1.75
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Iran",
+      "wrong": [
+        "la Hongrie",
+        "l'Italie",
+        "la Bulgarie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Iran",
+      "wrong": [
+        "Hungary",
+        "Italy",
+        "Bulgaria"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ir.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Iran",
+      "wrong": [
+        "le Koweït",
+        "Bahreïn",
+        "le Turkménistan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Iran",
+      "wrong": [
+        "Kuwait",
+        "Bahrain",
+        "Turkmenistan"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/iq.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Irak",
+      "wrong": [
+        "le Yémen",
+        "l'Égypte",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Iraq",
+      "wrong": [
+        "Yemen",
+        "Egypt",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/iq.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Irak",
+      "wrong": [
+        "la Syrie",
+        "le Koweït",
+        "la Jordanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Iraq",
+      "wrong": [
+        "Syria",
+        "Kuwait",
+        "Jordan"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ie.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Irlande",
+      "wrong": [
+        "la Côte d'Ivoire",
+        "l'Italie",
+        "le Nigeria"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Ireland",
+      "wrong": [
+        "Ivory Coast",
+        "Italy",
+        "Nigeria"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ie.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Irlande",
+      "wrong": [
+        "le Royaume-Uni",
+        "la Belgique",
+        "les Pays-Bas"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Ireland",
+      "wrong": [
+        "the United Kingdom",
+        "Belgium",
+        "the Netherlands"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/il.png",
+      "kind": "flag",
+      "ratio": 1.375
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Israël",
+      "wrong": [
+        "la Jordanie",
+        "le Liban",
+        "Chypre"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Israel",
+      "wrong": [
+        "Jordan",
+        "Lebanon",
+        "Cyprus"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/il.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "Israël",
+      "wrong": [
+        "la Jordanie",
+        "le Liban",
+        "Chypre"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Israel",
+      "wrong": [
+        "Jordan",
+        "Lebanon",
+        "Cyprus"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/it.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Italie",
+      "wrong": [
+        "l'Irlande",
+        "la Côte d'Ivoire",
+        "la Hongrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Italy",
+      "wrong": [
+        "Ireland",
+        "Ivory Coast",
+        "Hungary"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/it.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Italie",
+      "wrong": [
+        "le Vatican",
+        "Saint-Marin",
+        "Monaco"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Italy",
+      "wrong": [
+        "Vatican City",
+        "San Marino",
+        "Monaco"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/jm.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Jamaïque",
+      "wrong": [
+        "Cuba",
+        "Haïti",
+        "les Bahamas"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Jamaica",
+      "wrong": [
+        "Cuba",
+        "Haiti",
+        "the Bahamas"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/jm.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Jamaïque",
+      "wrong": [
+        "Cuba",
+        "Haïti",
+        "les Bahamas"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Jamaica",
+      "wrong": [
+        "Cuba",
+        "Haiti",
+        "the Bahamas"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/jp.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Japon",
+      "wrong": [
+        "le Bangladesh",
+        "les Palaos",
+        "la Corée du Sud"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Japan",
+      "wrong": [
+        "Bangladesh",
+        "Palau",
+        "South Korea"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/jp.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Japon",
+      "wrong": [
+        "la Corée du Sud",
+        "la Corée du Nord",
+        "la Mongolie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Japan",
+      "wrong": [
+        "South Korea",
+        "North Korea",
+        "Mongolia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/jo.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Jordanie",
+      "wrong": [
+        "le Soudan",
+        "le Koweït",
+        "les Émirats arabes unis"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Jordan",
+      "wrong": [
+        "Sudan",
+        "Kuwait",
+        "the United Arab Emirates"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/jo.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Jordanie",
+      "wrong": [
+        "Israël",
+        "le Liban",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Jordan",
+      "wrong": [
+        "Israel",
+        "Lebanon",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kz.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Kazakhstan",
+      "wrong": [
+        "l'Ouzbékistan",
+        "le Kirghizstan",
+        "le Tadjikistan"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Kazakhstan",
+      "wrong": [
+        "Uzbekistan",
+        "Kyrgyzstan",
+        "Tajikistan"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/kz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Kazakhstan",
+      "wrong": [
+        "l'Ouzbékistan",
+        "le Kirghizstan",
+        "le Tadjikistan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Kazakhstan",
+      "wrong": [
+        "Uzbekistan",
+        "Kyrgyzstan",
+        "Tajikistan"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ke.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Kenya",
+      "wrong": [
+        "le Malawi",
+        "le Soudan du Sud",
+        "l'Ouganda"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Kenya",
+      "wrong": [
+        "Malawi",
+        "South Sudan",
+        "Uganda"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ke.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Kenya",
+      "wrong": [
+        "l'Ouganda",
+        "la Tanzanie",
+        "l'Éthiopie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Kenya",
+      "wrong": [
+        "Uganda",
+        "Tanzania",
+        "Ethiopia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ki.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Kiribati",
+      "wrong": [
+        "les Samoa",
+        "Tuvalu",
+        "les Tonga"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Kiribati",
+      "wrong": [
+        "Samoa",
+        "Tuvalu",
+        "Tonga"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kp.png",
+      "kind": "flag",
+      "ratio": 1.65
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Corée du Nord",
+      "wrong": [
+        "la Corée du Sud",
+        "le Japon",
+        "la Mongolie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "North Korea",
+      "wrong": [
+        "South Korea",
+        "Japan",
+        "Mongolia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/kp.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Corée du Nord",
+      "wrong": [
+        "la Corée du Sud",
+        "le Japon",
+        "la Mongolie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "North Korea",
+      "wrong": [
+        "South Korea",
+        "Japan",
+        "Mongolia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kr.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Corée du Sud",
+      "wrong": [
+        "la Corée du Nord",
+        "le Japon",
+        "la Chine"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "South Korea",
+      "wrong": [
+        "North Korea",
+        "Japan",
+        "China"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/kr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Corée du Sud",
+      "wrong": [
+        "la Corée du Nord",
+        "le Japon",
+        "la Chine"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "South Korea",
+      "wrong": [
+        "North Korea",
+        "Japan",
+        "China"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kw.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Koweït",
+      "wrong": [
+        "la Jordanie",
+        "le Soudan",
+        "les Émirats arabes unis"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Kuwait",
+      "wrong": [
+        "Jordan",
+        "Sudan",
+        "the United Arab Emirates"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/kw.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Koweït",
+      "wrong": [
+        "Bahreïn",
+        "l'Irak",
+        "le Qatar"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Kuwait",
+      "wrong": [
+        "Bahrain",
+        "Iraq",
+        "Qatar"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kg.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Kirghizstan",
+      "wrong": [
+        "le Tadjikistan",
+        "l'Ouzbékistan",
+        "le Kazakhstan"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Kyrgyzstan",
+      "wrong": [
+        "Tajikistan",
+        "Uzbekistan",
+        "Kazakhstan"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/kg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Kirghizstan",
+      "wrong": [
+        "le Tadjikistan",
+        "l'Ouzbékistan",
+        "le Kazakhstan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Kyrgyzstan",
+      "wrong": [
+        "Tajikistan",
+        "Uzbekistan",
+        "Kazakhstan"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/la.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Laos",
+      "wrong": [
+        "le Vietnam",
+        "la Thaïlande",
+        "le Cambodge"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Laos",
+      "wrong": [
+        "Vietnam",
+        "Thailand",
+        "Cambodia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/la.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Laos",
+      "wrong": [
+        "le Vietnam",
+        "la Thaïlande",
+        "le Cambodge"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Laos",
+      "wrong": [
+        "Vietnam",
+        "Thailand",
+        "Cambodia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lv.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Lettonie",
+      "wrong": [
+        "l'Autriche",
+        "le Liban",
+        "la Lituanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Latvia",
+      "wrong": [
+        "Austria",
+        "Lebanon",
+        "Lithuania"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/lv.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Lettonie",
+      "wrong": [
+        "la Lituanie",
+        "l'Estonie",
+        "la Biélorussie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Latvia",
+      "wrong": [
+        "Lithuania",
+        "Estonia",
+        "Belarus"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lb.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Liban",
+      "wrong": [
+        "l'Autriche",
+        "la Lettonie",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Lebanon",
+      "wrong": [
+        "Austria",
+        "Latvia",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/lb.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Liban",
+      "wrong": [
+        "la Syrie",
+        "Chypre",
+        "Israël"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Lebanon",
+      "wrong": [
+        "Syria",
+        "Cyprus",
+        "Israel"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ls.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Lesotho",
+      "wrong": [
+        "l'Afrique du Sud",
+        "l'Eswatini",
+        "le Botswana"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Lesotho",
+      "wrong": [
+        "South Africa",
+        "Eswatini",
+        "Botswana"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ls.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Lesotho",
+      "wrong": [
+        "l'Afrique du Sud",
+        "l'Eswatini",
+        "le Botswana"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Lesotho",
+      "wrong": [
+        "South Africa",
+        "Eswatini",
+        "Botswana"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lr.png",
+      "kind": "flag",
+      "ratio": 1.9
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Liberia",
+      "wrong": [
+        "la Malaisie",
+        "les États-Unis",
+        "la Sierra Leone"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Liberia",
+      "wrong": [
+        "Malaysia",
+        "the United States",
+        "Sierra Leone"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/lr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Liberia",
+      "wrong": [
+        "la Sierra Leone",
+        "la Côte d'Ivoire",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Liberia",
+      "wrong": [
+        "Sierra Leone",
+        "Ivory Coast",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ly.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Libye",
+      "wrong": [
+        "Malte",
+        "la Tunisie",
+        "l'Égypte"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Libya",
+      "wrong": [
+        "Malta",
+        "Tunisia",
+        "Egypt"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ly.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Libye",
+      "wrong": [
+        "Malte",
+        "la Tunisie",
+        "l'Égypte"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Libya",
+      "wrong": [
+        "Malta",
+        "Tunisia",
+        "Egypt"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/li.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Liechtenstein",
+      "wrong": [
+        "Haïti",
+        "la Suisse",
+        "l'Autriche"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Liechtenstein",
+      "wrong": [
+        "Haiti",
+        "Switzerland",
+        "Austria"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lt.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Lituanie",
+      "wrong": [
+        "la Bolivie",
+        "le Ghana",
+        "l'Éthiopie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Lithuania",
+      "wrong": [
+        "Bolivia",
+        "Ghana",
+        "Ethiopia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/lt.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Lituanie",
+      "wrong": [
+        "la Lettonie",
+        "la Biélorussie",
+        "l'Estonie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Lithuania",
+      "wrong": [
+        "Latvia",
+        "Belarus",
+        "Estonia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lu.png",
+      "kind": "flag",
+      "ratio": 1.668
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Luxembourg",
+      "wrong": [
+        "les Pays-Bas",
+        "la Russie",
+        "la France"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Luxembourg",
+      "wrong": [
+        "the Netherlands",
+        "Russia",
+        "France"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mg.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Madagascar",
+      "wrong": [
+        "les Comores",
+        "Maurice",
+        "le Mozambique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Madagascar",
+      "wrong": [
+        "the Comoros",
+        "Mauritius",
+        "Mozambique"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "Madagascar",
+      "wrong": [
+        "les Comores",
+        "Maurice",
+        "le Mozambique"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Madagascar",
+      "wrong": [
+        "the Comoros",
+        "Mauritius",
+        "Mozambique"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mw.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Malawi",
+      "wrong": [
+        "le Kenya",
+        "le Soudan du Sud",
+        "le Mozambique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Malawi",
+      "wrong": [
+        "Kenya",
+        "South Sudan",
+        "Mozambique"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mw.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Malawi",
+      "wrong": [
+        "le Mozambique",
+        "la Zambie",
+        "la Tanzanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Malawi",
+      "wrong": [
+        "Mozambique",
+        "Zambia",
+        "Tanzania"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/my.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Malaisie",
+      "wrong": [
+        "les États-Unis",
+        "le Liberia",
+        "le Brunei"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Malaysia",
+      "wrong": [
+        "the United States",
+        "Liberia",
+        "Brunei"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/my.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Malaisie",
+      "wrong": [
+        "le Brunei",
+        "l'Indonésie",
+        "Singapour"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Malaysia",
+      "wrong": [
+        "Brunei",
+        "Indonesia",
+        "Singapore"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mv.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Maldives",
+      "wrong": [
+        "le Sri Lanka",
+        "les Seychelles",
+        "l'Inde"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Maldives",
+      "wrong": [
+        "Sri Lanka",
+        "the Seychelles",
+        "India"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ml.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Mali",
+      "wrong": [
+        "le Sénégal",
+        "la Guinée",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Mali",
+      "wrong": [
+        "Senegal",
+        "Guinea",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ml.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Mali",
+      "wrong": [
+        "le Burkina Faso",
+        "la Mauritanie",
+        "le Bénin"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Mali",
+      "wrong": [
+        "Burkina Faso",
+        "Mauritania",
+        "Benin"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mt.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Malte",
+      "wrong": [
+        "la Tunisie",
+        "le Vatican",
+        "l'Albanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Malta",
+      "wrong": [
+        "Tunisia",
+        "Vatican City",
+        "Albania"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mh.png",
+      "kind": "flag",
+      "ratio": 1.9
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les îles Marshall",
+      "wrong": [
+        "Nauru",
+        "la Micronésie",
+        "Tuvalu"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Marshall Islands",
+      "wrong": [
+        "Nauru",
+        "Micronesia",
+        "Tuvalu"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mr.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Mauritanie",
+      "wrong": [
+        "le Sénégal",
+        "le Mali",
+        "la Gambie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Mauritania",
+      "wrong": [
+        "Senegal",
+        "Mali",
+        "the Gambia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Mauritanie",
+      "wrong": [
+        "le Sénégal",
+        "le Mali",
+        "la Gambie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Mauritania",
+      "wrong": [
+        "Senegal",
+        "Mali",
+        "the Gambia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mu.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Maurice",
+      "wrong": [
+        "Madagascar",
+        "les Seychelles",
+        "les Comores"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Mauritius",
+      "wrong": [
+        "Madagascar",
+        "the Seychelles",
+        "the Comoros"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mx.png",
+      "kind": "flag",
+      "ratio": 1.75
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Mexique",
+      "wrong": [
+        "le Guatemala",
+        "le Belize",
+        "le Salvador"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Mexico",
+      "wrong": [
+        "Guatemala",
+        "Belize",
+        "El Salvador"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mx.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Mexique",
+      "wrong": [
+        "le Guatemala",
+        "le Belize",
+        "le Salvador"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Mexico",
+      "wrong": [
+        "Guatemala",
+        "Belize",
+        "El Salvador"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/fm.png",
+      "kind": "flag",
+      "ratio": 1.9
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Micronésie",
+      "wrong": [
+        "Nauru",
+        "les îles Marshall",
+        "les îles Salomon"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Micronesia",
+      "wrong": [
+        "Nauru",
+        "the Marshall Islands",
+        "the Solomon Islands"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/md.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Moldavie",
+      "wrong": [
+        "le Tchad",
+        "la Roumanie",
+        "l'Andorre"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Moldova",
+      "wrong": [
+        "Chad",
+        "Romania",
+        "Andorra"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/md.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Moldavie",
+      "wrong": [
+        "la Roumanie",
+        "l'Ukraine",
+        "la Bulgarie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Moldova",
+      "wrong": [
+        "Romania",
+        "Ukraine",
+        "Bulgaria"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mc.png",
+      "kind": "flag",
+      "ratio": 1.25
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Monaco",
+      "wrong": [
+        "l'Indonésie",
+        "la Pologne",
+        "Singapour"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Monaco",
+      "wrong": [
+        "Indonesia",
+        "Poland",
+        "Singapore"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mn.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Mongolie",
+      "wrong": [
+        "la Chine",
+        "la Corée du Nord",
+        "la Russie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Mongolia",
+      "wrong": [
+        "China",
+        "North Korea",
+        "Russia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Mongolie",
+      "wrong": [
+        "la Chine",
+        "la Corée du Nord",
+        "la Russie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Mongolia",
+      "wrong": [
+        "China",
+        "North Korea",
+        "Russia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/me.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Monténégro",
+      "wrong": [
+        "la Bosnie-Herzégovine",
+        "l'Albanie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Montenegro",
+      "wrong": [
+        "Bosnia and Herzegovina",
+        "Albania",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/me.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Monténégro",
+      "wrong": [
+        "la Bosnie-Herzégovine",
+        "l'Albanie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Montenegro",
+      "wrong": [
+        "Bosnia and Herzegovina",
+        "Albania",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ma.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Maroc",
+      "wrong": [
+        "le Vietnam",
+        "la Mauritanie",
+        "le Portugal"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Morocco",
+      "wrong": [
+        "Vietnam",
+        "Mauritania",
+        "Portugal"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ma.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Maroc",
+      "wrong": [
+        "la Mauritanie",
+        "le Portugal",
+        "l'Algérie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Morocco",
+      "wrong": [
+        "Mauritania",
+        "Portugal",
+        "Algeria"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mz.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Mozambique",
+      "wrong": [
+        "le Malawi",
+        "le Zimbabwe",
+        "la Zambie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Mozambique",
+      "wrong": [
+        "Malawi",
+        "Zimbabwe",
+        "Zambia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Mozambique",
+      "wrong": [
+        "le Malawi",
+        "le Zimbabwe",
+        "la Zambie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Mozambique",
+      "wrong": [
+        "Malawi",
+        "Zimbabwe",
+        "Zambia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mm.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Birmanie",
+      "wrong": [
+        "le Bangladesh",
+        "le Laos",
+        "la Thaïlande"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Myanmar",
+      "wrong": [
+        "Bangladesh",
+        "Laos",
+        "Thailand"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mm.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Birmanie",
+      "wrong": [
+        "le Bangladesh",
+        "le Laos",
+        "la Thaïlande"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Myanmar",
+      "wrong": [
+        "Bangladesh",
+        "Laos",
+        "Thailand"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/na.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Namibie",
+      "wrong": [
+        "le Botswana",
+        "l'Angola",
+        "l'Afrique du Sud"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Namibia",
+      "wrong": [
+        "Botswana",
+        "Angola",
+        "South Africa"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/na.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Namibie",
+      "wrong": [
+        "le Botswana",
+        "l'Angola",
+        "l'Afrique du Sud"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Namibia",
+      "wrong": [
+        "Botswana",
+        "Angola",
+        "South Africa"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/nr.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Nauru",
+      "wrong": [
+        "les îles Marshall",
+        "les îles Salomon",
+        "la Micronésie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Nauru",
+      "wrong": [
+        "the Marshall Islands",
+        "the Solomon Islands",
+        "Micronesia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/np.png",
+      "kind": "flag",
+      "ratio": 0.82,
+      "bare": true
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Népal",
+      "wrong": [
+        "le Bhoutan",
+        "l'Inde",
+        "le Bangladesh"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Nepal",
+      "wrong": [
+        "Bhutan",
+        "India",
+        "Bangladesh"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/np.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Népal",
+      "wrong": [
+        "le Bhoutan",
+        "l'Inde",
+        "le Bangladesh"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Nepal",
+      "wrong": [
+        "Bhutan",
+        "India",
+        "Bangladesh"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/nl.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Pays-Bas",
+      "wrong": [
+        "le Luxembourg",
+        "la Russie",
+        "la France"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Netherlands",
+      "wrong": [
+        "Luxembourg",
+        "Russia",
+        "France"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/nl.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "les Pays-Bas",
+      "wrong": [
+        "la Belgique",
+        "le Luxembourg",
+        "l'Allemagne"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the Netherlands",
+      "wrong": [
+        "Belgium",
+        "Luxembourg",
+        "Germany"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/nz.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Nouvelle-Zélande",
+      "wrong": [
+        "l'Australie",
+        "les Tonga",
+        "les Fidji"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "New Zealand",
+      "wrong": [
+        "Australia",
+        "Tonga",
+        "Fiji"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/nz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Nouvelle-Zélande",
+      "wrong": [
+        "les Tonga",
+        "les Fidji",
+        "le Vanuatu"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "New Zealand",
+      "wrong": [
+        "Tonga",
+        "Fiji",
+        "Vanuatu"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ni.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Nicaragua",
+      "wrong": [
+        "le Salvador",
+        "le Honduras",
+        "le Guatemala"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Nicaragua",
+      "wrong": [
+        "El Salvador",
+        "Honduras",
+        "Guatemala"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ni.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Nicaragua",
+      "wrong": [
+        "le Honduras",
+        "le Costa Rica",
+        "le Salvador"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Nicaragua",
+      "wrong": [
+        "Honduras",
+        "Costa Rica",
+        "El Salvador"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ne.png",
+      "kind": "flag",
+      "ratio": 1.167
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Niger",
+      "wrong": [
+        "l'Inde",
+        "l'Irlande",
+        "le Nigeria"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Niger",
+      "wrong": [
+        "India",
+        "Ireland",
+        "Nigeria"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ne.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Niger",
+      "wrong": [
+        "le Nigeria",
+        "le Tchad",
+        "le Bénin"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Niger",
+      "wrong": [
+        "Nigeria",
+        "Chad",
+        "Benin"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ng.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Nigeria",
+      "wrong": [
+        "l'Italie",
+        "l'Irlande",
+        "le Bénin"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Nigeria",
+      "wrong": [
+        "Italy",
+        "Ireland",
+        "Benin"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ng.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Nigeria",
+      "wrong": [
+        "le Bénin",
+        "le Cameroun",
+        "le Togo"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Nigeria",
+      "wrong": [
+        "Benin",
+        "Cameroon",
+        "Togo"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/mk.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Macédoine du Nord",
+      "wrong": [
+        "l'Albanie",
+        "le Monténégro",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "North Macedonia",
+      "wrong": [
+        "Albania",
+        "Montenegro",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/mk.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Macédoine du Nord",
+      "wrong": [
+        "l'Albanie",
+        "le Monténégro",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "North Macedonia",
+      "wrong": [
+        "Albania",
+        "Montenegro",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/no.png",
+      "kind": "flag",
+      "ratio": 1.376
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Norvège",
+      "wrong": [
+        "l'Islande",
+        "le Danemark",
+        "la Finlande"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Norway",
+      "wrong": [
+        "Iceland",
+        "Denmark",
+        "Finland"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/no.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Norvège",
+      "wrong": [
+        "la Suède",
+        "la Finlande",
+        "le Danemark"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Norway",
+      "wrong": [
+        "Sweden",
+        "Finland",
+        "Denmark"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/om.png",
+      "kind": "flag",
+      "ratio": 1.75,
+      "credit": {
+        "licence": "OGL-om 1.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Oman.svg"
+      }
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Oman",
+      "wrong": [
+        "les Émirats arabes unis",
+        "le Qatar",
+        "Bahreïn"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Oman",
+      "wrong": [
+        "the United Arab Emirates",
+        "Qatar",
+        "Bahrain"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/om.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "Oman",
+      "wrong": [
+        "les Émirats arabes unis",
+        "le Qatar",
+        "Bahreïn"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Oman",
+      "wrong": [
+        "the United Arab Emirates",
+        "Qatar",
+        "Bahrain"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pk.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Pakistan",
+      "wrong": [
+        "l'Afghanistan",
+        "le Tadjikistan",
+        "l'Inde"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Pakistan",
+      "wrong": [
+        "Afghanistan",
+        "Tajikistan",
+        "India"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/pk.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Pakistan",
+      "wrong": [
+        "l'Afghanistan",
+        "le Tadjikistan",
+        "l'Inde"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Pakistan",
+      "wrong": [
+        "Afghanistan",
+        "Tajikistan",
+        "India"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pw.png",
+      "kind": "flag",
+      "ratio": 1.6
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Palaos",
+      "wrong": [
+        "le Japon",
+        "le Bangladesh",
+        "les Philippines"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Palau",
+      "wrong": [
+        "Japan",
+        "Bangladesh",
+        "the Philippines"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pa.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Panama",
+      "wrong": [
+        "le Costa Rica",
+        "le Nicaragua",
+        "la Colombie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Panama",
+      "wrong": [
+        "Costa Rica",
+        "Nicaragua",
+        "Colombia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/pa.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Panama",
+      "wrong": [
+        "le Costa Rica",
+        "le Nicaragua",
+        "la Colombie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Panama",
+      "wrong": [
+        "Costa Rica",
+        "Nicaragua",
+        "Colombia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pg.png",
+      "kind": "flag",
+      "ratio": 1.333
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Papouasie-Nouvelle-Guinée",
+      "wrong": [
+        "les îles Salomon",
+        "les Palaos",
+        "la Micronésie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Papua New Guinea",
+      "wrong": [
+        "the Solomon Islands",
+        "Palau",
+        "Micronesia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/pg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Papouasie-Nouvelle-Guinée",
+      "wrong": [
+        "les îles Salomon",
+        "les Palaos",
+        "la Micronésie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Papua New Guinea",
+      "wrong": [
+        "the Solomon Islands",
+        "Palau",
+        "Micronesia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/py.png",
+      "kind": "flag",
+      "ratio": 1.818
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Paraguay",
+      "wrong": [
+        "la Bolivie",
+        "l'Uruguay",
+        "l'Argentine"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Paraguay",
+      "wrong": [
+        "Bolivia",
+        "Uruguay",
+        "Argentina"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/py.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Paraguay",
+      "wrong": [
+        "la Bolivie",
+        "l'Uruguay",
+        "l'Argentine"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Paraguay",
+      "wrong": [
+        "Bolivia",
+        "Uruguay",
+        "Argentina"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pe.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Pérou",
+      "wrong": [
+        "l'Équateur",
+        "la Bolivie",
+        "la Colombie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Peru",
+      "wrong": [
+        "Ecuador",
+        "Bolivia",
+        "Colombia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/pe.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Pérou",
+      "wrong": [
+        "l'Équateur",
+        "la Bolivie",
+        "la Colombie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Peru",
+      "wrong": [
+        "Ecuador",
+        "Bolivia",
+        "Colombia"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ph.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Philippines",
+      "wrong": [
+        "le Brunei",
+        "la Malaisie",
+        "les Palaos"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Philippines",
+      "wrong": [
+        "Brunei",
+        "Malaysia",
+        "Palau"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ph.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "les Philippines",
+      "wrong": [
+        "le Brunei",
+        "la Malaisie",
+        "les Palaos"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the Philippines",
+      "wrong": [
+        "Brunei",
+        "Malaysia",
+        "Palau"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pl.png",
+      "kind": "flag",
+      "ratio": 1.6
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Pologne",
+      "wrong": [
+        "l'Indonésie",
+        "Monaco",
+        "Singapour"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Poland",
+      "wrong": [
+        "Indonesia",
+        "Monaco",
+        "Singapore"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/pl.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Pologne",
+      "wrong": [
+        "la Slovaquie",
+        "la Tchéquie",
+        "la Lituanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Poland",
+      "wrong": [
+        "Slovakia",
+        "Czech Republic",
+        "Lithuania"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/pt.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Portugal",
+      "wrong": [
+        "l'Espagne",
+        "l'Andorre",
+        "le Maroc"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Portugal",
+      "wrong": [
+        "Spain",
+        "Andorra",
+        "Morocco"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/pt.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Portugal",
+      "wrong": [
+        "l'Espagne",
+        "l'Andorre",
+        "le Maroc"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Portugal",
+      "wrong": [
+        "Spain",
+        "Andorra",
+        "Morocco"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/qa.png",
+      "kind": "flag",
+      "ratio": 2.545
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Qatar",
+      "wrong": [
+        "Bahreïn",
+        "les Émirats arabes unis",
+        "le Koweït"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Qatar",
+      "wrong": [
+        "Bahrain",
+        "the United Arab Emirates",
+        "Kuwait"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/qa.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Qatar",
+      "wrong": [
+        "Bahreïn",
+        "les Émirats arabes unis",
+        "le Koweït"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Qatar",
+      "wrong": [
+        "Bahrain",
+        "the United Arab Emirates",
+        "Kuwait"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ro.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Roumanie",
+      "wrong": [
+        "le Tchad",
+        "l'Andorre",
+        "la Moldavie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Romania",
+      "wrong": [
+        "Chad",
+        "Andorra",
+        "Moldova"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ro.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Roumanie",
+      "wrong": [
+        "la Moldavie",
+        "la Bulgarie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Romania",
+      "wrong": [
+        "Moldova",
+        "Bulgaria",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ru.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Russie",
+      "wrong": [
+        "les Pays-Bas",
+        "le Luxembourg",
+        "la France"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Russia",
+      "wrong": [
+        "the Netherlands",
+        "Luxembourg",
+        "France"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ru.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Russie",
+      "wrong": [
+        "la Mongolie",
+        "le Kazakhstan",
+        "le Kirghizstan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Russia",
+      "wrong": [
+        "Mongolia",
+        "Kazakhstan",
+        "Kyrgyzstan"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/rw.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Rwanda",
+      "wrong": [
+        "le Gabon",
+        "la Lituanie",
+        "le Burundi"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Rwanda",
+      "wrong": [
+        "Gabon",
+        "Lithuania",
+        "Burundi"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/rw.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Rwanda",
+      "wrong": [
+        "le Burundi",
+        "l'Ouganda",
+        "la RD Congo"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Rwanda",
+      "wrong": [
+        "Burundi",
+        "Uganda",
+        "the DR Congo"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/kn.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Saint-Christophe-et-Niévès",
+      "wrong": [
+        "Antigua-et-Barbuda",
+        "la Dominique",
+        "Sainte-Lucie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Saint Kitts and Nevis",
+      "wrong": [
+        "Antigua and Barbuda",
+        "Dominica",
+        "Saint Lucia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lc.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Sainte-Lucie",
+      "wrong": [
+        "Saint-Vincent-et-les Grenadines",
+        "la Barbade",
+        "la Dominique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Saint Lucia",
+      "wrong": [
+        "Saint Vincent and the Grenadines",
+        "Barbados",
+        "Dominica"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/vc.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Saint-Vincent-et-les Grenadines",
+      "wrong": [
+        "Sainte-Lucie",
+        "la Grenade",
+        "la Barbade"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Saint Vincent and the Grenadines",
+      "wrong": [
+        "Saint Lucia",
+        "Grenada",
+        "Barbados"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ws.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Samoa",
+      "wrong": [
+        "les Tonga",
+        "les Fidji",
+        "Tuvalu"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Samoa",
+      "wrong": [
+        "Tonga",
+        "Fiji",
+        "Tuvalu"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sm.png",
+      "kind": "flag",
+      "ratio": 1.333
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Saint-Marin",
+      "wrong": [
+        "l'Italie",
+        "le Vatican",
+        "la Slovénie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "San Marino",
+      "wrong": [
+        "Italy",
+        "Vatican City",
+        "Slovenia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/st.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Sao Tomé-et-Principe",
+      "wrong": [
+        "la Guinée équatoriale",
+        "le Gabon",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "São Tomé and Príncipe",
+      "wrong": [
+        "Equatorial Guinea",
+        "Gabon",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sa.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Arabie saoudite",
+      "wrong": [
+        "Bahreïn",
+        "le Koweït",
+        "le Qatar"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Saudi Arabia",
+      "wrong": [
+        "Bahrain",
+        "Kuwait",
+        "Qatar"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sa.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Arabie saoudite",
+      "wrong": [
+        "Bahreïn",
+        "le Koweït",
+        "le Qatar"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Saudi Arabia",
+      "wrong": [
+        "Bahrain",
+        "Kuwait",
+        "Qatar"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sn.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Sénégal",
+      "wrong": [
+        "le Mali",
+        "la Guinée",
+        "le Cameroun"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Senegal",
+      "wrong": [
+        "Mali",
+        "Guinea",
+        "Cameroon"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Sénégal",
+      "wrong": [
+        "la Gambie",
+        "la Guinée-Bissau",
+        "la Guinée"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Senegal",
+      "wrong": [
+        "the Gambia",
+        "Guinea-Bissau",
+        "Guinea"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/rs.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Serbie",
+      "wrong": [
+        "la Slovénie",
+        "la Slovaquie",
+        "la Russie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Serbia",
+      "wrong": [
+        "Slovenia",
+        "Slovakia",
+        "Russia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/rs.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Serbie",
+      "wrong": [
+        "le Monténégro",
+        "la Bosnie-Herzégovine",
+        "la Macédoine du Nord"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Serbia",
+      "wrong": [
+        "Montenegro",
+        "Bosnia and Herzegovina",
+        "North Macedonia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sc.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Seychelles",
+      "wrong": [
+        "la Somalie",
+        "les Comores",
+        "Maurice"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Seychelles",
+      "wrong": [
+        "Somalia",
+        "the Comoros",
+        "Mauritius"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sl.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Sierra Leone",
+      "wrong": [
+        "la Guinée",
+        "le Liberia",
+        "la Guinée-Bissau"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Sierra Leone",
+      "wrong": [
+        "Guinea",
+        "Liberia",
+        "Guinea-Bissau"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sl.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Sierra Leone",
+      "wrong": [
+        "la Guinée",
+        "le Liberia",
+        "la Guinée-Bissau"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Sierra Leone",
+      "wrong": [
+        "Guinea",
+        "Liberia",
+        "Guinea-Bissau"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sg.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Singapour",
+      "wrong": [
+        "l'Indonésie",
+        "Monaco",
+        "la Pologne"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Singapore",
+      "wrong": [
+        "Indonesia",
+        "Monaco",
+        "Poland"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sk.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Slovaquie",
+      "wrong": [
+        "la Slovénie",
+        "la Russie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Slovakia",
+      "wrong": [
+        "Slovenia",
+        "Russia",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sk.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Slovaquie",
+      "wrong": [
+        "la Hongrie",
+        "la Tchéquie",
+        "la Pologne"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Slovakia",
+      "wrong": [
+        "Hungary",
+        "Czech Republic",
+        "Poland"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/si.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Slovénie",
+      "wrong": [
+        "la Slovaquie",
+        "la Russie",
+        "la Serbie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Slovenia",
+      "wrong": [
+        "Slovakia",
+        "Russia",
+        "Serbia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/si.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Slovénie",
+      "wrong": [
+        "la Croatie",
+        "l'Autriche",
+        "Saint-Marin"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Slovenia",
+      "wrong": [
+        "Croatia",
+        "Austria",
+        "San Marino"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sb.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les îles Salomon",
+      "wrong": [
+        "le Vanuatu",
+        "Nauru",
+        "la Papouasie-Nouvelle-Guinée"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the Solomon Islands",
+      "wrong": [
+        "Vanuatu",
+        "Nauru",
+        "Papua New Guinea"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/so.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Somalie",
+      "wrong": [
+        "l'Éthiopie",
+        "Djibouti",
+        "le Kenya"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Somalia",
+      "wrong": [
+        "Ethiopia",
+        "Djibouti",
+        "Kenya"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/so.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Somalie",
+      "wrong": [
+        "l'Éthiopie",
+        "Djibouti",
+        "le Kenya"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Somalia",
+      "wrong": [
+        "Ethiopia",
+        "Djibouti",
+        "Kenya"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/za.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Afrique du Sud",
+      "wrong": [
+        "le Lesotho",
+        "l'Eswatini",
+        "le Botswana"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "South Africa",
+      "wrong": [
+        "Lesotho",
+        "Eswatini",
+        "Botswana"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/za.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Afrique du Sud",
+      "wrong": [
+        "le Lesotho",
+        "l'Eswatini",
+        "le Botswana"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "South Africa",
+      "wrong": [
+        "Lesotho",
+        "Eswatini",
+        "Botswana"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ss.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Soudan du Sud",
+      "wrong": [
+        "le Kenya",
+        "le Malawi",
+        "l'Ouganda"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "South Sudan",
+      "wrong": [
+        "Kenya",
+        "Malawi",
+        "Uganda"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ss.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Soudan du Sud",
+      "wrong": [
+        "l'Ouganda",
+        "le Soudan",
+        "le Rwanda"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "South Sudan",
+      "wrong": [
+        "Uganda",
+        "Sudan",
+        "Rwanda"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/es.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Espagne",
+      "wrong": [
+        "le Portugal",
+        "l'Andorre",
+        "la France"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Spain",
+      "wrong": [
+        "Portugal",
+        "Andorra",
+        "France"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/es.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Espagne",
+      "wrong": [
+        "le Portugal",
+        "l'Andorre",
+        "la France"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Spain",
+      "wrong": [
+        "Portugal",
+        "Andorra",
+        "France"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/lk.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Sri Lanka",
+      "wrong": [
+        "les Maldives",
+        "l'Inde",
+        "le Bangladesh"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Sri Lanka",
+      "wrong": [
+        "the Maldives",
+        "India",
+        "Bangladesh"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/lk.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Sri Lanka",
+      "wrong": [
+        "les Maldives",
+        "l'Inde",
+        "le Bangladesh"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Sri Lanka",
+      "wrong": [
+        "the Maldives",
+        "India",
+        "Bangladesh"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sd.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Soudan",
+      "wrong": [
+        "le Yémen",
+        "l'Égypte",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Sudan",
+      "wrong": [
+        "Yemen",
+        "Egypt",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sd.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Soudan",
+      "wrong": [
+        "l'Érythrée",
+        "le Soudan du Sud",
+        "l'Égypte"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Sudan",
+      "wrong": [
+        "Eritrea",
+        "South Sudan",
+        "Egypt"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sr.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Suriname",
+      "wrong": [
+        "le Guyana",
+        "Trinité-et-Tobago",
+        "la Barbade"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Suriname",
+      "wrong": [
+        "Guyana",
+        "Trinidad and Tobago",
+        "Barbados"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Suriname",
+      "wrong": [
+        "le Guyana",
+        "Trinité-et-Tobago",
+        "la Barbade"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Suriname",
+      "wrong": [
+        "Guyana",
+        "Trinidad and Tobago",
+        "Barbados"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/se.png",
+      "kind": "flag",
+      "ratio": 1.6
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Suède",
+      "wrong": [
+        "la Norvège",
+        "l'Islande",
+        "le Danemark"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Sweden",
+      "wrong": [
+        "Norway",
+        "Iceland",
+        "Denmark"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/se.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Suède",
+      "wrong": [
+        "la Norvège",
+        "la Finlande",
+        "l'Estonie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Sweden",
+      "wrong": [
+        "Norway",
+        "Finland",
+        "Estonia"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ch.png",
+      "kind": "flag",
+      "ratio": 1
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Suisse",
+      "wrong": [
+        "le Liechtenstein",
+        "Monaco",
+        "le Luxembourg"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Switzerland",
+      "wrong": [
+        "Liechtenstein",
+        "Monaco",
+        "Luxembourg"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ch.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Suisse",
+      "wrong": [
+        "le Liechtenstein",
+        "Monaco",
+        "le Luxembourg"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Switzerland",
+      "wrong": [
+        "Liechtenstein",
+        "Monaco",
+        "Luxembourg"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/sy.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Syrie",
+      "wrong": [
+        "le Yémen",
+        "l'Égypte",
+        "l'Irak"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Syria",
+      "wrong": [
+        "Yemen",
+        "Egypt",
+        "Iraq"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/sy.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Syrie",
+      "wrong": [
+        "le Liban",
+        "la Jordanie",
+        "Chypre"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Syria",
+      "wrong": [
+        "Lebanon",
+        "Jordan",
+        "Cyprus"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tj.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Tadjikistan",
+      "wrong": [
+        "le Kirghizstan",
+        "l'Afghanistan",
+        "l'Ouzbékistan"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Tajikistan",
+      "wrong": [
+        "Kyrgyzstan",
+        "Afghanistan",
+        "Uzbekistan"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tj.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Tadjikistan",
+      "wrong": [
+        "le Kirghizstan",
+        "l'Afghanistan",
+        "l'Ouzbékistan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Tajikistan",
+      "wrong": [
+        "Kyrgyzstan",
+        "Afghanistan",
+        "Uzbekistan"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tz.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Tanzanie",
+      "wrong": [
+        "le Burundi",
+        "le Rwanda",
+        "le Malawi"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Tanzania",
+      "wrong": [
+        "Burundi",
+        "Rwanda",
+        "Malawi"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Tanzanie",
+      "wrong": [
+        "le Burundi",
+        "le Rwanda",
+        "le Malawi"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Tanzania",
+      "wrong": [
+        "Burundi",
+        "Rwanda",
+        "Malawi"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/th.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Thaïlande",
+      "wrong": [
+        "le Costa Rica",
+        "le Laos",
+        "le Cambodge"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Thailand",
+      "wrong": [
+        "Costa Rica",
+        "Laos",
+        "Cambodia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/th.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Thaïlande",
+      "wrong": [
+        "le Laos",
+        "le Cambodge",
+        "le Vietnam"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Thailand",
+      "wrong": [
+        "Laos",
+        "Cambodia",
+        "Vietnam"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tl.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Timor oriental",
+      "wrong": [
+        "l'Indonésie",
+        "la Malaisie",
+        "le Brunei"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "East Timor",
+      "wrong": [
+        "Indonesia",
+        "Malaysia",
+        "Brunei"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tl.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Timor oriental",
+      "wrong": [
+        "l'Indonésie",
+        "la Malaisie",
+        "le Brunei"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "East Timor",
+      "wrong": [
+        "Indonesia",
+        "Malaysia",
+        "Brunei"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tg.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Togo",
+      "wrong": [
+        "le Bénin",
+        "le Ghana",
+        "le Burkina Faso"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Togo",
+      "wrong": [
+        "Benin",
+        "Ghana",
+        "Burkina Faso"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tg.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Togo",
+      "wrong": [
+        "le Bénin",
+        "le Ghana",
+        "le Burkina Faso"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Togo",
+      "wrong": [
+        "Benin",
+        "Ghana",
+        "Burkina Faso"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/to.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Tonga",
+      "wrong": [
+        "les Fidji",
+        "les Samoa",
+        "Tuvalu"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Tonga",
+      "wrong": [
+        "Fiji",
+        "Samoa",
+        "Tuvalu"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tt.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Trinité-et-Tobago",
+      "wrong": [
+        "la Grenade",
+        "Saint-Vincent-et-les Grenadines",
+        "la Barbade"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Trinidad and Tobago",
+      "wrong": [
+        "Grenada",
+        "Saint Vincent and the Grenadines",
+        "Barbados"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tn.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Tunisie",
+      "wrong": [
+        "la Turquie",
+        "Malte",
+        "le Vatican"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Tunisia",
+      "wrong": [
+        "Turkey",
+        "Malta",
+        "Vatican City"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Tunisie",
+      "wrong": [
+        "Malte",
+        "le Vatican",
+        "l'Algérie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Tunisia",
+      "wrong": [
+        "Malta",
+        "Vatican City",
+        "Algeria"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tr.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Turquie",
+      "wrong": [
+        "la Tunisie",
+        "Chypre",
+        "la Syrie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Turkey",
+      "wrong": [
+        "Tunisia",
+        "Cyprus",
+        "Syria"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tr.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Turquie",
+      "wrong": [
+        "Chypre",
+        "la Syrie",
+        "le Liban"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Turkey",
+      "wrong": [
+        "Cyprus",
+        "Syria",
+        "Lebanon"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tm.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Turkménistan",
+      "wrong": [
+        "l'Ouzbékistan",
+        "l'Afghanistan",
+        "l'Iran"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Turkmenistan",
+      "wrong": [
+        "Uzbekistan",
+        "Afghanistan",
+        "Iran"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/tm.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Turkménistan",
+      "wrong": [
+        "l'Ouzbékistan",
+        "l'Afghanistan",
+        "l'Iran"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Turkmenistan",
+      "wrong": [
+        "Uzbekistan",
+        "Afghanistan",
+        "Iran"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/tv.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "Tuvalu",
+      "wrong": [
+        "les Fidji",
+        "les Samoa",
+        "les Tonga"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Tuvalu",
+      "wrong": [
+        "Fiji",
+        "Samoa",
+        "Tonga"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ug.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Ouganda",
+      "wrong": [
+        "le Rwanda",
+        "le Burundi",
+        "le Kenya"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Uganda",
+      "wrong": [
+        "Rwanda",
+        "Burundi",
+        "Kenya"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ug.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Ouganda",
+      "wrong": [
+        "le Rwanda",
+        "le Burundi",
+        "le Kenya"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Uganda",
+      "wrong": [
+        "Rwanda",
+        "Burundi",
+        "Kenya"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ua.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Ukraine",
+      "wrong": [
+        "la Moldavie",
+        "la Biélorussie",
+        "la Roumanie"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Ukraine",
+      "wrong": [
+        "Moldova",
+        "Belarus",
+        "Romania"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ua.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Ukraine",
+      "wrong": [
+        "la Moldavie",
+        "la Biélorussie",
+        "la Roumanie"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Ukraine",
+      "wrong": [
+        "Moldova",
+        "Belarus",
+        "Romania"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ae.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les Émirats arabes unis",
+      "wrong": [
+        "la Jordanie",
+        "le Soudan",
+        "le Koweït"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the United Arab Emirates",
+      "wrong": [
+        "Jordan",
+        "Sudan",
+        "Kuwait"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ae.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "les Émirats arabes unis",
+      "wrong": [
+        "le Qatar",
+        "Oman",
+        "Bahreïn"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the United Arab Emirates",
+      "wrong": [
+        "Qatar",
+        "Oman",
+        "Bahrain"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/gb.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Royaume-Uni",
+      "wrong": [
+        "l'Irlande",
+        "les Pays-Bas",
+        "la Belgique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the United Kingdom",
+      "wrong": [
+        "Ireland",
+        "the Netherlands",
+        "Belgium"
+      ]
+    }
+  },
+  {
+    "level": 2,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/gb.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Royaume-Uni",
+      "wrong": [
+        "l'Irlande",
+        "les Pays-Bas",
+        "la Belgique"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the United Kingdom",
+      "wrong": [
+        "Ireland",
+        "the Netherlands",
+        "Belgium"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/us.png",
+      "kind": "flag",
+      "ratio": 1.9
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "les États-Unis",
+      "wrong": [
+        "la Malaisie",
+        "le Liberia",
+        "le Mexique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "the United States",
+      "wrong": [
+        "Malaysia",
+        "Liberia",
+        "Mexico"
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/us.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "les États-Unis",
+      "wrong": [
+        "le Mexique",
+        "le Canada",
+        "le Belize"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "the United States",
+      "wrong": [
+        "Mexico",
+        "Canada",
+        "Belize"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/uy.png",
+      "kind": "flag",
+      "ratio": 1.501
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Uruguay",
+      "wrong": [
+        "l'Argentine",
+        "la Grèce",
+        "le Paraguay"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Uruguay",
+      "wrong": [
+        "Argentina",
+        "Greece",
+        "Paraguay"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/uy.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Uruguay",
+      "wrong": [
+        "l'Argentine",
+        "le Paraguay",
+        "le Chili"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Uruguay",
+      "wrong": [
+        "Argentina",
+        "Paraguay",
+        "Chile"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/uz.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "l'Ouzbékistan",
+      "wrong": [
+        "le Turkménistan",
+        "le Tadjikistan",
+        "le Kazakhstan"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Uzbekistan",
+      "wrong": [
+        "Turkmenistan",
+        "Tajikistan",
+        "Kazakhstan"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/uz.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "l'Ouzbékistan",
+      "wrong": [
+        "le Turkménistan",
+        "le Tadjikistan",
+        "le Kazakhstan"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Uzbekistan",
+      "wrong": [
+        "Turkmenistan",
+        "Tajikistan",
+        "Kazakhstan"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/vu.png",
+      "kind": "flag",
+      "ratio": 1.667
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Vanuatu",
+      "wrong": [
+        "les Fidji",
+        "les îles Salomon",
+        "Tuvalu"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Vanuatu",
+      "wrong": [
+        "Fiji",
+        "the Solomon Islands",
+        "Tuvalu"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ve.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Venezuela",
+      "wrong": [
+        "la Colombie",
+        "l'Équateur",
+        "Trinité-et-Tobago"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Venezuela",
+      "wrong": [
+        "Colombia",
+        "Ecuador",
+        "Trinidad and Tobago"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ve.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Venezuela",
+      "wrong": [
+        "Trinité-et-Tobago",
+        "la Grenade",
+        "le Guyana"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Venezuela",
+      "wrong": [
+        "Trinidad and Tobago",
+        "Grenada",
+        "Guyana"
+      ]
+    }
+  },
+  {
+    "level": 3,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/vn.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Vietnam",
+      "wrong": [
+        "le Maroc",
+        "le Laos",
+        "le Cambodge"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Vietnam",
+      "wrong": [
+        "Morocco",
+        "Laos",
+        "Cambodia"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/vn.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Vietnam",
+      "wrong": [
+        "le Laos",
+        "le Cambodge",
+        "la Thaïlande"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Vietnam",
+      "wrong": [
+        "Laos",
+        "Cambodia",
+        "Thailand"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/ye.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Yémen",
+      "wrong": [
+        "l'Égypte",
+        "la Syrie",
+        "l'Irak"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Yemen",
+      "wrong": [
+        "Egypt",
+        "Syria",
+        "Iraq"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/ye.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Yémen",
+      "wrong": [
+        "Djibouti",
+        "l'Érythrée",
+        "l'Arabie saoudite"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Yemen",
+      "wrong": [
+        "Djibouti",
+        "Eritrea",
+        "Saudi Arabia"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/zm.png",
+      "kind": "flag",
+      "ratio": 1.5
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "la Zambie",
+      "wrong": [
+        "le Zimbabwe",
+        "le Malawi",
+        "le Mozambique"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Zambia",
+      "wrong": [
+        "Zimbabwe",
+        "Malawi",
+        "Mozambique"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/zm.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "la Zambie",
+      "wrong": [
+        "le Zimbabwe",
+        "le Malawi",
+        "le Mozambique"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Zambia",
+      "wrong": [
+        "Zimbabwe",
+        "Malawi",
+        "Mozambique"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/zw.png",
+      "kind": "flag",
+      "ratio": 2
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Zimbabwe",
+      "wrong": [
+        "le Mozambique",
+        "la Zambie",
+        "le Botswana"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Zimbabwe",
+      "wrong": [
+        "Mozambique",
+        "Zambia",
+        "Botswana"
+      ]
+    }
+  },
+  {
+    "level": 5,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/shapes/zw.svg",
+      "kind": "shape"
+    },
+    "fr": {
+      "text": "Quel est ce pays ?",
+      "answer": "le Zimbabwe",
+      "wrong": [
+        "le Mozambique",
+        "la Zambie",
+        "le Botswana"
+      ]
+    },
+    "en": {
+      "text": "Which country is this?",
+      "answer": "Zimbabwe",
+      "wrong": [
+        "Mozambique",
+        "Zambia",
+        "Botswana"
+      ]
+    }
+  },
+  {
+    "level": 4,
+    "category": "Géographie",
+    "image": {
+      "src": "/pictures/flags/va.png",
+      "kind": "flag",
+      "ratio": 1
+    },
+    "fr": {
+      "text": "Quel est ce drapeau ?",
+      "answer": "le Vatican",
+      "wrong": [
+        "l'Italie",
+        "Saint-Marin",
+        "Monaco"
+      ]
+    },
+    "en": {
+      "text": "Whose flag is this?",
+      "answer": "Vatican City",
+      "wrong": [
+        "Italy",
+        "San Marino",
+        "Monaco"
+      ]
+    }
+  }
+]

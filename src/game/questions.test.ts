@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
 import { loadQuestions } from "./questions";
 import { CATEGORIES, COUNTS, LEVELS, SOURCES } from "./rules";
@@ -26,8 +27,18 @@ test("every question has a known level and category, and different answers, as m
   }
 });
 
+test("every picture is there, and one of the right kind", () => {
+  const pictures = QUESTIONS.filter((q) => q.image);
+  expect(pictures.length).toBeGreaterThan(300);
+  for (const { image } of pictures) {
+    expect(["flag", "shape"]).toContain(image!.kind);
+    expect(existsSync(`public${image!.src}`), image!.src).toBe(true);
+  }
+});
+
 test("no question is there twice", () => {
-  expect(new Set(QUESTIONS.map((q) => q.fr.text)).size).toBe(QUESTIONS.length);
+  // Every flag asks the same: its picture tells them apart.
+  expect(new Set(QUESTIONS.map((q) => q.fr.text + q.image?.src)).size).toBe(QUESTIONS.length);
 });
 
 test("each level has enough questions for the longest game", () => {

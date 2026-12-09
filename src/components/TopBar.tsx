@@ -2,7 +2,7 @@
 
 import type { Dispatch } from "react";
 import { COPY } from "@/game/copy";
-import { CREME } from "@/game/rules";
+import { CREME, isChoice } from "@/game/rules";
 import { type Action, currentTurn, type State } from "@/game/state";
 import { Flag } from "./Flag";
 import { GameIcon } from "./GameIcon";
@@ -23,7 +23,7 @@ export function TopBar({
 }) {
   const t = COPY[state.lang];
   const other = state.lang === "fr" ? "en" : "fr";
-  const progress = state.turns.every((turn) => turn.game === "quiz") ? t.progress : t.round;
+  const progress = state.turns.every(isChoice) ? t.progress : t.round;
   // With a single game there is nothing to tell apart.
   const { game } = currentTurn(state);
   const mixed = state.turns.some((turn) => turn.game !== game);

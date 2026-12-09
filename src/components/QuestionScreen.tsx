@@ -6,18 +6,18 @@ import { CREME, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
 import { type Action, currentPlayer, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
-import { capitalize, tidy } from "@/lib/text";
+import { bare, capitalize, tidy } from "@/lib/text";
 import { giveAnswer } from "./answer";
 import { TopBar } from "./TopBar";
-import { FitTitle, Screen, Ticks, vars, Wet } from "./ui";
+import { FitTitle, Picture, Screen, Ticks, vars, Wet } from "./ui";
 
 const nth = (n: number) => `.answers button:nth-child(${n})`;
 
 /** The two elements the surface passes between, for each stake. */
-const gaps = (answers: number): Record<number, [string, string]> => ({
+const gaps = (answers: number, picture: boolean): Record<number, [string, string]> => ({
   5: [".top", "#who"],
   4: ["#who", "#cat"],
-  3: ["#qtext", nth(1)],
+  3: [picture ? "#pic" : "#qtext", nth(1)],
   2: [nth(Math.floor(answers / 2)), nth(Math.floor(answers / 2) + 1)],
   1: [nth(answers), "#stake"],
 });
@@ -28,7 +28,7 @@ export function QuestionScreen({
   dispatch,
 }: {
   state: State;
-  turn: Extract<Turn, { game: "quiz" }>;
+  turn: Extract<Turn, { game: "quiz" | "picture" }>;
   dispatch: Dispatch<Action>;
 }) {
   const screen = useRef<HTMLElement>(null);
@@ -45,12 +45,12 @@ export function QuestionScreen({
     // Once answered, the liquid is already on its way to the next screen.
     if (answered) return;
     const node = screen.current!;
-    const [above, below] = gaps(choices.length)[sips].map((s) => node.querySelector<HTMLElement>(s)!);
+    const [above, below] = gaps(choices.length, !!question.image)[sips].map((s) => node.querySelector<HTMLElement>(s)!);
     sea.pour(color, between(node, mark(node, sips), above, below));
   });
 
   return (
-    <Screen ref={screen} id="play" lang={lang} className={`s${sips}`} inert={answered}>
+    <Screen ref={screen} id="play" lang={lang} className={question.image ? `s${sips} picture` : `s${sips}`} inert={answered}>
       <Ticks dry={MUTE} wet={ink} without={sips} />
       <div className="col">
         <TopBar state={state} ink={ink} dispatch={dispatch} />
@@ -74,6 +74,7 @@ export function QuestionScreen({
             </Wet>
           </h2>
         </div>
+        {question.image && <Picture image={question.image} ink={ink} />}
         <div className="answers" id="answers">
           {choices.map((choice, i) => (
             <button
@@ -85,7 +86,7 @@ export function QuestionScreen({
               style={vars({ "--i": i })}
               onClick={() => giveAnswer(state, dispatch, choice)}
             >
-              {tidy(capitalize(choiceText(words, choice)))}
+              {tidy(capitalize(question.image ? bare(choiceText(words, choice)) : choiceText(words, choice)))}
             </button>
           ))}
         </div>

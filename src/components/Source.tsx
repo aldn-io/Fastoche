@@ -2,9 +2,9 @@ import { COPY, type Lang } from "@/game/copy";
 import { type Question, SOURCES } from "@/game/rules";
 import { Wet } from "./ui";
 
-/** Under the answer: the study the figure comes from, or the quiz site the question does. */
+/** Under the answer: the study the figure comes from, the quiz site the question does, or who to credit for its picture. */
 export function Source({
-  question: { study, source },
+  question: { study, source, image },
   lang,
   dry,
   wet,
@@ -15,16 +15,22 @@ export function Source({
   dry: string;
   wet: string;
 }) {
-  const name = study ? `${study.by}, ${study.year}` : source && SOURCES[source].short;
+  const credit = image?.credit;
+  const name = study
+    ? `${study.by}, ${study.year}`
+    : credit
+      ? `${credit.author ?? "Wikimedia Commons"}, ${credit.licence}`
+      : source && SOURCES[source].short;
   if (!name) return null;
+  const url = study?.url ?? credit?.url;
   const text = (
     <Wet dry={dry} wet={wet}>
       {COPY[lang].source + name}
     </Wet>
   );
   // In a new tab, so that the game is kept.
-  return study ? (
-    <a className="source" href={study.url} target="_blank" rel="noopener noreferrer">
+  return url ? (
+    <a className="source" href={url} target="_blank" rel="noopener noreferrer">
       {text}
     </a>
   ) : (
