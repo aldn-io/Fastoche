@@ -15,7 +15,7 @@ interface Liquid {
 /** Columns of water across the screen. */
 const COLUMNS = 64;
 /** How fast a wave crosses the screen, in screen widths a second. */
-const SPEED = 2.4;
+const SPEED = 1.8;
 
 /**
  * The liquid behind (or over) every screen, drawn on one canvas. Its surface is shallow water: side
@@ -150,7 +150,7 @@ class Sea {
     const dx = this.width / COLUMNS;
     const c = SPEED * this.width;
     // The longest waves swing on for a while, the short ones die out fast.
-    const drag = 2;
+    const drag = 3;
     const smooth = 25;
     for (let i = 1; i < COLUMNS; i++) {
       const steep = (rise[i] - rise[i - 1]) / dx;
