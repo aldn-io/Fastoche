@@ -166,7 +166,8 @@ dialog::backdrop{display:none}
 .pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((var(--h) - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
 /* Le Népal : le liseré suit sa forme. */
 .pic img.bare{width:min(100cqw - 8px,(var(--h) - 8px) * var(--r));border:0;border-radius:0;background:none;filter:drop-shadow(4px 0 0 var(--creme)) drop-shadow(-4px 0 0 var(--creme)) drop-shadow(0 4px 0 var(--creme)) drop-shadow(0 -4px 0 var(--creme))}
-.pic .outline{aspect-ratio:1;background:currentColor;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
+/* Sans no-repeat, les dégradés de soak.ts se répètent à gauche et coupent la forme. */
+.pic .outline{aspect-ratio:1;background:currentColor no-repeat;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}
 #stake{margin-top:clamp(22px,4vh,36px);font:400 130px/.8 var(--display)}
 
