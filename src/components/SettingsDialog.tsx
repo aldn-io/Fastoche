@@ -16,10 +16,10 @@ export function SettingsDialog({ ref }: { ref: RefObject<HTMLDialogElement | nul
     settingsStore.get,
     settingsStore.server,
   );
-  // An iPhone cannot vibrate from a page: it only gets the sound.
+  // An iPhone cannot vibrate from a page, and a computer has the call but no motor: both only get the sound.
   const vibrates = useSyncExternalStore(
     nothing,
-    () => "vibrate" in navigator,
+    () => "vibrate" in navigator && matchMedia("(pointer: coarse)").matches,
     () => false,
   );
   const options = [
