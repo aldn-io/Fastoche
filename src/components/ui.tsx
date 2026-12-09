@@ -145,6 +145,21 @@ export function Ticks({ dry, wet, without }: { dry: string; wet: string; without
   );
 }
 
+/** « Point commun »: the faces side by side, cropped alike, as large as the room left. */
+export function Faces({ images }: { images: readonly Image[] }) {
+  // Four go two by two, or in a row when the room is low and wide (globals.css).
+  return (
+    <div className="pic faces" id="pic">
+      <div className={`n${images.length}`} style={vars({ "--n": images.length })}>
+        {images.map(({ src }) => (
+          // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
+          <img key={src} src={src} alt="" />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /**
  * What « Images » asks to name, as large as the room left. Not described: that would give the
  * answer. An outline takes the text's colours (soak.ts), as a mask that soak.ts paints behind.

@@ -90,6 +90,8 @@ export interface Question {
   study?: Study;
   /** Only in « Images », which plays nothing else. */
   image?: Picture;
+  /** Only in « Point commun »: the people to find what they share. */
+  images?: readonly Picture[];
   fr: Wording;
   /** As many wrong answers as in French, in the same order. Without it, the question stays in French. */
   en?: Wording;
@@ -109,7 +111,7 @@ export interface Theme {
 }
 
 /** What a round can be. */
-export const GAMES = ["quiz", "picture", "seconds", "potato", "figure", "bid", "first"] as const;
+export const GAMES = ["quiz", "picture", "common", "seconds", "potato", "figure", "bid", "first"] as const;
 export type GameId = (typeof GAMES)[number];
 
 /** How long the clock runs, in seconds, for the games that show one. */
@@ -124,7 +126,7 @@ export const MAX_RIVALS = 7;
  * the ones possible to draw.
  */
 export type Turn =
-  | { game: "quiz" | "picture"; card: Question; choices: readonly Choice[] }
+  | { game: "quiz" | "picture" | "common"; card: Question; choices: readonly Choice[] }
   | { game: "figure"; card: Question }
   | { game: "first"; card: Question; order: readonly number[]; crowd: number }
   | { game: "seconds"; card: Theme }
@@ -140,6 +142,7 @@ export const isShared = ({ game }: Turn) =>
 export type Deck =
   | { game: "quiz"; cards: readonly Question[] }
   | { game: "picture"; cards: readonly Question[] }
+  | { game: "common"; cards: readonly Question[] }
   | { game: "figure"; cards: readonly Question[] }
   | { game: "first"; cards: readonly Question[] }
   | { game: "seconds" | "potato" | "bid"; cards: readonly Theme[] };
@@ -189,7 +192,7 @@ export const MIN_PLAYERS = 1;
  * How many players each game needs: the quizzes can be played alone, the others need someone to pass
  * the phone to or to beat, and a race takes two rivals and a reader.
  */
-export const NEEDS: Record<GameId, number> = { quiz: 1, picture: 1, seconds: 2, potato: 2, figure: 2, bid: 2, first: 3 };
+export const NEEDS: Record<GameId, number> = { quiz: 1, picture: 1, common: 1, seconds: 2, potato: 2, figure: 2, bid: 2, first: 3 };
 export const MAX_PLAYERS = 16;
 
 export function shuffle<T>(items: readonly T[]): T[] {
@@ -240,11 +243,11 @@ export const isOpen = ({ level, study, fr, en }: Question) =>
   !NEEDS_CHOICES.test(en?.text ?? "");
 
 /** The games played with questions. The others have themes. */
-export const ASKING: readonly GameId[] = ["quiz", "picture", "figure", "first"];
+export const ASKING: readonly GameId[] = ["quiz", "picture", "common", "figure", "first"];
 
 /** The games where whoever plays picks one of the answers shown. */
-export const isChoice = (turn: Turn): turn is Extract<Turn, { game: "quiz" | "picture" }> =>
-  turn.game === "quiz" || turn.game === "picture";
+export const isChoice = (turn: Turn): turn is Extract<Turn, { game: "quiz" | "picture" | "common" }> =>
+  turn.game === "quiz" || turn.game === "picture" || turn.game === "common";
 
 /** The games the categories sort. */
 export const SORTED: readonly GameId[] = ["quiz", "picture", "first"];
@@ -259,11 +262,13 @@ export const decks = (
   players = MAX_PLAYERS,
 ): Deck[] => {
   const pictures = questions.filter((q) => q.image);
-  const plain = questions.filter((q) => !q.image);
+  const groups = questions.filter((q) => q.images);
+  const plain = questions.filter((q) => !q.image && !q.images);
   return games.map((game) => {
     if (players < NEEDS[game]) return { game, cards: [] };
     if (game === "quiz") return { game, cards: choose(plain, levels, categories) };
     if (game === "picture") return { game, cards: choose(pictures, levels, categories) };
+    if (game === "common") return { game, cards: choose(groups, levels, EVERY) };
     if (game === "first")
       return { game, cards: choose(plain, levels, categories).filter(isOpen) };
     if (game === "figure")
@@ -329,7 +334,7 @@ function* pile<T extends Card>(
 }
 
 function* toTurns(deck: Deck, seen: ReadonlySet<Card>, used: ReadonlySet<Card>, given: Tally): Generator<Turn> {
-  if (deck.game === "quiz" || deck.game === "picture")
+  if (deck.game === "quiz" || deck.game === "picture" || deck.game === "common")
     for (const card of pile(deck.cards, seen, used, given))
       yield { game: deck.game, card, choices: shuffle([RIGHT, ...card.fr.wrong.map((_, i) => i + 1)]) };
   else if (deck.game === "first")

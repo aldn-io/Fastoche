@@ -40,7 +40,9 @@ test("every picture is there, and one of the right kind", () => {
 
 test("no question is there twice", () => {
   // Every flag asks the same: its picture tells them apart.
-  expect(new Set(QUESTIONS.map((q) => q.fr.text + q.image?.src)).size).toBe(QUESTIONS.length);
+  // « Point commun » asks the same of every group: its faces tell them apart.
+  const key = (q: (typeof QUESTIONS)[number]) => q.fr.text + q.image?.src + q.images?.map((i) => i.src).join();
+  expect(new Set(QUESTIONS.map(key)).size).toBe(QUESTIONS.length);
 });
 
 test("each level has enough questions for the longest game", () => {

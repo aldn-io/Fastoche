@@ -15,11 +15,12 @@ There are five levels of question and two modes, which set what a question is wo
 - **Fastoche**: the easier the question, the more it costs to get it wrong. A right answer costs nothing.
 - **Balèze**: the harder the question, the more a miss costs, but a right answer lets you hand out that amount to the other players.
 
-A game is a quiz by default. Under Jeux on the home screen, six other games can be mixed in or replace it; the ones switched on share the rounds equally:
+A game is a quiz by default. Under Jeux on the home screen, seven other games can be mixed in or replace it; the ones switched on share the rounds equally:
 
 | Game | How it goes |
 | --- | --- |
 | Images | A flag, a country's outline, a famous face or an animal, and four answers to choose from. |
+| Point commun | Two to four famous faces, without their names: tell what they share (footballers, rappers, royals…). |
 | 7 secondes | Name a few things that fit a theme before the clock runs out. The others judge. |
 | Patate chaude | Name something that fits the theme and pass the phone, which blows up after 15 to 40 seconds. Whoever holds it loses the round. |
 | Juste chiffre | Everyone calls out a number or a year. The furthest off loses the round. |
@@ -102,7 +103,7 @@ The themes of 7 secondes, Patate chaude and Enchères are in `src/game/themes.js
 
 The flags of Images are fetched by `node scripts/flags.mjs`, in their real proportions. Then `node scripts/pictures.mjs` draws the outlines and writes the questions, into `public/pictures` and `src/game/questions/images.json`: change the levels, the names or the wrong answers in the script, not in the JSON. A picture question is a question with an `image`, and its own `category`; the other games never play it.
 
-The famous people are written by `node scripts/people.mjs` into `src/game/questions/people.json`: everyone with a photo on Wikidata and an article on French Wikipedia, ranked by how much French readers looked them up since 2020; the wrong answers share their sex, their trade and their era. Their photos are shown straight from Wikimedia Commons. The animals are written the same way by `node scripts/animals.mjs` into `src/game/questions/animals.json`: species with a French name, ranked by how much their article was read over the last year, the wrong answers of the same class. What the script fetches is kept in `node_modules/.cache/people`: delete it to fetch afresh.
+The famous people are written by `node scripts/people.mjs` into `src/game/questions/people.json`, one person a line: everyone with a photo on Wikidata and an article on French Wikipedia, ranked by how much French readers looked them up since 2020, with what they are known for (read in their short description on Wikidata) and what else they did (their occupations there). They are not questions: `src/game/people.ts` makes them into « Qui est-ce ? » for Images, the wrong names sharing their sex, their trade and their era and changing at each visit, and into the groups of Point commun, whose wrong answers none of them is. Their photos are shown straight from Wikimedia Commons. The animals are written the same way by `node scripts/animals.mjs` into `src/game/questions/animals.json`: species with a French name, ranked by how much their article was read over the last year, the wrong answers of the same class. What the script fetches is kept in `node_modules/.cache/people`: delete it to fetch afresh.
 
 Juste chiffre has no list of its own: it takes the questions whose answers are all numbers, when they come from a study or ask for a year (`isFigure` in `src/game/rules.ts`). Qui le premier takes the ones that can follow « peut me dire… » and make sense without their choices, up to Difficile (`isOpen`).
 

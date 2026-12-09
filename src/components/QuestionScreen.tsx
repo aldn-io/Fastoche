@@ -9,7 +9,7 @@ import { sea } from "@/lib/sea";
 import { bare, capitalize, tidy } from "@/lib/text";
 import { giveAnswer } from "./answer";
 import { TopBar } from "./TopBar";
-import { FitTitle, Picture, Screen, Ticks, vars, Wet } from "./ui";
+import { Faces, FitTitle, Picture, Screen, Ticks, vars, Wet } from "./ui";
 
 const nth = (n: number) => `.answers button:nth-child(${n})`;
 
@@ -28,7 +28,7 @@ export function QuestionScreen({
   dispatch,
 }: {
   state: State;
-  turn: Extract<Turn, { game: "quiz" | "picture" }>;
+  turn: Extract<Turn, { game: "quiz" | "picture" | "common" }>;
   dispatch: Dispatch<Action>;
 }) {
   const screen = useRef<HTMLElement>(null);
@@ -40,19 +40,20 @@ export function QuestionScreen({
   const bright = ink === CREME ? CREME : color;
   const sips = stake(state);
   const answered = state.picked !== null;
-  // A country's article goes; a name like « Le Corbusier » keeps it.
-  const countries = question.image && question.image.kind !== "photo";
+  // A country's article goes, and « des » before a trait; a name like « Le Corbusier » keeps it.
+  const countries = (question.image && question.image.kind !== "photo") || !!question.images;
+  const pictured = !!(question.image || question.images);
 
   useMeasure(() => {
     // Once answered, the liquid is already on its way to the next screen.
     if (answered) return;
     const node = screen.current!;
-    const [above, below] = gaps(choices.length, !!question.image)[sips].map((s) => node.querySelector<HTMLElement>(s)!);
+    const [above, below] = gaps(choices.length, pictured)[sips].map((s) => node.querySelector<HTMLElement>(s)!);
     sea.pour(color, between(node, mark(node, sips), above, below));
   });
 
   return (
-    <Screen ref={screen} id="play" lang={lang} className={question.image ? `s${sips} picture` : `s${sips}`} inert={answered}>
+    <Screen ref={screen} id="play" lang={lang} className={pictured ? `s${sips} picture` : `s${sips}`} inert={answered}>
       <Ticks dry={MUTE} wet={ink} without={sips} />
       <div className="col">
         <TopBar state={state} ink={ink} dispatch={dispatch} />
@@ -77,6 +78,7 @@ export function QuestionScreen({
           </h2>
         </div>
         {question.image && <Picture image={question.image} ink={ink} />}
+        {question.images && <Faces images={question.images} />}
         <div className="answers" id="answers">
           {choices.map((choice, i) => (
             <button

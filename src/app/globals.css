@@ -172,6 +172,10 @@ dialog::backdrop{display:none}
 .pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((var(--h) - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--creme);border-radius:16px;background:var(--creme)}
 /* Le Népal : son liseré est dans l'image (scripts/flags.mjs). */
 .pic img.bare{width:min(100cqw,var(--h) * var(--r));border:0;border-radius:0;background:none}
+.faces>div{--c:var(--n);--rows:1;display:grid;gap:8px;grid-template-columns:repeat(var(--c),minmax(0,1fr));height:auto;width:min(100cqw,calc((var(--h) - (var(--rows) - 1) * 8px) * .8 * var(--c) / var(--rows) + (var(--c) - 1) * 8px))}
+.faces img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:.8;object-fit:cover;object-position:50% 20%;border:4px solid var(--creme);border-radius:12px;background:var(--creme)}
+.faces>.n4{--c:2;--rows:2}
+@container (min-aspect-ratio:8/5){.faces>.n4{--c:4;--rows:1}}
 /* Sans no-repeat, les dégradés de soak.ts se répètent à gauche et coupent la forme. */
 .pic .outline{aspect-ratio:1;background:currentColor no-repeat;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}

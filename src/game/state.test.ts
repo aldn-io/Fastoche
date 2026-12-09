@@ -139,7 +139,7 @@ test("every game alone is enough for the longest game, and mixes can use all the
   const themed = all("seconds", "potato", "bid");
   expect(countCards(themed)).toBe(THEMES.length);
   expect(deal(themed, 1000)).toHaveLength(THEMES.length);
-  expect(deal(all("quiz", "picture", "figure"), 50_000)).toHaveLength(QUESTIONS.length);
+  expect(deal(all("quiz", "picture", "common", "figure"), 50_000)).toHaveLength(QUESTIONS.length);
 });
 
 test("a game always stays on", () => {
@@ -268,7 +268,7 @@ test("the categories chosen share a game evenly, however small they are and what
 
 test("alone, only the games one can play alone deal, and nothing is handed out", () => {
   const alone = decks(GAMES, QUESTIONS, THEMES, LEVELS, EVERY, 1);
-  expect(alone.filter((d) => d.cards.length).map((d) => d.game)).toEqual(["quiz", "picture"]);
+  expect(alone.filter((d) => d.cards.length).map((d) => d.game)).toEqual(["quiz", "picture", "common"]);
   const s = play(
     INITIAL,
     { type: "add", name: "Alice" },

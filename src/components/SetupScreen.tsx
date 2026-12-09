@@ -67,7 +67,7 @@ export function SetupScreen({
   const missing = MIN_PLAYERS - names.length;
   const sorted = decks.filter((d) => SORTED.includes(d.game));
   /** A round of the quiz alone is a question. */
-  const unit = games.every((g) => g === "quiz" || g === "picture") ? "question" : "tour";
+  const unit = games.every((g) => g === "quiz" || g === "picture" || g === "common") ? "question" : "tour";
   const shown = sorting(games);
   const on = shown.filter((c) => categories.includes(c)).length;
   const all = on === shown.length;

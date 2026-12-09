@@ -1,0 +1,42 @@
+import { expect, test } from "vitest";
+import data from "./questions/people.json";
+import { inCommon, type People, SHOWN, whoIs } from "./people";
+import { LEVELS } from "./rules";
+
+const ALL = data as unknown as People;
+
+test("every person has a photo from Commons, a level, and traits that have a name", () => {
+  expect(ALL.people.length).toBeGreaterThan(3000);
+  for (const p of ALL.people) {
+    expect(p.photo.src, p.name).toMatch(/^https:\/\/(upload|thumb)\.wikimedia\.org\//);
+    expect(LEVELS, p.name).toContain(p.level);
+    for (const t of [...p.traits, ...p.also]) expect(ALL.traits[t], `${p.name}: ${t}`).toBeDefined();
+  }
+});
+
+test("« Qui est-ce ? » names someone else of the same family and sex, never twice", () => {
+  const questions = whoIs(ALL);
+  expect(questions.length).toBeGreaterThan(ALL.people.length * 0.9);
+  // Two can share a name: any of them will do.
+  const families = (name: string) => ALL.people.filter((p) => p.name === name).map((p) => p.family);
+  for (const q of questions) {
+    expect(new Set([q.fr.answer, ...q.fr.wrong]).size, q.fr.answer).toBe(4);
+    for (const name of q.fr.wrong)
+      expect(families(name).some((f) => families(q.fr.answer).includes(f)), name).toBe(true);
+  }
+});
+
+test("« Point commun »: the answer is what all of them are, the wrong ones what none of them is", () => {
+  const questions = inCommon(ALL);
+  for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(20);
+  const traits = Object.entries(ALL.traits);
+  const of = (label: string) => traits.filter(([, t]) => t.fr.includes(label)).map(([k]) => k);
+  const by = new Map(ALL.people.map((p) => [p.photo.src, p]));
+  for (const q of questions) {
+    const shown = q.images!.map((i) => by.get(i.src)!);
+    expect(shown).toHaveLength(SHOWN[q.level]);
+    expect(of(q.fr.answer).some((k) => shown.every((p) => p.traits[0] === k)), q.fr.answer).toBe(true);
+    for (const wrong of q.fr.wrong)
+      for (const k of of(wrong)) expect(shown.some((p) => [...p.traits, ...p.also].includes(k)), wrong).toBe(false);
+  }
+});
