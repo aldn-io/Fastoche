@@ -7,6 +7,7 @@ import { currentTurn, INITIAL, reducer } from "@/game/state";
 import { THEMES } from "@/game/themes";
 import { loadNames, saveNames } from "@/lib/names";
 import { useQuestions } from "@/lib/questions";
+import { settings } from "@/lib/settings";
 import { followTilt } from "@/lib/tilt";
 import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
@@ -40,7 +41,7 @@ export function Game() {
   const turn = screen === "play" ? currentTurn(state) : null;
   const start = () => {
     followTilt();
-    dispatch({ type: "start", turns: deal(chosen, count, state.seen) });
+    dispatch({ type: "start", turns: deal(chosen, count, state.seen), lang: settings().lang });
   };
   const next = () => dispatch({ type: "next" });
 

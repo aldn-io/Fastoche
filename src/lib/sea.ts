@@ -94,9 +94,14 @@ class Sea {
     for (const w of this.waves) w.v += (force * Math.cos(w.n * Math.PI * x)) / w.n;
   }
 
-  /** Leans the surface: the slope it has on the screen, positive when the right side is down. */
+  /**
+   * Leans the surface: the slope it has on the screen, positive when the right side is down. A sudden
+   * change, a jolt, also throws the liquid against the side it runs to.
+   */
   lean(slope: number) {
+    const jump = slope - this.tilt.to;
     this.tilt.to = slope;
+    if (Math.abs(jump) > 0.03) this.kick(jump > 0 ? 0 : 1, Math.min(120, Math.abs(jump) * 400));
   }
 
   surface() {
@@ -117,7 +122,8 @@ class Sea {
       w.a += w.v * dt;
     }
     const t = this.tilt;
-    t.v += (70 * (t.to - t.now) - 7 * t.v) * dt;
+    // Lightly damped: after a jolt the liquid swings back and forth a few times.
+    t.v += (70 * (t.to - t.now) - 4 * t.v) * dt;
     t.now += t.v * dt;
     const m = this.liquid;
     if (!m) return;

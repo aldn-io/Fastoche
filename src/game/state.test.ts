@@ -189,6 +189,12 @@ test("the bidding opens with whoever plays next, one seat on for each bidding in
   expect(bids).toEqual([1, 2, 0, 1, 2]);
 });
 
+test("a game starts in the language of the settings, and the home screen is in French", () => {
+  const s = play(start("fastoche"), { type: "start", turns: deal(all("quiz"), 10), lang: "en" });
+  expect(s.lang).toBe("en");
+  expect(play(s, { type: "stop" }, { type: "edit" }).lang).toBe("fr");
+});
+
 test("a round for everyone takes nobody's turn", () => {
   const [quizzed] = deal(all("quiz"), 1);
   const [figure] = deal(all("figure"), 1);

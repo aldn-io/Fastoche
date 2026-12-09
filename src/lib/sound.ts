@@ -1,3 +1,5 @@
+import { settings } from "./settings";
+
 let audio: AudioContext | null = null;
 
 /** Call it from a tap: a browser only lets a page make noise after one. */
@@ -7,7 +9,7 @@ export function allowSound() {
 }
 
 function beep(type: OscillatorType, from: number, to: number, seconds: number, volume: number) {
-  if (!audio) return;
+  if (!audio || !settings().sound) return;
   const now = audio.currentTime;
   const tone = new OscillatorNode(audio, { type, frequency: from });
   const gain = new GainNode(audio, { gain: volume });
@@ -23,11 +25,11 @@ export const tick = () => beep("square", 1100, 800, 0.04, 0.15);
 /** Time is up. An iPhone cannot vibrate from a page: it only gets the sound. */
 export function buzz() {
   beep("sawtooth", 190, 150, 0.6, 0.4);
-  navigator.vibrate?.(300);
+  if (settings().sound) navigator.vibrate?.(300);
 }
 
 export function boom() {
   beep("sawtooth", 220, 30, 0.9, 0.7);
   beep("square", 90, 25, 1.1, 0.6);
-  navigator.vibrate?.([400, 80, 400]);
+  if (settings().sound) navigator.vibrate?.([400, 80, 400]);
 }
