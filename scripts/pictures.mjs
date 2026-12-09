@@ -159,7 +159,7 @@ function flag(code) {
 
 const question = (code, kind, lvl, wrong) => ({
   level: lvl,
-  category: "Géographie",
+  category: kind === "flag" ? "Drapeaux" : "Pays",
   image: kind === "flag" ? flag(code) : { src: `/pictures/shapes/${code}.svg`, kind },
   fr: {
     text: kind === "flag" ? "Quel est ce drapeau\u00a0?" : "Quel est ce pays\u00a0?",

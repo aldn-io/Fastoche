@@ -1,9 +1,9 @@
 import type { Lang } from "./copy";
 import {
   type Card,
-  CATEGORIES,
   type Category,
   type Choice,
+  EVERY,
   type GameId,
   GAMES,
   isShared,
@@ -79,7 +79,7 @@ export const INITIAL: State = {
   mode: "fastoche",
   games: ["quiz"],
   levels: LEVELS,
-  categories: CATEGORIES,
+  categories: EVERY,
   count: 20,
   players: [],
   turns: [],

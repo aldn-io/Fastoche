@@ -1,7 +1,7 @@
-import type { Category, Question } from "../rules";
+import type { Category, Question, Topic } from "../rules";
 
 /** One file per category. Each is a chunk of its own: a phone only downloads again the ones that changed. */
-const FILES: Record<Category, () => Promise<{ default: unknown }>> = {
+const FILES: Record<Topic, () => Promise<{ default: unknown }>> = {
   Arts: () => import("./arts.json"),
   "Cinéma et séries": () => import("./cinema-et-series.json"),
   Culture: () => import("./culture.json"),
@@ -18,7 +18,7 @@ const FILES: Record<Category, () => Promise<{ default: unknown }>> = {
 
 /** All the questions, and the pictures to name: too heavy to come with the page. */
 export async function loadQuestions(): Promise<readonly Question[]> {
-  // Each says its category: a flag is geography, a painting art.
+  // Each says its category, one of the albums: Drapeaux, Pays.
   const images = import("./images.json").then((file) => file.default as unknown as Question[]);
   const files = await Promise.all(
     Object.entries(FILES).map(async ([category, load]) => {
