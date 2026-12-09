@@ -19,7 +19,7 @@ import {
   type Question,
   RIGHT,
 } from "./rules";
-import { type Action, currentTurn, INITIAL, reducer, rivals, stake, type State } from "./state";
+import { type Action, currentTurn, INITIAL, opener, reducer, rivals, stake, type State } from "./state";
 import { THEMES } from "./themes";
 
 const QUESTIONS = await loadQuestions();
@@ -178,6 +178,15 @@ test("the highest bidder plays, and hands out what they win even in Fastoche", (
   expect(after).toMatchObject({ turn: 1, player: 0 });
   expect(after.players.map((p) => [p.drunk, p.given])).toEqual([[n, 0], [0, 0], [0, n]]);
   expect(currentTurn(after).game).toBe("bid");
+});
+
+test("the bidding opens with whoever plays next, one seat on for each bidding in a row", () => {
+  const [quizzed] = deal(all("quiz"), 1);
+  const [bid] = deal(all("bid"), 1);
+  const s = start("fastoche");
+  const turns = [quizzed, bid, bid, bid, bid, quizzed, bid];
+  const bids = [1, 2, 3, 4, 6].map((at) => opener({ turns, players: s.players }, at));
+  expect(bids).toEqual([1, 2, 0, 1, 2]);
 });
 
 test("a round for everyone takes nobody's turn", () => {
