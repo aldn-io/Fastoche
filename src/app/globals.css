@@ -132,7 +132,7 @@ dialog::backdrop{display:none}
 #play .col{padding-top:16px;padding-bottom:calc(22px + env(safe-area-inset-bottom))}
 .top{display:flex;justify-content:space-between;align-items:center;font-size:16px}
 .top .stop{height:44px;margin-left:auto;display:flex;flex-direction:column;justify-content:center}
-.stop .bar{height:1.5px;margin-top:2px;background-color:currentColor;background-repeat:no-repeat}
+.stop .bar{height:1px;margin-top:3px;background-color:currentColor;background-repeat:no-repeat}
 .icon{display:inline-block;flex:none;width:1em;height:1em;background:currentColor no-repeat;-webkit-mask-size:100%;mask-size:100%}
 .progress{display:flex;align-items:center;gap:8px}
 .progress .icon{font-size:24px}
