@@ -2,9 +2,11 @@ import { isCalm } from "./motion";
 import { sea } from "./sea";
 import { settings } from "./settings";
 
-/** Past this the liquid stops leaning: about 24 degrees held still, 31 in a jolt. */
+/** Past this the liquid stops leaning: about 24 degrees held still, a little more in a jolt. */
 const MAX = 0.45;
-const JOLT = 0.6;
+const JOLT = 0.5;
+/** How much of a jolt the liquid feels: all of it would throw it about at every move of the hand. */
+const FELT = 0.55;
 const G = 9.81;
 
 /**
@@ -62,7 +64,9 @@ function shake({ accelerationIncludingGravity: f }: DeviceMotionEvent) {
   moving = true;
   if (!settings().tilt) return;
   const { px, py } = pull(f.x, f.y, Math.sign(vote));
-  sea.lean(slope(px, py, angle(), JOLT));
+  // The tilt, plus part of what the hand adds to it.
+  const still = held ?? { px, py };
+  sea.lean(slope(still.px + FELT * (px - still.px), still.py + FELT * (py - still.py), angle(), JOLT));
 }
 
 let asked = false;
