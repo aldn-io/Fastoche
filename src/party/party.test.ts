@@ -93,3 +93,14 @@ test("the server passes the views to the phones and their answers to the compute
   leave();
   expect(host.at(-1)).toMatchObject({ guests: [{ online: false }] });
 });
+
+test("« Écran » shows the phone's round: whose turn, the answers in its order, then what was right", async () => {
+  const { reducer, INITIAL } = await import("@/game/state");
+  const { mirror } = await import("./mirror");
+  let s = reducer(INITIAL, { type: "add", name: "Alice" });
+  expect(mirror(s)).toEqual({ phase: "idle", players: ["Alice"] });
+  s = reducer(s, { type: "start", turns: [question(1)], lang: "fr" });
+  expect(mirror(s)).toMatchObject({ phase: "round", game: "Quiz", who: "Alice", choices: ["Deux", "Le bon", "Trois", "Un"], picked: null, right: null, sips: 5 });
+  s = reducer(s, { type: "answer", choice: 3 });
+  expect(mirror(s)).toMatchObject({ picked: 2, right: 1 });
+});

@@ -1,3 +1,5 @@
+import type { Picture } from "@/game/rules";
+
 /**
  * « Salle »: a game on a computer screen that every player answers from their own phone.
  * The computer runs the game; the server only passes messages between it and the phones.
@@ -75,10 +77,36 @@ export interface Totals {
   given: number;
 }
 
+/** In « Écran » mode: what the phone running the game shows, for the big screen to show too. */
+export type Mirror =
+  | { phase: "idle"; players: readonly string[] }
+  | {
+      phase: "round";
+      /** The game's name. */
+      game: string;
+      /** Whose turn it is, when it is someone's. */
+      who: string | null;
+      level: number;
+      category: string | null;
+      text: string;
+      /** The answers, in the order the phone shows them. */
+      choices: readonly string[] | null;
+      image: Picture | null;
+      images: readonly Picture[] | null;
+      sips: number;
+      /** Once answered: the answer picked, and the right one. */
+      picked: number | null;
+      right: number | null;
+      /** Once played, the answer of a question without choices. */
+      answer: string | null;
+    }
+  | { phase: "end"; players: readonly { name: string; drunk: number; given: number }[] };
+
 /** From a phone to the computer. */
 export type Says =
   | { type: "answer"; n: number; pick: number }
-  | { type: "give"; n: number; to: Readonly<Record<string, number>> };
+  | { type: "give"; n: number; to: Readonly<Record<string, number>> }
+  | { type: "mirror"; mirror: Mirror };
 
 /** From the server to the computer. */
 export type Event =

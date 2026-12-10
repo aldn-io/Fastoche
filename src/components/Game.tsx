@@ -9,6 +9,7 @@ import { loadNames, saveNames } from "@/lib/names";
 import { useQuestions } from "@/lib/questions";
 import { settings } from "@/lib/settings";
 import { followTilt } from "@/lib/tilt";
+import { useMirror } from "@/party/phone";
 import { EndScreen } from "./EndScreen";
 import { GiveScreen } from "./GiveScreen";
 import { PartyScreen } from "./PartyScreen";
@@ -22,6 +23,8 @@ export function Game() {
   const [state, dispatch] = useReducer(reducer, INITIAL);
   const { screen, names, games, levels, categories, adult } = state;
   const questions = useQuestions();
+  // Opened from a big screen's QR code: it shows this game too.
+  useMirror(state);
 
   useEffect(() => {
     dispatch({ type: "restore", names: loadNames() });

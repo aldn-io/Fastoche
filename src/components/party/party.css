@@ -57,7 +57,7 @@
 .choices b{flex:none;display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--nuit);color:var(--creme);font:400 .8em/1 var(--display)}
 .choices small{position:absolute;right:16px;bottom:8px;font-size:clamp(12px,1vw,16px);opacity:.8}
 .choices li.bad{opacity:.25}
-.choices li.good{transform:scale(1.03);box-shadow:0 0 0 5px var(--creme)}
+.choices li.good{box-shadow:inset 0 0 0 5px var(--creme)}
 .play footer{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 24px;font-size:clamp(15px,1.3vw,20px);color:var(--mute)}
 .play .clock{grid-row:span 2;font-size:clamp(48px,5vw,84px);color:var(--c);min-width:1.4em;text-align:center}
 .play .bar{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}
@@ -112,3 +112,17 @@
   .lobby .scan{flex-direction:column;align-items:flex-start}
 }
 @media (prefers-reduced-motion:reduce){.guests li{animation:none}.choices li{transition:none}}
+
+/* Les deux façons de jouer. */
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kinds button{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:18px;border:2px solid var(--line);text-align:left}
+.kinds b{font-size:17px}
+.kinds span{font-size:13px;line-height:1.35;color:var(--mute)}
+.kinds button[aria-pressed="true"]{background:var(--pastis);border-color:var(--pastis);color:var(--nuit)}
+.kinds button[aria-pressed="true"] span{color:var(--nuit)}
+.scan .code-title{font-size:clamp(26px,2.4vw,36px);margin-bottom:10px}
+/* « Écran » : le téléphone du jeu, en grand. */
+.play .who{font-size:clamp(36px,4vw,64px);color:var(--c)}
+.choices li.bad.picked{opacity:.6;box-shadow:0 0 0 5px var(--a)}
+.play .answer{font-size:clamp(28px,3vw,48px)}
+.play .answer b{color:var(--c)}

@@ -3,38 +3,13 @@
 import { type FormEvent, useEffect, useState } from "react";
 import { LEVEL, type Level } from "@/game/rules";
 import { levelName } from "@/party/match";
+import { phoneId, store } from "@/party/phone";
 import { NAME_LENGTH, type Says, type View } from "@/party/protocol";
 import { plural } from "@/lib/text";
 import { LETTERS } from "./Host";
 import "./party.css";
 
-const ID_KEY = "fastoche.salle.id";
 const NAME_KEY = "fastoche.salle.name";
-
-const store = {
-  get: (key: string) => {
-    try {
-      return localStorage.getItem(key);
-    } catch {
-      return null;
-    }
-  },
-  set: (key: string, value: string) => {
-    try {
-      localStorage.setItem(key, value);
-    } catch {}
-  },
-};
-
-/** This phone's id: the same for every game, so that a reload finds its place again. */
-function phoneId() {
-  let id = store.get(ID_KEY);
-  if (!id || !/^[a-z0-9]{8,32}$/.test(id)) {
-    id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => (b % 36).toString(36)).join("");
-    store.set(ID_KEY, id);
-  }
-  return id;
-}
 
 const REFUSED: Record<string, string> = {
   taken: "Ce prénom est déjà pris.",

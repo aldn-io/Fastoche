@@ -20,12 +20,13 @@ import {
   playableCount,
   sorting,
 } from "@/game/rules";
-import { allIn, begin, close, hear, LOBBY, type Match, next, type Round, view } from "@/party/match";
+import { allIn, begin, close, hear, LOBBY, type Match, next, view } from "@/party/match";
 import { choices as choiceTexts, levelName, questionText } from "@/party/match";
-import type { Event, Guest } from "@/party/protocol";
+import type { Event, Guest, Mirror } from "@/party/protocol";
 import { useQuestions } from "@/lib/questions";
 import { plural } from "@/lib/text";
 import { Qr } from "./Qr";
+import type { Picture } from "@/game/rules";
 import "./party.css";
 
 const GAMES = ["quiz", "picture", "common"] as const;
@@ -100,6 +101,9 @@ export function Host() {
   const questions = useQuestions();
   const [guests, setGuests] = useState<readonly Guest[]>([]);
   const [match, setMatch] = useState<Match>(LOBBY);
+  /** « Chacun son téléphone », or « Écran »: one phone runs the game as ever, the screen shows it. */
+  const [kind, setKind] = useState<"each" | "screen">("each");
+  const [mirrored, setMirrored] = useState<Mirror | null>(null);
   const [now, setNow] = useState(() => Date.now());
   // Every name seen, so that someone gone still has one in the totals.
   const [names, setNames] = useState<Readonly<Record<string, string>>>({});
@@ -108,7 +112,8 @@ export function Host() {
     if (event.type === "guests") {
       setGuests(event.guests);
       setNames((old) => ({ ...old, ...Object.fromEntries(event.guests.map((g) => [g.id, g.name])) }));
-    } else
+    } else if (event.says.type === "mirror") setMirrored(event.says.mirror);
+    else
       setMatch((m) => {
         const heard = hear(m, event.id, event.says, event.at, Date.now());
         // Everyone answered: no need to wait for the clock.
@@ -184,7 +189,10 @@ export function Host() {
     return () => removeEventListener("keydown", key);
   });
 
-  const url = room ? `${location.origin}/j/${room.code}` : "";
+  const url = !room ? "" : kind === "each" ? `${location.origin}/j/${room.code}` : `${location.origin}/?ecran=${room.code}`;
+  const screenOn = kind === "screen" && mirrored !== null;
+
+  if (kind === "screen" && mirrored && mirrored.phase !== "idle") return <MirrorScreen mirror={mirrored} />;
   const nameOf = (id: string) => names[id] ?? "?";
 
   if (stage.phase === "lobby")
@@ -192,24 +200,53 @@ export function Host() {
       <main className="salle lobby">
         <section className="join">
           <h1 className="big">Fastoche</h1>
-          <p className="lead">Chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit.</p>
+          <p className="lead">
+            {kind === "each"
+              ? "Chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit."
+              : "Le jeu sur un téléphone, les questions sur grand écran."}
+          </p>
           {room ? (
             <>
               <div className="scan">
                 <Qr text={url} label={`QR code vers ${url}`} />
-                <div>
-                  <p>Scanne, ou va sur</p>
-                  <p className="url">
-                    <b>{location.host}/j/</b>
-                    <b className="code big">{room.code}</b>
-                  </p>
-                </div>
+                {kind === "each" ? (
+                  <div>
+                    <p>Scanne, ou va sur</p>
+                    <p className="url">
+                      <b>{location.host}/j/</b>
+                      <b className="code big">{room.code}</b>
+                    </p>
+                  </div>
+                ) : (
+                  <div>
+                    <p className="big code-title">{screenOn ? "Téléphone relié" : "Scanne avec le téléphone du jeu"}</p>
+                    <p>
+                      {screenOn
+                        ? "Lance la partie sur le téléphone : les questions s'affichent ici."
+                        : "Il joue comme d'habitude, et l'écran montre les questions à tout le monde."}
+                    </p>
+                  </div>
+                )}
               </div>
             </>
           ) : (
             <p className="lead">{lost ? "Impossible de créer la partie. Recharge la page." : "Création de la partie…"}</p>
           )}
           {lost && room && <p className="warn">Connexion perdue, ça revient…</p>}
+          {kind === "screen" ? (
+            mirrored?.phase === "idle" &&
+            mirrored.players.length > 0 && (
+              <>
+                <h2 className="lab">{plural(mirrored.players.length, "joueur")}, sur le téléphone</h2>
+                <ul className="guests">
+                  {mirrored.players.map((name) => (
+                    <li key={name}>{name}</li>
+                  ))}
+                </ul>
+              </>
+            )
+          ) : (
+            <>
           <h2 className="lab">
             {guests.length ? plural(guests.length, "joueur") : "Personne pour l'instant"}
           </h2>
@@ -223,8 +260,23 @@ export function Host() {
               </li>
             ))}
           </ul>
+            </>
+          )}
         </section>
         <section className="setup">
+          <h2 className="lab">Comment on joue</h2>
+          <div className="kinds">
+            <button type="button" aria-pressed={kind === "each"} onClick={() => setKind("each")}>
+              <b>Chacun son téléphone</b>
+              <span>Les questions ici, chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit.</span>
+            </button>
+            <button type="button" aria-pressed={kind === "screen"} onClick={() => setKind("screen")}>
+              <b>Un téléphone, et l&apos;écran</b>
+              <span>Le jeu habituel, sur un téléphone qu&apos;on se passe. L&apos;écran montre les questions à tout le monde.</span>
+            </button>
+          </div>
+          {kind === "each" && (
+            <>
           <h2 className="lab">Jeux</h2>
           <div className="chips">
             {GAMES.map((g) => (
@@ -318,6 +370,13 @@ export function Host() {
                   ? `C'est parti, ${plural(Math.min(count, playableCount(available, count)), "question")}`
                   : "En attente de joueurs"}
           </button>
+            </>
+          )}
+          {kind === "screen" && (
+            <p className="why">
+              Les jeux, les niveaux et les catégories se choisissent sur le téléphone, comme d&apos;habitude.
+            </p>
+          )}
         </section>
       </main>
     );
@@ -369,7 +428,7 @@ export function Host() {
         <span className="stakes">{plural(MODES[match.mode].sips(level), "gorgée")}</span>
       </header>
       <h1 className={questionText(turn).length > 80 ? "q long" : "q"}>{questionText(turn)}</h1>
-      <Visual turn={turn} />
+      <Visual image={turn.card.image} images={turn.card.images} />
       <ol className="choices">
         {texts.map((text, i) => {
           const pickers =
@@ -434,18 +493,18 @@ export function Host() {
 }
 
 /** The flag, the outline, the photo or the faces of a picture question. */
-function Visual({ turn: { card } }: { turn: Round }) {
-  if (card.images)
+function Visual({ image, images }: { image?: Picture | null; images?: readonly Picture[] | null }) {
+  if (images)
     return (
-      <div className={`visual faces n${card.images.length}`}>
-        {card.images.map(({ src }) => (
+      <div className={`visual faces n${images.length}`}>
+        {images.map(({ src }) => (
           // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
           <img key={src} src={src} alt="" />
         ))}
       </div>
     );
-  if (!card.image) return null;
-  const { src, kind } = card.image;
+  if (!image) return null;
+  const { src, kind } = image;
   return (
     <div className="visual">
       {kind === "shape" ? (
@@ -455,5 +514,68 @@ function Visual({ turn: { card } }: { turn: Round }) {
         <img src={src} alt="" />
       )}
     </div>
+  );
+}
+
+/** « Écran »: what the phone running the game shows, large. */
+function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }) {
+  if (mirror.phase === "end")
+    return (
+      <main className="salle end">
+        <h1 className="big">C&apos;est fini</h1>
+        <table className="totals">
+          <thead>
+            <tr>
+              <th />
+              <th>Bues</th>
+              <th>Distribuées</th>
+            </tr>
+          </thead>
+          <tbody>
+            {mirror.players.map((p) => (
+              <tr key={p.name}>
+                <th>{p.name}</th>
+                <td>{p.drunk}</td>
+                <td>{p.given}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </main>
+    );
+  const level = mirror.level as Level;
+  const answered = mirror.right !== null;
+  return (
+    <main className="salle play" style={{ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink } as React.CSSProperties}>
+      <header>
+        <span>{mirror.game}</span>
+        <span>
+          <b>{levelName(level)}</b>
+          {mirror.category && `, ${mirror.category.toLowerCase()}`}
+        </span>
+        <span className="stakes">{plural(mirror.sips, "gorgée")}</span>
+      </header>
+      {mirror.who && <p className="who big">{mirror.who}</p>}
+      <h1 className={mirror.text.length > 80 ? "q long" : "q"}>{mirror.text}</h1>
+      <Visual image={mirror.image} images={mirror.images} />
+      {mirror.choices && (
+        <ol className="choices">
+          {mirror.choices.map((text, i) => (
+            <li
+              key={text}
+              className={!answered ? undefined : i === mirror.right ? "good" : i === mirror.picked ? "bad picked" : "bad"}
+            >
+              <b>{LETTERS[i]}</b>
+              <span>{text}</span>
+            </li>
+          ))}
+        </ol>
+      )}
+      {mirror.answer && (
+        <p className="answer">
+          C&apos;était <b>{mirror.answer}</b>
+        </p>
+      )}
+    </main>
   );
 }
