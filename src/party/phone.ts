@@ -119,5 +119,14 @@ export function useMirror(state: State) {
     const send = () => Promise.race([post(room.code, body), new Promise((done) => setTimeout(done, 4000))]);
     sending.current = sending.current.then(send).then(() => {}, () => {});
   }, [room, shown]);
-  return room !== null;
+  /** Leaves the big screen: the game goes on, on this phone alone. */
+  const leave = room
+    ? () => {
+        const { code, id } = room;
+        setRoom(null);
+        history.replaceState(null, "", location.pathname);
+        sending.current = sending.current.then(() => post(code, { id, leave: true })).then(() => {}, () => {});
+      }
+    : null;
+  return leave;
 }

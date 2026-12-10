@@ -19,6 +19,7 @@ import { openSheet } from "./Sheet";
 import { Cta, Logo, Screen } from "./ui";
 
 export function SetupScreen({
+  onLeave,
   names,
   mode,
   games,
@@ -34,6 +35,8 @@ export function SetupScreen({
   onStart,
 }: {
   names: readonly string[];
+  /** Linked to a big screen: how to leave it. */
+  onLeave: (() => void) | null;
   mode: ModeId;
   games: readonly GameId[];
   /** What each of these games can be played with. */
@@ -149,15 +152,21 @@ export function SetupScreen({
               >
                 Plus de réglages
               </button>
-              <button
-                className="link"
-                id="openScan"
-                type="button"
-                aria-haspopup="dialog"
-                onClick={() => openSheet(scanDialog.current!)}
-              >
-                Scanner un QR code
-              </button>
+              {onLeave ? (
+                <button className="link" id="leave" type="button" onClick={onLeave}>
+                  Quitter la session
+                </button>
+              ) : (
+                <button
+                  className="link"
+                  id="openScan"
+                  type="button"
+                  aria-haspopup="dialog"
+                  onClick={() => openSheet(scanDialog.current!)}
+                >
+                  Rejoindre une session
+                </button>
+              )}
             </div>
           </GameSettings>
         </div>

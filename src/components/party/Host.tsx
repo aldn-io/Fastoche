@@ -104,6 +104,8 @@ export function Host() {
   const { room, lost } = useRoom((event) => {
     if (event.type === "guests") {
       setGuests(event.guests);
+      // The phone running the game left: the screen goes back to its code.
+      if (!event.guests.some((g) => g.id.startsWith(SCREEN_ID))) setMirrored(null);
       setNames((old) => ({ ...old, ...Object.fromEntries(event.guests.map((g) => [g.id, g.name])) }));
     } else if (event.says.type === "mirror") setMirrored(event.says.mirror);
     else
