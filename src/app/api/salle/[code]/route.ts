@@ -69,7 +69,7 @@ export async function GET(request: NextRequest, ctx: RouteContext<"/api/salle/[c
 
 /**
  * From the computer: { key, view } shows something new on every phone, { key, kick } leaves a player out.
- * From a phone: { id, name } joins, { id, says } answers.
+ * From a phone: { id, name } joins, { id, says } answers, { id, leave } leaves.
  */
 export async function POST(request: NextRequest, ctx: RouteContext<"/api/salle/[code]">) {
   const { code } = await ctx.params;
@@ -90,6 +90,10 @@ export async function POST(request: NextRequest, ctx: RouteContext<"/api/salle/[
     return new Response(null, { status: 204 });
   }
   if (typeof body.id !== "string" || !ID.test(body.id)) return no(400, "id");
+  if (body.leave === true) {
+    kick(code, body.id);
+    return new Response(null, { status: 204 });
+  }
   if (typeof body.name === "string") {
     const joined = join(code, body.id, body.name);
     return joined === "ok" ? new Response(null, { status: 204 }) : no(409, joined);

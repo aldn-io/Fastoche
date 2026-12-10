@@ -24,7 +24,7 @@ export function Game() {
   const { screen, names, games, levels, categories, adult } = state;
   const questions = useQuestions();
   // Opened from a big screen's QR code: it shows this game too.
-  useMirror(state);
+  const leave = useMirror(state);
 
   useEffect(() => {
     dispatch({ type: "restore", names: loadNames() });
@@ -63,6 +63,7 @@ export function Game() {
       </svg>
       {screen === "setup" && (
         <SetupScreen
+          onLeave={leave}
           names={names}
           mode={state.mode}
           games={state.games}

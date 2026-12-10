@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { type FormEvent, useEffect, useState } from "react";
 import { CREME, LEVEL, type Level } from "@/game/rules";
 import { levelName } from "@/party/match";
@@ -23,6 +24,7 @@ type Stage = "check" | "name" | "in" | "gone";
 
 /** « Salle » on a player's phone: a name, then the answers to tap. */
 export function Player({ code }: { code: string }) {
+  const router = useRouter();
   const [id, setId] = useState("");
   const [stage, setStage] = useState<Stage>("check");
   const [name, setName] = useState("");
@@ -130,7 +132,21 @@ export function Player({ code }: { code: string }) {
   return (
     <main className="phone" key={`${shown.view.phase}${"n" in shown.view ? shown.view.n : ""}`}>
       {lost && <p className="warn">Connexion perdue, ça revient…</p>}
-      <Screen view={shown.view} id={id} name={name} deadline={shown.deadline} send={send} />
+      <Screen
+        view={shown.view}
+        id={id}
+        name={name}
+        deadline={shown.deadline}
+        send={send}
+        onLeave={async () => {
+          await fetch(`/api/salle/${code}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ id, leave: true }),
+          }).catch(() => {});
+          router.push("/");
+        }}
+      />
     </main>
   );
 }
@@ -141,12 +157,14 @@ function Screen({
   name,
   deadline,
   send,
+  onLeave,
 }: {
   view: View;
   id: string;
   name: string;
   deadline: number;
   send: (says: Says) => void;
+  onLeave: () => void;
 }) {
   const [picked, setPicked] = useState<number | null>(null);
   const [now, setNow] = useState(() => Date.now());
@@ -161,6 +179,10 @@ function Screen({
       <>
         <h1 className="big">{name || "C'est bon"}</h1>
         <p className="lead">Tu es dans la partie. Ça commence sur le grand écran.</p>
+        {/* Only while waiting: once it has started, a player stays to the end. */}
+        <button type="button" className="link leave" id="leave" onClick={onLeave}>
+          Quitter la partie
+        </button>
       </>
     );
   if (view.phase === "end") {
