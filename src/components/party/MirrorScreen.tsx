@@ -52,23 +52,25 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   const level = (round?.level ?? 1) as Level;
   const { color, ink } = LEVEL[level];
   const sips = round?.sips ?? 0;
+  // A clock running: the liquid goes down with it, as on the phone.
+  const height = round?.clock ? (5 * round.clock.left) / round.clock.total : sips;
 
   // The surface rises to the stake, as on the phone; the end drains it.
   useEffect(() => {
     const node = screen.current!;
     sea.resize();
-    if (round) sea.pour(color, clear(node, mark(node, sips)));
+    if (round) sea.pour(color, clear(node, mark(node, height)));
     else sea.drain();
-  }, [round, color, sips]);
+  }, [round, color, height]);
   useEffect(() => () => sea.drain(), []);
   useEffect(() => {
     const resize = () => {
       sea.resize();
-      if (screen.current && sips) sea.pour(color, clear(screen.current, mark(screen.current, sips)));
+      if (screen.current && height) sea.pour(color, clear(screen.current, mark(screen.current, height)));
     };
     addEventListener("resize", resize);
     return () => removeEventListener("resize", resize);
-  }, [color, sips]);
+  }, [color, height]);
 
   const bright = ink === CREME ? CREME : color;
   return (
@@ -138,7 +140,19 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 </Wet>
               </h1>
             )}
-            {mirror.rule && (
+            {mirror.boom && (
+              <p className="boom">
+                <b className="big">
+                  <Wet dry={bright} wet={ink}>
+                    Boum !
+                  </Wet>
+                </b>
+                <Wet dry={CREME} wet={ink}>
+                  La patate a explosé. Qui l&apos;avait en main boit.
+                </Wet>
+              </p>
+            )}
+            {mirror.rule && !mirror.boom && (
               <p className="rule">
                 <Wet dry={CREME} wet={ink}>
                   {mirror.rule}
@@ -161,7 +175,27 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
             )}
           </section>
           <section className="reply">
-            {mirror.choices && (
+            {/* Sips being handed out: the names and their sips, live, as the phone's buttons go. */}
+            {mirror.giving && (
+              <div className="giving">
+                <p className="lab">
+                  <Wet dry={CREME} wet={ink}>
+                    {`${mirror.giving.who} distribue${mirror.giving.left ? ` · encore ${mirror.giving.left}` : ""}`}
+                  </Wet>
+                </p>
+                <ul>
+                  {mirror.giving.to.map(({ name, n }) => (
+                    <li key={name} className={n ? "on" : undefined}>
+                      <span>{name}</span>
+                      <b key={n} className="big bump">
+                        {n}
+                      </b>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {mirror.choices && !mirror.giving && (
               <ol className={mirror.image || mirror.images ? "answers two" : "answers"}>
                 {mirror.choices.map((text, i) => (
                   <li
@@ -173,10 +207,11 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 ))}
               </ol>
             )}
-            <p className="stake">
+            {/* A clock running shows in place of the stake, very large, as on the phone. */}
+            <p className={mirror.clock ? "stake clock" : "stake"} role={mirror.clock ? "timer" : undefined}>
               <b className="big">
                 <Wet dry={bright} wet={ink}>
-                  {String(mirror.sips)}
+                  {String(mirror.clock ? mirror.clock.left : mirror.sips)}
                 </Wet>
               </b>
             </p>

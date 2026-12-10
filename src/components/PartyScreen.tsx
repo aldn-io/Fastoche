@@ -10,7 +10,7 @@ import { later } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { allowSound, boom, tick } from "@/lib/sound";
 import { capitalize, tidy } from "@/lib/text";
-import { showStep } from "@/party/phone";
+import { showClock, showStep } from "@/party/phone";
 import { giveAnswer } from "./answer";
 import { GameIcon } from "./GameIcon";
 import { PickScreen } from "./PickScreen";
@@ -172,6 +172,9 @@ function Dare({
   const { left, started } = useClock(total, !answered);
   const theme = card[state.lang];
   useAwake(true);
+  // The big screen, if there is one, shows the clock too.
+  useEffect(() => showClock(started && !answered ? { left, total } : null), [left, total, started, answered]);
+  useEffect(() => () => showClock(null), []);
 
   useMeasure(() => {
     if (answered) return;

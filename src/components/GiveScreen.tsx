@@ -1,6 +1,6 @@
 "use client";
 
-import { type MouseEvent, useRef, useState } from "react";
+import { type MouseEvent, useEffect, useRef, useState } from "react";
 import { COPY } from "@/game/copy";
 import { CREME, LEVEL, MUTE } from "@/game/rules";
 import { currentPlayer, currentTurn, stake, type State } from "@/game/state";
@@ -8,6 +8,7 @@ import { between, mark, useMeasure } from "@/lib/layout";
 import { drip } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { reveal, squeeze } from "@/lib/squeeze";
+import { showGiven } from "@/party/phone";
 import { outcome } from "./outcome";
 import { Source } from "./Source";
 import { Cta, FitName, FitTitle, Screen, Ticks, vars, Wet } from "./ui";
@@ -34,6 +35,9 @@ export function GiveScreen({
     state.players.map((_, i) => (state.players.length === 2 && i !== me ? total : 0)),
   );
   const left = total - given.reduce((a, b) => a + b, 0);
+  // The big screen, if there is one, follows the hand-out.
+  useEffect(() => showGiven(given), [given]);
+  useEffect(() => () => showGiven(null), []);
 
   useMeasure(() => {
     if (!left) return sea.drain();
