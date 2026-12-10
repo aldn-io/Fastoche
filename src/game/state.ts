@@ -57,6 +57,7 @@ export type Action =
   | { type: "remove"; name: string }
   | { type: "mode"; mode: ModeId }
   | { type: "game"; game: GameId }
+  | { type: "games"; games: readonly GameId[] }
   | { type: "level"; level: Level }
   | { type: "categories"; categories: readonly Category[] }
   | { type: "adult"; adult: boolean }
@@ -173,6 +174,10 @@ export function reducer(s: State, action: Action): State {
       return { ...s, mode: action.mode };
     case "game": {
       const games = GAMES.filter((g) => s.games.includes(g) !== (g === action.game));
+      return games.length ? { ...s, games } : s;
+    }
+    case "games": {
+      const games = GAMES.filter((g) => action.games.includes(g));
       return games.length ? { ...s, games } : s;
     }
     case "level": {
