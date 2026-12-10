@@ -30,7 +30,7 @@ const QUESTIONS = await loadQuestions();
 const play = (s: State, ...actions: Action[]) => actions.reduce(reducer, s);
 const quiz = (cards: readonly Question[]) => [{ game: "quiz" as const, cards }];
 const all = (...games: GameId[]) => decks(games, QUESTIONS, THEMES, LEVELS, EVERY);
-const start = (mode: ModeId, names = ["Alice", "Bob", "Chloé"], game: GameId = "quiz") =>
+const start = (mode: ModeId, names = ["Alice", "Bob", "Chloe"], game: GameId = "quiz") =>
   play(
     INITIAL,
     ...names.map((name): Action => ({ type: "add", name })),
@@ -41,12 +41,12 @@ const right: Action = { type: "answer", choice: RIGHT };
 const wrong: Action = { type: "answer", choice: 1 };
 
 test("the two modes' scales", () => {
-  expect(LEVELS.map(MODES.fastoche.sips)).toEqual([5, 4, 3, 2, 1]);
-  expect(LEVELS.map(MODES.baleze.sips)).toEqual([1, 2, 3, 4, 5]);
+  expect(LEVELS.map(MODES.easy.sips)).toEqual([5, 4, 3, 2, 1]);
+  expect(LEVELS.map(MODES.hard.sips)).toEqual([1, 2, 3, 4, 5]);
 });
 
 test("a game has as many questions from each level, unseen ones first", () => {
-  // As in a game, the quiz deals no pictures: those are the Images'.
+  // As in a game, the quiz deals no pictures: those are the picture game's.
   const plain = QUESTIONS.filter((q) => !q.image && !q.images && !q.adult);
   const first = deal(quiz(plain), 30).map((t) => t.card);
   for (const level of LEVELS) expect(first.filter((q) => q.level === level)).toHaveLength(6);
@@ -88,7 +88,7 @@ test("with no question left, the game does not start", () => {
 });
 
 test("a miss drinks the stake, once even on a double tap", () => {
-  const s = start("fastoche");
+  const s = start("easy");
   const after = play(s, wrong, wrong, { type: "reveal" }, { type: "reveal" });
   expect(after.screen).toBe("miss");
   expect(after.players[0]).toMatchObject({ drunk: stake(s), asked: 1, right: 0 });
@@ -96,15 +96,15 @@ test("a miss drinks the stake, once even on a double tap", () => {
   expect(next).toMatchObject({ screen: "play", turn: 1, picked: null });
 });
 
-test("a right answer hands nothing out in Fastoche", () => {
-  const s = start("fastoche");
+test("a right answer hands nothing out in easy mode", () => {
+  const s = start("easy");
   const after = play(s, right, { type: "reveal" });
   expect(after.screen).toBe("win");
   expect(after.players.map((p) => p.drunk)).toEqual([0, 0, 0]);
 });
 
-test("a right answer hands out exactly the stake in Balèze, never to oneself", () => {
-  const s = start("baleze");
+test("a right answer hands out exactly the stake in hard mode, never to oneself", () => {
+  const s = start("hard");
   const giving = play(s, right, { type: "reveal" });
   const n = stake(s);
   expect(giving.screen).toBe("give");
@@ -116,7 +116,7 @@ test("a right answer hands out exactly the stake in Balèze, never to oneself", 
 });
 
 test("the game ends after the last question", () => {
-  let s = start("fastoche");
+  let s = start("easy");
   for (let i = 0; i < 10; i++) s = play(s, right, { type: "reveal" }, { type: "next" });
   expect(s.screen).toBe("end");
   expect(s.seen.size).toBe(10);
@@ -162,19 +162,19 @@ test("a figure to guess is a number, and not one everybody knows", () => {
 
 test("the losers of a round drink the stake, once, and the next round comes", () => {
   for (const game of ["potato", "figure"] as const) {
-    const s = start("fastoche", undefined, game);
+    const s = start("easy", undefined, game);
     const n = stake(s);
     expect(play(s, { type: "losers", players: [] })).toBe(s);
     const after = play(s, { type: "losers", players: [0, 2] });
     expect(after).toMatchObject({ screen: "play", turn: 1, player: game === "potato" ? 1 : 0 });
     expect(after.players.map((p) => p.drunk)).toEqual([n, 0, n]);
   }
-  const quizzed = start("fastoche");
+  const quizzed = start("easy");
   expect(play(quizzed, { type: "losers", players: [0] })).toBe(quizzed);
 });
 
-test("the highest bidder plays, and hands out what they win even in Fastoche", () => {
-  const s = play(start("fastoche", undefined, "bid"), { type: "bidder", player: 2 });
+test("the highest bidder plays, and hands out what they win even in easy mode", () => {
+  const s = play(start("easy", undefined, "bid"), { type: "bidder", player: 2 });
   const n = stake(s);
   expect(play(s, wrong, { type: "reveal" }).players.map((p) => p.drunk)).toEqual([0, 0, n]);
   const giving = play(s, right, { type: "reveal" });
@@ -188,14 +188,14 @@ test("the highest bidder plays, and hands out what they win even in Fastoche", (
 test("the bidding opens with whoever plays next, one seat on for each bidding in a row", () => {
   const [quizzed] = deal(all("quiz"), 1);
   const [bid] = deal(all("bid"), 1);
-  const s = start("fastoche");
+  const s = start("easy");
   const turns = [quizzed, bid, bid, bid, bid, quizzed, bid];
   const bids = [1, 2, 3, 4, 6].map((at) => opener({ turns, players: s.players }, at));
   expect(bids).toEqual([1, 2, 0, 1, 2]);
 });
 
 test("a game starts in the language of the settings, and the home screen is in French", () => {
-  const s = play(start("fastoche"), { type: "start", turns: deal(all("quiz"), 10), lang: "en" });
+  const s = play(start("easy"), { type: "start", turns: deal(all("quiz"), 10), lang: "en" });
   expect(s.lang).toBe("en");
   expect(play(s, { type: "stop" }, { type: "edit" }).lang).toBe("fr");
 });
@@ -204,12 +204,12 @@ test("a round for everyone takes nobody's turn", () => {
   const [quizzed] = deal(all("quiz"), 1);
   const [figure] = deal(all("figure"), 1);
   const turns = [quizzed, figure, quizzed];
-  const s = play(start("fastoche"), { type: "start", turns }, right, { type: "reveal" }, { type: "next" });
+  const s = play(start("easy"), { type: "start", turns }, right, { type: "reveal" }, { type: "next" });
   expect(play(s, { type: "losers", players: [0] })).toMatchObject({ turn: 2, player: 1 });
 });
 
-test("the first to answer hands out the stake, even in Fastoche, and nobody drinks without a winner", () => {
-  const s = start("fastoche", undefined, "first");
+test("the first to answer hands out the stake, even in easy mode, and nobody drinks without a winner", () => {
+  const s = start("easy", undefined, "first");
   const n = stake(s);
   expect(play(s, { type: "first", player: null })).toMatchObject({ screen: "play", turn: 1, player: 0 });
   const [winner, other] = rivals(s, 0);
@@ -224,7 +224,7 @@ test("the first to answer hands out the stake, even in Fastoche, and nobody drin
 
 test("two to seven players race, everyone as often, with one left to read", () => {
   for (const size of [3, 4, 5, 8, 16]) {
-    const s = start("fastoche", Array.from({ length: size }, (_, i) => `J${i}`), "first");
+    const s = start("easy", Array.from({ length: size }, (_, i) => `J${i}`), "first");
     const races = s.players.map(() => 0);
     s.turns.forEach((_, turn) => {
       const drawn = rivals(s, turn);
@@ -242,7 +242,7 @@ test("two to seven players race, everyone as often, with one left to read", () =
 
 test("whoever has just played reads the next race", () => {
   const turns = deal(all("quiz", "first"), 2).toSorted((a) => (a.game === "quiz" ? -1 : 1));
-  expect(rivals(play(start("fastoche"), { type: "start", turns }), 1).toSorted()).toEqual([1, 2]);
+  expect(rivals(play(start("easy"), { type: "start", turns }), 1).toSorted()).toEqual([1, 2]);
 });
 
 test("a question to race on makes sense without its choices", () => {
@@ -256,13 +256,13 @@ test("the categories chosen share a game evenly, however small they are and what
     const counts = categories.map((c) => turns.filter((t) => "category" in t.card && t.card.category === c).length);
     return Math.max(...counts) - Math.min(...counts);
   };
-  const two: Category[] = ["Société", "Sciences"];
-  const seen = new Set(QUESTIONS.filter((q) => q.category === "Société"));
+  const two: Category[] = ["society", "science"];
+  const seen = new Set(QUESTIONS.filter((q) => q.category === "society"));
   for (const old of [new Set<Question>(), seen])
     expect(spread(deal(quiz(choose(QUESTIONS.filter((q) => !q.adult), LEVELS, two)), 30, old), two)).toBe(0);
   for (const count of COUNTS) {
     expect(spread(deal(all("quiz"), count), CATEGORIES)).toBeLessThan(2);
-    const three: Category[] = ["Arts", "Sciences", "Sport"];
+    const three: Category[] = ["arts", "science", "sport"];
     const both = decks(["quiz", "first"], QUESTIONS, THEMES, LEVELS, three);
     expect(spread(deal(both, count), three)).toBeLessThan(2);
   }
@@ -274,10 +274,10 @@ test("alone, only the games one can play alone deal, and nothing is handed out",
   const s = play(
     INITIAL,
     { type: "add", name: "Alice" },
-    { type: "mode", mode: "baleze" },
+    { type: "mode", mode: "hard" },
     { type: "start", turns: deal(alone.slice(0, 1), 10) },
   );
-  // In Balèze, a right answer hands sips out, but there is nobody to hand them to.
+  // In hard mode, a right answer hands sips out, but there is nobody to hand them to.
   expect(play(s, right, { type: "reveal" }).screen).toBe("win");
 });
 

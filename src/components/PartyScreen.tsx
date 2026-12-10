@@ -1,8 +1,8 @@
 "use client";
 
 import { type Dispatch, useEffect, useRef, useState } from "react";
-import { COPY, type PartyId } from "@/game/copy";
-import { CLOCK, CREME, isShared, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
+import { COPY, type PartyId } from "@/i18n";
+import { CLOCK, CREAM, isShared, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
 import { type Action, currentPlayer, opener, stake, type State } from "@/game/state";
 import { useAwake, useClock } from "@/lib/clock";
 import { between, mark, useMeasure } from "@/lib/layout";
@@ -39,10 +39,10 @@ interface Props {
 
 /**
  * A round of any game but the quiz. Each goes through some of these steps:
- * - 7 secondes: ready, run;
- * - Patate chaude: ready, run, pick (who was holding the phone);
- * - Juste chiffre: ready, pick (who is the furthest off);
- * - Enchères: ready, pick (who made the highest bid), run.
+ * - seconds: ready, run;
+ * - hot potato: ready, run, pick (who was holding the phone);
+ * - best guess: ready, pick (who is the furthest off);
+ * - the bid: ready, pick (who made the highest bid), run.
  */
 export function PartyScreen({ state, turn, dispatch }: Props) {
   const [step, setStep] = useState<"ready" | "run" | "pick">("ready");
@@ -87,7 +87,7 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
   const t = COPY[state.lang];
   const { game, card } = turn;
   const { color, ink } = LEVEL[card.level];
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   const sips = stake(state);
   const { name } = currentPlayer(state);
   let who = t.turnOf(name);
@@ -117,26 +117,26 @@ function Ready({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
         </FitTitle>
         <div className="ask" id="ask">
           <p className="say" id="player">
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {who}
             </Wet>
           </p>
           <p id="cat">
             <b>
-              <Wet dry={CREME} wet={ink}>
+              <Wet dry={CREAM} wet={ink}>
                 {t.levels[card.level]}
               </Wet>
             </b>
           </p>
           {title && (
             <h2 id="qtext" className={title.length > 52 ? "long" : undefined}>
-              <Wet dry={CREME} wet={ink}>
+              <Wet dry={CREAM} wet={ink}>
                 {tidy(title)}
               </Wet>
             </h2>
           )}
           <p className={title ? "rule" : "rule alone"}>
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {t.games[game].rule}
             </Wet>
           </p>
@@ -166,7 +166,7 @@ function Dare({
   const t = COPY[state.lang];
   const { game, card } = turn;
   const { color, ink } = LEVEL[card.level];
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   const total = CLOCK[game];
   const answered = state.picked !== null;
   const { left, started } = useClock(total, !answered);
@@ -196,7 +196,7 @@ function Dare({
         </FitTitle>
         <div className="ask" id="ask">
           <h2 id="qtext">
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {tidy(game === "seconds" ? t.name(card.n, theme) : capitalize(theme))}
             </Wet>
           </h2>
@@ -238,7 +238,7 @@ function Potato({
   const screen = useRef<HTMLElement>(null);
   const t = COPY[state.lang];
   const { color, ink } = LEVEL[turn.card.level];
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   const blowUp = useRef(onBoom);
   useAwake(true);
 
@@ -278,7 +278,7 @@ function Potato({
         </FitTitle>
         <div className="ask" id="ask">
           <h2 id="qtext" className="theme">
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {tidy(capitalize(turn.card[state.lang]))}
             </Wet>
           </h2>

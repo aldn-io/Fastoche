@@ -49,10 +49,10 @@ function events(request: NextRequest, open: (send: Send) => () => void) {
 }
 
 /**
- * ?key=…: the computer's stream. ?id=…: a phone's, once it has given its name.
- * ?id=…&check: whether that phone can come in, without a stream.
+ * ?key=...: the computer's stream. ?id=...: a phone's, once it has given its name.
+ * ?id=...&check: whether that phone can come in, without a stream.
  */
-export async function GET(request: NextRequest, ctx: RouteContext<"/api/salle/[code]">) {
+export async function GET(request: NextRequest, ctx: RouteContext<"/api/room/[code]">) {
   const { code } = await ctx.params;
   const params = request.nextUrl.searchParams;
   const key = params.get("key");
@@ -71,7 +71,7 @@ export async function GET(request: NextRequest, ctx: RouteContext<"/api/salle/[c
  * From the computer: { key, view } shows something new on every phone, { key, kick } leaves a player out.
  * From a phone: { id, name } joins, { id, says } answers, { id, leave } leaves.
  */
-export async function POST(request: NextRequest, ctx: RouteContext<"/api/salle/[code]">) {
+export async function POST(request: NextRequest, ctx: RouteContext<"/api/room/[code]">) {
   const { code } = await ctx.params;
   if (!CODE.test(code) || !exists(code)) return no(404, "missing");
   const text = await request.text();

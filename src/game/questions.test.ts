@@ -11,7 +11,7 @@ test("every question has a known level and category, and different answers, as m
     expect(LEVELS, label).toContain(q.level);
     expect(EVERY, label).toContain(q.category);
     if (q.source) expect(Object.keys(SOURCES), label).toContain(q.source);
-    if (q.category === "Société") expect(q.study, label).toBeDefined();
+    if (q.category === "society") expect(q.study, label).toBeDefined();
     if (q.study) {
       expect(q.study.by, label).toMatch(/\S/);
       expect(q.study.year, label).toBeGreaterThan(1800);
@@ -40,7 +40,7 @@ test("every picture is there, and one of the right kind", () => {
 
 test("no question is there twice", () => {
   // Every flag asks the same: its picture tells them apart.
-  // « Point commun » asks the same of every group: its faces tell them apart.
+  // In common asks the same of every group: its faces tell them apart.
   const key = (q: (typeof QUESTIONS)[number]) => q.fr.text + q.image?.src + q.images?.map((i) => i.src).join();
   expect(new Set(QUESTIONS.map(key)).size).toBe(QUESTIONS.length);
 });

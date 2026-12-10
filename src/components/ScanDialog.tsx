@@ -1,6 +1,8 @@
 "use client";
 
 import { type FormEvent, type RefObject, useEffect, useRef, useState } from "react";
+import { COPY } from "@/i18n";
+import { useLang } from "@/lib/settings";
 import { destination } from "@/party/scan";
 import { Sheet } from "./Sheet";
 
@@ -15,6 +17,7 @@ const WIDTH = 640;
  */
 export function ScanDialog({ ref }: { ref: RefObject<HTMLDialogElement | null> }) {
   const video = useRef<HTMLVideoElement>(null);
+  const t = COPY[useLang()].scanSheet;
   const [on, setOn] = useState(false);
   const [problem, setProblem] = useState("");
   const [code, setCode] = useState("");
@@ -41,9 +44,9 @@ export function ScanDialog({ ref }: { ref: RefObject<HTMLDialogElement | null> }
       try {
         stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
       } catch {
-        return setProblem("Pas d'accès à la caméra. Tape le code affiché sur l'écran.");
+        return setProblem(t.noCamera);
       }
-      if (stop) return stream.getTracks().forEach((t) => t.stop());
+      if (stop) return stream.getTracks().forEach((track) => track.stop());
       const node = video.current!;
       node.srcObject = stream;
       await node.play().catch(() => {});
@@ -64,7 +67,7 @@ export function ScanDialog({ ref }: { ref: RefObject<HTMLDialogElement | null> }
           if (found?.data) {
             const to = destination(found.data, location.origin);
             if (to) return go(to);
-            setProblem("Ce QR code n'est pas une partie Fastoche.");
+            setProblem(t.notOurs);
           }
         }
         timer = window.setTimeout(read, EVERY);
@@ -74,22 +77,22 @@ export function ScanDialog({ ref }: { ref: RefObject<HTMLDialogElement | null> }
     return () => {
       stop = true;
       clearTimeout(timer);
-      stream?.getTracks().forEach((t) => t.stop());
+      stream?.getTracks().forEach((track) => track.stop());
     };
-  }, [on]);
+  }, [on, t]);
 
   const typed = (e: FormEvent) => {
     e.preventDefault();
     const to = destination(code, location.origin);
     if (to) location.assign(to);
-    else setProblem("Le code a quatre lettres, sans I ni O.");
+    else setProblem(t.badCode);
   };
 
   return (
-    <Sheet ref={ref} id="scan" title="Scanner">
-      <p>Le QR code d&apos;une partie sur grand écran.</p>
+    <Sheet ref={ref} id="scan" title={t.title}>
+      <p>{t.lead}</p>
       <div className="viewfinder">
-        <video ref={video} muted playsInline aria-label="Caméra" />
+        <video ref={video} muted playsInline aria-label={t.camera} />
       </div>
       {problem && <p className="why">{problem}</p>}
       <form className="typed" onSubmit={typed}>
@@ -97,13 +100,13 @@ export function ScanDialog({ ref }: { ref: RefObject<HTMLDialogElement | null> }
           value={code}
           onChange={(e) => setCode(e.target.value.toUpperCase().slice(0, 4))}
           placeholder="Code"
-          aria-label="Code de la partie"
+          aria-label={t.code}
           autoCapitalize="characters"
           autoComplete="off"
           spellCheck={false}
         />
         <button type="submit" className="link" disabled={code.length < 4}>
-          Rejoindre
+          {t.join}
         </button>
       </form>
     </Sheet>

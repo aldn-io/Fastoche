@@ -1,8 +1,8 @@
 "use client";
 
 import { useLayoutEffect } from "react";
-import { COPY } from "@/game/copy";
-import { MODES, PASTIS } from "@/game/rules";
+import { COPY } from "@/i18n";
+import { MODES, YELLOW } from "@/game/rules";
 import type { State } from "@/game/state";
 import { sea } from "@/lib/sea";
 import { Cta, FitTitle, Glass, Screen, vars } from "./ui";
@@ -60,7 +60,7 @@ export function EndScreen({
             {ranking.map((p, i) => (
               <tr key={p.name} style={vars({ "--d": `${0.2 + gap * (ranking.length - 1 - i)}s` })}>
                 <td>
-                  <Glass full={most ? p.drunk / most : 0} color={PASTIS} height={70} />
+                  <Glass full={most ? p.drunk / most : 0} color={YELLOW} height={70} />
                 </td>
                 <th scope="row">
                   <b className={p.name.length > 8 ? "long" : undefined}>{p.name}</b>

@@ -1,8 +1,8 @@
 "use client";
 
 import type { Dispatch } from "react";
-import { COPY } from "@/game/copy";
-import { CREME, isChoice } from "@/game/rules";
+import { COPY } from "@/i18n";
+import { CREAM, isChoice } from "@/game/rules";
 import { type Action, currentTurn, type State } from "@/game/state";
 import { Flag } from "./Flag";
 import { GameIcon } from "./GameIcon";
@@ -30,16 +30,16 @@ export function TopBar({
   return (
     <div className={locked ? "top locked" : "top"}>
       <span className="progress">
-        {mixed && <GameIcon game={game} dry={CREME} wet={ink} />}
+        {mixed && <GameIcon game={game} dry={CREAM} wet={ink} />}
         <span>
-          <Wet dry={CREME} wet={ink}>
+          <Wet dry={CREAM} wet={ink}>
             {progress(state.turn + 1, state.turns.length)}
           </Wet>
         </span>
       </span>
       {/* Underlined word by word: each underline is painted with its word, split by the surface. */}
       <button className="stop" type="button" onClick={() => dispatch({ type: "stop" })}>
-        <Wet dry={CREME} wet={ink}>
+        <Wet dry={CREAM} wet={ink}>
           {t.stop}
         </Wet>
       </button>
@@ -49,7 +49,7 @@ export function TopBar({
         id="lang"
         type="button"
         lang={other}
-        aria-label={other === "en" ? "Switch to English" : "Passer en français"}
+        aria-label={COPY[other].switchTo}
         onClick={() => dispatch({ type: "lang", lang: other })}
       >
         <Flag lang={other} />

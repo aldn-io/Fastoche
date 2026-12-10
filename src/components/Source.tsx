@@ -1,4 +1,4 @@
-import { COPY, type Lang } from "@/game/copy";
+import { COPY, type Lang } from "@/i18n";
 import { type Credited, SOURCES } from "@/game/rules";
 import { Wet } from "./ui";
 
@@ -15,7 +15,7 @@ export function Source({
   dry: string;
   wet: string;
 }) {
-  // « Point commun »: each face or flag that asks for it, and its own link.
+  // In common: each face or flag that asks for it, and its own link.
   const credited = images?.filter((i) => i.credit);
   if (credited?.length)
     return (

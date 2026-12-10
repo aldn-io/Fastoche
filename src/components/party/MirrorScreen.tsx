@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { CREME, LEVEL, type Level } from "@/game/rules";
-import { levelName } from "@/party/match";
+import { CREAM, LEVEL, type Level } from "@/game/rules";
+import { COPY } from "@/i18n";
 import type { Mirror } from "@/party/protocol";
 import { mark } from "@/lib/layout";
+import { capitalize } from "@/lib/text";
 import { sea } from "@/lib/sea";
 import { GameIcon } from "../GameIcon";
 import { SeaCanvas } from "../SeaCanvas";
@@ -12,7 +13,7 @@ import { vars, Wet } from "../ui";
 import { Visual } from "./Visual";
 
 /**
- * « Un téléphone, et l'écran »: what the phone running the game shows, large and laid out like it.
+ * One phone and the screen: what the phone running the game shows, large and laid out like it.
  * The question on one side, the answers on the other, and the liquid as high as the sips at stake.
  */
 /** Room around a text that the surface, waves included, stays out of. */
@@ -58,6 +59,7 @@ const fitLength = (text: string) =>
   Math.max(...text.split(/\s+/).map((w) => w.length), Math.min(text.length, 16));
 
 export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }) {
+  const t = COPY[mirror.lang];
   const screen = useRef<HTMLElement>(null);
   const round = mirror.phase === "round" ? mirror : null;
   const level = (round?.level ?? 1) as Level;
@@ -86,19 +88,19 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
     return () => removeEventListener("resize", resize);
   }, [color, height, timed]);
 
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   return (
     <div className="mirrored">
       <SeaCanvas />
       {mirror.phase === "end" ? (
-        <main ref={screen} className="salle end">
-          <h1 className="big">C&apos;est fini</h1>
+        <main ref={screen} className="room end">
+          <h1 className="big">{t.over}</h1>
           <table className="totals">
             <thead>
               <tr>
                 <th />
-                <th>Bues</th>
-                <th>Distribuées</th>
+                <th>{capitalize(t.drunk)}</th>
+                <th>{capitalize(t.given)}</th>
               </tr>
             </thead>
             <tbody>
@@ -113,16 +115,16 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
           </table>
         </main>
       ) : (
-        <main ref={screen} className="salle mirror">
+        <main ref={screen} className="room mirror">
           <section className="ask">
             <p className="meta">
-              {mirror.say === null && <Wet dry={CREME} wet={ink}>{`${mirror.game} · `}</Wet>}
+              {mirror.say === null && <Wet dry={CREAM} wet={ink}>{`${mirror.game} \u00b7 `}</Wet>}
               <b>
                 <Wet dry={bright} wet={ink}>
-                  {levelName(level)}
+                  {t.levels[level]}
                 </Wet>
               </b>
-              {mirror.category && <Wet dry={CREME} wet={ink}>{`, ${mirror.category.toLowerCase()}`}</Wet>}
+              {mirror.category && <Wet dry={CREAM} wet={ink}>{`, ${mirror.category.toLowerCase()}`}</Wet>}
             </p>
             {/* A game without answers to pick is announced in large, with its icon, as on the phone. */}
             {mirror.say !== null && (
@@ -135,7 +137,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 </p>
                 {mirror.say && (
                   <p className="say">
-                    <Wet dry={CREME} wet={ink}>
+                    <Wet dry={CREAM} wet={ink}>
                       {mirror.say}
                     </Wet>
                   </p>
@@ -152,8 +154,8 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                       ))}
                     </ul>
                     <p className="say">
-                      <Wet dry={CREME} wet={ink}>
-                        peut me dire…
+                      <Wet dry={CREAM} wet={ink}>
+                        {t.canTell}
                       </Wet>
                     </p>
                   </>
@@ -169,7 +171,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
             )}
             {mirror.text && (
               <h1 className={mirror.text.length > 90 ? "long" : undefined}>
-                <Wet dry={CREME} wet={ink}>
+                <Wet dry={CREAM} wet={ink}>
                   {mirror.text}
                 </Wet>
               </h1>
@@ -178,17 +180,17 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
               <p className="boom">
                 <b className="big">
                   <Wet dry={bright} wet={ink}>
-                    Boum !
+                    {t.boom}
                   </Wet>
                 </b>
-                <Wet dry={CREME} wet={ink}>
-                  La patate a explosé. Qui l&apos;avait en main boit.
+                <Wet dry={CREAM} wet={ink}>
+                  {t.blewUp}
                 </Wet>
               </p>
             )}
             {mirror.rule && !mirror.boom && (
               <p className="rule">
-                <Wet dry={CREME} wet={ink}>
+                <Wet dry={CREAM} wet={ink}>
                   {mirror.rule}
                 </Wet>
               </p>
@@ -196,8 +198,8 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
             <Visual image={mirror.image} images={mirror.images} ink={ink} />
             {mirror.answer && (
               <p className="answer">
-                <Wet dry={CREME} wet={ink}>
-                  C&apos;était
+                <Wet dry={CREAM} wet={ink}>
+                  {t.itWas.trim()}
                 </Wet>
                 {/* In large, as the phone shows it. */}
                 <b className="big" style={vars({ "--len": fitLength(mirror.answer) })}>
@@ -213,8 +215,8 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
             {mirror.giving && (
               <div className="giving">
                 <p className="lab">
-                  <Wet dry={CREME} wet={ink}>
-                    {`${mirror.giving.who} distribue${mirror.giving.left ? ` · encore ${mirror.giving.left}` : ""}`}
+                  <Wet dry={CREAM} wet={ink}>
+                    {`${t.gives(mirror.giving.who)}${mirror.giving.left ? ` \u00b7 ${t.left(mirror.giving.left).toLowerCase()}` : ""}`}
                   </Wet>
                 </p>
                 <ul>

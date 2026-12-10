@@ -1,6 +1,7 @@
-import type { Lang } from "@/game/copy";
+import { useSyncExternalStore } from "react";
+import type { Lang } from "@/i18n";
 
-/** What « Plus de réglages » keeps in this browser from one evening to the next. */
+/** What the settings sheet keeps in this browser from one evening to the next. */
 interface Settings {
   /** The language a game starts in; the flag still switches it during the game. */
   lang: Lang;
@@ -50,3 +51,9 @@ export const settingsStore = {
   get: settings,
   server: () => DEFAULTS,
 };
+
+/** The settings, kept up to date. */
+export const useSettings = () => useSyncExternalStore(settingsStore.subscribe, settingsStore.get, settingsStore.server);
+
+/** The language chosen in the settings: the screens outside a game follow it. */
+export const useLang = () => useSettings().lang;

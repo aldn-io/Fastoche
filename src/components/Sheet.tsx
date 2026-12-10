@@ -1,7 +1,9 @@
 "use client";
 
 import type { ReactNode, RefObject } from "react";
+import { COPY } from "@/i18n";
 import { later } from "@/lib/motion";
+import { useLang } from "@/lib/settings";
 
 /**
  * Opens a sheet with the focus on its title. Left alone, the browser gives it to the first button,
@@ -61,7 +63,7 @@ export function Sheet({
         </div>
         {children}
         <button className="cta" type="button" onClick={close}>
-          C&apos;est bon
+          {COPY[useLang()].close}
         </button>
         {footer}
       </div>

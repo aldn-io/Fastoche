@@ -1,6 +1,7 @@
+import { COPY } from "@/i18n";
 import { type Category, type Level, LEVELS, type Picture, type Question, shuffle } from "./rules";
 
-/** What « Point commun » asks: what a group with it is called, men or mixed then women only, and its family. */
+/** What in common asks: what a group with it is called, men or mixed then women only, and its family. */
 export interface Trait {
   family: string;
   /** Only shown, and only offered, in an adult round. */
@@ -9,7 +10,7 @@ export interface Trait {
   en: string;
 }
 
-/** Someone or something « Point commun » can show. */
+/** Someone or something in common can show. */
 interface Member {
   traits: readonly string[];
   /** Never a wrong answer when it is shown: true of it in a way, or too close to tell. */
@@ -72,8 +73,8 @@ export function groups<M extends Member>(
           category,
           images: group.map((m) => m.picture),
           ...(trait.adult ? { adult: true } : {}),
-          fr: { text: "Quel est leur point commun ?", answer: fr(key), wrong: wrong.map(fr) as [string, ...string[]] },
-          en: { text: "What do they have in common?", answer: en(key), wrong: wrong.map(en) as [string, ...string[]] },
+          fr: { text: COPY.fr.asks.common, answer: fr(key), wrong: wrong.map(fr) as [string, ...string[]] },
+          en: { text: COPY.en.asks.common, answer: en(key), wrong: wrong.map(en) as [string, ...string[]] },
         });
       }
     }

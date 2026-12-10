@@ -1,32 +1,34 @@
+import { COPY } from "@/i18n";
+
 export type Level = 1 | 2 | 3 | 4 | 5;
 
 export const CATEGORIES = [
-  "Arts",
-  "Cinéma et séries",
-  "Culture",
-  "Gastronomie",
-  "Géographie",
-  "Histoire",
-  "Jeux",
-  "Littérature",
-  "Musique",
-  "Sciences",
-  "Société",
-  "Sport",
+  "arts",
+  "film",
+  "culture",
+  "food",
+  "geography",
+  "history",
+  "games",
+  "literature",
+  "music",
+  "science",
+  "society",
+  "sport",
 ] as const;
 /** The categories of questions. */
 export type Topic = (typeof CATEGORIES)[number];
-/** What « Images » shows: sorted like the questions, under them. */
-export const ALBUMS = ["Drapeaux", "Pays", "Personnalités", "Animaux"] as const;
+/** What pictures shows: sorted like the questions, under them. */
+export const ALBUMS = ["flags", "countries", "people", "animals"] as const;
 export type Album = (typeof ALBUMS)[number];
 export type Category = Topic | Album;
 /** Every category, the questions' first. */
 export const EVERY: readonly Category[] = [...CATEGORIES, ...ALBUMS];
 
-/** The albums « Point commun » shows: faces and flags. */
-const GROUPED: readonly Album[] = ["Drapeaux", "Personnalités"];
+/** The albums in common shows: faces and flags. */
+const GROUPED: readonly Album[] = ["flags", "people"];
 
-/** The categories that sort these games: the questions', and the albums of Images or Point commun. */
+/** The categories that sort these games: the questions', and the albums of the picture and in-common games. */
 export const sorting = (games: readonly GameId[]): readonly Category[] => [
   ...(games.some((g) => g === "quiz" || g === "first") ? CATEGORIES : []),
   ...(games.includes("picture") ? ALBUMS : games.includes("common") ? GROUPED : []),
@@ -49,12 +51,12 @@ export const SOURCES = {
   quizapi: {
     name: "Quiz API v2 - Jonathan Moreschi",
     short: "Quiz API",
-    licence: "usage non commercial",
+    licence: "non-commercial",
     url: "https://quizzapi.jomoreschi.fr/",
   },
 } as const;
 
-/** A question in one language. Answers are written as they read after « C'était » or "It was". */
+/** A question in one language. Answers are written as they read after "It was" or "It was". */
 export interface Wording {
   text: string;
   answer: string;
@@ -72,7 +74,7 @@ export interface Study {
   url: string;
 }
 
-/** What « Images » shows above the answers: a flag, or a country's outline in the text's colour. */
+/** What pictures shows above the answers: a flag, or a country's outline in the text's colour. */
 export interface Picture {
   src: string;
   kind: "flag" | "shape" | "photo";
@@ -91,9 +93,9 @@ export interface Question {
   source?: keyof typeof SOURCES;
   /** For a figure or an opinion: the study it was read in, linked under the answer. */
   study?: Study;
-  /** Only in « Images », which plays nothing else. */
+  /** Only in pictures, which plays nothing else. */
   image?: Picture;
-  /** Only in « Point commun »: the people to find what they share. */
+  /** Only in in common: the people to find what they share. */
   images?: readonly Picture[];
   /** Only played when the adult rounds are switched on, and then one round in four. */
   adult?: boolean;
@@ -106,10 +108,10 @@ export interface Question {
 export type Choice = number;
 export const RIGHT: Choice = 0;
 
-/** A list of things to name, worded to read after a number: "3" + "fromages qui puent". */
+/** A list of things to name, worded to read after a number: "3" + "smelly cheeses". */
 export interface Theme {
   level: Level;
-  /** How many to name in « 7 secondes ». */
+  /** How many to name in seconds. */
   n: number;
   fr: string;
   en: string;
@@ -122,7 +124,7 @@ export type GameId = (typeof GAMES)[number];
 /** How long the clock runs, in seconds, for the games that show one. */
 export const CLOCK = { seconds: 7, bid: 30 } as const;
 
-/** How many can race each other in « Qui le premier »: from 2 up to this, or to all but the reader. */
+/** How many can race each other in who's first: from 2 up to this, or to all but the reader. */
 export const MAX_RIVALS = 7;
 
 /**
@@ -152,43 +154,30 @@ export type Deck =
   | { game: "first"; cards: readonly Question[] }
   | { game: "seconds" | "potato" | "bid"; cards: readonly Theme[] };
 
-export const NUIT = "#0E1F47";
-export const CREME = "#F6F3EA";
-export const PASTIS = "#FFC83D";
+export const NIGHT = "#0E1F47";
+export const CREAM = "#F6F3EA";
+export const YELLOW = "#FFC83D";
 export const MUTE = "#A4B5DE";
 
 export const LEVELS: readonly Level[] = [1, 2, 3, 4, 5];
 
 /** Per level: the colour of the drink, and the text colour that reads on it. */
 export const LEVEL: Record<Level, { color: string; ink: string }> = {
-  1: { color: "#FFB0CB", ink: NUIT },
-  2: { color: "#FF5A4F", ink: NUIT },
-  3: { color: PASTIS, ink: NUIT },
-  4: { color: "#6FE3B8", ink: NUIT },
-  5: { color: "#A3195B", ink: CREME },
+  1: { color: "#FFB0CB", ink: NIGHT },
+  2: { color: "#FF5A4F", ink: NIGHT },
+  3: { color: YELLOW, ink: NIGHT },
+  4: { color: "#6FE3B8", ink: NIGHT },
+  5: { color: "#A3195B", ink: CREAM },
 };
 
-export type ModeId = "fastoche" | "baleze";
+export type ModeId = "easy" | "hard";
 
 /** Per mode: the sips at stake for a level, and whether a right answer hands them out. */
-export const MODES: Record<
-  ModeId,
-  { name: string; lead: string; sips: (level: Level) => number; gives: boolean }
-> = {
-  fastoche: {
-    name: "Fastoche",
-    lead: "Tu rates, tu bois.\nSurtout les questions de bébé.",
-    sips: (level) => 6 - level,
-    gives: false,
-  },
-  baleze: {
-    name: "Balèze",
-    lead: "Tu rates, tu bois.\nTu réussis, tu distribues.",
-    sips: (level) => level,
-    gives: true,
-  },
+export const MODES: Record<ModeId, { sips: (level: Level) => number; gives: boolean }> = {
+  easy: { sips: (level) => 6 - level, gives: false },
+  hard: { sips: (level) => level, gives: true },
 };
-export const MODE_IDS: readonly ModeId[] = ["fastoche", "baleze"];
+export const MODE_IDS: readonly ModeId[] = ["easy", "hard"];
 
 /** Game lengths: multiples of 5, so a quiz has as many questions from each level. */
 export const COUNTS: readonly number[] = [10, 20, 30, 50];
@@ -216,23 +205,13 @@ export const choose = (
   categories: readonly Category[],
 ) => questions.filter((q) => levels.includes(q.level) && categories.includes(q.category));
 
-const NUMBER = /^\d[\d\s.,h]*(%|ans|kilos)?$/;
-
 /** What a question says of where it comes from, shown under its answer. */
 export type Credited = Pick<Question, "study" | "source" | "image" | "images">;
 
 /** Whether everyone can have a guess at it: a figure from a study, or a year. */
 export const isFigure = ({ study, fr }: Question) =>
-  [fr.answer, ...fr.wrong].every((a) => NUMBER.test(a)) &&
-  (study !== undefined || /^(En quelle année|Quand) /.test(fr.text));
-
-/** « Lequel de ces pays… », « Quel pays n'a pas… ». */
-const NEEDS_CHOICES =
-  /(?<!\p{L})(ces|parmi|lequel|laquelle|lesquels|lesquelles|suivante?s?|ne|n['’]\p{L}+)(?!\p{L})|vrai ou faux|following|of these/iu;
-
-/** What can follow « peut me dire… »: the question word comes first, and no « a-t-il ». */
-const FOLLOWS =
-  /^(qui|que|quel(le)?s?|comment|combien|où|((à|de|dans|en|sur|sous|par|avec|pour|contre|chez|vers) (qui|quoi|quel(le)?s?|combien)))(?!\p{L})(?!.*-(t-)?(ils?|elles?|on)(?!\p{L}))/iu;
+  [fr.answer, ...fr.wrong].every((a) => COPY.fr.shape.figure.test(a)) &&
+  (study !== undefined || COPY.fr.shape.year.test(fr.text));
 
 /**
  * Whether it can be read out loud as the end of a sentence and answered without seeing the choices:
@@ -246,9 +225,9 @@ export const isOpen = ({ level, study, fr, en }: Question) =>
   fr.answer.length <= 30 &&
   Math.max(fr.text.length, en?.text.length ?? 0) <= 110 &&
   !/\d{3}|%/.test(fr.answer) &&
-  FOLLOWS.test(fr.text) &&
-  !NEEDS_CHOICES.test(fr.text) &&
-  !NEEDS_CHOICES.test(en?.text ?? "");
+  COPY.fr.shape.follows.test(fr.text) &&
+  !COPY.fr.shape.needsChoices.test(fr.text) &&
+  !COPY.en.shape.needsChoices.test(en?.text ?? "");
 
 /** The games played with questions. The others have themes. */
 export const ASKING: readonly GameId[] = ["quiz", "picture", "common", "figure", "first"];

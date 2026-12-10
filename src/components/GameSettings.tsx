@@ -1,7 +1,8 @@
 "use client";
 
 import { type Dispatch, type MouseEvent, type ReactNode, useRef } from "react";
-import { COPY } from "@/game/copy";
+import { COPY } from "@/i18n";
+import { useLang } from "@/lib/settings";
 import {
   type Category,
   countCards,
@@ -20,7 +21,6 @@ import {
 } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { shake } from "@/lib/motion";
-import { plural } from "@/lib/text";
 import { CategoriesDialog } from "./CategoriesDialog";
 import { GamesDialog } from "./GamesDialog";
 import { openSheet } from "./Sheet";
@@ -68,11 +68,12 @@ export function GameSettings({
   children?: ReactNode;
   dispatch: Dispatch<Action>;
 }) {
+  const t = COPY[useLang()];
   const categoriesDialog = useRef<HTMLDialogElement>(null);
   const gamesDialog = useRef<HTMLDialogElement>(null);
   const sorted = decks.filter((d) => SORTED.includes(d.game));
   /** A round of the quiz alone is a question. */
-  const unit = games.every((g) => g === "quiz" || g === "picture" || g === "common") ? "question" : "tour";
+  const rounds = !games.every((g) => g === "quiz" || g === "picture" || g === "common");
   const shown = sorting(games);
   const on = shown.filter((c) => categories.includes(c)).length;
   const all = on === shown.length;
@@ -86,7 +87,7 @@ export function GameSettings({
   return (
     <>
       <div className="block" style={{ gap: 18 }}>
-        <div className="seg two" id="modes" role="group" aria-label="Mode de jeu">
+        <div className="seg two" id="modes" role="group" aria-label={t.setup.modes}>
           {MODE_IDS.map((id) => (
             <button
               key={id}
@@ -94,11 +95,11 @@ export function GameSettings({
               aria-pressed={id === mode}
               onClick={() => dispatch({ type: "mode", mode: id })}
             >
-              {MODES[id].name}
+              {t.modes[id].name}
             </button>
           ))}
         </div>
-        <ol className="levels" aria-label="Niveaux des questions">
+        <ol className="levels" aria-label={t.setup.levels}>
           {LEVELS.map((level, i) => {
             const sips = MODES[mode].sips(level);
             const on = levels.includes(level);
@@ -109,7 +110,7 @@ export function GameSettings({
                   <b key={sips} className="bump">
                     {sips}
                   </b>
-                  <span>{COPY.fr.levels[level]}</span>
+                  <span>{t.levels[level]}</span>
                 </button>
               </li>
             );
@@ -121,7 +122,7 @@ export function GameSettings({
 
       <div className="block">
         <span className="lab" id="countLab">
-          Combien de {unit}s ?
+          {t.setup.howMany(rounds)}
         </span>
         <div className="seg" id="seg" role="group" aria-labelledby="countLab">
           {COUNTS.map((c) => (
@@ -144,12 +145,8 @@ export function GameSettings({
             aria-haspopup="dialog"
             onClick={() => openSheet(gamesDialog.current!)}
           >
-            Jeux
-            <span>
-              {games.length > 1
-                ? `${games.length} sur ${only.length}`
-                : COPY.fr.games[games[0]].name.toLowerCase()}
-            </span>
+            {t.setup.gamesTitle}
+            <span>{games.length > 1 ? t.of(games.length, only.length) : t.games[games[0]].name.toLowerCase()}</span>
           </button>
           {(sorted.length > 0 || games.includes("common")) && (
             <button
@@ -159,16 +156,16 @@ export function GameSettings({
               aria-haspopup="dialog"
               onClick={() => openSheet(categoriesDialog.current!)}
             >
-              Catégories
+              {t.setup.categoriesTitle}
               <span>
-                {!shown.length ? "aucune" : all ? "toutes" : `${on} sur ${shown.length}`}
+                {!shown.length ? t.setup.none : all ? t.setup.all : t.of(on, shown.length)}
                 {adult && ", +18"}
               </span>
             </button>
           )}
         </div>
         {!loading && available < COUNTS[0] && available > 0 && (
-          <p>Seulement {plural(available, unit)} avec ces choix.</p>
+          <p>{t.setup.only(rounds ? t.count.rounds(available) : t.count.questions(available))}</p>
         )}
         {children}
       </div>

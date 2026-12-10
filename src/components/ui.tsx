@@ -1,7 +1,7 @@
 "use client";
 
 import { type ComponentProps, type CSSProperties, Fragment, type ReactNode, type Ref, useEffect, useRef } from "react";
-import { CREME, NUIT, PASTIS, type Picture as Image } from "@/game/rules";
+import { CREAM, NIGHT, YELLOW, type Picture as Image } from "@/game/rules";
 import { fit, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 
@@ -10,7 +10,7 @@ export const vars = (v: Record<`--${string}`, string | number>) => v as CSSPrope
 
 /** A full-height screen: it sets the page colour, starts at the top and moves focus to its title. */
 export function Screen({
-  background = NUIT,
+  background = NIGHT,
   focus = true,
   ref,
   children,
@@ -73,7 +73,7 @@ export function Wet({ dry, wet, children }: { dry: string; wet: string; children
 }
 
 /** The game's name, its letters falling in one by one. */
-export function Logo({ dry = PASTIS, wet = PASTIS }: { dry?: string; wet?: string }) {
+export function Logo({ dry = YELLOW, wet = YELLOW }: { dry?: string; wet?: string }) {
   return (
     <h1 className="big letters" tabIndex={-1} aria-label="Fastoche">
       {[..."Fastoche"].map((letter, i) => (
@@ -120,7 +120,7 @@ export function Glass({
       <path
         d="M6 4 L14 96 H66 L74 4"
         fill="none"
-        stroke={CREME}
+        stroke={CREAM}
         strokeWidth={height > 100 ? 3 : 5}
         strokeLinejoin="round"
         strokeLinecap="round"
@@ -145,7 +145,7 @@ export function Ticks({ dry, wet, without }: { dry: string; wet: string; without
   );
 }
 
-/** « Point commun »: the faces or the flags side by side, cropped alike, as large as the room left. */
+/** In common: the faces or the flags side by side, cropped alike, as large as the room left. */
 export function Faces({ images }: { images: readonly Image[] }) {
   // Four go two by two, or in a row when the room is low and wide (globals.css).
   return (
@@ -161,7 +161,7 @@ export function Faces({ images }: { images: readonly Image[] }) {
 }
 
 /**
- * What « Images » asks to name, as large as the room left. Not described: that would give the
+ * What pictures asks to name, as large as the room left. Not described: that would give the
  * answer. An outline takes the text's colours (soak.ts), as a mask that soak.ts paints behind.
  */
 export function Picture({ image: { src, kind, ratio = 1, bare }, ink }: { image: Image; ink: string }) {
@@ -175,7 +175,7 @@ export function Picture({ image: { src, kind, ratio = 1, bare }, ink }: { image:
         <span
           className="outline"
           data-wet={ink}
-          data-dry={CREME}
+          data-dry={CREAM}
           style={{ maskImage: url, WebkitMaskImage: url }}
         />
       )}

@@ -8,10 +8,11 @@ import {
   type Level,
   MAX_PLAYERS,
   MIN_PLAYERS,
-  MODES,
   type ModeId,
 } from "@/game/rules";
 import { type Action, canAdd } from "@/game/state";
+import { COPY } from "@/i18n";
+import { useLang } from "@/lib/settings";
 import { GameSettings } from "./GameSettings";
 import { ScanDialog } from "./ScanDialog";
 import { SettingsDialog } from "./SettingsDialog";
@@ -60,11 +61,12 @@ export function SetupScreen({
   const missing = MIN_PLAYERS - names.length;
   const full = names.length >= MAX_PLAYERS;
 
-  let startLabel = "C'est parti";
-  if (!available) startLabel = "Rien à jouer";
-  if (loading) startLabel = "Ça arrive…";
-  else if (names.length === 1) startLabel = "Jouer en solo";
-  if (missing > 0) startLabel = "Ajoute un joueur";
+  const t = COPY[useLang()];
+  let startLabel = t.setup.start;
+  if (!available) startLabel = t.setup.nothing;
+  if (loading) startLabel = t.setup.loading;
+  else if (names.length === 1) startLabel = t.setup.solo;
+  if (missing > 0) startLabel = t.setup.needPlayer;
 
   function add(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -83,7 +85,7 @@ export function SetupScreen({
         <div className="col">
           <div>
             <Logo />
-            <p className="lead">{MODES[mode].lead}</p>
+            <p className="lead">{t.modes[mode].lead}</p>
           </div>
 
           <GameSettings
@@ -101,7 +103,7 @@ export function SetupScreen({
             middle={
           <div className="block">
             <label className="lab" htmlFor="nameIn">
-              Qui joue ?
+              {t.setup.who}
             </label>
             <form className="add" id="addForm" autoComplete="off" onSubmit={add}>
               <input
@@ -110,16 +112,16 @@ export function SetupScreen({
                 type="text"
                 maxLength={16}
                 disabled={full}
-                placeholder={full ? "Complet" : "Prénom"}
+                placeholder={full ? t.setup.full : t.setup.name}
               />
-              <button type="submit">Ajouter</button>
+              <button type="submit">{t.setup.add}</button>
             </form>
             <ul className="chips" id="chips">
               {names.map((name) => (
                 <li key={name} className={name === added ? "new" : undefined}>
                   <button
                     type="button"
-                    aria-label={`Retirer ${name}`}
+                    aria-label={t.setup.remove(name)}
                     onClick={() => dispatch({ type: "remove", name })}
                   >
                     {name}
@@ -150,11 +152,11 @@ export function SetupScreen({
                 aria-haspopup="dialog"
                 onClick={() => openSheet(settingsDialog.current!)}
               >
-                Plus de réglages
+                {t.setup.more}
               </button>
               {onLeave ? (
                 <button className="link" id="leave" type="button" onClick={onLeave}>
-                  Quitter la session
+                  {t.setup.leave}
                 </button>
               ) : (
                 <button
@@ -164,7 +166,7 @@ export function SetupScreen({
                   aria-haspopup="dialog"
                   onClick={() => openSheet(scanDialog.current!)}
                 >
-                  Rejoindre une session
+                  {t.setup.join}
                 </button>
               )}
             </div>

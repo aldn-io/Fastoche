@@ -1,10 +1,10 @@
-import { choiceText, COPY, wording } from "@/game/copy";
-import { type Level, type ModeId, MODES, RIGHT, type Turn } from "@/game/rules";
-import { bare, capitalize, tidy } from "@/lib/text";
+import { type ModeId, MODES, RIGHT, type Turn } from "@/game/rules";
+import { bare, choiceText, type Lang, wording } from "@/i18n";
+import { capitalize, tidy } from "@/lib/text";
 import type { Result, Says, Totals, View } from "./protocol";
 import { type Answer, isFair, settle } from "./sips";
 
-/** The rounds « Salle » plays: the ones with answers to pick. */
+/** The rounds a room plays: the ones with answers to pick. */
 export type Round = Extract<Turn, { game: "quiz" | "picture" | "common" }>;
 
 interface Playing {
@@ -30,7 +30,7 @@ export type Stage =
     } & Playing)
   | { phase: "end" };
 
-/** A game in « Salle », as the computer runs it. */
+/** A game in a room, as the computer runs it. */
 export interface Match {
   stage: Stage;
   turns: readonly Round[];
@@ -43,7 +43,7 @@ export interface Match {
 /** Answers a little late still count: the network takes its time. */
 const GRACE = 800;
 
-export const LOBBY: Match = { stage: { phase: "lobby" }, turns: [], totals: {}, mode: "fastoche", seconds: 20 };
+export const LOBBY: Match = { stage: { phase: "lobby" }, turns: [], totals: {}, mode: "easy", seconds: 20 };
 
 function ask(match: Match, n: number, playing: readonly string[], now: number): Match {
   if (n > match.turns.length) return { ...match, stage: { phase: "end" } };
@@ -107,16 +107,16 @@ export function hear(match: Match, id: string, says: Says, at: number, now: numb
   return match;
 }
 
-/** The answers as they read on the buttons. */
-/** The answers as a sentence says them, as on the phone passed around: « le violon », not « Le violon ». */
-export function said({ card, choices }: Round): string[] {
-  const words = wording(card, "fr");
+/** The answers as a sentence says them, as on the phone passed around: lower case, with their article. */
+export function said({ card, choices }: Round, lang: Lang): string[] {
+  const words = wording(card, lang);
   return choices.map((c) => tidy(choiceText(words, c)));
 }
 
-export function choices({ card, choices }: Round): string[] {
-  const words = wording(card, "fr");
-  // A country's article goes, and « des » before a trait, as in the game on one phone.
+/** The answers as they read on the buttons. */
+export function choices({ card, choices }: Round, lang: Lang): string[] {
+  const words = wording(card, lang);
+  // A country or a trait loses its article, as in the game on one phone.
   const countries = (card.image && card.image.kind !== "photo") || !!card.images;
   return choices.map((c) => {
     const text = choiceText(words, c);
@@ -124,23 +124,23 @@ export function choices({ card, choices }: Round): string[] {
   });
 }
 
-export const questionText = (round: Round) => tidy(wording(round.card, "fr").text);
-export const levelName = (level: Level) => COPY.fr.levels[level];
+export const questionText = (round: Round, lang: Lang) => tidy(wording(round.card, lang).text);
 
-/** What the phones show now. */
-export function view(match: Match, names: Readonly<Record<string, string>>, now: number): View {
+/** What the phones show now, in the room's language. */
+export function view(match: Match, names: Readonly<Record<string, string>>, now: number, lang: Lang): View {
   const { stage } = match;
-  if (stage.phase === "lobby") return { phase: "lobby" };
+  if (stage.phase === "lobby") return { phase: "lobby", lang };
   if (stage.phase === "end") {
     const ids = Object.keys(match.totals);
-    return { phase: "end", totals: match.totals, names: Object.fromEntries(ids.map((id) => [id, names[id] ?? "?"])) };
+    return { phase: "end", lang, totals: match.totals, names: Object.fromEntries(ids.map((id) => [id, names[id] ?? "?"])) };
   }
   const common = {
+    lang,
     n: stage.n,
     total: match.turns.length,
     level: stage.turn.card.level,
-    text: questionText(stage.turn),
-    choices: choices(stage.turn),
+    text: questionText(stage.turn, lang),
+    choices: choices(stage.turn, lang),
   };
   if (stage.phase === "question")
     return {
@@ -160,6 +160,6 @@ export function view(match: Match, names: Readonly<Record<string, string>>, now:
     given: stage.given,
     names: Object.fromEntries(stage.playing.map((id) => [id, names[id] ?? "?"])),
     credit: (({ study, source, image, images }) => ({ study, source, image, images }))(stage.turn.card),
-    said: said(stage.turn),
+    said: said(stage.turn, lang),
   };
 }

@@ -1,8 +1,8 @@
 "use client";
 
 import { useLayoutEffect, useRef, useState } from "react";
-import { COPY } from "@/game/copy";
-import { CREME, LEVEL, MUTE, NUIT } from "@/game/rules";
+import { COPY } from "@/i18n";
+import { CREAM, LEVEL, MUTE, NIGHT } from "@/game/rules";
 import { stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
@@ -51,27 +51,27 @@ export function PickScreen({
   }
 
   return (
-    <Screen ref={screen} id="pick" lang={state.lang} background={full ? color : NUIT}>
+    <Screen ref={screen} id="pick" lang={state.lang} background={full ? color : NIGHT}>
       <Ticks dry={full ? ink : MUTE} wet={ink} without={full ? 0 : sips} />
       <div className="col">
         <FitTitle id="pickT">
-          <Wet dry={full || ink === CREME ? ink : color} wet={ink}>
+          <Wet dry={full || ink === CREAM ? ink : color} wet={ink}>
             {tidy(title)}
           </Wet>
         </FitTitle>
         <p className="sub">
-          <Wet dry={full ? ink : CREME} wet={ink}>
+          <Wet dry={full ? ink : CREAM} wet={ink}>
             {tidy(t.who[game])}
           </Wet>
           {game !== "bid" && (
             <b>
-              <Wet dry={full ? ink : CREME} wet={ink}>
+              <Wet dry={full ? ink : CREAM} wet={ink}>
                 {`${sips} ${t.sips(sips)}.`}
               </Wet>
             </b>
           )}
           {game === "figure" && (
-            <Source question={card} lang={state.lang} dry={CREME} wet={ink} />
+            <Source question={card} lang={state.lang} dry={CREAM} wet={ink} />
           )}
         </p>
         <ul
@@ -94,7 +94,7 @@ export function PickScreen({
         <Cta
           id="pickGo"
           disabled={!picked.length}
-          style={picked.length ? { background: ink, color: ink === NUIT ? CREME : NUIT } : undefined}
+          style={picked.length ? { background: ink, color: ink === NIGHT ? CREAM : NIGHT } : undefined}
           onClick={() => onPick(picked)}
         >
           {game === "bid" ? t.start : t.cheers}

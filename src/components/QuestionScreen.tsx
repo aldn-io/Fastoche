@@ -1,12 +1,12 @@
 "use client";
 
 import { type Dispatch, useRef } from "react";
-import { choiceText, COPY, wording } from "@/game/copy";
-import { CREME, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
+import { bare, choiceText, COPY, wording } from "@/i18n";
+import { CREAM, LEVEL, MUTE, RIGHT, type Turn } from "@/game/rules";
 import { type Action, currentPlayer, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
-import { bare, capitalize, tidy } from "@/lib/text";
+import { capitalize, tidy } from "@/lib/text";
 import { giveAnswer } from "./answer";
 import { TopBar } from "./TopBar";
 import { Faces, FitTitle, Picture, Screen, Ticks, vars, Wet } from "./ui";
@@ -37,10 +37,10 @@ export function QuestionScreen({
   const words = wording(question, lang);
   const { color, ink } = LEVEL[question.level];
   /** The level's colour as a text on the night blue; cassis is too dark for that. */
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   const sips = stake(state);
   const answered = state.picked !== null;
-  // A country's article goes, and « des » before a trait; a name like « Le Corbusier » keeps it.
+  // A country or a trait loses its article on a button; a name that starts with one keeps it.
   const countries = (question.image && question.image.kind !== "photo") || !!question.images;
   const pictured = !!(question.image || question.images);
 
@@ -65,14 +65,14 @@ export function QuestionScreen({
         <div className="ask" id="ask">
           <p id="cat">
             <b>
-              <Wet dry={CREME} wet={ink}>
+              <Wet dry={CREAM} wet={ink}>
                 {t.levels[question.level]}
               </Wet>
             </b>
-            <Wet dry={CREME} wet={ink}>{`, ${t.category(question.category)}`}</Wet>
+            <Wet dry={CREAM} wet={ink}>{`, ${t.categories[question.category]}`}</Wet>
           </p>
           <h2 id="qtext" className={words.text.length > 52 ? "long" : undefined}>
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {tidy(words.text)}
             </Wet>
           </h2>

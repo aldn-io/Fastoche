@@ -1,8 +1,8 @@
 "use client";
 
 import { type Dispatch, useEffect, useRef, useState } from "react";
-import { COPY, wording } from "@/game/copy";
-import { CREME, LEVEL, MUTE, type Turn } from "@/game/rules";
+import { COPY, wording } from "@/i18n";
+import { CREAM, LEVEL, MUTE, type Turn } from "@/game/rules";
 import { type Action, rivals, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
@@ -21,7 +21,7 @@ interface Props {
 }
 
 /**
- * « Qui le premier »: someone who is not racing holds the phone and reads a sentence out loud. It
+ * Who's first: someone who is not racing holds the phone and reads a sentence out loud. It
  * starts with who races; its end, the question, comes with the answer, for the reader to judge.
  */
 export function RaceScreen(props: Props) {
@@ -32,12 +32,12 @@ export function RaceScreen(props: Props) {
   return asking ? <Question {...props} /> : <Call {...props} onGo={() => setAsking(true)} />;
 }
 
-/** « Qui le premier entre A, B et C peut me dire… » */
+/** "Who's first between A, B and C can tell me..." */
 function Call({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
   const screen = useRef<HTMLElement>(null);
   const t = COPY[state.lang];
   const { color, ink } = LEVEL[turn.card.level];
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   const sips = stake(state);
   const racing = rivals(state, state.turn);
 
@@ -67,7 +67,7 @@ function Call({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
         </FitTitle>
         <div className="ask" id="ask">
           <p id="among" className="say">
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {t.among}
             </Wet>
           </p>
@@ -75,7 +75,7 @@ function Call({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
             {racing.map((i) => (
               <li key={i}>
                 <FitName>
-                  <Wet dry={CREME} wet={ink}>
+                  <Wet dry={CREAM} wet={ink}>
                     {state.players[i].name}
                   </Wet>
                 </FitName>
@@ -83,13 +83,13 @@ function Call({ state, turn, dispatch, onGo }: Props & { onGo: () => void }) {
             ))}
           </ul>
           <p className="say">
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {t.canTell}
             </Wet>
           </p>
         </div>
         <p id="pass">
-          <Wet dry={CREME} wet={ink}>
+          <Wet dry={CREAM} wet={ink}>
             {t.passPhone}
           </Wet>
         </p>
@@ -114,7 +114,7 @@ function Question({ state, turn: { card }, dispatch }: Props) {
   const t = COPY[state.lang];
   const { text, answer } = wording(card, state.lang);
   const { color, ink } = LEVEL[card.level];
-  const bright = ink === CREME ? CREME : color;
+  const bright = ink === CREAM ? CREAM : color;
   const sips = stake(state);
   const racing = rivals(state, state.turn);
   const buttons = racing.length + 1;
@@ -151,15 +151,15 @@ function Question({ state, turn: { card }, dispatch }: Props) {
         <div className="ask" id="ask">
           <p id="cat">
             <b>
-              <Wet dry={CREME} wet={ink}>
+              <Wet dry={CREAM} wet={ink}>
                 {t.levels[card.level]}
               </Wet>
             </b>
-            <Wet dry={CREME} wet={ink}>{`, ${t.category(card.category)}`}</Wet>
+            <Wet dry={CREAM} wet={ink}>{`, ${t.categories[card.category]}`}</Wet>
           </p>
           <h2 id="qtext" className={text.length > 52 ? "long" : undefined}>
-            <Wet dry={CREME} wet={ink}>
-              {tidy(`… ${t.goesOn(text)}`)}
+            <Wet dry={CREAM} wet={ink}>
+              {tidy(`\u2026 ${t.goesOn(text)}`)}
             </Wet>
           </h2>
         </div>

@@ -23,7 +23,7 @@ test("flags and outlines name three other countries", () => {
   for (const q of questions) expect(new Set([q.fr.answer, ...q.fr.wrong]).size, q.fr.answer).toBe(4);
 });
 
-test("« Point commun »: the answer is true of every flag, the wrong ones of none", () => {
+test("In common: the answer is true of every flag, the wrong ones of none", () => {
   const questions = inCommon(ALL);
   for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(10);
   const of = (label: string) => Object.keys(ALL.traits).filter((k) => ALL.traits[k].fr.includes(label));

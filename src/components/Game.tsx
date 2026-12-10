@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useReducer } from "react";
-import { COPY } from "@/game/copy";
-import { ASKING, countCards, deal, decks, isChoice, NUIT, playableCount } from "@/game/rules";
+import { COPY } from "@/i18n";
+import { ASKING, countCards, deal, decks, isChoice, NIGHT, playableCount } from "@/game/rules";
 import { currentTurn, INITIAL, reducer } from "@/game/state";
 import { THEMES } from "@/game/themes";
 import { loadNames, saveNames } from "@/lib/names";
@@ -96,7 +96,7 @@ export function Game() {
       )}
       {/* Browsers do not let a page lock its orientation: on its side, a phone shows this instead. */}
       <div id="upright" lang={state.lang}>
-        <Glass full={0.6} color={NUIT} height={150} />
+        <Glass full={0.6} color={NIGHT} height={150} />
         <div>
           <p className="big">{t.upright}</p>
           <p>{t.turnPhone}</p>

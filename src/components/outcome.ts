@@ -1,4 +1,4 @@
-import { choiceText, COPY, wording } from "@/game/copy";
+import { choiceText, COPY, wording } from "@/i18n";
 import { isChoice } from "@/game/rules";
 import { currentTurn, isRight, type State } from "@/game/state";
 import { capitalize, tidy } from "@/lib/text";
