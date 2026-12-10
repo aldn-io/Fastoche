@@ -115,7 +115,9 @@ export function useMirror(state: State) {
   useEffect(() => {
     if (!room) return;
     const body = { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } };
-    sending.current = sending.current.then(() => post(room.code, body).then(() => {}, () => {}));
+    // A request that hangs must not hold back the ones after it.
+    const send = () => Promise.race([post(room.code, body), new Promise((done) => setTimeout(done, 4000))]);
+    sending.current = sending.current.then(send).then(() => {}, () => {});
   }, [room, shown]);
   return room !== null;
 }
