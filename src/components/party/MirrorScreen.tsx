@@ -178,7 +178,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 </Wet>
               </p>
             )}
-            <Visual image={mirror.image} images={mirror.images} ink={ink} />
+            <Visual image={mirror.image} images={mirror.images} ink={ink} lang={mirror.lang} />
             {mirror.answer && (
               <p className="answer">
                 <Wet dry={CREAM} wet={ink}>

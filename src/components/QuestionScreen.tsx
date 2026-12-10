@@ -78,7 +78,7 @@ export function QuestionScreen({
           </h2>
         </div>
         {question.image && <Picture image={question.image} ink={ink} />}
-        {question.images && <Faces images={question.images} />}
+        {question.images && <Faces images={question.images} lang={lang} />}
         <div className="answers" id="answers">
           {choices.map((choice, i) => (
             <button

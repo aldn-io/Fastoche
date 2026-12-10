@@ -366,7 +366,7 @@ export function Host() {
         <span className="stakes">{t.count.sips(MODES[match.mode].sips(level))}</span>
       </header>
       <h1 className={question.length > 80 ? "q long" : "q"}>{question}</h1>
-      <Visual image={turn.card.image} images={turn.card.images} />
+      <Visual image={turn.card.image} images={turn.card.images} lang={lang} />
       <ol className="choices">
         {texts.map((text, i) => {
           const pickers =

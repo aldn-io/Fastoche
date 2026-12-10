@@ -54,7 +54,12 @@
 .visual.faces>div{display:flex;gap:12px}
 .visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:14px;border:5px solid var(--cream);background:var(--cream)}
 /* Flags of all shapes, each centred in a cell of the same size: --cw by --ch, at the usual 3:2. */
-.visual.faces .flags{--cols:var(--n);--rows:1;--cw:min(calc((100cqw - (var(--cols) - 1) * 12px) / var(--cols)),calc((100cqh - (var(--rows) - 1) * 12px) / var(--rows) * var(--r)));--ch:calc(var(--cw) / var(--r));display:grid;grid-template-columns:repeat(var(--cols),var(--cw));grid-auto-rows:var(--ch);place-items:center}
+.visual.faces .flags{--cols:var(--n);--rows:1;--cw:min(calc((100cqw - (var(--cols) - 1) * 12px) / var(--cols)),calc(((100cqh - (var(--rows) - 1) * 12px) / var(--rows) - var(--cap,0px)) * var(--r)));--ch:calc(var(--cw) / var(--r));display:grid;grid-template-columns:repeat(var(--cols),var(--cw));grid-auto-rows:calc(var(--ch) + var(--cap,0px));place-items:center}
+/* In common's countries, named under their flags: --cap is the room a name takes, one line or two. */
+.visual.faces .flags.named{--fs:clamp(14px,1.6vw,30px);--cap:calc(var(--fs) * 1.95)}
+.visual.faces .flags.named.long{--cap:calc(var(--fs) * 3.1)}
+.visual.faces figure{margin:0;width:100%;display:flex;flex-direction:column;align-items:center;gap:calc(var(--fs) * .3)}
+.visual.faces figcaption{max-width:100%;box-sizing:border-box;padding:calc(var(--fs) * .15) calc(var(--fs) * .6);border-radius:99px;background:var(--cream);color:var(--night);font:700 var(--fs)/1.15 var(--body);text-align:center;text-wrap:balance}
 .visual.faces .flags img{height:auto;width:min(calc(var(--cw) - 10px),calc((var(--ch) - 10px) * var(--r)));object-fit:fill}
 .visual.faces .flags img.bare{width:min(var(--cw),var(--ch) * var(--r));border:0;border-radius:0;background:none}
 /* Four go two by two when the room is too narrow for a row: below 2 x their width over their height. */

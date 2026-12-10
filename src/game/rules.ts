@@ -84,6 +84,8 @@ export interface Picture {
   bare?: boolean;
   /** When it is not in the public domain: shown as the source, linked to its page. */
   credit?: { author?: string; licence: string; url: string };
+  /** Written under it, in in common: the country of a flag, so that nobody has to know it. */
+  name?: { fr: string; en: string };
 }
 
 export interface Question {
