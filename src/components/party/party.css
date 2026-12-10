@@ -1,15 +1,15 @@
-/* « Salle » : le quiz sur grand écran, les réponses sur les téléphones. */
-.salle,.phone{--a:#FF5A4F;--b:#6FE3B8;--c2:#FFC83D;--d:#FFB0CB;min-height:100vh;min-height:100dvh;background:var(--nuit);color:var(--creme)}
-.salle .lab,.phone .lab{font-weight:700;font-size:15px;margin:22px 0 10px}
-.salle .lead,.phone .lead{font-size:20px;line-height:1.35}
-.salle .warn,.phone .warn{margin-top:12px;color:var(--pastis);font-weight:700}
-.salle .why{margin-top:10px;font-size:14px;color:var(--mute);line-height:1.4}
+/* A room: the quiz on a big screen, the answers on the phones. */
+.room,.phone{--a:#FF5A4F;--b:#6FE3B8;--c2:#FFC83D;--d:#FFB0CB;min-height:100vh;min-height:100dvh;background:var(--night);color:var(--cream)}
+.room .lab,.phone .lab{font-weight:700;font-size:15px;margin:22px 0 10px}
+.room .lead,.phone .lead{font-size:20px;line-height:1.35}
+.room .warn,.phone .warn{margin-top:12px;color:var(--yellow);font-weight:700}
+.room .why{margin-top:10px;font-size:14px;color:var(--mute);line-height:1.4}
 
-/* Ordinateur, avant la partie : rejoindre à gauche, réglages à droite. */
+/* Computer, before the game: joining on the left, settings on the right. */
 .lobby{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;max-width:1240px;margin:0 auto;padding:48px 48px 40px}
-.lobby h1{font-size:clamp(56px,6vw,96px);color:var(--pastis);margin-bottom:14px}
-.lobby .scan{display:flex;align-items:center;gap:28px;margin-top:28px;padding:20px 30px 20px 20px;border-radius:28px;background:var(--creme);color:var(--nuit)}
-/* Deux lignes gardées pour le texte : le QR code ne bouge pas d'un mode à l'autre. */
+.lobby h1{font-size:clamp(56px,6vw,96px);color:var(--yellow);margin-bottom:14px}
+.lobby .scan{display:flex;align-items:center;gap:28px;margin-top:28px;padding:20px 30px 20px 20px;border-radius:28px;background:var(--cream);color:var(--night)}
+/* Two lines kept for the text: the QR code does not move from one mode to the other. */
 .lobby .join .lead{min-height:2.7em}
 .qr{flex:none;display:block;width:min(240px,30vh);height:auto}
 .scan p{font-size:18px}
@@ -18,100 +18,100 @@
 .guests{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .guests li{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 16px;border-radius:99px;background:var(--panel);font-weight:700;font-size:18px;animation:pop .35s cubic-bezier(.3,1.6,.6,1)}
 .guests li.away{opacity:.45}
-/* Sans croix (le téléphone qui recopie), le prénom au milieu. */
+/* Without a cross (the mirroring phone), the name in the middle. */
 .guests li:not(:has(button)){padding:8px 18px}
 .guests button{width:28px;height:28px;border-radius:50%;color:var(--mute);font-size:20px;line-height:1}
-.guests button:hover{background:rgba(255,255,255,.1);color:var(--creme)}
+.guests button:hover{background:rgba(255,255,255,.1);color:var(--cream)}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 .setup{display:flex;flex-direction:column}
 .setup>.lab:first-child{margin-top:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips button{height:42px;padding:0 16px;border-radius:99px;border:2px solid var(--line);font-weight:700}
-.chips button[aria-pressed="true"]{background:var(--pastis);border-color:var(--pastis);color:var(--nuit)}
+.chips button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--night)}
 .chips button.level[aria-pressed="true"]{background:var(--c);border-color:var(--c)}
 .chips button:disabled{opacity:.3;cursor:default}
 .chips.small button{height:36px;padding:0 13px;font-size:15px}
 .setup .row{display:flex;gap:28px;flex-wrap:wrap}
-.salle .toggle{margin-top:20px;background:var(--panel);color:var(--creme)}
-.salle .toggle small{color:var(--mute)}
-.salle .toggle i{background:rgba(255,255,255,.2)}
-.salle .toggle[aria-checked="true"] i{background:var(--pastis)}
+.room .toggle{margin-top:20px;background:var(--panel);color:var(--cream)}
+.room .toggle small{color:var(--mute)}
+.room .toggle i{background:rgba(255,255,255,.2)}
+.room .toggle[aria-checked="true"] i{background:var(--yellow)}
 .setup .cta{margin-top:26px}
 
-/* Ordinateur, une question. */
+/* Computer, a question. */
 .play{display:flex;flex-direction:column;gap:2.4vh;height:100vh;height:100dvh;padding:3vh 4vw;overflow:hidden}
 .play header{display:flex;justify-content:space-between;gap:20px;font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .play header b{color:var(--c)}
-.play .stakes{padding:2px 14px;border-radius:99px;background:var(--c);color:var(--nuit);font-weight:700}
+.play .stakes{padding:2px 14px;border-radius:99px;background:var(--c);color:var(--night);font-weight:700}
 .play .q{font:400 clamp(30px,3.4vw,58px)/1.12 var(--display);text-wrap:balance}
 .play .q.long{font-size:clamp(24px,2.6vw,44px)}
-/* Les images tiennent dans la place qui reste, quelle que soit la fenêtre. */
+/* The pictures fit in the room left, whatever the window. */
 .visual{flex:1 1 0;min-height:0;container-type:size;display:flex;justify-content:center;align-items:center;gap:12px}
-/* Un cadre crème arrondi, comme sur le téléphone, à la taille de l'image. */
-.visual>img{display:block;box-sizing:content-box;width:min(calc(100cqw - 16px),calc((100cqh - 16px) * var(--r)));height:auto;aspect-ratio:var(--r);border:8px solid var(--creme);border-radius:20px;background:var(--creme)}
+/* A rounded cream frame, as on the phone, at the picture's size. */
+.visual>img{display:block;box-sizing:content-box;width:min(calc(100cqw - 16px),calc((100cqh - 16px) * var(--r)));height:auto;aspect-ratio:var(--r);border:8px solid var(--cream);border-radius:20px;background:var(--cream)}
 .visual>img.bare{width:min(100cqw,100cqh * var(--r));border:0;border-radius:0;background:none}
-.visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);background:currentColor no-repeat;color:var(--creme);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
+.visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);background:currentColor no-repeat;color:var(--cream);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
 .visual.faces>div{display:flex;gap:12px}
-.visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:14px;border:5px solid var(--creme);background:var(--creme)}
+.visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:14px;border:5px solid var(--cream);background:var(--cream)}
 .visual.faces .flags{align-items:center}
 .visual.faces .flags img{object-fit:fill}
 .visual.faces .flags img.bare{border:0;border-radius:0;background:none}
-/* Four go two by two when the room is too narrow for a row: below 2 × their width over their height. */
+/* Four go two by two when the room is too narrow for a row: below 2 x their width over their height. */
 @container (aspect-ratio < 8/5){.visual.n4>div:not(.flags){display:grid;grid-template-columns:auto auto}.visual.n4>div:not(.flags) img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
 @container (aspect-ratio < 3/1){.visual.n4>.flags{display:grid;grid-template-columns:auto auto}.visual.n4>.flags img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
 .choices{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.4vh 1.2vw}
-/* Sans image, les réponses prennent la place. */
+/* Without a picture, the answers take the room. */
 .play .q+.choices{flex:1;grid-auto-rows:1fr}
-.choices li{position:relative;display:flex;align-items:center;gap:18px;min-height:9vh;padding:1.2vh 1.4vw;border-radius:18px;color:var(--nuit);font-weight:700;font-size:clamp(18px,1.9vw,32px);line-height:1.15;transition:opacity .3s,transform .3s}
+.choices li{position:relative;display:flex;align-items:center;gap:18px;min-height:9vh;padding:1.2vh 1.4vw;border-radius:18px;color:var(--night);font-weight:700;font-size:clamp(18px,1.9vw,32px);line-height:1.15;transition:opacity .3s,transform .3s}
 .choices li:nth-child(1){background:var(--a)}
 .choices li:nth-child(2){background:var(--b)}
 .choices li:nth-child(3){background:var(--c2)}
 .choices li:nth-child(4){background:var(--d)}
-.choices b{flex:none;display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--nuit);color:var(--creme);font:400 .8em/1 var(--display)}
+.choices b{flex:none;display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:var(--night);color:var(--cream);font:400 .8em/1 var(--display)}
 .choices small{position:absolute;right:16px;bottom:8px;font-size:clamp(12px,1vw,16px);opacity:.8}
 .choices li.bad{opacity:.25}
-.choices li.good{box-shadow:inset 0 0 0 5px var(--creme)}
+.choices li.good{box-shadow:inset 0 0 0 5px var(--cream)}
 .play footer{margin-top:auto;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 24px;font-size:clamp(15px,1.3vw,20px);color:var(--mute)}
 .play .clock{grid-row:span 2;font-size:clamp(48px,5vw,84px);color:var(--c);min-width:1.4em;text-align:center}
 .play .bar{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}
 .play .bar i{display:block;height:100%;background:var(--c);transition:width .2s linear}
-.play footer.verdict{grid-template-columns:1fr auto;align-items:end;color:var(--creme)}
+.play footer.verdict{grid-template-columns:1fr auto;align-items:end;color:var(--cream)}
 .verdict ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px}
 .verdict li{padding:8px 16px;border-radius:14px;background:var(--panel);font-size:clamp(16px,1.4vw,22px)}
 .verdict li small{margin-left:8px;color:var(--mute)}
-.verdict li.gives{background:var(--pastis);color:var(--nuit)}
+.verdict li.gives{background:var(--yellow);color:var(--night)}
 .verdict .cta{width:auto;min-width:240px}
 
-/* Ordinateur, la fin. */
+/* Computer, the end. */
 .end{display:flex;flex-direction:column;align-items:center;gap:32px;padding:8vh 24px}
-.end h1{font-size:clamp(56px,6vw,96px);color:var(--pastis)}
+.end h1{font-size:clamp(56px,6vw,96px);color:var(--yellow)}
 .totals{border-collapse:collapse;font-size:clamp(18px,1.8vw,28px)}
 .totals th,.totals td{padding:10px 24px;text-align:right}
 .totals tbody th{text-align:left}
 .totals thead th{font-size:.6em;color:var(--mute)}
-.totals tbody tr:first-child{color:var(--pastis)}
+.totals tbody tr:first-child{color:var(--yellow)}
 .totals tbody tr+tr{border-top:1px solid var(--panel)}
 .end .cta{width:auto;min-width:260px}
 
-/* Téléphone. */
+/* Phone. */
 .phone{display:flex;flex-direction:column;gap:18px;max-width:480px;margin:0 auto;padding:40px 20px calc(24px + env(safe-area-inset-bottom))}
-.phone>h1,.phone .result h1{font-size:min(64px,16vw);color:var(--pastis)}
+.phone>h1,.phone .result h1{font-size:min(64px,16vw);color:var(--yellow)}
 .phone .name{display:flex;flex-direction:column;gap:14px;margin-top:8px}
 .phone input{height:58px;padding:0 18px;border-radius:16px;border:2px solid var(--line);background:none;font-size:20px}
-.phone input:focus{border-color:var(--pastis);outline:none}
+.phone input:focus{border-color:var(--yellow);outline:none}
 .answering{display:flex;flex-direction:column;gap:16px;min-height:calc(100dvh - 64px)}
 .answering .top{display:flex;justify-content:space-between;align-items:center;color:var(--mute)}
 .answering .top b{color:var(--c)}
 .answering .top .big{font-size:44px}
 .answering .wait{margin:auto 0;text-align:center}
-/* Comme sur l'écran : A B en haut, C D en bas, pour taper au bon endroit sans lire. */
+/* As on the screen: A B on top, C D below, to tap the right spot without reading. */
 .phone .choices{flex:1;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px}
 .phone .choices li{min-height:0;padding:0;font-size:17px;line-height:1.2}
 .phone .choices button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;width:100%;height:100%;min-height:140px;padding:12px;text-align:center;color:inherit;font-weight:inherit;overflow-wrap:break-word;hyphens:auto}
 .phone .choices button b{width:2.4em;height:2.4em;font-size:.9em}
 .result{display:flex;flex-direction:column;gap:16px}
-/* Des gorgées à boire : tout l'écran dans la couleur du niveau, le chiffre en grand, comme sur le
-   téléphone qui passe de main en main. */
+/* Sips to drink: the whole screen in the level's colour, the figure large, as on the
+   phone passed from hand to hand. */
 .result.soaked{position:fixed;inset:0;z-index:2;overflow-y:auto;background:var(--c);color:var(--ink);animation:appear .2s}
 .result.soaked .col{display:flex;flex-direction:column;min-height:100%;max-width:480px;margin:0 auto;padding:40px 20px calc(24px + env(safe-area-inset-bottom));animation:thud .5s ease-out}
 .result.soaked h1{font-size:min(64px,16vw);color:inherit;margin-bottom:10px}
@@ -130,7 +130,7 @@
 .give li button:disabled{opacity:.3}
 .ranks{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:20px}
 .ranks li{display:flex;justify-content:space-between;padding:10px 16px;border-radius:14px;background:var(--panel)}
-.ranks li.me{background:var(--pastis);color:var(--nuit)}
+.ranks li.me{background:var(--yellow);color:var(--night)}
 
 @media (max-width:900px){
   .lobby{grid-template-columns:1fr;gap:12px;padding:32px 20px}
@@ -138,17 +138,17 @@
 }
 @media (prefers-reduced-motion:reduce){.guests li{animation:none}.choices li{transition:none}}
 
-/* Les deux façons de jouer. */
+/* The two ways to play. */
 .kinds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .kinds button{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:18px;border:2px solid var(--line);text-align:left}
 .kinds b{font-size:17px}
 .kinds span{font-size:13px;line-height:1.35;color:var(--mute)}
-.kinds button[aria-pressed="true"]{background:var(--pastis);border-color:var(--pastis);color:var(--nuit)}
-.kinds button[aria-pressed="true"] span{color:var(--nuit)}
+.kinds button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--night)}
+.kinds button[aria-pressed="true"] span{color:var(--night)}
 .scan .code-title{font-size:clamp(26px,2.4vw,36px);margin-bottom:10px}
-/* « Écran » : le jeu du téléphone, en grand et dans sa disposition. */
+/* The mirror: the phone's game, large and laid out like it. */
 .mirror{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;height:100vh;height:100dvh;padding:6vh 5vw;overflow:hidden}
-/* Visible : la bonne réponse sautille et la mauvaise tremble sans être coupées. */
+/* Visible: the right answer bounces and the wrong one shakes without being cut. */
 .mirror section{display:flex;flex-direction:column;min-height:0;overflow:visible}
 .mirror .meta{font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .mirror .meta b{color:var(--c)}
@@ -158,31 +158,31 @@
 .mirror .visual{justify-content:center}
 .mirror .answer{margin-top:2vh;font-size:clamp(24px,2.6vw,44px)}
 .mirror .reply{justify-content:flex-end}
-/* Les réponses au milieu de leur moitié, les gorgées en bas. */
+/* The answers in the middle of their half, the sips at the bottom. */
 .mirror .answers{list-style:none;display:grid;gap:1.6vh;margin-block:auto}
 .mirror .answers.two{grid-template-columns:1fr 1fr;gap:1.6vh 1vw}
-.mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
-/* La bonne et la choisie, cerclées de crème : lisibles sur la nuit comme sur un liquide de leur couleur. */
-.mirror .answers li.good,.mirror .answers li.bad{box-shadow:0 0 0 6px var(--creme)}
+.mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--cream);color:var(--night);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
+/* The right one and the picked one, ringed in cream: readable on the night as on a liquid of their colour. */
+.mirror .answers li.good,.mirror .answers li.bad{box-shadow:0 0 0 6px var(--cream)}
 .mirror .answers li.good{background:var(--b)}
-.mirror .answers li.bad{background:var(--a);color:var(--nuit)}
+.mirror .answers li.bad{background:var(--a);color:var(--night)}
 .mirror .answers li.out{opacity:.3}
 .mirror .stake{margin-top:3vh;text-align:right;font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .mirror .stake b{display:block;font-size:clamp(80px,11vw,180px);line-height:.85;color:var(--c)}
 @media (max-aspect-ratio:6/5){.mirror{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:3vh}.mirror .stake{display:none}}
 
-/* Les réglages, comme sur le téléphone. */
+/* The settings, as on the phone. */
 .lobby .settings{display:flex;flex-direction:column;gap:22px;margin-top:22px}
 .lobby .settings .lab{margin:0;font-size:inherit}
 .lobby .seg.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .lobby .setup .cta{margin-top:26px}
 
-/* Le liquide du téléphone, derrière l'écran recopié. */
+/* The phone's liquid, behind the mirrored screen. */
 .mirrored{position:relative;min-height:100vh;min-height:100dvh}
 .mirrored>main{position:relative;z-index:1;background:none}
 
-/* Une image : la question en haut sur toute la largeur, puis l'image et les réponses côte à côte,
-   chacune au milieu de sa moitié. Fenêtre étroite : l'image au-dessus des réponses. */
+/* A picture: the question on top across the full width, then the picture and the answers side by side,
+   each in the middle of its half. Narrow window: the picture above the answers. */
 .mirror:has(.visual){grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr) auto;grid-template-areas:"meta meta" "who who" "q q" "pic ans" "said stake";row-gap:0}
 .mirror:has(.visual) section{display:contents}
 .mirror:has(.visual) .meta{grid-area:meta}
@@ -197,32 +197,32 @@
   .mirror:has(.visual) .answers{margin-top:3vh}
 }
 
-/* Un jeu sans réponses à choisir : annoncé en grand avec son icône, comme sur le téléphone. */
+/* A game without answers to pick: announced large with its icon, as on the phone. */
 /* A fixed right column: a clock running down or the sips handed out never move the texts. */
 .mirror:has(.title){grid-template-columns:minmax(0,1fr) clamp(280px,30vw,560px)}
 .mirror .title{display:flex;align-items:center;gap:.25em;margin-top:3vh;font-size:clamp(44px,min(8vw,13vh),140px);line-height:1;color:var(--c)}
 .mirror .title .icon{width:.85em;height:.85em}
 .mirror .say{margin-top:2vh;font-size:clamp(22px,2.4vw,40px);font-weight:700}
 .mirror .rule{max-width:40em;font-size:clamp(18px,1.6vw,28px);line-height:1.35;opacity:.85}
-/* La réponse d'un jeu sans choix, en grand. */
+/* The answer of a game without choices, large. */
 .mirror .ask{container-type:inline-size}
-/* Aussi grande que la ligne le permet, sans couper un mot : la police fait ~0,6 em par lettre. */
+/* As large as the line allows, without cutting a word: the font takes ~0.6 em per letter. */
 .mirror .answer b{display:block;margin-top:.5vh;font-size:min(160px,9vw,14vh,calc(100cqw / var(--len,10) / .62));line-height:1.05;color:var(--c);overflow-wrap:normal;hyphens:none}
-/* La patate a explosé. */
+/* The potato blew up. */
 .mirror .boom{margin-top:3vh;font-size:clamp(22px,2.4vw,40px);font-weight:700}
 .mirror .boom b{display:block;font-size:clamp(80px,12vw,200px);line-height:1;color:var(--c);animation:slam .5s ease-in backwards}
-/* Les gorgées distribuées, en direct. */
+/* The sips handed out, live. */
 .mirror .giving{margin-block:auto}
 .mirror .giving .lab{margin:0 0 2vh;font-size:clamp(20px,2vw,34px)}
 .mirror .giving ul{list-style:none;display:grid;gap:1.4vh}
-.mirror .giving li{display:flex;align-items:center;justify-content:space-between;gap:1vw;min-height:8vh;padding:1vh 1.8vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(20px,2.2vw,38px);opacity:.45;transition:opacity .2s}
-.mirror .giving li.on{opacity:1;box-shadow:0 0 0 6px var(--creme)}
+.mirror .giving li{display:flex;align-items:center;justify-content:space-between;gap:1vw;min-height:8vh;padding:1vh 1.8vw;border-radius:22px;background:var(--cream);color:var(--night);font-weight:700;font-size:clamp(20px,2.2vw,38px);opacity:.45;transition:opacity .2s}
+.mirror .giving li.on{opacity:1;box-shadow:0 0 0 6px var(--cream)}
 .mirror .giving li b{font-size:1.6em;line-height:1}
 @media (prefers-reduced-motion:reduce){.mirror .boom b{animation:none}}
-/* Le chrono du 7 secondes ou des enchères, en très grand. */
+/* The clock of seconds or the bid, very large. */
 .mirror .stake.clock b{font-size:clamp(120px,min(20vw,36vh),380px);font-variant-numeric:tabular-nums}
-/* Qui le premier : ceux qui jouent la course, en grand. */
+/* Who's first: the ones racing, large. */
 .mirror .racing{list-style:none;display:flex;flex-wrap:wrap;gap:.2em .6em;margin-top:1vh;font:400 clamp(30px,min(4vw,7.5vh),72px)/1.1 var(--display);color:var(--c)}
 .phone .leave{display:block;margin:auto auto 0;color:var(--mute);font-size:16px}
-/* Le logo ramène à l'accueil. */
+/* The logo leads home. */
 .home{color:inherit;text-decoration:none}

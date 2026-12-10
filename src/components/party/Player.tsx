@@ -3,27 +3,21 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { type FormEvent, useEffect, useState } from "react";
-import { CREME, LEVEL, type Level } from "@/game/rules";
-import { levelName } from "@/party/match";
+import { CREAM, LEVEL, type Level } from "@/game/rules";
 import { phoneId, post, store } from "@/party/phone";
 import { NAME_LENGTH, type Says, type View } from "@/party/protocol";
-import { plural } from "@/lib/text";
+import { type Copy, COPY } from "@/i18n";
+import { useLang } from "@/lib/settings";
 import { Source } from "../Source";
 import { LETTERS } from "./Host";
 import "./party.css";
 
-const NAME_KEY = "fastoche.salle.name";
+const NAME_KEY = "fastoche.room.name";
 
-const REFUSED: Record<string, string> = {
-  taken: "Ce prénom est déjà pris.",
-  full: "La partie est pleine.",
-  missing: "Cette partie n'existe plus.",
-  empty: "Il faut un prénom.",
-};
 
 type Stage = "check" | "name" | "in" | "gone";
 
-/** « Salle » on a player's phone: a name, then the answers to tap. */
+/** A room on a player's phone: a name, then the answers to tap. */
 export function Player({ code }: { code: string }) {
   const router = useRouter();
   const [id, setId] = useState("");
@@ -32,6 +26,9 @@ export function Player({ code }: { code: string }) {
   const [error, setError] = useState("");
   /** What shows, and when its question stops on this phone's clock. */
   const [shown, setShown] = useState<{ view: View; deadline: number } | null>(null);
+  // The phone's own language until it is in; then the room's.
+  const own = useLang();
+  const t = COPY[shown?.view.lang ?? own];
   const [lost, setLost] = useState(false);
   /** A new stream, after one closed for good while still in the game. */
   const [tries, setTries] = useState(0);
@@ -39,7 +36,7 @@ export function Player({ code }: { code: string }) {
   useEffect(() => {
     const mine = phoneId();
     const known = store.get(NAME_KEY) ?? "";
-    fetch(`/api/salle/${code}?id=${mine}&check`)
+    fetch(`/api/room/${code}?id=${mine}&check`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((r: { joined: boolean }) => {
         setId(mine);
@@ -51,7 +48,7 @@ export function Player({ code }: { code: string }) {
 
   useEffect(() => {
     if (stage !== "in") return;
-    const source = new EventSource(`/api/salle/${code}?id=${id}`);
+    const source = new EventSource(`/api/room/${code}?id=${id}`);
     source.onmessage = (e) => {
       const view: View = JSON.parse(e.data);
       setShown({ view, deadline: view.phase === "question" ? Date.now() + view.left : 0 });
@@ -61,7 +58,7 @@ export function Player({ code }: { code: string }) {
       if (source.readyState !== EventSource.CLOSED) return setLost(true);
       // Left out by the computer, or the room is gone: ask again.
       source.close();
-      fetch(`/api/salle/${code}?id=${id}&check`)
+      fetch(`/api/room/${code}?id=${id}&check`)
         .then((r) => (r.ok ? r.json() : Promise.reject()))
         .then((r: { joined: boolean }) => (r.joined ? setTries((t) => t + 1) : setStage("name")))
         .catch(() => setStage("gone"));
@@ -75,14 +72,14 @@ export function Player({ code }: { code: string }) {
     e.preventDefault();
     setError("");
     const res = await post(code, { id, name }).catch(() => null);
-    if (!res) return setError("Pas de réseau.");
+    if (!res) return setError(t.player.noNetwork);
     if (res.ok) {
       store.set(NAME_KEY, name.trim());
       return setStage("in");
     }
     const { error } = await res.json().catch(() => ({ error: "" }));
     if (error === "missing") setStage("gone");
-    else setError(REFUSED[error] ?? "Ça n'a pas marché.");
+    else setError(t.player.refused[error] ?? t.player.failed);
   };
 
   if (stage === "gone")
@@ -93,7 +90,7 @@ export function Player({ code }: { code: string }) {
             Fastoche
           </Link>
         </h1>
-        <p className="lead">La partie {code} n&apos;existe plus. Scanne le QR code affiché sur l&apos;écran.</p>
+        <p className="lead">{t.player.gone(code)}</p>
       </main>
     );
   if (stage === "name")
@@ -104,20 +101,20 @@ export function Player({ code }: { code: string }) {
             Fastoche
           </Link>
         </h1>
-        <p className="lead">Partie {code}. Ton prénom, et regarde le grand écran.</p>
+        <p className="lead">{t.player.lead(code)}</p>
         <form onSubmit={submit} className="name">
           <input
             value={name}
             onChange={(e) => setName(e.target.value)}
             maxLength={NAME_LENGTH}
-            placeholder="Prénom"
+            placeholder={t.setup.name}
             autoComplete="given-name"
             enterKeyHint="go"
-            aria-label="Prénom"
+            aria-label={t.setup.name}
             autoFocus
           />
           <button type="submit" className="cta" disabled={!name.trim()}>
-            J&apos;y vais
+            {t.player.go}
           </button>
           {error && <p className="warn">{error}</p>}
         </form>
@@ -126,12 +123,12 @@ export function Player({ code }: { code: string }) {
   if (!shown)
     return (
       <main className="phone">
-        <p className="lead">Connexion…</p>
+        <p className="lead">{t.player.connecting}</p>
       </main>
     );
   return (
     <main className="phone" key={`${shown.view.phase}${"n" in shown.view ? shown.view.n : ""}`}>
-      {lost && <p className="warn">Connexion perdue, ça revient…</p>}
+      {lost && <p className="warn">{t.room.lost}</p>}
       <Screen
         view={shown.view}
         id={id}
@@ -162,6 +159,7 @@ function Screen({
   send: (says: Says) => void;
   onLeave: () => void;
 }) {
+  const t = COPY[view.lang];
   const [picked, setPicked] = useState<number | null>(null);
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
@@ -173,11 +171,11 @@ function Screen({
   if (view.phase === "lobby")
     return (
       <>
-        <h1 className="big">{name || "C'est bon"}</h1>
-        <p className="lead">Tu es dans la partie. Ça commence sur le grand écran.</p>
+        <h1 className="big">{name || t.player.ok}</h1>
+        <p className="lead">{t.player.waiting}</p>
         {/* Only while waiting: once it has started, a player stays to the end. */}
         <button type="button" className="link leave" id="leave" onClick={onLeave}>
-          Quitter la partie
+          {t.player.leave}
         </button>
       </>
     );
@@ -186,12 +184,8 @@ function Screen({
     const ranked = Object.entries(view.totals).sort(([, a], [, b]) => b.drunk - a.drunk);
     return (
       <>
-        <h1 className="big">C&apos;est fini</h1>
-        {mine && (
-          <p className="lead">
-            Tu as bu {plural(mine.drunk, "gorgée")} et tu en as distribué {mine.given}.
-          </p>
-        )}
+        <h1 className="big">{t.over}</h1>
+        {mine && <p className="lead">{t.player.summary(mine.drunk, mine.given)}</p>}
         <ol className="ranks">
           {ranked.map(([who, t]) => (
             <li key={who} className={who === id ? "me" : undefined}>
@@ -208,18 +202,18 @@ function Screen({
   if (view.phase === "question") {
     const left = Math.max(0, Math.ceil((deadline - now) / 1000));
     if (!view.playing.includes(id))
-      return <p className="lead">Tu joues à la prochaine question.</p>;
+      return <p className="lead">{t.player.nextOne}</p>;
     const done = picked !== null || view.answered.includes(id);
     return (
       <div className="answering" style={style}>
         <p className="top">
           <span>
-            {view.n}/{view.total} · <b>{levelName(level)}</b>
+            {view.n}/{view.total} {"\u00b7"} <b>{t.levels[level]}</b>
           </span>
           <b className="big">{left}</b>
         </p>
         {done || left === 0 ? (
-          <p className="lead wait">{done ? "C'est envoyé. On attend les autres…" : "Trop tard !"}</p>
+          <p className="lead wait">{done ? t.player.sent : t.player.late}</p>
         ) : (
           <ol className="choices">
             {view.choices.map((text, i) => (
@@ -243,15 +237,16 @@ function Screen({
   }
 
   const mine = view.results[id];
-  if (!mine) return <p className="lead">Tu joues à la prochaine question.</p>;
+  if (!mine) return <p className="lead">{t.player.nextOne}</p>;
   const giving = view.giver === id && !view.given;
   const received = view.given?.[id] ?? 0;
   const total = mine.drink + received;
-  const title = mine.right ? "Bien joué" : mine.pick === null ? "Pas répondu" : "Raté";
+  const title = mine.right ? t.player.wellPlayed : mine.pick === null ? t.player.noAnswer : t.failed;
   const answer = (
     <>
-      C&apos;était {mine.right && "bien "}<b>{view.said[view.right]}</b>
-      {mine.pick !== null && !mine.right ? `, pas ${view.said[mine.pick]}.` : "."}
+      {mine.right ? t.itWasIndeed : t.itWas}
+      <b>{view.said[view.right]}</b>
+      {mine.pick !== null && !mine.right ? t.not(view.said[mine.pick]) : "."}
     </>
   );
   // Something to drink: the whole screen in the level's colour, the number large, as on the
@@ -259,8 +254,8 @@ function Screen({
   if (total > 0 && !giving) {
     const why = [
       mine.drink > 0 &&
-        (mine.last ? (mine.right ? "Le dernier à répondre." : "Faux et le dernier : double.") : "Faux."),
-      received > 0 && `${mine.drink > 0 ? "Plus " : ""}${received} de la part de ${view.names[view.giver!]}.`,
+        (mine.last ? (mine.right ? t.player.lastRight : t.player.lastWrong) : t.player.wrong),
+      received > 0 && t.player.from(received, view.names[view.giver!], mine.drink > 0),
     ].filter(Boolean);
     return (
       <div className="result soaked" style={style}>
@@ -273,13 +268,13 @@ function Screen({
                 {w}
               </span>
             ))}
-            <Source question={view.credit} lang="fr" dry={LEVEL[level].ink} wet={LEVEL[level].ink} />
+            <Source question={view.credit} lang={view.lang} dry={LEVEL[level].ink} wet={LEVEL[level].ink} />
           </p>
           <p className="mid">
             <span className="big n">{total}</span>
-            <span className="big w">{total > 1 ? "gorgées" : "gorgée"}</span>
+            <span className="big w">{t.sips(total)}</span>
           </p>
-          {mine.first && view.given && <p className="sub">C&apos;est distribué.</p>}
+          {mine.first && view.given && <p className="sub">{t.player.handedOut}</p>}
         </div>
       </div>
     );
@@ -289,11 +284,11 @@ function Screen({
       <h1 className="big">{title}</h1>
       <p className="lead">
         {answer}
-        <Source question={view.credit} lang="fr" dry={CREME} wet={CREME} />
+        <Source question={view.credit} lang={view.lang} dry={CREAM} wet={CREAM} />
       </p>
-      {mine.first && view.given && <p className="lead">C&apos;est distribué.</p>}
-      {giving && <Give view={view} id={id} send={send} />}
-      {!giving && !mine.first && <p className="lead">Tu ne bois rien.</p>}
+      {mine.first && view.given && <p className="lead">{t.player.handedOut}</p>}
+      {giving && <Give view={view} id={id} send={send} t={t} />}
+      {!giving && !mine.first && <p className="lead">{t.player.nothing}</p>}
     </div>
   );
 }
@@ -303,10 +298,12 @@ function Give({
   view,
   id,
   send,
+  t,
 }: {
   view: Extract<View, { phase: "reveal" }>;
   id: string;
   send: (says: Says) => void;
+  t: Copy;
 }) {
   const [to, setTo] = useState<Record<string, number>>({});
   const [sent, setSent] = useState(false);
@@ -316,7 +313,7 @@ function Give({
   return (
     <div className="give">
       <p className="lead">
-        Tu distribues {plural(view.sips, "gorgée")}. {left > 0 ? `Encore ${left}.` : "C'est bon ?"}
+        {t.player.give(view.sips, left)}
       </p>
       <ul>
         {others.map((who) => (
@@ -324,16 +321,16 @@ function Give({
             <span>{view.names[who]}</span>
             <button
               type="button"
-              aria-label={`Une de moins pour ${view.names[who]}`}
+              aria-label={t.less(view.names[who])}
               disabled={!to[who]}
               onClick={() => setTo({ ...to, [who]: to[who] - 1 })}
             >
-              −
+              {"\u2212"}
             </button>
             <b>{to[who] ?? 0}</b>
             <button
               type="button"
-              aria-label={`Une de plus pour ${view.names[who]}`}
+              aria-label={t.more(view.names[who])}
               disabled={left === 0}
               onClick={() => setTo({ ...to, [who]: (to[who] ?? 0) + 1 })}
             >
@@ -351,7 +348,7 @@ function Give({
           send({ type: "give", n: view.n, to: Object.fromEntries(Object.entries(to).filter(([, n]) => n > 0)) });
         }}
       >
-        Distribuer
+        {t.player.giveGo}
       </button>
     </div>
   );

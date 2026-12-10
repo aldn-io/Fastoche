@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Host } from "@/components/party/Host";
+import { COPY } from "@/i18n";
 
 export const metadata: Metadata = {
-  title: "Fastoche, sur grand écran",
-  description: "Le quiz sur grand écran : chacun répond sur son téléphone.",
+  title: COPY.fr.room.title,
+  description: COPY.fr.room.description,
 };
 
 export default function Page() {

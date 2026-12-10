@@ -1,7 +1,8 @@
 "use client";
 
 import type { Dispatch, RefObject } from "react";
-import { COPY } from "@/game/copy";
+import { COPY } from "@/i18n";
+import { useLang } from "@/lib/settings";
 import { type Deck, type GameId, GAMES, NEEDS } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { shake } from "@/lib/motion";
@@ -26,15 +27,16 @@ export function GamesDialog({
   only?: readonly GameId[];
   dispatch: Dispatch<Action>;
 }) {
+  const t = COPY[useLang()];
   const few = (game: GameId) => players > 0 && players < NEEDS[game];
   const empty = decks
     .filter((d) => !d.cards.length && !few(d.game))
-    .map((d) => COPY.fr.games[d.game].name);
+    .map((d) => t.games[d.game].name);
   return (
-    <Sheet ref={ref} id="games" title="Jeux">
+    <Sheet ref={ref} id="games" title={t.setup.gamesTitle}>
       <div className="games">
         {only.map((game) => {
-          const { name, rule } = COPY.fr.games[game];
+          const { name, rule } = t.games[game];
           const on = games.includes(game);
           const alone = few(game);
           return (
@@ -60,8 +62,8 @@ export function GamesDialog({
           );
         })}
       </div>
-      {only.some(few) && <p className="why">Les jeux grisés demandent plus de joueurs.</p>}
-      {empty.length > 0 && <p>Rien à jouer avec ces choix&nbsp;: {empty.join(", ")}.</p>}
+      {only.some(few) && <p className="why">{t.gamesSheet.greyed}</p>}
+      {empty.length > 0 && <p>{t.gamesSheet.nothing(empty.join(", "))}</p>}
     </Sheet>
   );
 }

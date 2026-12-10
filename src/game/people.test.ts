@@ -14,7 +14,7 @@ test("every person has a photo from Commons, a level, and traits that have a nam
   }
 });
 
-test("« Qui est-ce ? » names someone else of the same family and sex, never twice", () => {
+test("who is this: names someone else of the same family and sex, never twice", () => {
   const questions = whoIs(ALL);
   expect(questions.length).toBeGreaterThan(ALL.people.length * 0.9);
   // Two can share a name: any of them will do.
@@ -28,7 +28,7 @@ test("« Qui est-ce ? » names someone else of the same family and sex, never tw
   }
 });
 
-test("« Point commun »: the answer is what all of them are, the wrong ones what none of them is", () => {
+test("In common: the answer is what all of them are, the wrong ones what none of them is", () => {
   const questions = inCommon(ALL);
   for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(20);
   const traits = Object.entries(ALL.traits);

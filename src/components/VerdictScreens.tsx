@@ -1,8 +1,8 @@
 "use client";
 
 import { useLayoutEffect } from "react";
-import { COPY } from "@/game/copy";
-import { CREME, isChoice, isShared, LEVEL, NUIT } from "@/game/rules";
+import { COPY } from "@/i18n";
+import { CREAM, isChoice, isShared, LEVEL, NIGHT } from "@/game/rules";
 import { currentPlayer, currentTurn, playerAt, stake, type State } from "@/game/state";
 import { sea } from "@/lib/sea";
 import { outcome } from "./outcome";
@@ -54,7 +54,7 @@ export function MissScreen({ state, onNext }: Props) {
         </div>
         <Cta
           id="missGo"
-          style={{ background: ink, color: ink === NUIT ? CREME : NUIT }}
+          style={{ background: ink, color: ink === NIGHT ? CREAM : NIGHT }}
           onClick={onNext}
         >
           {nextLabel(state)}
@@ -81,7 +81,7 @@ export function WinScreen({ state, onNext }: Props) {
           {after}
           {"\n"}
           {t.spared(currentPlayer(state).name)}
-          {isChoice(turn) && <Source question={turn.card} lang={lang} dry={CREME} wet={CREME} />}
+          {isChoice(turn) && <Source question={turn.card} lang={lang} dry={CREAM} wet={CREAM} />}
         </p>
         <div className="mid">
           <Glass full={0.02} from={stake(state) / 5} color={LEVEL[card.level].color} height={312} />

@@ -1,8 +1,8 @@
 "use client";
 
 import { type MouseEvent, useEffect, useRef, useState } from "react";
-import { COPY } from "@/game/copy";
-import { CREME, LEVEL, MUTE } from "@/game/rules";
+import { COPY } from "@/i18n";
+import { CREAM, LEVEL, MUTE } from "@/game/rules";
 import { currentPlayer, currentTurn, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { drip } from "@/lib/motion";
@@ -44,7 +44,7 @@ export function GiveScreen({
     const node = screen.current!;
     const get = (selector: string) => node.querySelector<HTMLElement>(selector)!;
     // The text is cream: only the dark liquid may go behind it.
-    const ceiling = ink === CREME ? 0 : between(node, 0, get(".sub"), get(".rows"));
+    const ceiling = ink === CREAM ? 0 : between(node, 0, get(".sub"), get(".rows"));
     sea.pour(color, Math.max(ceiling, mark(node, left)));
   });
 
@@ -67,26 +67,26 @@ export function GiveScreen({
       <Ticks dry={MUTE} wet={ink} without={left} />
       <div className="col">
         <FitTitle id="giveT">
-          <Wet dry={CREME} wet={ink}>
+          <Wet dry={CREAM} wet={ink}>
             {t.gives(currentPlayer(state).name)}
           </Wet>
         </FitTitle>
         <p className="sub" id="giveA">
-          <Wet dry={CREME} wet={ink}>
+          <Wet dry={CREAM} wet={ink}>
             {before}
           </Wet>
           <b>
-            <Wet dry={CREME} wet={ink}>
+            <Wet dry={CREAM} wet={ink}>
               {bold}
             </Wet>
           </b>
           {after}
           {"\n"}
-          <Wet dry={CREME} wet={ink}>
+          <Wet dry={CREAM} wet={ink}>
             {t.whoDrinks}
           </Wet>
           {(game === "quiz" || game === "picture" || game === "common" || game === "first") && (
-            <Source question={card} lang={state.lang} dry={CREME} wet={ink} />
+            <Source question={card} lang={state.lang} dry={CREAM} wet={ink} />
           )}
         </p>
         <ul
@@ -145,7 +145,7 @@ export function GiveScreen({
 function Sign({ d }: { d: string }) {
   return (
     <svg aria-hidden width="24" height="24" viewBox="0 0 24 24">
-      <path d={d} stroke={CREME} strokeWidth="5" strokeLinecap="round" />
+      <path d={d} stroke={CREAM} strokeWidth="5" strokeLinecap="round" />
     </svg>
   );
 }

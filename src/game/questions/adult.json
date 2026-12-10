@@ -1,590 +1,590 @@
 [
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "Quel alcool est à la base du mojito ?", "answer": "le rhum", "wrong": ["la vodka", "le gin", "la tequila"] },
     "en": { "text": "Which spirit is a mojito made with?", "answer": "rum", "wrong": ["vodka", "gin", "tequila"] }
   },
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "Quel alcool anisé boit-on à Marseille ?", "answer": "le pastis", "wrong": ["le cognac", "le kirsch", "l'armagnac"] },
     "en": { "text": "Which aniseed spirit is drunk in Marseille?", "answer": "pastis", "wrong": ["cognac", "kirsch", "armagnac"] }
   },
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "De quel fruit fait-on le calvados ?", "answer": "la pomme", "wrong": ["la poire", "la prune", "le raisin"] },
     "en": { "text": "Which fruit is calvados made from?", "answer": "apples", "wrong": ["pears", "plums", "grapes"] }
   },
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "D'où vient la bière Corona ?", "answer": "du Mexique", "wrong": ["d'Espagne", "des États-Unis", "de Cuba"] },
     "en": { "text": "Where does Corona beer come from?", "answer": "Mexico", "wrong": ["Spain", "the United States", "Cuba"] }
   },
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "Quelle bière noire vient d'Irlande ?", "answer": "la Guinness", "wrong": ["la Heineken", "la Leffe", "la Corona"] },
     "en": { "text": "Which dark beer comes from Ireland?", "answer": "Guinness", "wrong": ["Heineken", "Leffe", "Corona"] }
   },
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "Comment s'appelle la grande fête de la bière à Munich ?", "answer": "l'Oktoberfest", "wrong": ["la Saint-Patrick", "le Carnaval", "la Fête des Lumières"] },
     "en": { "text": "What is Munich's great beer festival called?", "answer": "Oktoberfest", "wrong": ["St Patrick's Day", "Carnival", "the Festival of Lights"] }
   },
   {
-    "level": 1, "category": "Sciences",
+    "level": 1, "category": "science",
     "fr": { "text": "Quel organe élimine l'alcool du corps ?", "answer": "le foie", "wrong": ["les reins", "le pancréas", "la rate"] },
     "en": { "text": "Which organ clears alcohol from the body?", "answer": "the liver", "wrong": ["the kidneys", "the pancreas", "the spleen"] }
   },
   {
-    "level": 1, "category": "Sciences",
+    "level": 1, "category": "science",
     "fr": { "text": "Quelle contraception protège aussi des infections sexuellement transmissibles ?", "answer": "le préservatif", "wrong": ["la pilule", "le stérilet", "l'implant"] },
     "en": { "text": "Which contraceptive also protects from sexually transmitted infections?", "answer": "condoms", "wrong": ["the pill", "the coil", "the implant"] }
   },
   {
-    "level": 1, "category": "Sciences",
+    "level": 1, "category": "science",
     "fr": { "text": "Quelle petite pilule bleue est devenue célèbre en 1998 ?", "answer": "le Viagra", "wrong": ["le Prozac", "le Doliprane", "le Xanax"] },
     "en": { "text": "Which little blue pill became famous in 1998?", "answer": "Viagra", "wrong": ["Prozac", "Paracetamol", "Xanax"] }
   },
   {
-    "level": 1, "category": "Culture",
+    "level": 1, "category": "culture",
     "fr": { "text": "Quelle déesse grecque est celle de l'amour et du désir ?", "answer": "Aphrodite", "wrong": ["Athéna", "Héra", "Artémis"] },
     "en": { "text": "Which Greek goddess rules love and desire?", "answer": "Aphrodite", "wrong": ["Athena", "Hera", "Artemis"] }
   },
   {
-    "level": 1, "category": "Culture",
+    "level": 1, "category": "culture",
     "fr": { "text": "Comment s'appelle le dieu romain du vin et de la fête ?", "answer": "Bacchus", "wrong": ["Mars", "Neptune", "Vulcain"] },
     "en": { "text": "What is the Roman god of wine and revelry called?", "answer": "Bacchus", "wrong": ["Mars", "Neptune", "Vulcan"] }
   },
   {
-    "level": 1, "category": "Géographie",
+    "level": 1, "category": "geography",
     "fr": { "text": "Dans quel pays les coffee shops vendent-ils du cannabis ?", "answer": "les Pays-Bas", "wrong": ["la Belgique", "le Danemark", "l'Autriche"] },
     "en": { "text": "In which country do coffee shops sell cannabis?", "answer": "the Netherlands", "wrong": ["Belgium", "Denmark", "Austria"] }
   },
   {
-    "level": 1, "category": "Géographie",
+    "level": 1, "category": "geography",
     "fr": { "text": "Dans quel quartier de Paris se trouve le Moulin Rouge ?", "answer": "Pigalle", "wrong": ["Montparnasse", "le Marais", "Belleville"] },
     "en": { "text": "In which Paris district is the Moulin Rouge?", "answer": "Pigalle", "wrong": ["Montparnasse", "the Marais", "Belleville"] }
   },
   {
-    "level": 1, "category": "Littérature",
+    "level": 1, "category": "literature",
     "fr": { "text": "De quel pays vient le Kamasutra ?", "answer": "l'Inde", "wrong": ["la Chine", "le Japon", "l'Égypte"] },
     "en": { "text": "Which country does the Kama Sutra come from?", "answer": "India", "wrong": ["China", "Japan", "Egypt"] }
   },
   {
-    "level": 1, "category": "Cinéma et séries",
+    "level": 1, "category": "film",
     "fr": { "text": "Quel film de 2015 adapte le roman érotique d'E. L. James ?", "answer": "Cinquante Nuances de Grey", "wrong": ["Twilight", "After", "Nos étoiles contraires"] },
     "en": { "text": "Which 2015 film adapts E. L. James's erotic novel?", "answer": "Fifty Shades of Grey", "wrong": ["Twilight", "After", "The Fault in Our Stars"] }
   },
   {
-    "level": 1, "category": "Cinéma et séries",
+    "level": 1, "category": "film",
     "fr": { "text": "Dans quelle série Carrie Bradshaw écrit-elle une chronique sur le sexe ?", "answer": "Sex and the City", "wrong": ["Gossip Girl", "Friends", "Desperate Housewives"] },
     "en": { "text": "In which series does Carrie Bradshaw write a column about sex?", "answer": "Sex and the City", "wrong": ["Gossip Girl", "Friends", "Desperate Housewives"] }
   },
   {
-    "level": 1, "category": "Musique",
+    "level": 1, "category": "music",
     "fr": { "text": "Qui chante « Like a Virgin » ?", "answer": "Madonna", "wrong": ["Cyndi Lauper", "Whitney Houston", "Kylie Minogue"] },
     "en": { "text": "Who sings “Like a Virgin”?", "answer": "Madonna", "wrong": ["Cyndi Lauper", "Whitney Houston", "Kylie Minogue"] }
   },
   {
-    "level": 1, "category": "Histoire",
+    "level": 1, "category": "history",
     "fr": { "text": "Quel président américain a eu une liaison avec Monica Lewinsky ?", "answer": "Bill Clinton", "wrong": ["George W. Bush", "Barack Obama", "Ronald Reagan"] },
     "en": { "text": "Which US president had an affair with Monica Lewinsky?", "answer": "Bill Clinton", "wrong": ["George W. Bush", "Barack Obama", "Ronald Reagan"] }
   },
   {
-    "level": 1, "category": "Sciences",
+    "level": 1, "category": "science",
     "fr": { "text": "Où sont fabriqués les spermatozoïdes ?", "answer": "dans les testicules", "wrong": ["dans la prostate", "dans la vessie", "dans les reins"] },
     "en": { "text": "Where are sperm cells made?", "answer": "in the testicles", "wrong": ["in the prostate", "in the bladder", "in the kidneys"] }
   },
   {
-    "level": 1, "category": "Gastronomie",
+    "level": 1, "category": "food",
     "fr": { "text": "Comment s'appelle le spécialiste du vin d'un restaurant ?", "answer": "le sommelier", "wrong": ["le barman", "le maître d'hôtel", "le chef de rang"] },
     "en": { "text": "What is a restaurant's wine expert called?", "answer": "a sommelier", "wrong": ["a bartender", "a maître d'", "a head waiter"] }
   },
 
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Avec quel alcool fait-on une margarita ?", "answer": "la tequila", "wrong": ["le rhum", "le whisky", "le gin"] },
     "en": { "text": "Which spirit goes into a margarita?", "answer": "tequila", "wrong": ["rum", "whisky", "gin"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "De quelle plante fait-on la tequila ?", "answer": "l'agave", "wrong": ["la canne à sucre", "le maïs", "le cactus"] },
     "en": { "text": "Which plant is tequila made from?", "answer": "agave", "wrong": ["sugar cane", "corn", "cactus"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "De quoi fait-on le rhum ?", "answer": "de la canne à sucre", "wrong": ["de la pomme de terre", "de l'orge", "du raisin"] },
     "en": { "text": "What is rum made from?", "answer": "sugar cane", "wrong": ["potatoes", "barley", "grapes"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "De quoi fait-on le saké japonais ?", "answer": "du riz", "wrong": ["de l'orge", "de la prune", "de la patate douce"] },
     "en": { "text": "What is Japanese sake made from?", "answer": "rice", "wrong": ["barley", "plums", "sweet potatoes"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Comment appelle-t-on le whisky écossais ?", "answer": "le scotch", "wrong": ["le bourbon", "le brandy", "le rye"] },
     "en": { "text": "What is Scottish whisky called?", "answer": "Scotch", "wrong": ["bourbon", "brandy", "rye"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Quel vin pétillant vient d'Italie ?", "answer": "le prosecco", "wrong": ["le cava", "le porto", "le xérès"] },
     "en": { "text": "Which sparkling wine comes from Italy?", "answer": "prosecco", "wrong": ["cava", "port", "sherry"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Un Bloody Mary, c'est de la vodka et du jus de… ?", "answer": "tomate", "wrong": ["orange", "cranberry", "pamplemousse"] },
     "en": { "text": "A Bloody Mary is vodka and… which juice?", "answer": "tomato", "wrong": ["orange", "cranberry", "grapefruit"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Combien de degrés titre une vodka classique ?", "answer": "40", "wrong": ["20", "60", "80"] },
     "en": { "text": "How strong is a standard vodka, in % alcohol?", "answer": "40", "wrong": ["20", "60", "80"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Quel cocktail James Bond commande-t-il « au shaker, pas à la cuillère » ?", "answer": "le martini", "wrong": ["le mojito", "la piña colada", "le cosmopolitan"] },
     "en": { "text": "Which cocktail does James Bond order “shaken, not stirred”?", "answer": "a martini", "wrong": ["a mojito", "a piña colada", "a cosmopolitan"] }
   },
   {
-    "level": 2, "category": "Gastronomie",
+    "level": 2, "category": "food",
     "fr": { "text": "Quelle boisson contenait de la cocaïne à ses débuts ?", "answer": "le Coca-Cola", "wrong": ["le Pepsi", "l'Orangina", "le Dr Pepper"] },
     "en": { "text": "Which drink contained cocaine in its early days?", "answer": "Coca-Cola", "wrong": ["Pepsi", "Fanta", "Dr Pepper"] }
   },
   {
-    "level": 2, "category": "Sciences",
+    "level": 2, "category": "science",
     "fr": { "text": "En France, quel est le taux d'alcool maximal dans le sang pour conduire, en grammes par litre ?", "answer": "0,5", "wrong": ["0,2", "0,8", "1"] },
     "en": { "text": "In France, what is the drink-driving limit, in grams of alcohol per litre of blood?", "answer": "0.5", "wrong": ["0.2", "0.8", "1"] }
   },
   {
-    "level": 2, "category": "Sciences",
+    "level": 2, "category": "science",
     "fr": { "text": "Quelle est la principale hormone masculine ?", "answer": "la testostérone", "wrong": ["l'œstrogène", "l'insuline", "l'adrénaline"] },
     "en": { "text": "What is the main male hormone?", "answer": "testosterone", "wrong": ["oestrogen", "insulin", "adrenaline"] }
   },
   {
-    "level": 2, "category": "Sciences",
+    "level": 2, "category": "science",
     "fr": { "text": "De quelle plante tire-t-on l'opium ?", "answer": "du pavot", "wrong": ["de la coca", "du chanvre", "du tabac"] },
     "en": { "text": "Which plant does opium come from?", "answer": "the poppy", "wrong": ["the coca plant", "hemp", "tobacco"] }
   },
   {
-    "level": 2, "category": "Histoire",
+    "level": 2, "category": "history",
     "fr": { "text": "Quel pays a interdit l'alcool de 1920 à 1933 ?", "answer": "les États-Unis", "wrong": ["le Royaume-Uni", "l'Allemagne", "le Canada"] },
     "en": { "text": "Which country banned alcohol from 1920 to 1933?", "answer": "the United States", "wrong": ["the United Kingdom", "Germany", "Canada"] }
   },
   {
-    "level": 2, "category": "Histoire",
+    "level": 2, "category": "history",
     "fr": { "text": "Quel gangster de Chicago a fait fortune pendant la Prohibition ?", "answer": "Al Capone", "wrong": ["Pablo Escobar", "Jacques Mesrine", "Bonnie Parker"] },
     "en": { "text": "Which Chicago gangster made a fortune during Prohibition?", "answer": "Al Capone", "wrong": ["Pablo Escobar", "Jacques Mesrine", "Bonnie Parker"] }
   },
   {
-    "level": 2, "category": "Histoire",
+    "level": 2, "category": "history",
     "fr": { "text": "Quel séducteur vénitien du XVIIIe siècle a donné son nom aux coureurs de jupons ?", "answer": "Casanova", "wrong": ["Don Juan", "Valmont", "Lancelot"] },
     "en": { "text": "Which 18th-century Venetian seducer gave his name to womanisers?", "answer": "Casanova", "wrong": ["Don Juan", "Valmont", "Lancelot"] }
   },
   {
-    "level": 2, "category": "Histoire",
+    "level": 2, "category": "history",
     "fr": { "text": "Quel narcotrafiquant dirigeait le cartel de Medellín ?", "answer": "Pablo Escobar", "wrong": ["El Chapo", "Al Capone", "Frank Lucas"] },
     "en": { "text": "Which drug lord ran the Medellín cartel?", "answer": "Pablo Escobar", "wrong": ["El Chapo", "Al Capone", "Frank Lucas"] }
   },
   {
-    "level": 2, "category": "Littérature",
+    "level": 2, "category": "literature",
     "fr": { "text": "De quel écrivain vient le mot « sadisme » ?", "answer": "du marquis de Sade", "wrong": ["de Casanova", "de Choderlos de Laclos", "de Rabelais"] },
     "en": { "text": "Which writer does the word “sadism” come from?", "answer": "the Marquis de Sade", "wrong": ["Casanova", "Choderlos de Laclos", "Rabelais"] }
   },
   {
-    "level": 2, "category": "Culture",
+    "level": 2, "category": "culture",
     "fr": { "text": "Quel magazine Hugh Hefner a-t-il fondé en 1953 ?", "answer": "Playboy", "wrong": ["Penthouse", "Hustler", "Lui"] },
     "en": { "text": "Which magazine did Hugh Hefner found in 1953?", "answer": "Playboy", "wrong": ["Penthouse", "Hustler", "Lui"] }
   },
   {
-    "level": 2, "category": "Culture",
+    "level": 2, "category": "culture",
     "fr": { "text": "Que portait Marilyn Monroe pour dormir, selon sa célèbre réponse ?", "answer": "du Chanel N°5", "wrong": ["un pyjama en soie", "une nuisette", "un tee-shirt d'homme"] },
     "en": { "text": "What did Marilyn Monroe wear to bed, by her famous answer?", "answer": "Chanel No. 5", "wrong": ["silk pyjamas", "a negligee", "a man's T-shirt"] }
   },
   {
-    "level": 2, "category": "Musique",
+    "level": 2, "category": "music",
     "fr": { "text": "Avec qui Jane Birkin chante-t-elle « Je t'aime… moi non plus » ?", "answer": "Serge Gainsbourg", "wrong": ["Jacques Dutronc", "Johnny Hallyday", "Alain Souchon"] },
     "en": { "text": "Who sings “Je t'aime… moi non plus” with Jane Birkin?", "answer": "Serge Gainsbourg", "wrong": ["Jacques Dutronc", "Johnny Hallyday", "Alain Souchon"] }
   },
   {
-    "level": 2, "category": "Musique",
+    "level": 2, "category": "music",
     "fr": { "text": "Qui chante « SexyBack » ?", "answer": "Justin Timberlake", "wrong": ["Usher", "Bruno Mars", "Robin Thicke"] },
     "en": { "text": "Who sings “SexyBack”?", "answer": "Justin Timberlake", "wrong": ["Usher", "Bruno Mars", "Robin Thicke"] }
   },
   {
-    "level": 2, "category": "Musique",
+    "level": 2, "category": "music",
     "fr": { "text": "Quelle chanson d'Amy Winehouse refuse la cure de désintoxication ?", "answer": "Rehab", "wrong": ["Back to Black", "Valerie", "Tears Dry on Their Own"] },
     "en": { "text": "Which Amy Winehouse song turns down rehab?", "answer": "Rehab", "wrong": ["Back to Black", "Valerie", "Tears Dry on Their Own"] }
   },
   {
-    "level": 2, "category": "Musique",
+    "level": 2, "category": "music",
     "fr": { "text": "À quel âge sont morts Jimi Hendrix, Janis Joplin, Kurt Cobain et Amy Winehouse ?", "answer": "27 ans", "wrong": ["25 ans", "30 ans", "33 ans"] },
     "en": { "text": "How old were Jimi Hendrix, Janis Joplin, Kurt Cobain and Amy Winehouse when they died?", "answer": "27", "wrong": ["25", "30", "33"] }
   },
   {
-    "level": 2, "category": "Cinéma et séries",
+    "level": 2, "category": "film",
     "fr": { "text": "Quelle série raconte la vie de Pablo Escobar ?", "answer": "Narcos", "wrong": ["Breaking Bad", "Ozark", "Peaky Blinders"] },
     "en": { "text": "Which series tells the life of Pablo Escobar?", "answer": "Narcos", "wrong": ["Breaking Bad", "Ozark", "Peaky Blinders"] }
   },
   {
-    "level": 2, "category": "Cinéma et séries",
+    "level": 2, "category": "film",
     "fr": { "text": "Dans Breaking Bad, quel est le métier de Walter White au début ?", "answer": "professeur de chimie", "wrong": ["pharmacien", "avocat", "policier"] },
     "en": { "text": "In Breaking Bad, what is Walter White's job at first?", "answer": "chemistry teacher", "wrong": ["pharmacist", "lawyer", "police officer"] }
   },
   {
-    "level": 2, "category": "Cinéma et séries",
+    "level": 2, "category": "film",
     "fr": { "text": "Quelle série suit Otis, fils d'une sexologue ?", "answer": "Sex Education", "wrong": ["Élite", "Euphoria", "Skins"] },
     "en": { "text": "Which series follows Otis, the son of a sex therapist?", "answer": "Sex Education", "wrong": ["Elite", "Euphoria", "Skins"] }
   },
   {
-    "level": 2, "category": "Cinéma et séries",
+    "level": 2, "category": "film",
     "fr": { "text": "Dans « Basic Instinct », quelle actrice croise les jambes devant les policiers ?", "answer": "Sharon Stone", "wrong": ["Kim Basinger", "Michelle Pfeiffer", "Demi Moore"] },
     "en": { "text": "In “Basic Instinct”, which actress crosses her legs in front of the police?", "answer": "Sharon Stone", "wrong": ["Kim Basinger", "Michelle Pfeiffer", "Demi Moore"] }
   },
   {
-    "level": 2, "category": "Cinéma et séries",
+    "level": 2, "category": "film",
     "fr": { "text": "Quel film de Scorsese montre DiCaprio en courtier accro à la cocaïne ?", "answer": "Le Loup de Wall Street", "wrong": ["Les Infiltrés", "Casino", "Aviator"] },
     "en": { "text": "Which Scorsese film shows DiCaprio as a cocaine-fuelled broker?", "answer": "The Wolf of Wall Street", "wrong": ["The Departed", "Casino", "The Aviator"] }
   },
   {
-    "level": 2, "category": "Cinéma et séries",
+    "level": 2, "category": "film",
     "fr": { "text": "Dans « Pretty Woman », quel est le métier de Vivian ?", "answer": "prostituée", "wrong": ["serveuse", "danseuse", "vendeuse"] },
     "en": { "text": "In “Pretty Woman”, what does Vivian do for a living?", "answer": "she's a prostitute", "wrong": ["she's a waitress", "she's a dancer", "she's a shop assistant"] }
   },
 
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Quelle boisson surnommait-on « la fée verte » ?", "answer": "l'absinthe", "wrong": ["le pastis", "le kir", "le cognac"] },
     "en": { "text": "Which drink was nicknamed “the green fairy”?", "answer": "absinthe", "wrong": ["pastis", "kir", "cognac"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Quel moine aurait inventé le champagne, selon la légende ?", "answer": "Dom Pérignon", "wrong": ["saint Benoît", "frère Tuck", "Raspoutine"] },
     "en": { "text": "Which monk invented champagne, as legend has it?", "answer": "Dom Pérignon", "wrong": ["Saint Benedict", "Friar Tuck", "Rasputin"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "De quelle région vient le cognac ?", "answer": "des Charentes", "wrong": ["de Bourgogne", "d'Alsace", "de Normandie"] },
     "en": { "text": "Which French region does cognac come from?", "answer": "Charente", "wrong": ["Burgundy", "Alsace", "Normandy"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Quel cocktail mélange champagne et crème de cassis ?", "answer": "le kir royal", "wrong": ["le mimosa", "le bellini", "le spritz"] },
     "en": { "text": "Which cocktail mixes champagne and crème de cassis?", "answer": "a kir royal", "wrong": ["a mimosa", "a bellini", "a spritz"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Quel cocktail boivent les héroïnes de Sex and the City ?", "answer": "le cosmopolitan", "wrong": ["le mojito", "le spritz", "le daïquiri"] },
     "en": { "text": "Which cocktail do the women of Sex and the City drink?", "answer": "the cosmopolitan", "wrong": ["the mojito", "the spritz", "the daiquiri"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Quel cocktail cubain ne mélange que rhum blanc, citron vert et sucre ?", "answer": "le daïquiri", "wrong": ["la caïpirinha", "le cuba libre", "la piña colada"] },
     "en": { "text": "Which Cuban cocktail is just white rum, lime and sugar?", "answer": "the daiquiri", "wrong": ["the caipirinha", "the Cuba libre", "the piña colada"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Avec quel alcool fait-on la caïpirinha ?", "answer": "la cachaça", "wrong": ["le rhum", "la tequila", "le pisco"] },
     "en": { "text": "Which spirit is a caipirinha made with?", "answer": "cachaça", "wrong": ["rum", "tequila", "pisco"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Avec quelles baies parfume-t-on le gin ?", "answer": "le genièvre", "wrong": ["le cassis", "la myrtille", "la framboise"] },
     "en": { "text": "Which berries flavour gin?", "answer": "juniper", "wrong": ["blackcurrant", "blueberry", "raspberry"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Comment appelle-t-on les bières brassées par des moines dans une abbaye ?", "answer": "les trappistes", "wrong": ["les lagers", "les stouts", "les IPA"] },
     "en": { "text": "What are beers brewed by monks in an abbey called?", "answer": "Trappist beers", "wrong": ["lagers", "stouts", "IPAs"] }
   },
   {
-    "level": 3, "category": "Gastronomie",
+    "level": 3, "category": "food",
     "fr": { "text": "Quel pays boit le plus de bière par habitant ?", "answer": "la Tchéquie", "wrong": ["l'Allemagne", "l'Irlande", "la Belgique"] },
     "en": { "text": "Which country drinks the most beer per person?", "answer": "Czechia", "wrong": ["Germany", "Ireland", "Belgium"] }
   },
   {
-    "level": 3, "category": "Histoire",
+    "level": 3, "category": "history",
     "fr": { "text": "Quel président français est mort à l'Élysée en 1899, dit-on dans les bras de sa maîtresse ?", "answer": "Félix Faure", "wrong": ["Jules Grévy", "Sadi Carnot", "Paul Deschanel"] },
     "en": { "text": "Which French president died at the Élysée in 1899, reportedly in his mistress's arms?", "answer": "Félix Faure", "wrong": ["Jules Grévy", "Sadi Carnot", "Paul Deschanel"] }
   },
   {
-    "level": 3, "category": "Histoire",
+    "level": 3, "category": "history",
     "fr": { "text": "Quel roi de France avait pour favorite Madame de Pompadour ?", "answer": "Louis XV", "wrong": ["Louis XIV", "Louis XVI", "Henri IV"] },
     "en": { "text": "Which French king had Madame de Pompadour as his mistress?", "answer": "Louis XV", "wrong": ["Louis XIV", "Louis XVI", "Henry IV"] }
   },
   {
-    "level": 3, "category": "Histoire",
+    "level": 3, "category": "history",
     "fr": { "text": "Quel roi surnommait-on le Vert-Galant, pour ses nombreuses maîtresses ?", "answer": "Henri IV", "wrong": ["Louis XV", "François Ier", "Charles IX"] },
     "en": { "text": "Which king was nicknamed le Vert-Galant for his many mistresses?", "answer": "Henry IV", "wrong": ["Louis XV", "Francis I", "Charles IX"] }
   },
   {
-    "level": 3, "category": "Histoire",
+    "level": 3, "category": "history",
     "fr": { "text": "Quelles guerres le Royaume-Uni a-t-il menées en Chine pour y vendre une drogue ?", "answer": "les guerres de l'opium", "wrong": ["les guerres du thé", "la guerre des Boxers", "les guerres du cannabis"] },
     "en": { "text": "Which wars did Britain fight in China to keep selling it a drug?", "answer": "the Opium Wars", "wrong": ["the Tea Wars", "the Boxer War", "the Cannabis Wars"] }
   },
   {
-    "level": 3, "category": "Littérature",
+    "level": 3, "category": "literature",
     "fr": { "text": "Qui a écrit « Les Liaisons dangereuses » ?", "answer": "Choderlos de Laclos", "wrong": ["le marquis de Sade", "Voltaire", "Rousseau"] },
     "en": { "text": "Who wrote “Dangerous Liaisons”?", "answer": "Choderlos de Laclos", "wrong": ["the Marquis de Sade", "Voltaire", "Rousseau"] }
   },
   {
-    "level": 3, "category": "Littérature",
+    "level": 3, "category": "literature",
     "fr": { "text": "Qui a écrit « Les Paradis artificiels », sur le haschich et l'opium ?", "answer": "Baudelaire", "wrong": ["Rimbaud", "Verlaine", "Victor Hugo"] },
     "en": { "text": "Who wrote “Artificial Paradises”, about hashish and opium?", "answer": "Baudelaire", "wrong": ["Rimbaud", "Verlaine", "Victor Hugo"] }
   },
   {
-    "level": 3, "category": "Littérature",
+    "level": 3, "category": "literature",
     "fr": { "text": "Quel roman de D. H. Lawrence est resté interdit au Royaume-Uni jusqu'en 1960 ?", "answer": "L'Amant de lady Chatterley", "wrong": ["Madame Bovary", "Anna Karénine", "Les Hauts de Hurlevent"] },
     "en": { "text": "Which D. H. Lawrence novel stayed banned in Britain until 1960?", "answer": "Lady Chatterley's Lover", "wrong": ["Madame Bovary", "Anna Karenina", "Wuthering Heights"] }
   },
   {
-    "level": 3, "category": "Littérature",
+    "level": 3, "category": "literature",
     "fr": { "text": "Quel roman a valu à Flaubert un procès pour atteinte aux bonnes mœurs ?", "answer": "Madame Bovary", "wrong": ["Salammbô", "L'Éducation sentimentale", "Bouvard et Pécuchet"] },
     "en": { "text": "Which novel got Flaubert tried for offending public morals?", "answer": "Madame Bovary", "wrong": ["Salammbô", "Sentimental Education", "Bouvard and Pécuchet"] }
   },
   {
-    "level": 3, "category": "Arts",
+    "level": 3, "category": "arts",
     "fr": { "text": "Quel tableau de Courbet montre un sexe de femme en gros plan ?", "answer": "L'Origine du monde", "wrong": ["Le Déjeuner sur l'herbe", "Olympia", "La Grande Odalisque"] },
     "en": { "text": "Which Courbet painting shows a close-up of a woman's sex?", "answer": "The Origin of the World", "wrong": ["Luncheon on the Grass", "Olympia", "Grande Odalisque"] }
   },
   {
-    "level": 3, "category": "Arts",
+    "level": 3, "category": "arts",
     "fr": { "text": "Quel peintre a fait scandale en 1865 avec son « Olympia » nue ?", "answer": "Manet", "wrong": ["Monet", "Courbet", "Degas"] },
     "en": { "text": "Which painter caused a scandal in 1865 with his nude “Olympia”?", "answer": "Manet", "wrong": ["Monet", "Courbet", "Degas"] }
   },
   {
-    "level": 3, "category": "Culture",
+    "level": 3, "category": "culture",
     "fr": { "text": "Quel cabaret de l'avenue George-V est célèbre pour ses danseuses nues ?", "answer": "le Crazy Horse", "wrong": ["le Lido", "le Moulin Rouge", "le Paradis Latin"] },
     "en": { "text": "Which Paris cabaret on avenue George-V is famous for its nude dancers?", "answer": "the Crazy Horse", "wrong": ["the Lido", "the Moulin Rouge", "the Paradis Latin"] }
   },
   {
-    "level": 3, "category": "Géographie",
+    "level": 3, "category": "geography",
     "fr": { "text": "Dans quelle ville se trouve De Wallen, le plus célèbre quartier rouge ?", "answer": "Amsterdam", "wrong": ["Bruxelles", "Copenhague", "Berlin"] },
     "en": { "text": "Which city is De Wallen, the most famous red-light district, in?", "answer": "Amsterdam", "wrong": ["Brussels", "Copenhagen", "Berlin"] }
   },
   {
-    "level": 3, "category": "Sciences",
+    "level": 3, "category": "science",
     "fr": { "text": "Quel singe est célèbre pour régler ses conflits par le sexe ?", "answer": "le bonobo", "wrong": ["le chimpanzé", "le gorille", "l'orang-outan"] },
     "en": { "text": "Which ape is famous for settling its quarrels with sex?", "answer": "the bonobo", "wrong": ["the chimpanzee", "the gorilla", "the orangutan"] }
   },
   {
-    "level": 3, "category": "Cinéma et séries",
+    "level": 3, "category": "film",
     "fr": { "text": "Quel film de 1974 avec Sylvia Kristel est un classique érotique français ?", "answer": "Emmanuelle", "wrong": ["Belle de jour", "Les Valseuses", "La Grande Bouffe"] },
     "en": { "text": "Which 1974 film starring Sylvia Kristel is a French erotic classic?", "answer": "Emmanuelle", "wrong": ["Belle de Jour", "Going Places", "La Grande Bouffe"] }
   },
   {
-    "level": 3, "category": "Cinéma et séries",
+    "level": 3, "category": "film",
     "fr": { "text": "Quel film met en scène Kim Basinger et Mickey Rourke dans une liaison torride ?", "answer": "9 semaines ½", "wrong": ["Liaison fatale", "Proposition indécente", "Eyes Wide Shut"] },
     "en": { "text": "Which film shows Kim Basinger and Mickey Rourke in a steamy affair?", "answer": "9½ Weeks", "wrong": ["Fatal Attraction", "Indecent Proposal", "Eyes Wide Shut"] }
   },
   {
-    "level": 3, "category": "Cinéma et séries",
+    "level": 3, "category": "film",
     "fr": { "text": "Quel est le dernier film de Kubrick, avec une orgie masquée ?", "answer": "Eyes Wide Shut", "wrong": ["Shining", "Barry Lyndon", "Full Metal Jacket"] },
     "en": { "text": "Which is Kubrick's last film, with a masked orgy?", "answer": "Eyes Wide Shut", "wrong": ["The Shining", "Barry Lyndon", "Full Metal Jacket"] }
   },
   {
-    "level": 3, "category": "Cinéma et séries",
+    "level": 3, "category": "film",
     "fr": { "text": "Dans « Trainspotting », de quelle drogue les héros sont-ils accros ?", "answer": "l'héroïne", "wrong": ["la cocaïne", "le crack", "le LSD"] },
     "en": { "text": "In “Trainspotting”, which drug are the heroes hooked on?", "answer": "heroin", "wrong": ["cocaine", "crack", "LSD"] }
   },
   {
-    "level": 3, "category": "Cinéma et séries",
+    "level": 3, "category": "film",
     "fr": { "text": "Comment s'appelle le héros de « Scarface » joué par Al Pacino ?", "answer": "Tony Montana", "wrong": ["Michael Corleone", "Carlito Brigante", "Frank Lucas"] },
     "en": { "text": "What is the name of Al Pacino's character in “Scarface”?", "answer": "Tony Montana", "wrong": ["Michael Corleone", "Carlito Brigante", "Frank Lucas"] }
   },
   {
-    "level": 3, "category": "Musique",
+    "level": 3, "category": "music",
     "fr": { "text": "Quelle chanson des Beatles évoquerait le LSD par ses initiales ?", "answer": "Lucy in the Sky with Diamonds", "wrong": ["Yellow Submarine", "Hey Jude", "Let It Be"] },
     "en": { "text": "Which Beatles song is said to hint at LSD with its initials?", "answer": "Lucy in the Sky with Diamonds", "wrong": ["Yellow Submarine", "Hey Jude", "Let It Be"] }
   },
   {
-    "level": 3, "category": "Musique",
+    "level": 3, "category": "music",
     "fr": { "text": "Quelle chanson de Gainsbourg, chantée par France Gall en 1966, est pleine de sous-entendus ?", "answer": "Les Sucettes", "wrong": ["Ella, elle l'a", "Résiste", "Il jouait du piano debout"] },
     "en": { "text": "Which Gainsbourg song, sung by France Gall in 1966, is full of innuendo?", "answer": "Les Sucettes", "wrong": ["Ella, elle l'a", "Résiste", "Il jouait du piano debout"] }
   },
   {
-    "level": 3, "category": "Musique",
+    "level": 3, "category": "music",
     "fr": { "text": "Qui chante « Sexual Healing » ?", "answer": "Marvin Gaye", "wrong": ["Barry White", "Prince", "Lionel Richie"] },
     "en": { "text": "Who sings “Sexual Healing”?", "answer": "Marvin Gaye", "wrong": ["Barry White", "Prince", "Lionel Richie"] }
   },
   {
-    "level": 3, "category": "Musique",
+    "level": 3, "category": "music",
     "fr": { "text": "Qui chante « Sex Bomb » ?", "answer": "Tom Jones", "wrong": ["Elvis Presley", "Engelbert Humperdinck", "Barry White"] },
     "en": { "text": "Who sings “Sex Bomb”?", "answer": "Tom Jones", "wrong": ["Elvis Presley", "Engelbert Humperdinck", "Barry White"] }
   },
   {
-    "level": 3, "category": "Musique",
+    "level": 3, "category": "music",
     "fr": { "text": "Quelle chanson de Rihanna parle de sadomasochisme ?", "answer": "S&M", "wrong": ["Umbrella", "Diamonds", "Work"] },
     "en": { "text": "Which Rihanna song is about sadomasochism?", "answer": "S&M", "wrong": ["Umbrella", "Diamonds", "Work"] }
   },
 
   {
-    "level": 4, "category": "Gastronomie",
+    "level": 4, "category": "food",
     "fr": { "text": "Quel cocktail du Harry's Bar de Venise mêle prosecco et pêche blanche ?", "answer": "le bellini", "wrong": ["le mimosa", "le spritz", "le kir royal"] },
     "en": { "text": "Which cocktail from Harry's Bar in Venice mixes prosecco and white peach?", "answer": "the bellini", "wrong": ["the mimosa", "the spritz", "the kir royal"] }
   },
   {
-    "level": 4, "category": "Gastronomie",
+    "level": 4, "category": "food",
     "fr": { "text": "Gin, vermouth rouge et… quoi, pour faire un negroni ?", "answer": "du Campari", "wrong": ["du Cointreau", "de l'Aperol", "de la Chartreuse"] },
     "en": { "text": "Gin, red vermouth and… what makes a negroni?", "answer": "Campari", "wrong": ["Cointreau", "Aperol", "Chartreuse"] }
   },
   {
-    "level": 4, "category": "Gastronomie",
+    "level": 4, "category": "food",
     "fr": { "text": "Quel vin blanc liquoreux naît de la « pourriture noble » ?", "answer": "le sauternes", "wrong": ["le chablis", "le muscadet", "le beaujolais"] },
     "en": { "text": "Which sweet white wine comes from “noble rot”?", "answer": "Sauternes", "wrong": ["Chablis", "Muscadet", "Beaujolais"] }
   },
   {
-    "level": 4, "category": "Gastronomie",
+    "level": 4, "category": "food",
     "fr": { "text": "Quel est le grand cépage blanc du champagne ?", "answer": "le chardonnay", "wrong": ["le sauvignon", "le riesling", "le muscat"] },
     "en": { "text": "Which is champagne's great white grape?", "answer": "Chardonnay", "wrong": ["Sauvignon", "Riesling", "Muscat"] }
   },
   {
-    "level": 4, "category": "Gastronomie",
+    "level": 4, "category": "food",
     "fr": { "text": "Combien d'années un scotch doit-il vieillir, au moins ?", "answer": "3 ans", "wrong": ["1 an", "5 ans", "10 ans"] },
     "en": { "text": "How long must Scotch whisky age, at least?", "answer": "3 years", "wrong": ["1 year", "5 years", "10 years"] }
   },
   {
-    "level": 4, "category": "Histoire",
+    "level": 4, "category": "history",
     "fr": { "text": "En quelle année la loi Neuwirth a-t-elle autorisé la pilule en France ?", "answer": "1967", "wrong": ["1958", "1975", "1981"] },
     "en": { "text": "In which year did France legalise the pill, with the Neuwirth law?", "answer": "1967", "wrong": ["1958", "1975", "1981"] }
   },
   {
-    "level": 4, "category": "Histoire",
+    "level": 4, "category": "history",
     "fr": { "text": "Quel pays a été le premier à légaliser tout à fait le cannabis, en 2013 ?", "answer": "l'Uruguay", "wrong": ["le Canada", "les Pays-Bas", "le Portugal"] },
     "en": { "text": "Which country was the first to fully legalise cannabis, in 2013?", "answer": "Uruguay", "wrong": ["Canada", "the Netherlands", "Portugal"] }
   },
   {
-    "level": 4, "category": "Histoire",
+    "level": 4, "category": "history",
     "fr": { "text": "Quel pays a dépénalisé l'usage de toutes les drogues en 2001 ?", "answer": "le Portugal", "wrong": ["les Pays-Bas", "la Suisse", "l'Uruguay"] },
     "en": { "text": "Which country decriminalised the use of all drugs in 2001?", "answer": "Portugal", "wrong": ["the Netherlands", "Switzerland", "Uruguay"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "Quel chimiste suisse a découvert le LSD ?", "answer": "Albert Hofmann", "wrong": ["Fritz Haber", "Paul Müller", "Carl Jung"] },
     "en": { "text": "Which Swiss chemist discovered LSD?", "answer": "Albert Hofmann", "wrong": ["Fritz Haber", "Paul Müller", "Carl Jung"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "Quel laboratoire vendait l'héroïne comme sirop contre la toux en 1898 ?", "answer": "Bayer", "wrong": ["Pfizer", "Sanofi", "Roche"] },
     "en": { "text": "Which company sold heroin as a cough remedy in 1898?", "answer": "Bayer", "wrong": ["Pfizer", "Sanofi", "Roche"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "De quelle drogue Freud a-t-il fait l'éloge en 1884 ?", "answer": "la cocaïne", "wrong": ["l'opium", "le cannabis", "l'héroïne"] },
     "en": { "text": "Which drug did Freud praise in 1884?", "answer": "cocaine", "wrong": ["opium", "cannabis", "heroin"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "Quelle hormone de l'attachement le corps libère-t-il pendant l'orgasme ?", "answer": "l'ocytocine", "wrong": ["la mélatonine", "l'insuline", "la thyroxine"] },
     "en": { "text": "Which bonding hormone does the body release during orgasm?", "answer": "oxytocin", "wrong": ["melatonin", "insulin", "thyroxine"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "Quel chercheur américain a publié en 1948 un rapport retentissant sur la sexualité des hommes ?", "answer": "Alfred Kinsey", "wrong": ["Sigmund Freud", "Wilhelm Reich", "John Money"] },
     "en": { "text": "Which American researcher published a famous report on male sexuality in 1948?", "answer": "Alfred Kinsey", "wrong": ["Sigmund Freud", "Wilhelm Reich", "John Money"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "De qui le point G tient-il son nom ?", "answer": "Ernst Gräfenberg", "wrong": ["Claude Galien", "Carl Friedrich Gauss", "Jean-Paul Gaultier"] },
     "en": { "text": "Who is the G-spot named after?", "answer": "Ernst Gräfenberg", "wrong": ["Galen", "Carl Friedrich Gauss", "Jean-Paul Gaultier"] }
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text": "Combien de spermatozoïdes compte environ une éjaculation ?", "answer": "200 millions", "wrong": ["2 000", "200 000", "20 milliards"] },
     "en": { "text": "Roughly how many sperm cells are there in one ejaculation?", "answer": "200 million", "wrong": ["2,000", "200,000", "20 billion"] }
   },
   {
-    "level": 4, "category": "Littérature",
+    "level": 4, "category": "literature",
     "fr": { "text": "De quel écrivain vient le mot « masochisme » ?", "answer": "Leopold von Sacher-Masoch", "wrong": ["Arthur Schnitzler", "Stefan Zweig", "Franz Kafka"] },
     "en": { "text": "Which writer does the word “masochism” come from?", "answer": "Leopold von Sacher-Masoch", "wrong": ["Arthur Schnitzler", "Stefan Zweig", "Franz Kafka"] }
   },
   {
-    "level": 4, "category": "Littérature",
+    "level": 4, "category": "literature",
     "fr": { "text": "Qui a écrit les nouvelles érotiques de « Vénus Erotica » ?", "answer": "Anaïs Nin", "wrong": ["Sylvia Plath", "Toni Morrison", "Edith Wharton"] },
     "en": { "text": "Who wrote the erotic stories of “Delta of Venus”?", "answer": "Anaïs Nin", "wrong": ["Sylvia Plath", "Toni Morrison", "Edith Wharton"] }
   },
   {
-    "level": 4, "category": "Musique",
+    "level": 4, "category": "music",
     "fr": { "text": "Quel groupe tire son nom d'un livre d'Aldous Huxley sur la mescaline ?", "answer": "The Doors", "wrong": ["Pink Floyd", "The Velvet Underground", "Jefferson Airplane"] },
     "en": { "text": "Which band is named after an Aldous Huxley book about mescaline?", "answer": "The Doors", "wrong": ["Pink Floyd", "The Velvet Underground", "Jefferson Airplane"] }
   },
   {
-    "level": 4, "category": "Musique",
+    "level": 4, "category": "music",
     "fr": { "text": "Quel tube de 1984, interdit sur la BBC, chante Frankie Goes to Hollywood ?", "answer": "Relax", "wrong": ["Two Tribes", "Karma Chameleon", "Tainted Love"] },
     "en": { "text": "Which 1984 hit by Frankie Goes to Hollywood did the BBC ban?", "answer": "Relax", "wrong": ["Two Tribes", "Karma Chameleon", "Tainted Love"] }
   },
   {
-    "level": 4, "category": "Musique",
+    "level": 4, "category": "music",
     "fr": { "text": "Quel groupe chante « Let's Talk About Sex » ?", "answer": "Salt-N-Pepa", "wrong": ["TLC", "Destiny's Child", "les Spice Girls"] },
     "en": { "text": "Which group sings “Let's Talk About Sex”?", "answer": "Salt-N-Pepa", "wrong": ["TLC", "Destiny's Child", "the Spice Girls"] }
   },
   {
-    "level": 4, "category": "Géographie",
+    "level": 4, "category": "geography",
     "fr": { "text": "Comment s'appelle la célèbre rue chaude de Hambourg ?", "answer": "la Reeperbahn", "wrong": ["le Kurfürstendamm", "la Königsallee", "Unter den Linden"] },
     "en": { "text": "What is Hamburg's famous red-light street called?", "answer": "the Reeperbahn", "wrong": ["the Kurfürstendamm", "the Königsallee", "Unter den Linden"] }
   },
   {
-    "level": 4, "category": "Culture",
+    "level": 4, "category": "culture",
     "fr": { "text": "En l'honneur de quel dieu grec célébrait-on les premières « orgies » ?", "answer": "Dionysos", "wrong": ["Apollon", "Hermès", "Poséidon"] },
     "en": { "text": "Which Greek god were the first “orgies” held for?", "answer": "Dionysus", "wrong": ["Apollo", "Hermes", "Poseidon"] }
   },
 
   {
-    "level": 5, "category": "Gastronomie",
+    "level": 5, "category": "food",
     "fr": { "text": "En quelle année la France a-t-elle interdit l'absinthe ?", "answer": "1915", "wrong": ["1871", "1939", "1968"] },
     "en": { "text": "In which year did France ban absinthe?", "answer": "1915", "wrong": ["1871", "1939", "1968"] }
   },
   {
-    "level": 5, "category": "Littérature",
+    "level": 5, "category": "literature",
     "fr": { "text": "Qui se cachait derrière Pauline Réage, autrice d'« Histoire d'O » ?", "answer": "Dominique Aury", "wrong": ["Anaïs Nin", "Colette", "Marguerite Duras"] },
     "en": { "text": "Who was behind Pauline Réage, author of “Story of O”?", "answer": "Dominique Aury", "wrong": ["Anaïs Nin", "Colette", "Marguerite Duras"] }
   },
   {
-    "level": 5, "category": "Littérature",
+    "level": 5, "category": "literature",
     "fr": { "text": "Quelle courtisane a inspiré « La Dame aux camélias » ?", "answer": "Marie Duplessis", "wrong": ["la Belle Otero", "Cora Pearl", "Liane de Pougy"] },
     "en": { "text": "Which courtesan inspired “The Lady of the Camellias”?", "answer": "Marie Duplessis", "wrong": ["La Belle Otero", "Cora Pearl", "Liane de Pougy"] }
   },
   {
-    "level": 5, "category": "Culture",
+    "level": 5, "category": "culture",
     "fr": { "text": "Quel psychologue de Harvard lança « Turn on, tune in, drop out » en faveur du LSD ?", "answer": "Timothy Leary", "wrong": ["Ken Kesey", "Allen Ginsberg", "Carl Rogers"] },
     "en": { "text": "Which Harvard psychologist coined “Turn on, tune in, drop out”, for LSD?", "answer": "Timothy Leary", "wrong": ["Ken Kesey", "Allen Ginsberg", "Carl Rogers"] }
   },
   {
-    "level": 5, "category": "Histoire",
+    "level": 5, "category": "history",
     "fr": { "text":  "En quelle année la loi Marthe Richard a-t-elle fermé les maisons closes ?", "answer":  "1946", "wrong":  ["1918", "1958", "1975"]},
     "en": { "text":  "In which year did the Marthe Richard law close France's brothels?", "answer":  "1946", "wrong":  ["1918", "1958", "1975"]}
   },
   {
-    "level": 5, "category": "Histoire",
+    "level": 5, "category": "history",
     "fr": { "text":  "Quelle maison close parisienne le futur Édouard VII fréquentait-il ?", "answer":  "le Chabanais", "wrong":  ["le Lapin Agile", "le Chat Noir", "le Bœuf sur le toit"]},
     "en": { "text":  "Which Paris brothel did the future Edward VII visit?", "answer":  "Le Chabanais", "wrong":  ["Le Lapin Agile", "Le Chat Noir", "Le Bœuf sur le toit"]}
   },
   {
-    "level": 5, "category": "Histoire",
+    "level": 5, "category": "history",
     "fr": { "text":  "De quel empereur Messaline, connue pour ses débauches, était-elle l'épouse ?", "answer":  "Claude", "wrong":  ["Néron", "Caligula", "Tibère"]},
     "en": { "text":  "Which emperor was Messalina, known for her debauchery, married to?", "answer":  "Claudius", "wrong":  ["Nero", "Caligula", "Tiberius"]}
   },
   {
-    "level": 5, "category": "Gastronomie",
+    "level": 5, "category": "food",
     "fr": { "text":  "Quel pays dispute le pisco au Pérou ?", "answer":  "le Chili", "wrong":  ["la Bolivie", "l'Argentine", "l'Équateur"]},
     "en": { "text":  "Which country disputes pisco with Peru?", "answer":  "Chile", "wrong":  ["Bolivia", "Argentina", "Ecuador"]}
   },
   {
-    "level": 5, "category": "Sciences",
+    "level": 5, "category": "science",
     "fr": { "text":  "Quelle drogue tire-t-on du cactus peyotl ?", "answer":  "la mescaline", "wrong":  ["la psilocybine", "la kétamine", "la DMT"]},
     "en": { "text":  "Which drug comes from the peyote cactus?", "answer":  "mescaline", "wrong":  ["psilocybin", "ketamine", "DMT"]}
   },
   {
-    "level": 5, "category": "Arts",
+    "level": 5, "category": "arts",
     "fr": { "text":  "Quel peintre autrichien fut emprisonné en 1912 pour ses dessins de nus ?", "answer":  "Egon Schiele", "wrong":  ["Gustav Klimt", "Oskar Kokoschka", "Koloman Moser"]},
     "en": { "text":  "Which Austrian painter was jailed in 1912 over his nude drawings?", "answer":  "Egon Schiele", "wrong":  ["Gustav Klimt", "Oskar Kokoschka", "Koloman Moser"]}
   },
   {
-    "level": 5, "category": "Arts",
+    "level": 5, "category": "arts",
     "fr": { "text":  "Qui a peint « Le Sommeil », deux femmes nues enlacées, en 1866 ?", "answer":  "Courbet", "wrong":  ["Ingres", "Manet", "Delacroix"]},
     "en": { "text":  "Who painted “The Sleepers”, two naked women entwined, in 1866?", "answer":  "Courbet", "wrong":  ["Ingres", "Manet", "Delacroix"]}
   },
   {
-    "level": 4, "category": "Sciences",
+    "level": 4, "category": "science",
     "fr": { "text":  "Quelle substance rend hallucinogènes certains champignons ?", "answer":  "la psilocybine", "wrong":  ["la caféine", "la nicotine", "la morphine"]},
     "en": { "text":  "Which substance makes some mushrooms hallucinogenic?", "answer":  "psilocybin", "wrong":  ["caffeine", "nicotine", "morphine"]}
   }

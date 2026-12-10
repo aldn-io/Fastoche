@@ -1,19 +1,16 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { COPY } from "@/game/copy";
-import { CREME, LEVEL, type Level, MODES, MUTE, PASTIS, type Question, shuffle } from "@/game/rules";
+import { COPY, wording } from "@/i18n";
+import { CREAM, LEVEL, type Level, MODES, MUTE, YELLOW, type Question, shuffle } from "@/game/rules";
 import { mark, useMeasure } from "@/lib/layout";
 import { isCalm } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { useQuestions } from "@/lib/questions";
+import { useLang } from "@/lib/settings";
 import { tidy } from "@/lib/text";
 import { Logo, Ticks, Wet } from "./ui";
 
-type Sample = Pick<Question, "level"> & { fr: Pick<Question["fr"], "text"> };
-
-/** Shown until the questions are loaded. */
-const FIRST: Sample = { level: 1, fr: { text: "De quelle couleur est le cheval blanc d'Henri IV ?" } };
 /** Short enough to stay above the big number. */
 const LONGEST = 60;
 /** The levels in turn, far apart so that the glass goes up and down. */
@@ -23,7 +20,7 @@ const ORDER: readonly Level[] = [1, 4, 2, 5, 3];
 function* samples(questions: readonly Question[]): Generator<Question, never> {
   const short = questions.filter((q) => !q.image && !q.images && !q.adult && q.fr.text.length <= LONGEST);
   const piles = new Map<Level, Question[]>();
-  // The page shows FIRST, a level 1, until this starts.
+  // The page shows a first question of level 1 until this starts.
   for (let n = 1; ; n++) {
     const level = ORDER[n % ORDER.length];
     if (!piles.get(level)?.length) piles.set(level, shuffle(short.filter((q) => q.level === level)));
@@ -34,11 +31,15 @@ function* samples(questions: readonly Question[]): Generator<Question, never> {
 /** On a computer the whole window is the glass: it fills for one question after another. */
 export function Showcase({ onPlay }: { onPlay: () => void }) {
   const screen = useRef<HTMLElement>(null);
-  const [question, setQuestion] = useState(FIRST);
+  const lang = useLang();
+  const t = COPY[lang];
+  // Until the questions are loaded, one of level 1 that every language has.
+  const [question, setQuestion] = useState<Question | null>(null);
   const questions = useQuestions();
-  const { level } = question;
+  const level = question?.level ?? 1;
+  const text = question ? wording(question, lang).text : t.home.first;
   const { color, ink } = LEVEL[level];
-  const sips = MODES.fastoche.sips(level);
+  const sips = MODES.easy.sips(level);
 
   useMeasure(() => {
     const node = screen.current!;
@@ -60,44 +61,43 @@ export function Showcase({ onPlay }: { onPlay: () => void }) {
       <Ticks dry={MUTE} wet={ink} without={sips} />
       <div className="pitch">
         <div>
-          <Logo dry={PASTIS} wet={ink} />
+          <Logo dry={YELLOW} wet={ink} />
           <p className="lead">
-            <Wet dry={CREME} wet={ink}>
-              Le quiz qui se joue à plusieurs, sur un seul téléphone. Tu rates, tu bois. Surtout les
-              questions de bébé.
+            <Wet dry={CREAM} wet={ink}>
+              {t.home.pitch}
             </Wet>
           </p>
         </div>
         <div className="scan">
           {/* eslint-disable-next-line @next/next/no-img-element -- a small static SVG */}
-          <img src="/qr.svg" width="200" height="200" alt="QR code vers fastoche.aldn.io" />
+          <img src="/qr.svg" width="200" height="200" alt={t.home.qrTo("fastoche.aldn.io")} />
           <div>
-            <h2 className="big">Scanne, joue</h2>
+            <h2 className="big">{t.home.scan}</h2>
             <p>
-              ou tape <b>fastoche.aldn.io</b> sur ton téléphone
+              {t.home.typeBefore} <b>fastoche.aldn.io</b> {t.home.typeAfter}
             </p>
             <button className="link" type="button" onClick={onPlay}>
-              Jouer sur cet ordinateur
+              {t.home.playHere}
             </button>
-            <a className="link" href="/salle">
-              Grand écran, chacun répond sur son téléphone
+            <a className="link" href="/room">
+              {t.home.bigScreen}
             </a>
           </div>
         </div>
       </div>
-      <div className="sample" key={question.fr.text} aria-hidden>
+      <div className="sample" key={text} aria-hidden>
         <p>
-          <Wet dry={CREME} wet={ink}>
-            {COPY.fr.levels[level]}
+          <Wet dry={CREAM} wet={ink}>
+            {t.levels[level]}
           </Wet>
         </p>
         <p className="ask">
-          <Wet dry={CREME} wet={ink}>
-            {tidy(question.fr.text)}
+          <Wet dry={CREAM} wet={ink}>
+            {tidy(text)}
           </Wet>
         </p>
         <p className="big">
-          <Wet dry={ink === CREME ? CREME : color} wet={ink}>
+          <Wet dry={ink === CREAM ? CREAM : color} wet={ink}>
             {String(sips)}
           </Wet>
         </p>

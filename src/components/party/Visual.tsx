@@ -1,4 +1,4 @@
-import { CREME, type Picture } from "@/game/rules";
+import { CREAM, type Picture } from "@/game/rules";
 import { vars } from "../ui";
 
 /**
@@ -8,7 +8,7 @@ import { vars } from "../ui";
 export function Visual({
   image,
   images,
-  ink = CREME,
+  ink = CREAM,
 }: {
   image?: Picture | null;
   images?: readonly Picture[] | null;
@@ -44,7 +44,7 @@ export function Visual({
         <span
           className="outline"
           data-wet={ink}
-          data-dry={CREME}
+          data-dry={CREAM}
           style={{ maskImage: `url("${src}")`, WebkitMaskImage: `url("${src}")` }}
         />
       ) : (

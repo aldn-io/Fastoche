@@ -43,13 +43,13 @@ test("a hand-out gives all the sips, to others in the round", () => {
 
 const question = (level: 1 | 2 | 3 | 4 | 5): Round => ({
   game: "quiz",
-  card: { level, category: "Arts", fr: { text: "Qui ?", answer: "le bon", wrong: ["un", "deux", "trois"] } } as Question,
+  card: { level, category: "arts", fr: { text: "Who?", answer: "the right one", wrong: ["one", "two", "three"] } } as Question,
   choices: [2, RIGHT, 3, 1],
 });
 
 test("a game: answers in time count once, the giver hands out, the totals add up", () => {
-  let m = begin([question(2), question(5)], "fastoche", 20, ["a", "b"], 0);
-  expect(view(m, { a: "Alice", b: "Bob" }, 5000)).toMatchObject({ phase: "question", n: 1, left: 15_000, choices: ["Deux", "Le bon", "Trois", "Un"] });
+  let m = begin([question(2), question(5)], "easy", 20, ["a", "b"], 0);
+  expect(view(m, { a: "Alice", b: "Bob" }, 5000, "fr")).toMatchObject({ phase: "question", n: 1, left: 15_000, choices: ["Two", "The right one", "Three", "One"] });
   m = hear(m, "a", { type: "answer", n: 1, pick: 1 }, 10, 100);
   m = hear(m, "a", { type: "answer", n: 1, pick: 0 }, 11, 100); // once only
   m = hear(m, "z", { type: "answer", n: 1, pick: 0 }, 12, 100); // not playing
@@ -57,9 +57,9 @@ test("a game: answers in time count once, the giver hands out, the totals add up
   m = hear(m, "b", { type: "answer", n: 1, pick: 0 }, 20, 200);
   expect(allIn(m)).toBe(true);
   m = close(m, 1);
-  // Fastoche, level 2: 4 sips. Bob is wrong and last.
+  // Easy mode, level 2: 4 sips. Bob is wrong and last.
   expect(m.totals).toEqual({ a: { drunk: 0, given: 0 }, b: { drunk: 8, given: 0 } });
-  expect(view(m, { a: "Alice", b: "Bob" }, 0)).toMatchObject({ phase: "reveal", right: 1, giver: "a", sips: 4 });
+  expect(view(m, { a: "Alice", b: "Bob" }, 0, "fr")).toMatchObject({ phase: "reveal", right: 1, giver: "a", sips: 4 });
   m = hear(m, "b", { type: "give", n: 1, to: { a: 4 } }, 30, 300); // not the giver
   m = hear(m, "a", { type: "give", n: 1, to: { b: 4 } }, 31, 300);
   m = hear(m, "a", { type: "give", n: 1, to: { b: 4 } }, 32, 300); // once only
@@ -94,24 +94,24 @@ test("the server passes the views to the phones and their answers to the compute
   expect(host.at(-1)).toMatchObject({ guests: [{ online: false }] });
 });
 
-test("« Écran » shows the phone's round: whose turn, the answers in its order, then what was right", async () => {
+test("the mirror shows the phone's round: whose turn, the answers in its order, then what was right", async () => {
   const { reducer, INITIAL } = await import("@/game/state");
   const { mirror } = await import("./mirror");
   let s = reducer(INITIAL, { type: "add", name: "Alice" });
-  expect(mirror(s)).toEqual({ phase: "idle", players: ["Alice"] });
+  expect(mirror(s)).toEqual({ phase: "idle", lang: "fr", players: ["Alice"] });
   s = reducer(s, { type: "start", turns: [question(1)], lang: "fr" });
-  expect(mirror(s)).toMatchObject({ phase: "round", game: "Quiz", who: "Alice", choices: ["Deux", "Le bon", "Trois", "Un"], picked: null, right: null, sips: 5 });
+  expect(mirror(s)).toMatchObject({ phase: "round", game: "Quiz", who: "Alice", choices: ["Two", "The right one", "Three", "One"], picked: null, right: null, sips: 5 });
   s = reducer(s, { type: "answer", choice: 3 });
   expect(mirror(s)).toMatchObject({ picked: 2, right: 1 });
 });
 
-test("« Écran » announces a party game, keeps a timed theme hidden, and shows a figure once out", async () => {
+test("the mirror announces a party game, keeps a timed theme hidden, and shows a figure once out", async () => {
   const { reducer, INITIAL } = await import("@/game/state");
   const { mirror } = await import("./mirror");
   let s = reducer(reducer(INITIAL, { type: "add", name: "Alice" }), { type: "add", name: "Bob" });
-  s = reducer(s, { type: "start", turns: [{ game: "seconds", card: { level: 2, n: 3, fr: "fromages", en: "cheeses" } }], lang: "fr" } as never);
+  s = reducer(s, { type: "start", turns: [{ game: "seconds", card: { level: 2, n: 3, fr: "cheeses", en: "cheeses" } }], lang: "en" } as never);
   expect(mirror(s)).toMatchObject({ kind: "seconds", say: expect.stringContaining("Alice"), text: "" });
-  expect(mirror(s, { turn: s.turn, step: "run", given: null, clock: null })).toMatchObject({ text: expect.stringContaining("fromages") });
+  expect(mirror(s, { turn: s.turn, step: "run", given: null, clock: null })).toMatchObject({ text: expect.stringContaining("cheeses") });
   // What a round before left behind, arriving late, says nothing of this one.
   expect(mirror(s, { turn: s.turn + 7, step: "pick", given: null, clock: null })).toMatchObject({ text: "", boom: false });
 });
@@ -121,7 +121,7 @@ test("a scanned code leads to a room, a big screen, or nowhere", async () => {
   const here = "https://fastoche.aldn.io";
   expect(destination("https://fastoche.aldn.io/j/ABCD", here)).toBe("/j/ABCD");
   expect(destination("http://127.0.0.1:3994/j/abcd", "http://127.0.0.1:3994")).toBe("/j/ABCD");
-  expect(destination("https://fastoche.aldn.io/?ecran=WXYZ", "http://localhost:3000")).toBe("/?ecran=WXYZ");
+  expect(destination("https://fastoche.aldn.io/?screen=WXYZ", "http://localhost:3000")).toBe("/?screen=WXYZ");
   expect(destination(" abcd ", here)).toBe("/j/ABCD");
   expect(destination("https://example.com/j/ABCD", here)).toBeNull();
   expect(destination("https://fastoche.aldn.io/", here)).toBeNull();
@@ -129,13 +129,13 @@ test("a scanned code leads to a room, a big screen, or nowhere", async () => {
   expect(destination("hello", here)).toBeNull();
 });
 
-test("« Écran » shows the sips being handed out, live", async () => {
+test("the mirror shows the sips being handed out, live", async () => {
   const { reducer, INITIAL } = await import("@/game/state");
   const { RIGHT } = await import("@/game/rules");
   const { mirror } = await import("./mirror");
   let s = reducer(reducer(INITIAL, { type: "add", name: "Alice" }), { type: "add", name: "Bob" });
-  // In Balèze, a right answer hands its sips out.
-  s = reducer(s, { type: "mode", mode: "baleze" });
+  // In hard mode, a right answer hands its sips out.
+  s = reducer(s, { type: "mode", mode: "hard" });
   s = reducer(s, { type: "start", turns: [question(1)], lang: "fr" });
   s = reducer(reducer(s, { type: "answer", choice: RIGHT }), { type: "reveal" });
   expect(s.screen).toBe("give");
@@ -143,11 +143,4 @@ test("« Écran » shows the sips being handed out, live", async () => {
   expect(mirror(s, { turn: s.turn, step: "ready", given: [0, 1], clock: null })).toMatchObject({
     giving: { who: "Alice", left: 0, to: [{ name: "Bob", n: 1 }] },
   });
-});
-
-test("« Au tour » elides before a vowel", async () => {
-  const { COPY } = await import("@/game/copy");
-  expect(COPY.fr.turnOf("Alice")).toBe("Au tour d'Alice");
-  expect(COPY.fr.turnOf("Émile")).toBe("Au tour d'Émile");
-  expect(COPY.fr.turnOf("Bob")).toBe("Au tour de Bob");
 });

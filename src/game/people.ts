@@ -1,14 +1,15 @@
+import { COPY } from "@/i18n";
 import { groups, type Trait } from "./common";
 import type { Level, Picture, Question } from "./rules";
 import { shuffle } from "./rules";
 
-/** Someone « Images » and « Point commun » show, as scripts/people.mjs writes them. */
+/** Someone pictures and in common show, as scripts/people.mjs writes them. */
 export interface Person {
   name: string;
   /** When English writes it otherwise. */
   en?: string;
   level: Level;
-  /** What they are known for, broadly: the wrong names in « Images » do the same. */
+  /** What they are known for, broadly: the wrong names in pictures do the same. */
   family: string;
   woman?: true;
   sex?: "other";
@@ -38,7 +39,7 @@ const CLOSEST = 6;
 /** And the next ones, for when some share a name. */
 const KEPT = CLOSEST + 4;
 
-/** « Qui est-ce ? »: a photo, and three others of the same family and sex, born around the same time. */
+/** "Who is this?": a photo, and three others of the same family and sex, born around the same time. */
 export function whoIs({ people }: People): Question[] {
   const groups = new Map<string, number[]>();
   const key = (p: Person) => `${p.family} ${p.woman ? "f" : (p.sex ?? "m")}`;
@@ -76,26 +77,26 @@ export function whoIs({ people }: People): Question[] {
     return [
       {
         level: p.level,
-        category: "Personnalités",
+        category: "people",
         image: photo(p),
         ...(p.adult ? { adult: true } : {}),
-        fr: { text: "Qui est-ce ?", answer: p.name, wrong: wrong.map((o) => o.name) as [string, ...string[]] },
-        en: { text: "Who is this?", answer: english(p), wrong: wrong.map(english) as [string, ...string[]] },
+        fr: { text: COPY.fr.asks.who, answer: p.name, wrong: wrong.map((o) => o.name) as [string, ...string[]] },
+        en: { text: COPY.en.asks.who, answer: english(p), wrong: wrong.map(english) as [string, ...string[]] },
       },
     ];
   });
 }
 
-/** How many photos « Point commun » shows: fewer to go by, the harder. */
+/** How many photos in common shows: fewer to go by, the harder. */
 export const SHOWN: Record<Level, number> = { 1: 4, 2: 4, 3: 4, 4: 3, 5: 2 };
 
-/** « Point commun »: people known first for the same thing. */
+/** In common: people known first for the same thing. */
 export const inCommon = ({ traits, people }: People): Question[] =>
   groups(
     people.map((p) => ({ ...p, picture: photo(p) })),
     traits,
     {
-      category: "Personnalités",
+      category: "people",
       shown: SHOWN,
       pool: (p, level) => p.level === level,
       // Known for it first: an actor who once sang is no singer.

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from "react";
-import { COPY } from "@/game/copy";
+import { COPY } from "@/i18n";
 import {
   countCards,
   deal,
@@ -14,11 +14,11 @@ import {
   playableCount,
 } from "@/game/rules";
 import { post as send, SCREEN_ID } from "@/party/phone";
-import { allIn, begin, close, hear, LOBBY, type Match, next, view } from "@/party/match";
-import { choices as choiceTexts, levelName, questionText } from "@/party/match";
+import { allIn, begin, choices as choiceTexts, close, hear, LOBBY, type Match, next, questionText, view } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
 import { useQuestions } from "@/lib/questions";
-import { plural } from "@/lib/text";
+import { useLang } from "@/lib/settings";
+import { capitalize } from "@/lib/text";
 import { INITIAL, reducer } from "@/game/state";
 import { GameSettings } from "../GameSettings";
 import { MirrorScreen } from "./MirrorScreen";
@@ -32,7 +32,7 @@ const GAMES = ["quiz", "picture", "common"] as const;
 const SECONDS = [10, 20, 30] as const;
 /** Each answer's letter, on the screen and on the phones. */
 export const LETTERS = ["A", "B", "C", "D"];
-const STORE = "fastoche.salle";
+const STORE = "fastoche.room";
 
 interface Room {
   code: string;
@@ -61,7 +61,7 @@ function useRoom(onEvent: (event: Event) => void) {
     const connect = async (fresh: boolean) => {
       let r = fresh ? null : saved();
       if (!r) {
-        const res = await fetch("/api/salle", { method: "POST" }).catch(() => null);
+        const res = await fetch("/api/room", { method: "POST" }).catch(() => null);
         if (!res?.ok) return setLost(true);
         r = (await res.json()) as Room;
         try {
@@ -70,7 +70,7 @@ function useRoom(onEvent: (event: Event) => void) {
       }
       if (stop) return;
       setRoom(r);
-      source = new EventSource(`/api/salle/${r.code}?key=${r.key}`);
+      source = new EventSource(`/api/room/${r.code}?key=${r.key}`);
       source.onmessage = (e) => handler.current(JSON.parse(e.data));
       source.onopen = () => setLost(false);
       source.onerror = () => {
@@ -91,12 +91,14 @@ function useRoom(onEvent: (event: Event) => void) {
   return { room, lost };
 }
 
-/** « Salle »: the game on the big screen, the answers on every player's phone. */
+/** A room: the game on the big screen, the answers on every player's phone. */
 export function Host() {
+  const lang = useLang();
+  const t = COPY[lang];
   const questions = useQuestions();
   const [guests, setGuests] = useState<readonly Guest[]>([]);
   const [match, setMatch] = useState<Match>(LOBBY);
-  /** « Chacun son téléphone », or « Écran »: one phone runs the game as ever, the screen shows it. */
+  /** Everyone on their phone, or one phone that runs the game as ever while the screen shows it. */
   const [kind, setKind] = useState<"each" | "screen">("each");
   const [mirrored, setMirrored] = useState<Mirror | null>(null);
   const [now, setNow] = useState(() => Date.now());
@@ -150,9 +152,9 @@ export function Host() {
     },
     [room],
   );
-  const shownNow = JSON.stringify(view(match, names, 0));
+  const shownNow = JSON.stringify(view(match, names, 0, lang));
   useEffect(() => {
-    post({ view: view(match, names, Date.now()) });
+    post({ view: view(match, names, Date.now(), lang) });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- sent again only when it changes
   }, [shownNow, post]);
 
@@ -181,7 +183,7 @@ export function Host() {
     return () => removeEventListener("keydown", key);
   });
 
-  const url = !room ? "" : kind === "each" ? `${location.origin}/j/${room.code}` : `${location.origin}/?ecran=${room.code}`;
+  const url = !room ? "" : kind === "each" ? `${location.origin}/j/${room.code}` : `${location.origin}/?screen=${room.code}`;
   const screenOn = kind === "screen" && mirrored !== null;
 
   if (kind === "screen" && mirrored && mirrored.phase !== "idle") return <MirrorScreen mirror={mirrored} />;
@@ -189,7 +191,7 @@ export function Host() {
 
   if (stage.phase === "lobby")
     return (
-      <main className="salle lobby">
+      <main className="room lobby">
         {/* The glasses of the levels are drawn inside this. */}
         <svg aria-hidden width="0" height="0" style={{ position: "absolute" }}>
           <clipPath id="inside">
@@ -203,17 +205,15 @@ export function Host() {
             </Link>
           </h1>
           <p className="lead">
-            {kind === "each"
-              ? "Chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit."
-              : "Le jeu sur un téléphone, les questions sur grand écran."}
+            {kind === "each" ? t.room.eachLead : t.room.screenLead}
           </p>
           {room ? (
             <>
               <div className="scan">
-                <Qr text={url} label={`QR code vers ${url}`} />
+                <Qr text={url} label={t.home.qrTo(url)} />
                 {kind === "each" ? (
                   <div>
-                    <p>Scanne, ou va sur</p>
+                    <p>{t.room.scanOr}</p>
                     <p className="url">
                       <b>{location.host}/j/</b>
                       <b className="code big">{room.code}</b>
@@ -221,25 +221,21 @@ export function Host() {
                   </div>
                 ) : (
                   <div>
-                    <p className="big code-title">{screenOn ? "Téléphone relié" : "Scanne avec le téléphone du jeu"}</p>
-                    <p>
-                      {screenOn
-                        ? "Lance la partie sur le téléphone : les questions s'affichent ici."
-                        : "Il joue comme d'habitude, et l'écran montre les questions à tout le monde."}
-                    </p>
+                    <p className="big code-title">{screenOn ? t.room.linked : t.room.scanWithGamePhone}</p>
+                    <p>{screenOn ? t.room.linkedAbout : t.room.notLinkedAbout}</p>
                   </div>
                 )}
               </div>
             </>
           ) : (
-            <p className="lead">{lost ? "Impossible de créer la partie. Recharge la page." : "Création de la partie…"}</p>
+            <p className="lead">{lost ? t.room.cannotCreate : t.room.creating}</p>
           )}
-          {lost && room && <p className="warn">Connexion perdue, ça revient…</p>}
+          {lost && room && <p className="warn">{t.room.lost}</p>}
           {kind === "screen" ? (
             mirrored?.phase === "idle" &&
             mirrored.players.length > 0 && (
               <>
-                <h2 className="lab">{plural(mirrored.players.length, "joueur")}, sur le téléphone</h2>
+                <h2 className="lab">{t.room.onPhone(mirrored.players.length)}</h2>
                 <ul className="guests">
                   {mirrored.players.map((name) => (
                     <li key={name}>{name}</li>
@@ -250,14 +246,14 @@ export function Host() {
           ) : (
             <>
           <h2 className="lab">
-            {guests.length ? plural(guests.length, "joueur") : "Personne pour l'instant"}
+            {guests.length ? t.count.players(guests.length) : t.room.nobodyYet}
           </h2>
           <ul className="guests">
             {guests.map((g) => (
               <li key={g.id} className={g.online ? undefined : "away"}>
                 {g.name}
-                <button type="button" aria-label={`Retirer ${g.name}`} onClick={() => post({ kick: g.id })}>
-                  ×
+                <button type="button" aria-label={t.setup.remove(g.name)} onClick={() => post({ kick: g.id })}>
+                  {"\u00d7"}
                 </button>
               </li>
             ))}
@@ -266,15 +262,15 @@ export function Host() {
           )}
         </section>
         <section className="setup">
-          <h2 className="lab">Comment on joue</h2>
+          <h2 className="lab">{t.room.howWePlay}</h2>
           <div className="kinds">
             <button type="button" aria-pressed={kind === "each"} onClick={() => switchTo("each")}>
-              <b>Chacun son téléphone</b>
-              <span>Les questions ici, chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit.</span>
+              <b>{t.room.each.name}</b>
+              <span>{t.room.each.about}</span>
             </button>
             <button type="button" aria-pressed={kind === "screen"} onClick={() => switchTo("screen")}>
-              <b>Un téléphone, et l&apos;écran</b>
-              <span>Le jeu habituel, sur un téléphone qu&apos;on se passe. L&apos;écran montre les questions à tout le monde.</span>
+              <b>{t.room.screen.name}</b>
+              <span>{t.room.screen.about}</span>
             </button>
           </div>
           {kind === "each" && (
@@ -295,16 +291,16 @@ export function Host() {
               dispatch={dispatch}
             >
               <span className="lab" id="timeLab">
-                Combien de temps pour répondre ?
+                {t.room.timeToAnswer}
               </span>
               <div className="seg three" role="group" aria-labelledby="timeLab">
-                {SECONDS.map((t) => (
-                  <button key={t} type="button" aria-pressed={seconds === t} onClick={() => setSeconds(t)}>
-                    {t}&nbsp;s
+                {SECONDS.map((s) => (
+                  <button key={s} type="button" aria-pressed={seconds === s} onClick={() => setSeconds(s)}>
+                    {t.room.seconds(s)}
                   </button>
                 ))}
               </div>
-              <p className="why">Le premier à trouver distribue les gorgées, ceux qui ratent les boivent, le dernier aussi.</p>
+              <p className="why">{t.room.rule}</p>
             </GameSettings>
           </div>
           <button
@@ -314,19 +310,17 @@ export function Host() {
             onClick={start}
           >
             {!questions
-              ? "Chargement…"
+              ? t.room.loading
               : !available
-                ? "Aucune question"
+                ? t.room.noQuestions
                 : online.length
-                  ? `C'est parti, ${plural(Math.min(count, playableCount(available, count)), "question")}`
-                  : "En attente de joueurs"}
+                  ? t.room.go(Math.min(count, playableCount(available, count)))
+                  : t.room.waiting}
           </button>
             </>
           )}
           {kind === "screen" && (
-            <p className="why">
-              Les jeux, les niveaux et les catégories se choisissent sur le téléphone, comme d&apos;habitude.
-            </p>
+            <p className="why">{t.room.screenChoices}</p>
           )}
         </section>
       </main>
@@ -335,14 +329,14 @@ export function Host() {
   if (stage.phase === "end") {
     const ranked = Object.entries(match.totals).sort(([, a], [, b]) => b.drunk - a.drunk || a.given - b.given);
     return (
-      <main className="salle end">
-        <h1 className="big">C&apos;est fini</h1>
+      <main className="room end">
+        <h1 className="big">{t.over}</h1>
         <table className="totals">
           <thead>
             <tr>
               <th />
-              <th>Bues</th>
-              <th>Distribuées</th>
+              <th>{capitalize(t.drunk)}</th>
+              <th>{capitalize(t.given)}</th>
             </tr>
           </thead>
           <tbody>
@@ -356,7 +350,7 @@ export function Host() {
           </tbody>
         </table>
         <button type="button" className="cta" onClick={() => setMatch(LOBBY)}>
-          Rejouer
+          {t.again}
         </button>
       </main>
     );
@@ -364,21 +358,20 @@ export function Host() {
 
   const { turn, n } = stage;
   const { level } = turn.card;
-  const texts = choiceTexts(turn);
+  const texts = choiceTexts(turn, lang);
+  const question = questionText(turn, lang);
   const left = stage.phase === "question" ? Math.max(0, Math.ceil((stage.deadline - now) / 1000)) : 0;
   const right = turn.choices.findIndex((c) => c === 0);
   return (
-    <main className="salle play" style={vars({ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink })}>
+    <main className="room play" style={vars({ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink })}>
       <header>
+        <span>{t.progress(n, match.turns.length)}</span>
         <span>
-          Question {n} sur {match.turns.length}
+          <b>{t.levels[level]}</b>, {t.categories[turn.card.category]}
         </span>
-        <span>
-          <b>{levelName(level)}</b>, {COPY.fr.category(turn.card.category)}
-        </span>
-        <span className="stakes">{plural(MODES[match.mode].sips(level), "gorgée")}</span>
+        <span className="stakes">{t.count.sips(MODES[match.mode].sips(level))}</span>
       </header>
-      <h1 className={questionText(turn).length > 80 ? "q long" : "q"}>{questionText(turn)}</h1>
+      <h1 className={question.length > 80 ? "q long" : "q"}>{question}</h1>
       <Visual image={turn.card.image} images={turn.card.images} />
       <ol className="choices">
         {texts.map((text, i) => {
@@ -404,8 +397,8 @@ export function Host() {
             <i style={{ width: `${(100 * (stage.deadline - now)) / (match.seconds * 1000)}%` }} />
           </div>
           <p>
-            {stage.answers.size} sur {stage.playing.length} ont répondu
-            {stage.answers.size > 0 && ` : ${[...stage.answers.keys()].map(nameOf).join(", ")}`}
+            {t.room.answered(stage.answers.size, stage.playing.length)}
+            {stage.answers.size > 0 && `\u00a0: ${[...stage.answers.keys()].map(nameOf).join(", ")}`}
           </p>
         </footer>
       ) : (
@@ -415,10 +408,8 @@ export function Host() {
               <li className="gives">
                 <b>{nameOf(stage.giver)}</b>{" "}
                 {stage.given
-                  ? `a distribué ${Object.entries(stage.given)
-                      .map(([id, s]) => `${s} à ${nameOf(id)}`)
-                      .join(", ")}`
-                  : `distribue ${plural(stage.sips, "gorgée")} depuis son téléphone…`}
+                  ? t.room.gave(Object.entries(stage.given).map(([id, n]) => ({ name: nameOf(id), n })))
+                  : t.room.giving(stage.sips)}
               </li>
             )}
             {Object.entries(stage.results)
@@ -426,16 +417,18 @@ export function Host() {
               .sort(([, a], [, b]) => b.drink - a.drink)
               .map(([id, r]) => (
                 <li key={id}>
-                  <b>{nameOf(id)}</b> boit {r.drink}
+                  <b>{nameOf(id)}</b> {t.room.drinks(r.drink)}
                   <small>
-                    {[r.pick === null ? "pas répondu" : !r.right && "faux", r.last && "dernier"].filter(Boolean).join(" et ")}
+                    {[r.pick === null ? t.room.noAnswer : !r.right && t.room.wrong, r.last && t.room.last]
+                      .filter(Boolean)
+                      .join(` ${t.and} `)}
                   </small>
                 </li>
               ))}
-            {!stage.giver && Object.values(stage.results).every((r) => !r.right) && <li>Personne n&apos;a trouvé.</li>}
+            {!stage.giver && Object.values(stage.results).every((r) => !r.right) && <li>{t.room.nobodyRight}</li>}
           </ul>
           <button type="button" className="cta" onClick={onward}>
-            {n < match.turns.length ? "Suivante" : "Les comptes"}
+            {n < match.turns.length ? t.room.next : t.room.totals}
           </button>
         </footer>
       )}

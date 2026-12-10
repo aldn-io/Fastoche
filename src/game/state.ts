@@ -1,4 +1,4 @@
-import type { Lang } from "./copy";
+import type { Lang } from "@/i18n";
 import {
   type Card,
   type Category,
@@ -79,7 +79,7 @@ export const INITIAL: State = {
   screen: "setup",
   lang: "fr",
   names: [],
-  mode: "fastoche",
+  mode: "easy",
   games: ["quiz"],
   levels: LEVELS,
   categories: EVERY,
@@ -117,7 +117,7 @@ export const playerAt = ({ turns, players }: Pick<State, "turns" | "players">, t
   turns.slice(0, turn).filter((t) => !isShared(t)).length % players.length;
 
 /**
- * Who opens the bidding at a round of Enchères; the others raise in turn, around the circle. Whoever
+ * Who opens the bidding at a round of the bid; the others raise in turn, around the circle. Whoever
  * would play next, moved one seat on for each bidding just before, so that bids in a row change hands.
  */
 export function opener({ turns, players }: Pick<State, "turns" | "players">, turn: number) {
@@ -127,7 +127,7 @@ export function opener({ turns, players }: Pick<State, "turns" | "players">, tur
 }
 
 /**
- * Who races at a round of « Qui le premier »: drawn among those who have raced the least so far, and
+ * Who races at a round of who's first: drawn among those who have raced the least so far, and
  * not whoever has just played, who still holds the phone and can read.
  */
 export function rivals({ turns, players }: Pick<State, "turns" | "players">, turn: number) {

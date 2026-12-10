@@ -1,7 +1,8 @@
 import type { Credited, GameId, Picture } from "@/game/rules";
+import type { Lang } from "@/i18n";
 
 /**
- * « Salle »: a game on a computer screen that every player answers from their own phone.
+ * A room: a game on a computer screen that every player answers from their own phone.
  * The computer runs the game; the server only passes messages between it and the phones.
  */
 
@@ -31,8 +32,8 @@ export interface Result {
   last?: true;
 }
 
-/** What the phones show: the computer sends it whole whenever it changes. */
-export type View =
+/** What the phones show, in the room's language: the computer sends it whole whenever it changes. */
+export type View = { lang: Lang } & (
   | { phase: "lobby" }
   | {
       phase: "question";
@@ -74,15 +75,19 @@ export type View =
       phase: "end";
       totals: Readonly<Record<string, Totals>>;
       names: Readonly<Record<string, string>>;
-    };
+    }
+);
 
 export interface Totals {
   drunk: number;
   given: number;
 }
 
-/** In « Écran » mode: what the phone running the game shows, for the big screen to show too. */
-export type Mirror =
+/**
+ * With one phone and the screen: what the phone running the game shows, for the big screen to show
+ * too, in the phone's language.
+ */
+export type Mirror = { lang: Lang } & (
   | { phase: "idle"; players: readonly string[] }
   | {
       phase: "round";
@@ -93,11 +98,11 @@ export type Mirror =
       /** For a game without answers to pick: who plays, and its rule, as the phone announces it. */
       say: string | null;
       rule: string | null;
-      /** « 7 secondes », « Enchères »: the clock running, seconds left of how many. */
+      /** Seconds or bid: the clock running, seconds left of how many. */
       clock: { left: number; total: number } | null;
-      /** « Qui le premier »: who races. */
+      /** Who's first: who races. */
       racing: readonly string[] | null;
-      /** « Patate chaude »: it blew up. */
+      /** Hot potato: it blew up. */
       boom: boolean;
       /** Sips being handed out right now, by whom, how many are left, and to whom. */
       giving: { who: string; left: number; to: readonly { name: string; n: number }[] } | null;
@@ -117,7 +122,8 @@ export type Mirror =
       /** Once played, the answer of a question without choices. */
       answer: string | null;
     }
-  | { phase: "end"; players: readonly { name: string; drunk: number; given: number }[] };
+  | { phase: "end"; players: readonly { name: string; drunk: number; given: number }[] }
+);
 
 /** From a phone to the computer. */
 export type Says =

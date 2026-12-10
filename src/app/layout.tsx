@@ -1,18 +1,19 @@
 import type { Metadata, Viewport } from "next";
 import { Bagel_Fat_One, DM_Sans } from "next/font/google";
-import { NUIT } from "@/game/rules";
+import { NIGHT } from "@/game/rules";
 import "./globals.css";
+import { COPY } from "@/i18n";
 
 const display = Bagel_Fat_One({ variable: "--font-display", weight: "400", subsets: ["latin"] });
 const body = DM_Sans({ variable: "--font-body", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Fastoche",
-  description: "Le quiz qui se joue en se passant le téléphone.",
+  description: COPY.fr.home.description,
   appleWebApp: { title: "Fastoche" },
 };
 
-export const viewport: Viewport = { themeColor: NUIT };
+export const viewport: Viewport = { themeColor: NIGHT };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
