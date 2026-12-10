@@ -79,6 +79,9 @@ export function Showcase({ onPlay }: { onPlay: () => void }) {
             <button className="link" type="button" onClick={onPlay}>
               Jouer sur cet ordinateur
             </button>
+            <a className="link" href="/salle">
+              Grand écran, chacun répond sur son téléphone
+            </a>
           </div>
         </div>
       </div>

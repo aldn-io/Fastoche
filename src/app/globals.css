@@ -140,7 +140,8 @@ dialog::backdrop{display:none}
 .scan b{white-space:nowrap}
 .scan img{flex:none;display:block;width:min(200px,27vh);height:auto}
 .scan h2{font-size:clamp(28px,2.7vw,40px);margin-bottom:8px}
-.scan .link{margin-top:10px;font-weight:700}
+.scan .link{display:block;margin-top:10px;font-weight:700;line-height:44px;text-align:left}
+.scan .link+.link{margin-top:0}
 .sample{position:relative;display:flex;flex-direction:column;animation:appear .5s .25s backwards}
 .sample p:first-child{font-size:20px;font-weight:700}
 .sample .ask{padding:8px 0 0;font-size:clamp(24px,2.7vw,46px);font-weight:700;line-height:1.1;letter-spacing:-.01em}

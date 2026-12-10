@@ -1,0 +1,67 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import type { State } from "@/game/state";
+import { mirror } from "./mirror";
+import { CODE } from "./protocol";
+
+const ID_KEY = "fastoche.salle.id";
+
+export const store = {
+  get: (key: string) => {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
+  },
+  set: (key: string, value: string) => {
+    try {
+      localStorage.setItem(key, value);
+    } catch {}
+  },
+};
+
+/** This phone's id: the same for every game, so that a reload finds its place again. */
+export function phoneId() {
+  let id = store.get(ID_KEY);
+  if (!id || !/^[a-z0-9]{8,32}$/.test(id)) {
+    id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => (b % 36).toString(36)).join("");
+    store.set(ID_KEY, id);
+  }
+  return id;
+}
+
+const post = (code: string, body: object) =>
+  fetch(`/api/salle/${code}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  });
+
+/**
+ * « Écran »: opened from the big screen's QR code (/?ecran=CODE), the game on this phone shows
+ * there too. The phone plays as ever; every change goes to the big screen.
+ */
+export function useMirror(state: State) {
+  const [room, setRoom] = useState<{ code: string; id: string } | null>(null);
+  useEffect(() => {
+    const code = new URLSearchParams(location.search).get("ecran")?.toUpperCase();
+    if (!code || !CODE.test(code)) return;
+    const id = phoneId();
+    (async () => {
+      // Another phone may have the name already.
+      for (const name of ["Téléphone", "Téléphone 2", "Téléphone 3"]) {
+        const res = await post(code, { id, name }).catch(() => null);
+        if (res?.ok) return setRoom({ code, id });
+        if (res?.status !== 409) return;
+      }
+    })();
+  }, []);
+  const shown = room ? JSON.stringify(mirror(state)) : "";
+  useEffect(() => {
+    if (!room) return;
+    post(room.code, { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } }).catch(() => {});
+  }, [room, shown]);
+  return room !== null;
+}
