@@ -52,7 +52,7 @@ export const fr: Copy = {
   games: {
     quiz: { name: "Quiz", rule: "Une question, des réponses au choix." },
     picture: { name: "Images", rule: `Un drapeau, un pays, un visage, une bête${NBSP}: trouve ce que c'est.` },
-    common: { name: "Point commun", rule: `Des visages ou des drapeaux, sans leurs noms${NBSP}: trouve ce qu'ils ont en commun.` },
+    common: { name: "Point commun", rule: `Des visages ou des pays${NBSP}: trouve ce qu'ils ont en commun.` },
     seconds: { name: `7${NBSP}secondes`, rule: `Un thème s'affiche. Tu as 7${NBSP}secondes pour citer ce qu'il demande.` },
     potato: { name: "Patate chaude", rule: "Cite un truc du thème, passe le téléphone. S'il explose dans tes mains, tu bois." },
     figure: { name: "Juste chiffre", rule: "Chacun annonce un chiffre. Le plus loin boit." },
@@ -157,6 +157,8 @@ export const fr: Copy = {
   gamesSheet: {
     greyed: "Les jeux grisés demandent plus de joueurs.",
     nothing: (games) => `Rien à jouer avec ces choix${NBSP}: ${games}.`,
+    removeAll: "Tout enlever",
+    restoreAll: "Tout remettre",
   },
   categoriesSheet: {
     removeAll: "Tout enlever",
