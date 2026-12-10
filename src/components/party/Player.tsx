@@ -233,12 +233,20 @@ function Screen({
         C&apos;était <b>{view.choices[view.right]}</b>.
       </p>
       {mine.drink > 0 && (
-        <p className="drink big">
-          Tu bois {mine.drink}
-          <small>{mine.last ? (mine.right ? "le dernier à répondre" : "faux et le dernier, double") : "faux"}</small>
+        <p className="drink">
+          <b className="big">{mine.drink}</b>
+          <small>
+            {mine.drink > 1 ? "gorgées à boire" : "gorgée à boire"},{" "}
+            {mine.last ? (mine.right ? "le dernier à répondre" : "faux et le dernier, double") : "faux"}
+          </small>
         </p>
       )}
-      {view.given?.[id] && <p className="drink big">Et {view.given[id]} de la part de {view.names[view.giver!]}</p>}
+      {view.given?.[id] && (
+        <p className="drink">
+          <b className="big">{mine.drink > 0 ? `+${view.given[id]}` : view.given[id]}</b>
+          <small>de la part de {view.names[view.giver!]}</small>
+        </p>
+      )}
       {mine.first && view.given && <p className="lead">C&apos;est distribué.</p>}
       {giving && <Give view={view} id={id} send={send} />}
       {!giving && !mine.first && mine.drink === 0 && !view.given?.[id] && <p className="lead">Tu ne bois rien.</p>}
