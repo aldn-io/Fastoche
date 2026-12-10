@@ -53,12 +53,13 @@
 .visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);background:currentColor no-repeat;color:var(--cream);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
 .visual.faces>div{display:flex;gap:12px}
 .visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:14px;border:5px solid var(--cream);background:var(--cream)}
-.visual.faces .flags{align-items:center}
-.visual.faces .flags img{object-fit:fill}
-.visual.faces .flags img.bare{border:0;border-radius:0;background:none}
+/* Flags of all shapes, each centred in a cell of the same size: --cw by --ch, at the usual 3:2. */
+.visual.faces .flags{--cols:var(--n);--rows:1;--cw:min(calc((100cqw - (var(--cols) - 1) * 12px) / var(--cols)),calc((100cqh - (var(--rows) - 1) * 12px) / var(--rows) * var(--r)));--ch:calc(var(--cw) / var(--r));display:grid;grid-template-columns:repeat(var(--cols),var(--cw));grid-auto-rows:var(--ch);place-items:center}
+.visual.faces .flags img{height:auto;width:min(calc(var(--cw) - 10px),calc((var(--ch) - 10px) * var(--r)));object-fit:fill}
+.visual.faces .flags img.bare{width:min(var(--cw),var(--ch) * var(--r));border:0;border-radius:0;background:none}
 /* Four go two by two when the room is too narrow for a row: below 2 x their width over their height. */
 @container (aspect-ratio < 8/5){.visual.n4>div:not(.flags){display:grid;grid-template-columns:auto auto}.visual.n4>div:not(.flags) img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
-@container (aspect-ratio < 3/1){.visual.n4>.flags{display:grid;grid-template-columns:auto auto}.visual.n4>.flags img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
+@container (aspect-ratio < 3/1){.visual.n4>.flags{--cols:2;--rows:2}}
 .choices{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.4vh 1.2vw}
 /* Without a picture, the answers take the room. */
 .play .q+.choices{flex:1;grid-auto-rows:1fr}
