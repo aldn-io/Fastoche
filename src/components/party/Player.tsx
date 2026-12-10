@@ -1,11 +1,12 @@
 "use client";
 
 import { type FormEvent, useEffect, useState } from "react";
-import { LEVEL, type Level } from "@/game/rules";
+import { CREME, LEVEL, type Level } from "@/game/rules";
 import { levelName } from "@/party/match";
 import { phoneId, store } from "@/party/phone";
 import { NAME_LENGTH, type Says, type View } from "@/party/protocol";
 import { plural } from "@/lib/text";
+import { Source } from "../Source";
 import { LETTERS } from "./Host";
 import "./party.css";
 
@@ -231,8 +232,8 @@ function Screen({
   const title = mine.right ? "Bien joué" : mine.pick === null ? "Pas répondu" : "Raté";
   const answer = (
     <>
-      C&apos;était <b>{view.choices[view.right]}</b>
-      {mine.pick !== null && !mine.right && <>, pas {view.choices[mine.pick]}</>}.
+      C&apos;était {mine.right && "bien "}<b>{view.said[view.right]}</b>
+      {mine.pick !== null && !mine.right ? `, pas ${view.said[mine.pick]}.` : "."}
     </>
   );
   // Something to drink: the whole screen in the level's colour, the number large, as on the
@@ -250,8 +251,11 @@ function Screen({
           <p className="sub">
             {answer}
             {why.map((w) => (
-              <span key={String(w)}>{w}</span>
+              <span key={String(w)} className="reason">
+                {w}
+              </span>
             ))}
+            <Source question={view.credit} lang="fr" dry={LEVEL[level].ink} wet={LEVEL[level].ink} />
           </p>
           <p className="mid">
             <span className="big n">{total}</span>
@@ -265,7 +269,10 @@ function Screen({
   return (
     <div className="result" style={style}>
       <h1 className="big">{title}</h1>
-      <p className="lead">{answer}</p>
+      <p className="lead">
+        {answer}
+        <Source question={view.credit} lang="fr" dry={CREME} wet={CREME} />
+      </p>
       {mine.first && view.given && <p className="lead">C&apos;est distribué.</p>}
       {giving && <Give view={view} id={id} send={send} />}
       {!giving && !mine.first && <p className="lead">Tu ne bois rien.</p>}

@@ -218,6 +218,9 @@ export const choose = (
 
 const NUMBER = /^\d[\d\s.,h]*(%|ans|kilos)?$/;
 
+/** What a question says of where it comes from, shown under its answer. */
+export type Credited = Pick<Question, "study" | "source" | "image" | "images">;
+
 /** Whether everyone can have a guess at it: a figure from a study, or a year. */
 export const isFigure = ({ study, fr }: Question) =>
   [fr.answer, ...fr.wrong].every((a) => NUMBER.test(a)) &&
