@@ -11,12 +11,17 @@ import { Sheet } from "./Sheet";
 export function CategoriesDialog({
   ref,
   categories,
+  adult,
+  adultGames,
   shown,
   available,
   dispatch,
 }: {
   ref: RefObject<HTMLDialogElement | null>;
   categories: readonly Category[];
+  adult: boolean;
+  /** Whether a game switched on has adult cards: Images or Point commun, for now. */
+  adultGames: boolean;
   /** The ones the games switched on use: the questions', the albums of Images, or both. */
   shown: readonly Category[];
   /** Questions left with the levels and categories chosen; null until they are loaded. */
@@ -98,6 +103,25 @@ export function CategoriesDialog({
       {section(CATEGORIES, `Pour ${COPY.fr.games.quiz.name} et ${COPY.fr.games.first.name}, coupés dans Jeux.`)}
       <p className="lab album">Images</p>
       {section(ALBUMS, `Pour ${COPY.fr.games.picture.name}, coupé dans Jeux.`)}
+      {/* A switch, as in the phone's settings: it is not a subject like the others. */}
+      <button
+        type="button"
+        id="adult"
+        role="switch"
+        className="toggle"
+        disabled={!adultGames}
+        aria-checked={adult}
+        onClick={() => dispatch({ type: "adult", adult: !adult })}
+      >
+        <span>
+          <b>Questions +18</b>
+          <small>Un tour sur quatre. Pour l&apos;instant, des acteurs et actrices X dans Images et Point commun.</small>
+        </span>
+        <i aria-hidden />
+      </button>
+      {!adultGames && (
+        <p className="why">{`Pour ${COPY.fr.games.picture.name} et ${COPY.fr.games.common.name}, coupés dans Jeux.`}</p>
+      )}
       <p id="catCount" aria-live="polite">
         {available === null
           ? "Les questions arrivent…"

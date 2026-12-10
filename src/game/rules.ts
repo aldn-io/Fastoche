@@ -92,6 +92,8 @@ export interface Question {
   image?: Picture;
   /** Only in « Point commun »: the people to find what they share. */
   images?: readonly Picture[];
+  /** Only played when the adult rounds are switched on, and then one round in four. */
+  adult?: boolean;
   fr: Wording;
   /** As many wrong answers as in French, in the same order. Without it, the question stays in French. */
   en?: Wording;
@@ -252,15 +254,17 @@ export const isChoice = (turn: Turn): turn is Extract<Turn, { game: "quiz" | "pi
 /** The games the categories sort. */
 export const SORTED: readonly GameId[] = ["quiz", "picture", "first"];
 
-/** What each game switched on is played with, if there are players enough. */
+/** What each game switched on is played with, if there are players enough. The adult cards only when asked. */
 export const decks = (
   games: readonly GameId[],
-  questions: readonly Question[],
+  all: readonly Question[],
   themes: readonly Theme[],
   levels: readonly Level[],
   categories: readonly Category[],
   players = MAX_PLAYERS,
+  adult = false,
 ): Deck[] => {
+  const questions = adult ? all : all.filter((q) => !q.adult);
   const pictures = questions.filter((q) => q.image);
   const groups = questions.filter((q) => q.images);
   const plain = questions.filter((q) => !q.image && !q.images);
@@ -350,8 +354,28 @@ function* toTurns(deck: Deck, seen: ReadonlySet<Card>, used: ReadonlySet<Card>, 
   else for (const card of pile(deck.cards, seen, used, given)) yield { game: deck.game, card };
 }
 
-/** A game's rounds: as many of each game, spread evenly over the categories and levels, no card twice. */
+/** How many rounds in all for one adult, when they are switched on. */
+export const ADULT_EVERY = 4;
+export const isAdult = (card: Card) => "adult" in card && card.adult === true;
+
+/**
+ * A game's rounds: as many of each game, spread evenly over the categories and levels, no card twice.
+ * With adult cards, one round in four is one of them, as long as there are some left.
+ */
 export function deal(
+  from: readonly Deck[],
+  count: number,
+  seen: ReadonlySet<Card> = new Set(),
+): Turn[] {
+  const part = (adult: boolean) =>
+    from.map((d) => ({ ...d, cards: (d.cards as readonly Card[]).filter((c) => isAdult(c) === adult) }) as Deck);
+  const grown = part(true);
+  if (!countCards(grown)) return dealSome(from, count, seen);
+  const adult = dealSome(grown, Math.floor(count / ADULT_EVERY), seen);
+  return shuffle([...adult, ...dealSome(part(false), count - adult.length, seen)]);
+}
+
+function dealSome(
   from: readonly Deck[],
   count: number,
   seen: ReadonlySet<Card> = new Set(),

@@ -12,6 +12,8 @@ export interface Person {
   family: string;
   woman?: true;
   sex?: "other";
+  /** Known for adult films: only in the adult rounds, the wrong names too. */
+  adult?: true;
   born?: number;
   /** What their description on Wikidata says they are, what they are known for first. */
   traits: readonly string[];
@@ -76,6 +78,7 @@ export function whoIs({ people }: People): Question[] {
         level: p.level,
         category: "Personnalités",
         image: photo(p),
+        ...(p.adult ? { adult: true } : {}),
         fr: { text: "Qui est-ce ?", answer: p.name, wrong: wrong.map((o) => o.name) as [string, ...string[]] },
         en: { text: "Who is this?", answer: english(p), wrong: wrong.map(english) as [string, ...string[]] },
       },

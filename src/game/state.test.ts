@@ -1,6 +1,8 @@
 import { expect, test } from "vitest";
 import { loadQuestions } from "./questions";
 import {
+  isAdult,
+  MAX_PLAYERS,
   CATEGORIES,
   EVERY,
   type Category,
@@ -45,7 +47,7 @@ test("the two modes' scales", () => {
 
 test("a game has as many questions from each level, unseen ones first", () => {
   // As in a game, the quiz deals no pictures: those are the Images'.
-  const plain = QUESTIONS.filter((q) => !q.image);
+  const plain = QUESTIONS.filter((q) => !q.image && !q.images);
   const first = deal(quiz(plain), 30).map((t) => t.card);
   for (const level of LEVELS) expect(first.filter((q) => q.level === level)).toHaveLength(6);
   const second = deal(quiz(plain), 30, new Set(first)).map((t) => t.card);
@@ -139,7 +141,7 @@ test("every game alone is enough for the longest game, and mixes can use all the
   const themed = all("seconds", "potato", "bid");
   expect(countCards(themed)).toBe(THEMES.length);
   expect(deal(themed, 1000)).toHaveLength(THEMES.length);
-  expect(deal(all("quiz", "picture", "common", "figure"), 50_000)).toHaveLength(QUESTIONS.length);
+  expect(deal(all("quiz", "picture", "common", "figure"), 50_000)).toHaveLength(QUESTIONS.filter((q) => !q.adult).length);
 });
 
 test("a game always stays on", () => {
@@ -283,4 +285,15 @@ test("a race needs three players", () => {
   const first = (n: number) => decks(["first"], QUESTIONS, THEMES, LEVELS, EVERY, n)[0].cards.length;
   expect(first(2)).toBe(0);
   expect(first(3)).toBeGreaterThan(0);
+});
+
+test("adult cards are never dealt unless asked, and then one round in four", () => {
+  expect(QUESTIONS.some(isAdult)).toBe(true);
+  const plain = deal(decks(["picture", "common"], QUESTIONS, THEMES, LEVELS, EVERY), 50);
+  expect(plain.filter((t) => isAdult(t.card))).toHaveLength(0);
+  const asked = deal(decks(["picture", "common"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 40);
+  expect(asked).toHaveLength(40);
+  expect(asked.filter((t) => isAdult(t.card))).toHaveLength(10);
+  // Without adult cards in the games chosen, nothing changes.
+  expect(deal(decks(["quiz"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 20)).toHaveLength(20);
 });

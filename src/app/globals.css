@@ -79,6 +79,17 @@ dialog.closing::backdrop{animation:vanish .15s forwards}
 .games button.off{cursor:default}
 .cats.off button{cursor:default}
 .why{margin-top:8px;font-size:12px;color:#5C6480}
+/* Comme dans les réglages du téléphone : toute la largeur, l'interrupteur à droite. */
+.toggle{display:flex;width:100%;align-items:center;gap:16px;margin-top:28px;padding:14px 16px;border-radius:18px;background:rgba(14,31,71,.06);color:var(--nuit);text-align:left}
+.toggle>span{flex:1;min-width:0}
+.toggle b{display:block;font-size:19px}
+.toggle small{display:block;margin-top:3px;font-size:12px;color:#5C6480;line-height:1.35}
+.toggle i{position:relative;flex:none;width:51px;height:31px;border-radius:16px;background:rgba(14,31,71,.18);transition:background .2s}
+.toggle i::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.25);transition:transform .2s}
+.toggle[aria-checked="true"] i{background:var(--nuit)}
+.toggle[aria-checked="true"] i::after{transform:translateX(20px)}
+.toggle:disabled{opacity:.35;cursor:default}
+@media (prefers-reduced-motion:reduce){.toggle i,.toggle i::after{transition:none}}
 .cats button{height:46px;padding:0 16px;border:2px solid var(--nuit);border-radius:23px;font-weight:700;transition:background .15s,color .15s}
 .cats button[aria-pressed="true"]{background:var(--pastis)}
 .cats button[aria-pressed="false"]{border-color:#A9AEBB;color:#5C6480;text-decoration:line-through}

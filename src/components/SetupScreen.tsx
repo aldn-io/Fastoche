@@ -37,6 +37,7 @@ export function SetupScreen({
   levels,
   count,
   categories,
+  adult,
   available,
   loading,
   focus,
@@ -51,6 +52,7 @@ export function SetupScreen({
   levels: readonly Level[];
   count: number;
   categories: readonly Category[];
+  adult: boolean;
   /** Rounds there can be with the choices made. */
   available: number;
   /** The questions are still on their way. */
@@ -211,7 +213,7 @@ export function SetupScreen({
                     : COPY.fr.games[games[0]].name.toLowerCase()}
                 </span>
               </button>
-              {sorted.length > 0 && (
+              {(sorted.length > 0 || games.includes("common")) && (
                 <button
                   className="open"
                   id="openCats"
@@ -220,7 +222,10 @@ export function SetupScreen({
                   onClick={() => openSheet(categoriesDialog.current!)}
                 >
                   Catégories
-                  <span>{all ? "toutes" : `${on} sur ${shown.length}`}</span>
+                  <span>
+                    {!shown.length ? "aucune" : all ? "toutes" : `${on} sur ${shown.length}`}
+                    {adult && ", +18"}
+                  </span>
                 </button>
               )}
             </div>
@@ -247,6 +252,8 @@ export function SetupScreen({
       <CategoriesDialog
         ref={categoriesDialog}
         categories={categories}
+        adult={adult}
+        adultGames={games.some((g) => g === "picture" || g === "common")}
         shown={shown}
         available={loading ? null : countCards(sorted)}
         dispatch={dispatch}

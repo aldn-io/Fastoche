@@ -42,3 +42,15 @@ test("« Point commun »: the answer is what all of them are, the wrong ones wha
       for (const k of of(wrong)) expect(shown.some((p) => [...p.traits, ...p.also].includes(k)), wrong).toBe(false);
   }
 });
+
+test("adult performers stay out of the plain rounds, as answers and as wrong ones", () => {
+  const adult = new Set(ALL.people.filter((p) => p.adult).map((p) => p.name));
+  expect(adult.size).toBeGreaterThan(50);
+  for (const q of [...whoIs(ALL), ...inCommon(ALL)]) {
+    if (q.adult) continue;
+    for (const name of [q.fr.answer, ...q.fr.wrong]) expect(adult.has(name), name).toBe(false);
+    for (const name of [q.fr.answer, ...q.fr.wrong]) expect(ALL.traits.porn.fr).not.toContain(name);
+  }
+  for (const q of whoIs(ALL).filter((q) => q.adult))
+    for (const name of [q.fr.answer, ...q.fr.wrong]) expect(adult.has(name), name).toBe(true);
+});
