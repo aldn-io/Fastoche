@@ -24,9 +24,27 @@ interface Member {
 const GROUPS = 8;
 
 /**
- * A few that share a trait, the answer, and three traits none of them has, of the same family
- * first (footballers against other sportsmen, Africa against other continents).
+ * Three traits that not all of the group have, each of its own family and none of the answer's: offered
+ * writers, footballers and cyclists, the odd one out is the answer. Families run short only for a
+ * few traits: then the answer's, then any.
  */
+function decoys(keys: readonly string[], traits: Readonly<Record<string, Trait>>, family: string) {
+  const out: string[] = [];
+  const families = new Set([family]);
+  const take = (fits: (k: string) => boolean) => {
+    for (const k of keys)
+      if (out.length < 3 && !out.includes(k) && fits(k)) {
+        out.push(k);
+        families.add(traits[k].family);
+      }
+  };
+  take((k) => !families.has(traits[k].family));
+  take((k) => traits[k].family === family || !out.some((o) => traits[o].family === traits[k].family));
+  take(() => true);
+  return out;
+}
+
+/** A few that share a trait, the answer, and three traits not all of them have (decoys). */
 export function groups<M extends Member>(
   members: readonly M[],
   traits: Readonly<Record<string, Trait>>,
@@ -59,11 +77,14 @@ export function groups<M extends Member>(
         const id = group.map((m) => m.picture.src).sort().join();
         if (seen.has(id)) continue;
         seen.add(id);
-        const held = new Set(group.flatMap((m) => [...m.traits, ...m.also]));
-        const kin = (k: string) => Number(traits[k].family === trait.family);
-        const wrong = shuffle(keys.filter((k) => !held.has(k) && !traits[k].adult))
-          .sort((a, b) => kin(b) - kin(a))
-          .slice(0, 3);
+        // A wrong answer only has to miss one of them: three writers and a singer are not writers.
+        // Someone it is true of in a way (also) does not count as missing it.
+        const everyone = (k: string) => group.every((m) => m.traits.includes(k) || m.also.includes(k));
+        const wrong = decoys(
+          shuffle(keys.filter((k) => k !== key && !everyone(k) && !traits[k].adult)),
+          traits,
+          trait.family,
+        );
         if (wrong.length < 3) continue;
         const women = group.every((m) => m.woman);
         const fr = (k: string) => traits[k].fr[women ? 1 : 0];
