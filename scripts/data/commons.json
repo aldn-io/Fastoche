@@ -1,0 +1,5 @@
+{
+  "notAlive": "skelet|squelet|fossil|skull|crâne|cr[aâ]ne|holotype|specimen|spécimen|museum|muséum|mount|taxiderm|naturalis|illustration|drawing|dessin|plate|planche|painting|lithograph|engraving|gravure|reconstruction|restoration|model|replica|statue|display|exhibit|journal\\.p|cast\\b",
+  "unknownAuthor": "^(unknown|see |inconnu|anonym)|https?:|www\\.|@",
+  "publicDomain": "public-domain"
+}

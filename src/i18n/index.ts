@@ -33,7 +33,10 @@ export interface Copy {
   /** Category names, in lower case, as they read inside a sentence. */
   categories: Record<Category, string>;
   modes: Record<ModeId, { name: string; lead: string }>;
+  /** Licences the data names by a key, as each language writes them. */
   licences: Record<string, string>;
+  /** Between two credits. */
+  semicolon: string;
   progress: (n: number, total: number) => string;
   round: (n: number, total: number) => string;
   games: Record<GameId, { name: string; rule: string }>;

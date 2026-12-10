@@ -1,19 +1,23 @@
 /**
- * Builds the people that « Images » and « Point commun » show: a photo, a name, what they do.
+ * Builds the people that the picture and in-common games show: a photo, a name, what they do.
  *   node scripts/people.mjs
  * Who: people with a photo on Wikidata and an article on French Wikipedia, ranked by how much that
  * article was read when it was among the most read of a month, since 2020; the most read are the
  * easiest. Photos are shown
  * straight from Wikimedia Commons, with their author and licence. Writes
  * src/game/questions/people.json: what each trait is called, then one person a line, the best known
- * first. The game makes the questions out of them (src/game/people.ts). What it fetches is kept in node_modules/.cache/people/, so a second run is fast:
- * delete that folder to start afresh.
+ * first. The game makes the questions out of them (src/game/people.ts). What it fetches is kept in
+ * node_modules/.cache/people/, so a second run is fast: delete that folder to start afresh. The
+ * words, and the French Wikipedia titles chosen by hand, are in data/people.json.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url).pathname;
 const cache = root + "node_modules/.cache/people/";
 mkdirSync(cache, { recursive: true });
+const read = (path) => JSON.parse(readFileSync(root + path, "utf8"));
+const WORDS = read("scripts/data/people.json");
+const COMMONS = read("scripts/data/commons.json");
 const HEADERS = { "User-Agent": "FastocheBuilder/1.0 (https://github.com/aldn-io/Fastoche)" };
 
 /** How many to keep: the most read. */
@@ -118,142 +122,102 @@ const PHOTOGRAPHED = 1830;
  * Left out by hand, by the title of their French article: the founders of religions, whose pictures
  * are only depictions, and Muhammad's would offend. Popes and other clerics stay, once photographed.
  */
-const NEVER = ["Jésus de Nazareth", "Mahomet", "Siddhartha Gautama", "Moïse", "Marie (mère de Jésus)"];
+const NEVER = WORDS.never;
 
 /**
- * What « Point commun » asks: an occupation on Wikidata, or one under it, in its family; then what a
- * group of them is called, men or mixed and women only, in French and English.
+ * What the in-common game asks: an occupation on Wikidata, or one under it, in its family. What a
+ * group of them is called, men or mixed and women only, is in data/people.json.
  */
 const TRAITS = {
-  football: ["sport", ["Q937857"], "des footballeurs", "des footballeuses", "footballers"],
-  tennis: ["sport", ["Q10833314"], "des joueurs de tennis", "des joueuses de tennis", "tennis players"],
-  basket: ["sport", ["Q3665646"], "des basketteurs", "des basketteuses", "basketball players"],
-  rugby: ["sport", ["Q14089670"], "des joueurs de rugby", "des joueuses de rugby", "rugby players"],
-  cycling: ["sport", ["Q2309784"], "des cyclistes", "des cyclistes", "cyclists"],
-  racing: ["sport", ["Q10841764", "Q378622", "Q3014296"], "des pilotes de course", "des pilotes de course", "racing drivers"],
-  boxing: ["sport", ["Q11338576"], "des boxeurs", "des boxeuses", "boxers"],
-  swimming: ["sport", ["Q10843402"], "des nageurs", "des nageuses", "swimmers"],
-  athletics: ["sport", ["Q11513337"], "des champions d'athlétisme", "des championnes d'athlétisme", "track and field athletes"],
-  judo: ["sport", ["Q6665249"], "des judokas", "des judokas", "judokas"],
-  handball: ["sport", ["Q12840545"], "des handballeurs", "des handballeuses", "handball players"],
-  golf: ["sport", ["Q11303721"], "des golfeurs", "des golfeuses", "golfers"],
-  skiing: ["sport", ["Q4144610"], "des skieurs", "des skieuses", "alpine skiers"],
-  hockey: ["sport", ["Q11774891"], "des joueurs de hockey", "des joueuses de hockey", "ice hockey players"],
-  mma: ["sport", ["Q11607585"], "des combattants de MMA", "des combattantes de MMA", "MMA fighters"],
-  wrestling: ["sport", ["Q13474373"], "des catcheurs", "des catcheuses", "pro wrestlers"],
-  chess: ["sport", ["Q10873124"], "des joueurs d'échecs", "des joueuses d'échecs", "chess players"],
-  singer: ["music", ["Q177220"], "des chanteurs", "des chanteuses", "singers"],
-  rapper: ["music", ["Q2252262"], "des rappeurs", "des rappeuses", "rappers"],
-  dj: ["music", ["Q130857"], "des DJ", "des DJ", "DJs"],
-  pianist: ["music", ["Q486748"], "des pianistes", "des pianistes", "pianists"],
-  composer: ["music", ["Q36834"], "des compositeurs", "des compositrices", "composers"],
-  guitarist: ["music", ["Q855091"], "des guitaristes", "des guitaristes", "guitarists"],
-  conductor: ["music", ["Q158852"], "des chefs d'orchestre", "des cheffes d'orchestre", "conductors"],
-  actor: ["screen", ["Q33999"], "des acteurs", "des actrices", "actors"],
-  director: ["screen", ["Q2526255"], "des réalisateurs", "des réalisatrices", "film directors"],
-  comedian: ["screen", ["Q245068"], "des humoristes", "des humoristes", "comedians"],
-  host: ["screen", ["Q947873"], "des animateurs télé", "des animatrices télé", "TV presenters"],
-  model: ["screen", ["Q4610556"], "des mannequins", "des mannequins", "models"],
-  youtuber: ["online", ["Q17125263"], "des youtubeurs", "des youtubeuses", "YouTubers"],
-  streamer: ["online", ["Q57414145"], "des streamers", "des streameuses", "streamers"],
-  politician: ["power", ["Q82955"], "des hommes politiques", "des femmes politiques", "politicians"],
-  soldier: ["power", ["Q47064"], "des militaires", "des militaires", "soldiers"],
-  astronaut: ["science", ["Q11631"], "des astronautes", "des astronautes", "astronauts"],
-  physicist: ["science", ["Q169470"], "des physiciens", "des physiciennes", "physicists"],
-  mathematician: ["science", ["Q170790"], "des mathématiciens", "des mathématiciennes", "mathematicians"],
-  chemist: ["science", ["Q593644"], "des chimistes", "des chimistes", "chemists"],
-  physician: ["science", ["Q39631"], "des médecins", "des médecins", "doctors"],
-  philosopher: ["science", ["Q4964182"], "des philosophes", "des philosophes", "philosophers"],
-  economist: ["science", ["Q188094"], "des économistes", "des économistes", "economists"],
-  inventor: ["science", ["Q205375"], "des inventeurs", "des inventrices", "inventors"],
-  writer: ["letters", ["Q36180"], "des écrivains", "des écrivaines", "writers"],
-  poet: ["letters", ["Q49757"], "des poètes", "des poétesses", "poets"],
-  journalist: ["letters", ["Q1930187"], "des journalistes", "des journalistes", "journalists"],
-  cartoonist: ["letters", ["Q1114448", "Q715301"], "des dessinateurs de BD", "des dessinatrices de BD", "cartoonists"],
-  painter: ["art", ["Q1028181"], "des peintres", "des peintres", "painters"],
-  sculptor: ["art", ["Q1281618"], "des sculpteurs", "des sculptrices", "sculptors"],
-  photographer: ["art", ["Q33231"], "des photographes", "des photographes", "photographers"],
-  architect: ["art", ["Q42973"], "des architectes", "des architectes", "architects"],
-  fashion: ["art", ["Q3501317"], "des créateurs de mode", "des créatrices de mode", "fashion designers"],
-  cook: ["art", ["Q3499072"], "des chefs cuisiniers", "des cheffes cuisinières", "chefs"],
-  business: ["business", ["Q43845"], "des hommes d'affaires", "des femmes d'affaires", "businesspeople"],
-  musician: ["music", ["Q639669"], "des musiciens", "des musiciennes", "musicians"],
-  dancer: ["art", ["Q5716684"], "des danseurs", "des danseuses", "dancers"],
-  skater: ["sport", ["Q13219587"], "des patineurs", "des patineuses", "figure skaters"],
-  gymnast: ["sport", ["Q16947675"], "des gymnastes", "des gymnastes", "gymnasts"],
-  pingpong: ["sport", ["Q13382519"], "des pongistes", "des pongistes", "table tennis players"],
-  sailor: ["sport", ["Q476246"], "des navigateurs", "des navigatrices", "sailors"],
-  referee: ["sport", ["Q202648"], "des arbitres", "des arbitres", "referees"],
-  aviator: ["science", ["Q2095549"], "des aviateurs", "des aviatrices", "aviators"],
-  scientist: ["science", ["Q901"], "des scientifiques", "des scientifiques", "scientists"],
-  engineer: ["science", ["Q81096"], "des ingénieurs", "des ingénieures", "engineers"],
-  historian: ["letters", ["Q201788"], "des historiens", "des historiennes", "historians"],
-  lawyer: ["power", ["Q40348", "Q16533"], "des avocats", "des avocates", "lawyers"],
-  diplomat: ["power", ["Q193391"], "des diplomates", "des diplomates", "diplomats"],
-  aristocrat: ["power", ["Q2478141"], "des aristocrates", "des aristocrates", "aristocrats"],
-  spouse: ["power", [], "des conjoints de chefs d'État", "des premières dames", "spouses of heads of state"],
-  miss: ["online", ["Q18581305"], "des Miss", "des Miss", "beauty queens"],
-  celebrity: ["online", ["Q512314"], "des personnalités médiatiques", "des personnalités médiatiques", "media personalities"],
-  nfl: ["sport", ["Q19204627"], "des joueurs de football américain", "des joueuses de football américain", "American football players"],
-  fencing: ["sport", ["Q13381863"], "des escrimeurs", "des escrimeuses", "fencers"],
-  volley: ["sport", ["Q15117302"], "des volleyeurs", "des volleyeuses", "volleyball players"],
-  kin: ["online", [], "des proches de célébrités", "des proches de célébrités", "relatives of famous people"],
-  porn: ["adult", NEVER_JOBS, "des acteurs X", "des actrices X", "adult film actors"],
-  criminal: ["crime", ["Q484188", "Q2159907"], "des criminels", "des criminelles", "criminals"],
-  coach: ["sport", ["Q41583", "Q628099"], "des entraîneurs", "des entraîneuses", "coaches"],
-  royal: ["power", [], "des membres de familles royales", "des membres de familles royales", "royals"],
-  religious: ["faith", ["Q250867"], "des religieux", "des religieuses", "religious figures"],
-  explorer: ["science", ["Q11900058"], "des explorateurs", "des exploratrices", "explorers"],
-  activist: ["power", ["Q15253558"], "des militants", "des militantes", "activists"],
-  reality: ["online", ["Q27658988"], "des candidats de téléréalité", "des candidates de téléréalité", "reality TV stars"],
-  influencer: ["online", ["Q2906862", "Q94791573", "Q2045208"], "des influenceurs", "des influenceuses", "influencers"],
+  football: ["sport", ["Q937857"]],
+  tennis: ["sport", ["Q10833314"]],
+  basket: ["sport", ["Q3665646"]],
+  rugby: ["sport", ["Q14089670"]],
+  cycling: ["sport", ["Q2309784"]],
+  racing: ["sport", ["Q10841764", "Q378622", "Q3014296"]],
+  boxing: ["sport", ["Q11338576"]],
+  swimming: ["sport", ["Q10843402"]],
+  athletics: ["sport", ["Q11513337"]],
+  judo: ["sport", ["Q6665249"]],
+  handball: ["sport", ["Q12840545"]],
+  golf: ["sport", ["Q11303721"]],
+  skiing: ["sport", ["Q4144610"]],
+  hockey: ["sport", ["Q11774891"]],
+  mma: ["sport", ["Q11607585"]],
+  wrestling: ["sport", ["Q13474373"]],
+  chess: ["sport", ["Q10873124"]],
+  singer: ["music", ["Q177220"]],
+  rapper: ["music", ["Q2252262"]],
+  dj: ["music", ["Q130857"]],
+  pianist: ["music", ["Q486748"]],
+  composer: ["music", ["Q36834"]],
+  guitarist: ["music", ["Q855091"]],
+  conductor: ["music", ["Q158852"]],
+  actor: ["screen", ["Q33999"]],
+  director: ["screen", ["Q2526255"]],
+  comedian: ["screen", ["Q245068"]],
+  host: ["screen", ["Q947873"]],
+  model: ["screen", ["Q4610556"]],
+  youtuber: ["online", ["Q17125263"]],
+  streamer: ["online", ["Q57414145"]],
+  politician: ["power", ["Q82955"]],
+  soldier: ["power", ["Q47064"]],
+  astronaut: ["science", ["Q11631"]],
+  physicist: ["science", ["Q169470"]],
+  mathematician: ["science", ["Q170790"]],
+  chemist: ["science", ["Q593644"]],
+  physician: ["science", ["Q39631"]],
+  philosopher: ["science", ["Q4964182"]],
+  economist: ["science", ["Q188094"]],
+  inventor: ["science", ["Q205375"]],
+  writer: ["letters", ["Q36180"]],
+  poet: ["letters", ["Q49757"]],
+  journalist: ["letters", ["Q1930187"]],
+  cartoonist: ["letters", ["Q1114448", "Q715301"]],
+  painter: ["art", ["Q1028181"]],
+  sculptor: ["art", ["Q1281618"]],
+  photographer: ["art", ["Q33231"]],
+  architect: ["art", ["Q42973"]],
+  fashion: ["art", ["Q3501317"]],
+  cook: ["art", ["Q3499072"]],
+  business: ["business", ["Q43845"]],
+  musician: ["music", ["Q639669"]],
+  dancer: ["art", ["Q5716684"]],
+  skater: ["sport", ["Q13219587"]],
+  gymnast: ["sport", ["Q16947675"]],
+  pingpong: ["sport", ["Q13382519"]],
+  sailor: ["sport", ["Q476246"]],
+  referee: ["sport", ["Q202648"]],
+  aviator: ["science", ["Q2095549"]],
+  scientist: ["science", ["Q901"]],
+  engineer: ["science", ["Q81096"]],
+  historian: ["letters", ["Q201788"]],
+  lawyer: ["power", ["Q40348", "Q16533"]],
+  diplomat: ["power", ["Q193391"]],
+  aristocrat: ["power", ["Q2478141"]],
+  spouse: ["power", []],
+  miss: ["online", ["Q18581305"]],
+  celebrity: ["online", ["Q512314"]],
+  nfl: ["sport", ["Q19204627"]],
+  fencing: ["sport", ["Q13381863"]],
+  volley: ["sport", ["Q15117302"]],
+  kin: ["online", []],
+  porn: ["adult", NEVER_JOBS],
+  criminal: ["crime", ["Q484188", "Q2159907"]],
+  coach: ["sport", ["Q41583", "Q628099"]],
+  royal: ["power", []],
+  religious: ["faith", ["Q250867"]],
+  explorer: ["science", ["Q11900058"]],
+  activist: ["power", ["Q15253558"]],
+  reality: ["online", ["Q27658988"]],
+  influencer: ["online", ["Q2906862", "Q94791573", "Q2045208"]],
 };
-
 /**
- * How the short description on Wikidata says it: « acteur américain », « footballeur portugais ».
- * That is what someone is known for; the occupations on Wikidata list all they ever did (Tom Cruise
- * is a musician there).
+ * How the short French description on Wikidata says it, as patterns in data/people.json. That is what
+ * someone is known for; the occupations on Wikidata list all they ever did (Tom Cruise is a
+ * musician there).
  */
-const SAID = {
-  nfl: /football américain|quarterback/, fencing: /escrime/, volley: /volley/,
-  football: /soccer|footballeu|\bfootball\b(?! américain)/, tennis: /tennis(?! de table)/, basket: /basket/, rugby: /rugby/,
-  cycling: /cycliste/, racing: /formule 1|pilote (automobile|de (vitesse|moto|rallye|course))|pilote moto|motocycliste/, boxing: /boxeu/, swimming: /nageu/,
-  athletics: /athlète|trail|coureu(r|se) à pied|sprinte|perchiste|sauteu(r|se) en|lanceu(r|se) de|décathlon|heptathl|marathon|coureu(r|se) de (demi-)?fond|de haies/,
-  judo: /judoka/, handball: /handball/, golf: /golfeu/, skiing: /skieu/, hockey: /hockey/,
-  mma: /arts? martiaux mixtes|\bMMA\b/, skater: /patineu|danseu(r|se) sur glace/, gymnast: /gymnaste/,
-  pingpong: /pongiste|tennis de table/, sailor: /skipper|régatier|navigatrice|navigateur(?! et explorat)/, referee: /arbitre/, wrestling: /catcheu/, chess: /joueu(r|se) d'échecs|échéphile|grand maître/,
-  singer: /chanteu|chansonni|artiste de variétés|cantatrice|ténor|soprano|baryton/,
-  musician: /musicien|violoncelliste|violoniste|batteu|bassiste|saxophoniste|trompettiste|producteur de musique|claviériste/,
-  dancer: /danseu(r|se)(?! sur glace)|chorégraphe|ballerine/, rapper: /rappeu/, dj: /\bDJ\b|disc[- ]jockey/, pianist: /pianiste/,
-  composer: /compositeu|compositrice/, guitarist: /guitariste/, conductor: /chef(fe)? d'orchestre/,
-  actor: /acteur|actrice|comédien|personnalité (\S+ )?du (milieu du )?cinéma/, director: /réalisat(eur|rice)|cinéaste/, comedian: /humoriste/,
-  host: /animat(eur|rice)|présentat(eur|rice)/, model: /mannequin/, youtuber: /youtubeu|vidéaste|créat(eur|rice) de contenu/, streamer: /streame/,
-  politician: /(homme|femme|personnalité|leader|dirigeant(e)?) politique|politicien|dictat|dirigeant suprême|président(e)? (des|du|de la|de l')|ministre|secrétaire d'[ÉE]tat|député|sénat|(homme|femme|chef) d'[ÉE]tat|chancelier|chef du gouvernement/,
-  royal: /(?<!\p{L})(roi|reine|empereur|impératrice|monarque|souverain|souveraine|pharaon|tsar|tsarine|sultan|chah|shah|émir|prince|princesse|infante?|archiduc|archiduchesse)(?!\p{L})|famille (royale?|impériale|princière)|héritier du trône/,
-  aristocrat: /aristocrate|(?<!\p{L})noble(?!\p{L})|noblesse|favorite|courtisane|(?<!\p{L})(duc|duchesse|comte|comtesse|marquis|marquise|baron|baronne)(?!\p{L})/,
-  spouse: /premi(ère|er) dame|deuxième dame|premier gentleman|épouse d(u|e l')(président|chef)|épouse d'Emmanuel Macron/,
-  miss: /\bmiss\b|concours de beauté/,
-  celebrity: /personnalité (médiatique|mondaine|publique|de la télévision)|mondaine|socialite|people\b/,
-  porn: /pornograph|(acteur|actrice|réalisat(eur|rice)|star|vedette) (de films? )?(X|porno)(?!\p{L})|films? (pour adultes|X)(?!\p{L})/,
-  criminal: /criminel|faussaire|brigand|condamnée? |escroqu|tueu(r|se) en série|trafiquant|gangster|mafieu|braqueu|terroriste|meurtri|assassin|escroc/,
-  coach: /entraîneu/,
-  religious: /\bpape\b|carmélite|religieu|(?<![\p{L}-])sainte?(?![\p{L}-])|prélat|ecclésiastique|gourou|mystique|pasteur|prêtre|évêque|cardinal|imam|rabbin|moine|religieuse|théologien|dalaï-lama|\bsainte? (catholique|chrétien|patron)/,
-  explorer: /explorat|aventuri/, aviator: /aviat(eur|rice)|pilote (d'avion|de chasse|d'essai)/,
-  scientist: /scientifique|biolog|généticien|astronome|astrophysicien|biochimiste|climatolog|sociolog|anthropolog|psychanalyste|psycholog|linguiste|géographe|ethnolog|criminolog|politolog|naturaliste|botaniste|zoolog|géolog/,
-  engineer: /ingénieu/, historian: /historien/, lawyer: /avocat|juriste|magistrat|\bjuge\b/, diplomat: /diplomate|ambassad/,
-  activist: /militant|syndicaliste|activiste|résistant|révolutionnaire/,
-  reality: /téléréalité|télé-réalité/,
-  influencer: /influenceu|médias sociaux|réseaux sociaux|instagrameu|tiktokeu/,
-  soldier: /militaire|homme de guerre|tireur d'élite|(?<!(directeur|secrétaire|procureur|consul|gouverneur|président-directeur) )\bgénéral\b|officier|soldat|maréchal|amiral/, astronaut: /astronaute|cosmonaute|spationaute/,
-  physicist: /physicien/, mathematician: /mathématicien/, chemist: /chimiste/, physician: /médecin|neurolog|infectiolog|endocrinolog|psychiatre|chirurgien|cardiolog|virolog|cancérolog|pédiatre/,
-  philosopher: /philosophe/, economist: /économiste/, inventor: /invent(eur|rice)/,
-  writer: /écrivain|romanci|(homme|femme) de lettres|diariste|(?<!-)aut(eur|rice)(?!-compositeur| de bande)|dramaturge|essayiste/,
-  poet: /poète|poétesse/, journalist: /journaliste|éditorialiste|chroniqueu|reporter/, cartoonist: /dessinat|bande dessinée|bédéiste|mangaka/,
-  painter: /peintre/, sculptor: /sculpt/, photographer: /photographe/, architect: /architecte/,
-  fashion: /couturi|styliste|créat(eur|rice)( \S+)? de mode/, cook: /cuisini|chef(fe)? étoilé/,
-  business: /(homme|femme) d'affaires?|monde des affaires|dirigeante? d'entreprises?|financi(er|ère)|banqui|co-?fondat|entrepreneu|chef d'entreprise|milliardaire|\bPDG\b|industriel|trader|oligarque|homme de presse/,
-  kin: /(?<!\p{L})(première |deuxième |seconde |ex-)?(fils|fille|mère|père|femme|épouse|veuve|mari|frère|sœur|petite?-fille|petit-fils|nièce|neveu|enfant)( aînée?| cadette?)? d(e |')(?![ÉE]tat|lettres|ménage|science|théâtre|loi|guerre|affaires|chambre|compagnie)/,
-};
+const SAID = Object.fromEntries(Object.entries(WORDS.said).map(([k, source]) => [k, new RegExp(source)]));
 
 const roots = Object.values(FAMILIES).flat().concat(NEVER_JOBS);
 const families = await kept("jobs.json", async () => {
@@ -273,21 +237,14 @@ const under = await kept("traits.json", async () => {
   for (const r of rows) (map[id(r.occ.value)] ??= []).push(id(r.root.value));
   return map;
 });
-/** The traits of « Point commun » someone has, by their occupations. */
+/** The in-common traits someone has, by their occupations. */
 const traitsOf = ({ jobs }) => {
   const roots = new Set(jobs.flatMap((j) => under[j] ?? []));
   return Object.keys(TRAITS).filter((k) => TRAITS[k][1].some((r) => roots.has(r)));
 };
 
 /** Known for what Wikidata does not say as their occupation. */
-const FAMILY_OF = Object.fromEntries(
-  [
-    "Xavier Dupont de Ligonnès", "Marc Dutroux", "Michel Fourniret", "Nordahl Lelandais", "Guy Georges",
-    "Mohammed Merah", "Jacques Mesrine", "Albert Spaggiari", "Rédoine Faïd", "Dominique Pelicot",
-    "Joël Le Scouarnec", "Émile Louis", "Francis Heaulme", "Patrice Alègre", "Thierry Paulin", "Jonathann Daval",
-    "Cédric Jubillar", "Jean-Claude Romand",
-  ].map((t) => [t, "crime"]),
-);
+const FAMILY_OF = Object.fromEntries(WORDS.crime.map((t) => [t, "crime"]));
 function family({ title, jobs }) {
   if (FAMILY_OF[title]) return FAMILY_OF[title];
   const under = new Set(jobs.flatMap((j) => families[j] ?? []));
@@ -308,15 +265,7 @@ for (let y = 2020; y <= 2026; y++)
     for (const a of top?.items?.[0]?.articles ?? []) tops.set(a.article, (tops.get(a.article) ?? 0) + a.views);
   }
 /** Read about through the article on their case, not their own: its reading counts for them. */
-const READ_AS = {
-  "Xavier Dupont de Ligonnès": "Affaire_Dupont_de_Ligonnès",
-  "Marc Dutroux": "Affaire_Dutroux",
-  "Jonathann Daval": "Affaire_Daval",
-  "Cédric Jubillar": "Affaire_Delphine_Jubillar",
-  "Joël Le Scouarnec": "Affaire_Joël_Le_Scouarnec",
-  "Jean-Claude Romand": "Affaire_Romand",
-  "Dominique Pelicot": "Affaire_des_viols_de_Mazan",
-};
+const READ_AS = WORDS.readAs;
 for (const [person, article] of Object.entries(READ_AS))
   if (tops.has(article)) tops.set(person.replaceAll(" ", "_"), (tops.get(person.replaceAll(" ", "_")) ?? 0) + tops.get(article));
 
@@ -439,7 +388,7 @@ const said = existsSync(saidFile) ? JSON.parse(readFileSync(saidFile, "utf8")) :
 /** What the description says they are, in the order it says it: the first is what they are known for. */
 const knownFor = (h) =>
   Object.keys(SAID)
-    .map((k) => [k, (said[h.id] ?? "").replace(/’/g, "'").search(new RegExp(SAID[k].source, "iu"))])
+    .map((k) => [k, (said[h.id] ?? "").replaceAll("\u2019", "'").search(new RegExp(SAID[k].source, "iu"))])
     .filter(([, at]) => at >= 0)
     .sort((a, b) => a[1] - b[1])
     .map(([k]) => k);
@@ -460,13 +409,13 @@ function text(html = "") {
 }
 
 // The questions
-/** « Charles de Gaulle », not « Charles de Gaulle (homme politique) ». */
+/** "Charles de Gaulle", not "Charles de Gaulle (politician)". */
 const name = (title) => title.replace(/\s*\(.*\)$/, "");
 const free = (licence) => /public domain|^PD|CC0|no restrictions/i.test(licence);
 /** Commons writes it when the author is not known, or is in the description. */
-const unknown = (author) =>
-  !author || author.length > 60 || /^(unknown|see |inconnu|anonym)|https?:|www\.|@/i.test(author);
-/** « Karon Liu at https://www.flickr.com/… » → « Karon Liu ». */
+const UNKNOWN = new RegExp(COMMONS.unknownAuthor, "i");
+const unknown = (author) => !author || author.length > 60 || UNKNOWN.test(author);
+/** "Karon Liu at https://www.flickr.com/..." becomes "Karon Liu". */
 const who = (author) => author?.replace(/\s+(at|from|on|via)\s+\S*(https?:|www\.|flickr)\S*.*$/i, "").replace(/^Photo:?\s*/i, "").replace(/\s+\d\d:\d\d, .*\(UTC\)$/, "").replace(/\.$/, "").trim();
 
 /** A photo shown for two people is of a band: who to name? */
@@ -476,7 +425,7 @@ const shared = new Set(
 /** Known for adult films, by their description: an occupation on Wikidata can be one film (George Floyd). */
 const adult = (h) => knownFor(h).includes("porn");
 /** Their photo on Commons shows more than a portrait: left out, by the name shown. Seen one by one. */
-const UNDRESSED_PHOTOS = ["Lolo Ferrari", "Tori Black", "Jenna Haze", "Billy Herrington", "Jill Kelly", "Brent Everett", "Savanna Samson", "François Sagat", "Hannah Harper", "Sunrise Adams", "Afro Candy", "Buck Angel"];
+const UNDRESSED_PHOTOS = WORDS.undressedPhotos;
 /** Their photos are portraits on Commons; a file named like this could show more. */
 const UNDRESSED = /nud|naked|nackt|topless|nsfw|sex|porn|xxx|boob|breast|lingerie|bikini|bath|shower|bed\b|erotic/i;
 const people = ranked.filter((h) => {
@@ -502,7 +451,7 @@ const level = (h) => {
 const lines = [...plain, ...grown].map((h) => {
   const f = files[h.id];
   // Shown under the answer even when the licence does not ask for it: the photo is someone's.
-  const credit = { licence: free(f.licence) ? "domaine public" : f.licence, url: f.url, ...(unknown(who(f.author)) ? {} : { author: who(f.author) }) };
+  const credit = { licence: free(f.licence) ? COMMONS.publicDomain : f.licence, url: f.url, ...(unknown(who(f.author)) ? {} : { author: who(f.author) }) };
   const fr = name(h.title);
   const en = h.en && h.en !== fr ? h.en : undefined;
   const person = {
@@ -522,9 +471,9 @@ const lines = [...plain, ...grown].map((h) => {
   return JSON.stringify(person);
 });
 const traitsOut = Object.fromEntries(
-  Object.entries(TRAITS).map(([k, [familyOf, , men, women, en]]) => [
+  Object.entries(TRAITS).map(([k, [familyOf]]) => [
     k,
-    { family: familyOf, fr: [men, women], en, ...(familyOf === "adult" ? { adult: true } : {}) },
+    { family: familyOf, ...WORDS.traits[k], ...(familyOf === "adult" ? { adult: true } : {}) },
   ]),
 );
 writeFileSync(

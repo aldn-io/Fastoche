@@ -1,11 +1,12 @@
 /**
- * Builds the countries that « Images » and « Point commun » show: a flag, an outline, a name, and
+ * Builds the countries that the picture and in-common games show: a flag, an outline, a name, and
  * what can be told of them (continent, languages, money, figures, the groups they belong to).
  *   node scripts/pictures.mjs
  * Writes public/pictures/shapes/<code>.svg and src/game/questions/countries.json, one country a line:
  * the game makes the questions out of them (src/game/countries.ts). Outlines come from world-atlas
  * (Natural Earth, public domain), figures from Wikidata. Flags are fetched beforehand by flags.mjs.
  * What Wikidata gives is kept in node_modules/.cache/countries/: delete it to fetch afresh.
+ * The names in each language, and what a group of countries is called, are in data/countries.json.
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { geoArea, geoAzimuthalEqualArea, geoCentroid, geoDistance, geoPath } from "d3-geo";
@@ -14,6 +15,7 @@ import { COUNTRIES } from "./countries.mjs";
 
 const root = new URL("../", import.meta.url).pathname;
 const read = (path) => JSON.parse(readFileSync(root + path, "utf8"));
+const WORDS = read("scripts/data/countries.json");
 
 /** How well known a country is, from 1 (everyone) to 5. Its flag is played at that level. */
 const FAME = {
@@ -39,28 +41,24 @@ const level = (code) => Number(Object.keys(FAME).find((l) => FAME[l].split(/\s+/
 // Names
 const FR = new Intl.DisplayNames("fr", { type: "region" });
 const EN = new Intl.DisplayNames("en", { type: "region" });
-const FR_NAMES = { cd: "RD Congo", cg: "Congo", mm: "Birmanie", va: "Vatican", ci: "Côte d'Ivoire", sv: "Salvador", fm: "Micronésie", vn: "Vietnam", sb: "îles Salomon", mh: "îles Marshall" };
-const EN_NAMES = { cd: "DR Congo", cg: "Congo", mm: "Myanmar", va: "Vatican City", ci: "Ivory Coast", fm: "Micronesia", tr: "Turkey", cz: "Czech Republic",
-  ag: "Antigua and Barbuda", ba: "Bosnia and Herzegovina", kn: "Saint Kitts and Nevis", lc: "Saint Lucia",
-  vc: "Saint Vincent and the Grenadines", st: "São Tomé and Príncipe", tt: "Trinidad and Tobago", tl: "East Timor" };
-const frName = (c) => FR_NAMES[c] ?? FR.of(c.toUpperCase());
-const enName = (c) => EN_NAMES[c] ?? EN.of(c.toUpperCase());
+const { fr: FR_WORDS, en: EN_WORDS } = WORDS;
+const frName = (c) => FR_WORDS.names[c] ?? FR.of(c.toUpperCase());
+const enName = (c) => EN_WORDS.names[c] ?? EN.of(c.toUpperCase());
 
-/** French needs an article, as the answer reads after « C'était ». */
-const NONE = "cu mt cy mg ht sg bh il mc sm om dj nr tv ki mu lc ag kn vc tt st".split(" ");
-const PLURAL = "us nl ph ae km mv sc bs fj sb mh ws to pw".split(" ");
-const MASCULINE = "mx mz kh zw bz sr gb".split(" ");
-const FEMININE = "cd sl".split(" ");
-const ASPIRATED = "hn hu".split(" ");
+/**
+ * French needs an article, as the answer reads after "It was": none for some islands, plural, elided
+ * before a vowel unless the h is aspirated, else by gender, which the final e mostly tells.
+ */
 function article(code, name) {
-  if (NONE.includes(code)) return name;
-  if (PLURAL.includes(code)) return `les ${name}`;
-  if (/^[aeiouàâéèêëîïôöû]/i.test(name) && !ASPIRATED.includes(code)) return `l'${name}`;
+  const { article, none, plural, masculine, feminine, aspirated } = FR_WORDS;
+  if (none.includes(code)) return name;
+  if (plural.includes(code)) return `${article.plural} ${name}`;
+  if (/^[aeiou]/i.test(name.normalize("NFD")) && !aspirated.includes(code)) return `${article.vowel}${name}`;
   const first = name.split(/[\s-]/)[0];
-  return `${(/e$/.test(first) && !MASCULINE.includes(code)) || FEMININE.includes(code) ? "la" : "le"} ${name}`;
+  const isFeminine = (/e$/.test(first) && !masculine.includes(code)) || feminine.includes(code);
+  return `${isFeminine ? article.feminine : article.masculine} ${name}`;
 }
-const EN_THE = "us gb nl ph ae km mv sc bs gm sb mh cf do cd cg".split(" ");
-const enAnswer = (c) => (EN_THE.includes(c) ? `the ${enName(c)}` : enName(c));
+const enAnswer = (c) => (EN_WORDS.the.includes(c) ? `${EN_WORDS.article} ${enName(c)}` : enName(c));
 
 // Outlines
 const world = read("node_modules/world-atlas/countries-50m.json");
@@ -68,8 +66,8 @@ const features = feature(world, world.objects.countries).features;
 const flat = (s) => s.normalize("NFD").replace(/[^a-z]/gi, "").toLowerCase();
 const ATLAS_NAMES = {
   ba: "Bosnia and Herz.", cd: "Dem. Rep. Congo", cg: "Congo", cf: "Central African Rep.", do: "Dominican Rep.",
-  gq: "Eq. Guinea", ss: "S. Sudan", sz: "eSwatini", ci: "Côte d'Ivoire", va: "Vatican", ag: "Antigua and Barb.",
-  kn: "St. Kitts and Nevis", vc: "St. Vin. and Gren.", st: "São Tomé and Principe", sb: "Solomon Is.",
+  gq: "Eq. Guinea", ss: "S. Sudan", sz: "eSwatini", ci: "Cote d'Ivoire", va: "Vatican", ag: "Antigua and Barb.",
+  kn: "St. Kitts and Nevis", vc: "St. Vin. and Gren.", st: "Sao Tome and Principe", sb: "Solomon Is.",
   mh: "Marshall Is.", fm: "Micronesia", tl: "Timor-Leste", mk: "Macedonia", cz: "Czechia", mm: "Myanmar",
   kp: "North Korea", kr: "South Korea", la: "Laos", cv: "Cabo Verde", us: "United States of America",
   lc: "Saint Lucia", tt: "Trinidad and Tobago", tr: "Turkey",
@@ -203,43 +201,24 @@ const figure = (list = []) => {
 };
 
 /**
- * What « Point commun » asks of flags: in its family (wrong answers of the same family first), what
- * a group of them is called, in French and English. Groups everyone knows are listed by hand:
+ * What the in-common game asks of flags, by family: wrong answers of the same family first. What a
+ * group of them is called is in data/countries.json. Groups everyone knows are listed by hand:
  * Wikidata misses a member now and then, and a wrong answer must be wrong.
  */
-const TRAITS = {
-  africa: ["continent", "des pays d'Afrique", "African countries"],
-  europe: ["continent", "des pays d'Europe", "European countries"],
-  asia: ["continent", "des pays d'Asie", "Asian countries"],
-  americas: ["continent", "des pays d'Amérique du Nord", "North American countries"],
-  south: ["continent", "des pays d'Amérique du Sud", "South American countries"],
-  oceania: ["continent", "des pays d'Océanie", "Oceanian countries"],
-  english: ["language", "des pays anglophones", "English-speaking countries"],
-  french: ["language", "des pays francophones", "French-speaking countries"],
-  arabic: ["language", "des pays arabophones", "Arabic-speaking countries"],
-  spanish: ["language", "des pays hispanophones", "Spanish-speaking countries"],
-  portuguese: ["language", "des pays lusophones", "Portuguese-speaking countries"],
-  german: ["language", "des pays germanophones", "German-speaking countries"],
-  euro: ["money", "des pays à l'euro", "euro countries"],
-  dollar: ["money", "des pays au dollar américain", "US dollar countries"],
-  cfa: ["money", "des pays au franc CFA", "CFA franc countries"],
-  eu: ["member", "des membres de l'UE", "EU members"],
-  nato: ["member", "des membres de l'OTAN", "NATO members"],
-  g7: ["member", "des membres du G7", "G7 members"],
-  g20: ["member", "des membres du G20", "G20 members"],
-  opec: ["member", "des membres de l'OPEP", "OPEC members"],
-  brics: ["member", "des membres des BRICS", "BRICS members"],
-  arab: ["member", "des membres de la Ligue arabe", "Arab League members"],
-  commonwealth: ["member", "des membres du Commonwealth", "Commonwealth members"],
-  nuclear: ["member", "des puissances nucléaires", "nuclear powers"],
-  monarchy: ["regime", "des monarchies", "monarchies"],
-  island: ["geo", "des pays insulaires", "island countries"],
-  landlocked: ["geo", "des pays sans accès à la mer", "landlocked countries"],
-  mediterranean: ["geo", "des pays méditerranéens", "Mediterranean countries"],
-  crowded: ["size", "des pays de plus de 100\u00a0millions d'habitants", "over 100 million people"],
-  tiny: ["size", "des pays de moins d'un million d'habitants", "under a million people"],
-  huge: ["size", "des pays de plus de 2\u00a0millions de km²", "over 2 million km²"],
+const FAMILY = {
+  continent: "africa europe asia americas south oceania",
+  language: "english french arabic spanish portuguese german",
+  money: "euro dollar cfa",
+  member: "eu nato g7 g20 opec brics arab commonwealth nuclear",
+  regime: "monarchy",
+  geo: "island landlocked mediterranean",
+  size: "crowded tiny huge",
 };
+const TRAITS = Object.fromEntries(
+  Object.entries(FAMILY).flatMap(([family, keys]) =>
+    keys.split(" ").map((k) => [k, [family, FR_WORDS.traits[k], EN_WORDS.traits[k]]]),
+  ),
+);
 /** By hand, as of 2026. A country in `ALSO` is neither shown for the trait nor offered it as a wrong answer. */
 const LISTS = {
   eu: "at be bg hr cy cz dk ee fi fr de gr hu ie it lv lt lu mt nl pl pt ro sk si es se",
@@ -320,7 +299,6 @@ writeFileSync(
   root + "src/game/questions/countries.json",
   `{\n"traits": ${JSON.stringify(traitsOut)},\n"countries": [\n${lines.join(",\n")}\n]}\n`,
 );
-rmSync(root + "src/game/questions/images.json", { force: true });
 const all = lines.map((l) => JSON.parse(l));
 console.log(Object.keys(TRAITS).map((k) => `${k} ${all.filter((c) => c.traits.includes(k)).length}`).join(", "));
 console.log(`${all.length} countries, ${all.filter((c) => c.flag).length} flags, ${all.filter((c) => c.shape).length} outlines by level: ${LEVELS.map((l) => all.filter((c) => c.level === l).length)}.`);

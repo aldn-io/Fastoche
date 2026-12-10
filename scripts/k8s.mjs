@@ -87,7 +87,7 @@ async function githubLogin(token) {
 /** The pull secret for the image (deploy/k8s/deployment.yaml), from a read:packages token. */
 async function ghcr() {
   const token = readFileSync(0, "utf8").trim();
-  if (!token) throw new Error("Pipe a GitHub token with read:packages only: … | npm run k8s:ghcr");
+  if (!token) throw new Error("Pipe a GitHub token with read:packages only: ... | npm run k8s:ghcr");
   const user = await githubLogin(token);
   const auth = Buffer.from(`${user}:${token}`).toString("base64");
   namespace();
@@ -241,7 +241,7 @@ async function follow() {
   const running = runningImage();
   if (running === `${IMAGE}:${newest.tag}`) return;
 
-  console.log(`${new Date().toISOString()} ${running || "nothing"} → ${newest.tag}`);
+  console.log(`${new Date().toISOString()} ${running || "nothing"} -> ${newest.tag}`);
   run("git", ["fetch", "--quiet", "origin", "main"]);
   run("git", ["checkout", "--quiet", "--detach", newest.sha]);
   run(process.execPath, ["scripts/k8s.mjs", "deploy", newest.tag]);
