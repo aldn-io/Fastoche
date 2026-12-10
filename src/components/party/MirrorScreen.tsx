@@ -138,7 +138,19 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 </Wet>
               </h1>
             )}
-            {mirror.rule && (
+            {mirror.boom && (
+              <p className="boom">
+                <b className="big">
+                  <Wet dry={bright} wet={ink}>
+                    Boum !
+                  </Wet>
+                </b>
+                <Wet dry={CREME} wet={ink}>
+                  La patate a explosé. Qui l&apos;avait en main boit.
+                </Wet>
+              </p>
+            )}
+            {mirror.rule && !mirror.boom && (
               <p className="rule">
                 <Wet dry={CREME} wet={ink}>
                   {mirror.rule}
@@ -161,7 +173,27 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
             )}
           </section>
           <section className="reply">
-            {mirror.choices && (
+            {/* Sips being handed out: the names and their sips, live, as the phone's buttons go. */}
+            {mirror.giving && (
+              <div className="giving">
+                <p className="lab">
+                  <Wet dry={CREME} wet={ink}>
+                    {`${mirror.giving.who} distribue${mirror.giving.left ? ` · encore ${mirror.giving.left}` : ""}`}
+                  </Wet>
+                </p>
+                <ul>
+                  {mirror.giving.to.map(({ name, n }) => (
+                    <li key={name} className={n ? "on" : undefined}>
+                      <span>{name}</span>
+                      <b key={n} className="big bump">
+                        {n}
+                      </b>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {mirror.choices && !mirror.giving && (
               <ol className={mirror.image || mirror.images ? "answers two" : "answers"}>
                 {mirror.choices.map((text, i) => (
                   <li

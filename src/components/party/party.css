@@ -205,3 +205,14 @@
 .mirror .rule{max-width:40em;font-size:clamp(18px,1.6vw,28px);line-height:1.35;opacity:.85}
 /* La réponse d'un jeu sans choix, en grand. */
 .mirror .answer b{display:block;margin-top:.5vh;font-size:clamp(64px,9vw,160px);line-height:1;color:var(--c);overflow-wrap:anywhere}
+/* La patate a explosé. */
+.mirror .boom{margin-top:3vh;font-size:clamp(22px,2.4vw,40px);font-weight:700}
+.mirror .boom b{display:block;font-size:clamp(80px,12vw,200px);line-height:1;color:var(--c);animation:slam .5s ease-in backwards}
+/* Les gorgées distribuées, en direct. */
+.mirror .giving{margin-block:auto}
+.mirror .giving .lab{margin:0 0 2vh;font-size:clamp(20px,2vw,34px)}
+.mirror .giving ul{list-style:none;display:grid;gap:1.4vh}
+.mirror .giving li{display:flex;align-items:center;justify-content:space-between;gap:1vw;min-height:8vh;padding:1vh 1.8vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(20px,2.2vw,38px);opacity:.45;transition:opacity .2s}
+.mirror .giving li.on{opacity:1;box-shadow:0 0 0 6px var(--creme)}
+.mirror .giving li b{font-size:1.6em;line-height:1}
+@media (prefers-reduced-motion:reduce){.mirror .boom b{animation:none}}

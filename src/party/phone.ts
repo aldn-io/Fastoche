@@ -53,26 +53,37 @@ const post = (code: string, body: object) =>
  * there too. The phone plays as ever; every change goes to the big screen.
  */
 /**
- * The step a round of a party game is at, which only its screen knows: once past « ready », a
- * « Juste chiffre » shows its answer. The big screen shows it too.
+ * What only the phone's screens know, which the big screen shows too: the step a party game's round
+ * is at (once past « ready », a « Juste chiffre » shows its answer; « pick » after the potato blew
+ * up), and the sips being handed out, as they are.
  */
-let step = "ready";
+export interface Live {
+  step: string;
+  given: readonly number[] | null;
+}
+let live: Live = { step: "ready", given: null };
 const watchers = new Set<() => void>();
-export function showStep(next: string) {
-  if (next === step) return;
-  step = next;
+function tell(next: Partial<Live>) {
+  live = { ...live, ...next };
   for (const w of watchers) w();
+}
+export function showStep(step: string) {
+  if (step !== live.step) tell({ step });
+}
+export function showGiven(given: readonly number[] | null) {
+  tell({ given });
 }
 const watch = (w: () => void) => {
   watchers.add(w);
   return () => watchers.delete(w);
 };
+const NOTHING: Live = { step: "ready", given: null };
 
 export function useMirror(state: State) {
-  const past = useSyncExternalStore(
+  const now = useSyncExternalStore(
     watch,
-    () => step !== "ready",
-    () => false,
+    () => live,
+    () => NOTHING,
   );
   const [room, setRoom] = useState<{ code: string; id: string } | null>(null);
   useEffect(() => {
@@ -88,7 +99,7 @@ export function useMirror(state: State) {
       }
     })();
   }, []);
-  const shown = room ? JSON.stringify(mirror(state, past)) : "";
+  const shown = room ? JSON.stringify(mirror(state, now)) : "";
   useEffect(() => {
     if (!room) return;
     post(room.code, { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } }).catch(() => {});

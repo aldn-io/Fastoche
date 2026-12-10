@@ -2,11 +2,14 @@ import { choiceText, COPY, wording } from "@/game/copy";
 import { isChoice, isShared, RIGHT } from "@/game/rules";
 import { currentPlayer, currentTurn, opener, stake, type State } from "@/game/state";
 import { bare, capitalize, tidy } from "@/lib/text";
+import type { Live } from "./phone";
 import type { Mirror } from "./protocol";
 
 /** What the phone shows, as the big screen shows it in « Écran » mode. */
-/** `past`: a party game's round is past its announcement, its answer out (« Juste chiffre »). */
-export function mirror(state: State, past = false): Mirror {
+/** `live`: what only the phone's screens know (phone.ts). */
+export function mirror(state: State, live: Live = { step: "ready", given: null }): Mirror {
+  // A party game's round past its announcement: its answer is out (« Juste chiffre »).
+  const past = live.step !== "ready";
   if (state.screen === "setup") return { phase: "idle", players: state.names };
   if (state.screen === "end")
     return {
@@ -34,6 +37,17 @@ export function mirror(state: State, past = false): Mirror {
     kind: turn.game,
     say,
     rule: party ? t.games[turn.game].rule : null,
+    // The potato blew up: whoever held it drinks.
+    boom: turn.game === "potato" && live.step === "pick",
+    // The sips being handed out, as the phone's buttons go.
+    giving:
+      state.screen === "give" && live.given
+        ? {
+            who: currentPlayer(state).name,
+            left: stake(state) - live.given.reduce((a, b) => a + b, 0),
+            to: state.players.map(({ name }, i) => ({ name, n: live.given![i] ?? 0 })).filter((_, i) => i !== state.player),
+          }
+        : null,
     // A shared round is nobody's until it is over.
     who: turn.game === "figure" || turn.game === "bid" || turn.game === "first" ? null : currentPlayer(state).name,
     level: turn.card.level,

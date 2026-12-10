@@ -111,7 +111,7 @@ test("« Écran » announces a party game, keeps a timed theme hidden, and shows
   let s = reducer(reducer(INITIAL, { type: "add", name: "Alice" }), { type: "add", name: "Bob" });
   s = reducer(s, { type: "start", turns: [{ game: "seconds", card: { level: 2, n: 3, fr: "fromages", en: "cheeses" } }], lang: "fr" } as never);
   expect(mirror(s)).toMatchObject({ kind: "seconds", say: expect.stringContaining("Alice"), text: "" });
-  expect(mirror(s, true)).toMatchObject({ text: expect.stringContaining("fromages") });
+  expect(mirror(s, { step: "run", given: null })).toMatchObject({ text: expect.stringContaining("fromages") });
 });
 
 test("a scanned code leads to a room, a big screen, or nowhere", async () => {
@@ -125,4 +125,20 @@ test("a scanned code leads to a room, a big screen, or nowhere", async () => {
   expect(destination("https://fastoche.aldn.io/", here)).toBeNull();
   expect(destination("https://fastoche.aldn.io/j/ABIO", here)).toBeNull(); // no I or O in a code
   expect(destination("hello", here)).toBeNull();
+});
+
+test("« Écran » shows the sips being handed out, live", async () => {
+  const { reducer, INITIAL } = await import("@/game/state");
+  const { RIGHT } = await import("@/game/rules");
+  const { mirror } = await import("./mirror");
+  let s = reducer(reducer(INITIAL, { type: "add", name: "Alice" }), { type: "add", name: "Bob" });
+  // In Balèze, a right answer hands its sips out.
+  s = reducer(s, { type: "mode", mode: "baleze" });
+  s = reducer(s, { type: "start", turns: [question(1)], lang: "fr" });
+  s = reducer(reducer(s, { type: "answer", choice: RIGHT }), { type: "reveal" });
+  expect(s.screen).toBe("give");
+  expect(mirror(s)).toMatchObject({ giving: null });
+  expect(mirror(s, { step: "ready", given: [0, 1] })).toMatchObject({
+    giving: { who: "Alice", left: 0, to: [{ name: "Bob", n: 1 }] },
+  });
 });
