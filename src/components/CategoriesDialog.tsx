@@ -20,7 +20,7 @@ export function CategoriesDialog({
   ref: RefObject<HTMLDialogElement | null>;
   categories: readonly Category[];
   adult: boolean;
-  /** Whether a game switched on has adult cards: Images or Point commun, for now. */
+  /** Whether a game switched on has adult cards: the quiz, Qui le premier, Images or Point commun. */
   adultGames: boolean;
   /** The ones the games switched on use: the questions', the albums of Images, or both. */
   shown: readonly Category[];
@@ -123,12 +123,12 @@ export function CategoriesDialog({
       >
         <span>
           <b>Questions +18</b>
-          <small>Un tour sur quatre. Pour l&apos;instant, des acteurs et actrices X dans Images et Point commun.</small>
+          <small>Un tour sur quatre. Des questions pour adultes, et des acteurs et actrices X en images.</small>
         </span>
         <i aria-hidden />
       </button>
       {!adultGames && (
-        <p className="why">{`Pour ${COPY.fr.games.picture.name} et ${COPY.fr.games.common.name}, coupés dans Jeux.`}</p>
+        <p className="why">{`Pour ${COPY.fr.games.quiz.name}, ${COPY.fr.games.first.name}, ${COPY.fr.games.picture.name} et ${COPY.fr.games.common.name}, coupés dans Jeux.`}</p>
       )}
       <p id="catCount" aria-live="polite">
         {available === null

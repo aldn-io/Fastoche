@@ -47,7 +47,7 @@ test("the two modes' scales", () => {
 
 test("a game has as many questions from each level, unseen ones first", () => {
   // As in a game, the quiz deals no pictures: those are the Images'.
-  const plain = QUESTIONS.filter((q) => !q.image && !q.images);
+  const plain = QUESTIONS.filter((q) => !q.image && !q.images && !q.adult);
   const first = deal(quiz(plain), 30).map((t) => t.card);
   for (const level of LEVELS) expect(first.filter((q) => q.level === level)).toHaveLength(6);
   const second = deal(quiz(plain), 30, new Set(first)).map((t) => t.card);
@@ -259,7 +259,7 @@ test("the categories chosen share a game evenly, however small they are and what
   const two: Category[] = ["Société", "Sciences"];
   const seen = new Set(QUESTIONS.filter((q) => q.category === "Société"));
   for (const old of [new Set<Question>(), seen])
-    expect(spread(deal(quiz(choose(QUESTIONS, LEVELS, two)), 30, old), two)).toBe(0);
+    expect(spread(deal(quiz(choose(QUESTIONS.filter((q) => !q.adult), LEVELS, two)), 30, old), two)).toBe(0);
   for (const count of COUNTS) {
     expect(spread(deal(all("quiz"), count), CATEGORIES)).toBeLessThan(2);
     const three: Category[] = ["Arts", "Sciences", "Sport"];
@@ -294,6 +294,8 @@ test("adult cards are never dealt unless asked, and then one round in four", () 
   const asked = deal(decks(["picture", "common"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 40);
   expect(asked).toHaveLength(40);
   expect(asked.filter((t) => isAdult(t.card))).toHaveLength(10);
+  const quiz = deal(decks(["quiz"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 20);
+  expect(quiz.filter((t) => isAdult(t.card))).toHaveLength(5);
   // Without adult cards in the games chosen, nothing changes.
-  expect(deal(decks(["quiz"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 20)).toHaveLength(20);
+  expect(deal(decks(["potato"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 10)).toHaveLength(10);
 });

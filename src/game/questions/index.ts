@@ -31,6 +31,10 @@ export async function loadQuestions(): Promise<readonly Question[]> {
     const all = file.default as unknown as People;
     return [...whoIs(all), ...inCommon(all)];
   });
+  // For adults: each in its own category, dealt only when the +18 switch is on.
+  const adult = import("./adultes.json").then((file) =>
+    (file.default as unknown as Question[]).map((q) => ({ ...q, adult: true })),
+  );
   const files = await Promise.all(
     Object.entries(FILES).map(async ([category, load]) => {
       // TypeScript cannot check what is in the JSON: questions.test.ts does.
@@ -38,5 +42,5 @@ export async function loadQuestions(): Promise<readonly Question[]> {
       return questions.map((q) => ({ ...q, category: category as Category }));
     }),
   );
-  return [...files.flat(), ...(await countries), ...(await animals), ...(await people)];
+  return [...files.flat(), ...(await adult), ...(await countries), ...(await animals), ...(await people)];
 }

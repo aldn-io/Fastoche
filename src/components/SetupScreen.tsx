@@ -253,7 +253,7 @@ export function SetupScreen({
         ref={categoriesDialog}
         categories={categories}
         adult={adult}
-        adultGames={games.some((g) => g === "picture" || g === "common")}
+        adultGames={games.some((g) => g === "quiz" || g === "first" || g === "picture" || g === "common")}
         shown={shown}
         available={loading ? null : countCards(sorted)}
         dispatch={dispatch}
