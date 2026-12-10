@@ -111,9 +111,9 @@ test("« Écran » announces a party game, keeps a timed theme hidden, and shows
   let s = reducer(reducer(INITIAL, { type: "add", name: "Alice" }), { type: "add", name: "Bob" });
   s = reducer(s, { type: "start", turns: [{ game: "seconds", card: { level: 2, n: 3, fr: "fromages", en: "cheeses" } }], lang: "fr" } as never);
   expect(mirror(s)).toMatchObject({ kind: "seconds", say: expect.stringContaining("Alice"), text: "" });
-  expect(mirror(s, { turn: s.turn, step: "run", given: null })).toMatchObject({ text: expect.stringContaining("fromages") });
+  expect(mirror(s, { turn: s.turn, step: "run", given: null, clock: null })).toMatchObject({ text: expect.stringContaining("fromages") });
   // What a round before left behind, arriving late, says nothing of this one.
-  expect(mirror(s, { turn: s.turn + 7, step: "pick", given: null })).toMatchObject({ text: "", boom: false });
+  expect(mirror(s, { turn: s.turn + 7, step: "pick", given: null, clock: null })).toMatchObject({ text: "", boom: false });
 });
 
 test("a scanned code leads to a room, a big screen, or nowhere", async () => {
@@ -140,7 +140,14 @@ test("« Écran » shows the sips being handed out, live", async () => {
   s = reducer(reducer(s, { type: "answer", choice: RIGHT }), { type: "reveal" });
   expect(s.screen).toBe("give");
   expect(mirror(s)).toMatchObject({ giving: null });
-  expect(mirror(s, { turn: s.turn, step: "ready", given: [0, 1] })).toMatchObject({
+  expect(mirror(s, { turn: s.turn, step: "ready", given: [0, 1], clock: null })).toMatchObject({
     giving: { who: "Alice", left: 0, to: [{ name: "Bob", n: 1 }] },
   });
+});
+
+test("« Au tour » elides before a vowel", async () => {
+  const { COPY } = await import("@/game/copy");
+  expect(COPY.fr.turnOf("Alice")).toBe("Au tour d'Alice");
+  expect(COPY.fr.turnOf("Émile")).toBe("Au tour d'Émile");
+  expect(COPY.fr.turnOf("Bob")).toBe("Au tour de Bob");
 });

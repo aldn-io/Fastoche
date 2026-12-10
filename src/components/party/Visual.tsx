@@ -1,4 +1,5 @@
 import { CREME, type Picture } from "@/game/rules";
+import { vars } from "../ui";
 
 /**
  * The flag, the outline, the photo or the faces of a picture question, as large as the room left,
@@ -18,7 +19,7 @@ export function Visual({
     return (
       <div
         className={`visual faces n${images.length}`}
-        style={{ "--n": images.length, "--r": images[0].kind === "flag" ? 1.5 : 0.8 } as React.CSSProperties}
+        style={vars({ "--n": images.length, "--r": images[0].kind === "flag" ? 1.5 : 0.8 })}
       >
         {/* In a row, or two by two when that makes them larger (party.css). */}
         <div className={images[0].kind === "flag" ? "flags" : undefined}>
@@ -29,7 +30,7 @@ export function Visual({
               src={src}
               alt=""
               className={bare ? "bare" : undefined}
-              style={ratio && images[0].kind === "flag" ? ({ "--r": ratio } as React.CSSProperties) : undefined}
+              style={ratio && images[0].kind === "flag" ? vars({ "--r": ratio }) : undefined}
             />
           ))}
         </div>
@@ -38,7 +39,7 @@ export function Visual({
   if (!image) return null;
   const { src, kind, ratio = 1, bare } = image;
   return (
-    <div className="visual" style={{ "--r": ratio } as React.CSSProperties}>
+    <div className="visual" style={vars({ "--r": ratio })}>
       {kind === "shape" ? (
         <span
           className="outline"

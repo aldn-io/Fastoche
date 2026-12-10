@@ -13,7 +13,7 @@ import {
   MODES,
   playableCount,
 } from "@/game/rules";
-import { SCREEN_ID } from "@/party/phone";
+import { post as send, SCREEN_ID } from "@/party/phone";
 import { allIn, begin, close, hear, LOBBY, type Match, next, view } from "@/party/match";
 import { choices as choiceTexts, levelName, questionText } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
@@ -25,6 +25,7 @@ import { MirrorScreen } from "./MirrorScreen";
 import { Qr } from "./Qr";
 import { Visual } from "./Visual";
 import "./party.css";
+import { vars } from "../ui";
 
 /** The games played this way: one question, answers to pick. */
 const GAMES = ["quiz", "picture", "common"] as const;
@@ -140,16 +141,12 @@ export function Host() {
   const post = useCallback(
     (body: object) => {
       if (!room) return;
-      posting.current = posting.current.then(() =>
-        fetch(`/api/salle/${room.code}`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ key: room.key, ...body }),
-        }).then(
+      posting.current = posting.current
+        .then(() => send(room.code, { key: room.key, ...body }))
+        .then(
           () => {},
           () => {},
-        ),
-      );
+        );
     },
     [room],
   );
@@ -371,7 +368,7 @@ export function Host() {
   const left = stage.phase === "question" ? Math.max(0, Math.ceil((stage.deadline - now) / 1000)) : 0;
   const right = turn.choices.findIndex((c) => c === 0);
   return (
-    <main className="salle play" style={{ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink } as React.CSSProperties}>
+    <main className="salle play" style={vars({ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink })}>
       <header>
         <span>
           Question {n} sur {match.turns.length}

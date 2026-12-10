@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { type FormEvent, useEffect, useState } from "react";
 import { CREME, LEVEL, type Level } from "@/game/rules";
 import { levelName } from "@/party/match";
-import { phoneId, store } from "@/party/phone";
+import { phoneId, post, store } from "@/party/phone";
 import { NAME_LENGTH, type Says, type View } from "@/party/protocol";
 import { plural } from "@/lib/text";
 import { Source } from "../Source";
@@ -69,21 +69,12 @@ export function Player({ code }: { code: string }) {
     return () => source.close();
   }, [stage, code, id, tries]);
 
-  const send = (says: Says) =>
-    fetch(`/api/salle/${code}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id, says }),
-    }).catch(() => {});
+  const send = (says: Says) => post(code, { id, says }).catch(() => {});
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setError("");
-    const res = await fetch(`/api/salle/${code}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ id, name }),
-    }).catch(() => null);
+    const res = await post(code, { id, name }).catch(() => null);
     if (!res) return setError("Pas de réseau.");
     if (res.ok) {
       store.set(NAME_KEY, name.trim());
@@ -148,11 +139,7 @@ export function Player({ code }: { code: string }) {
         deadline={shown.deadline}
         send={send}
         onLeave={async () => {
-          await fetch(`/api/salle/${code}`, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ id, leave: true }),
-          }).catch(() => {});
+          await post(code, { id, leave: true }).catch(() => {});
           router.push("/");
         }}
       />

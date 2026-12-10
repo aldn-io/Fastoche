@@ -10,7 +10,7 @@ export interface Trait {
 }
 
 /** Someone or something « Point commun » can show. */
-export interface Member {
+interface Member {
   traits: readonly string[];
   /** Never a wrong answer when it is shown: true of it in a way, or too close to tell. */
   also: readonly string[];

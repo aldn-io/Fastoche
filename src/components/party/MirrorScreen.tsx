@@ -8,7 +8,7 @@ import { mark } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 import { GameIcon } from "../GameIcon";
 import { SeaCanvas } from "../SeaCanvas";
-import { Wet } from "../ui";
+import { vars, Wet } from "../ui";
 import { Visual } from "./Visual";
 
 /**
@@ -46,6 +46,10 @@ function clear(node: HTMLElement, y: number) {
   return Math.min(node.offsetHeight, Math.max(0, y - from < to - y ? from : to));
 }
 
+/** Where the surface goes for `height` sips: out of the texts, unless it follows a clock. */
+const surface = (node: HTMLElement, height: number, timed: boolean) =>
+  timed ? mark(node, height) : clear(node, mark(node, height));
+
 /**
  * How many letters the large answer must hold on one line: its longest word, or all of it while it
  * is short. A long one goes to the line between words, never inside one.
@@ -60,29 +64,27 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   const { color, ink } = LEVEL[level];
   const sips = round?.sips ?? 0;
   // A clock running: the liquid goes down with it, as on the phone.
-  const timed = !!round?.clock;
-  const height = timed ? (5 * round!.clock!.left) / round!.clock!.total : sips;
+  const clock = round?.clock;
+  const height = clock ? (5 * clock.left) / clock.total : sips;
   // A clock is the exception: its liquid goes down steadily, across the texts if it must.
-  const surface = (node: HTMLElement) => (timed ? mark(node, height) : clear(node, mark(node, height)));
+  const timed = !!clock;
 
   // The surface rises to the stake, as on the phone; the end drains it.
   useEffect(() => {
     const node = screen.current!;
     sea.resize();
-    if (round) sea.pour(color, surface(node));
+    if (round) sea.pour(color, surface(node, height, timed));
     else sea.drain();
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- surface follows round and height
-  }, [round, color, height]);
+  }, [round, color, height, timed]);
   useEffect(() => () => sea.drain(), []);
   useEffect(() => {
     const resize = () => {
       sea.resize();
-      if (screen.current && height) sea.pour(color, surface(screen.current));
+      if (screen.current && height) sea.pour(color, surface(screen.current, height, timed));
     };
     addEventListener("resize", resize);
     return () => removeEventListener("resize", resize);
-  // eslint-disable-next-line react-hooks/exhaustive-deps -- surface follows round and height
-  }, [color, height]);
+  }, [color, height, timed]);
 
   const bright = ink === CREME ? CREME : color;
   return (
@@ -198,7 +200,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                   C&apos;était
                 </Wet>
                 {/* In large, as the phone shows it. */}
-                <b className="big" style={{ "--len": fitLength(mirror.answer) } as React.CSSProperties}>
+                <b className="big" style={vars({ "--len": fitLength(mirror.answer) })}>
                   <Wet dry={bright} wet={ink}>
                     {mirror.answer}
                   </Wet>

@@ -62,7 +62,6 @@
 .choices{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.4vh 1.2vw}
 /* Sans image, les réponses prennent la place. */
 .play .q+.choices{flex:1;grid-auto-rows:1fr}
-.play footer{margin-top:auto}
 .choices li{position:relative;display:flex;align-items:center;gap:18px;min-height:9vh;padding:1.2vh 1.4vw;border-radius:18px;color:var(--nuit);font-weight:700;font-size:clamp(18px,1.9vw,32px);line-height:1.15;transition:opacity .3s,transform .3s}
 .choices li:nth-child(1){background:var(--a)}
 .choices li:nth-child(2){background:var(--b)}
@@ -72,7 +71,7 @@
 .choices small{position:absolute;right:16px;bottom:8px;font-size:clamp(12px,1vw,16px);opacity:.8}
 .choices li.bad{opacity:.25}
 .choices li.good{box-shadow:inset 0 0 0 5px var(--creme)}
-.play footer{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 24px;font-size:clamp(15px,1.3vw,20px);color:var(--mute)}
+.play footer{margin-top:auto;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 24px;font-size:clamp(15px,1.3vw,20px);color:var(--mute)}
 .play .clock{grid-row:span 2;font-size:clamp(48px,5vw,84px);color:var(--c);min-width:1.4em;text-align:center}
 .play .bar{height:10px;border-radius:5px;background:var(--panel);overflow:hidden}
 .play .bar i{display:block;height:100%;background:var(--c);transition:width .2s linear}
@@ -158,11 +157,9 @@
 .mirror h1.long{font-size:clamp(22px,2.3vw,40px)}
 .mirror .visual{justify-content:center}
 .mirror .answer{margin-top:2vh;font-size:clamp(24px,2.6vw,44px)}
-.mirror .answer b{color:var(--c)}
 .mirror .reply{justify-content:flex-end}
 /* Les réponses au milieu de leur moitié, les gorgées en bas. */
-.mirror .answers{margin-block:auto}
-.mirror .answers{list-style:none;display:grid;gap:1.6vh}
+.mirror .answers{list-style:none;display:grid;gap:1.6vh;margin-block:auto}
 .mirror .answers.two{grid-template-columns:1fr 1fr;gap:1.6vh 1vw}
 .mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
 /* La bonne et la choisie, cerclées de crème : lisibles sur la nuit comme sur un liquide de leur couleur. */

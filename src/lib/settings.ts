@@ -1,7 +1,7 @@
 import type { Lang } from "@/game/copy";
 
 /** What « Plus de réglages » keeps in this browser from one evening to the next. */
-export interface Settings {
+interface Settings {
   /** The language a game starts in; the flag still switches it during the game. */
   lang: Lang;
   /** The liquid follows the phone's tilt. */
