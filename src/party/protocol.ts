@@ -1,0 +1,87 @@
+/**
+ * « Salle »: a game on a computer screen that every player answers from their own phone.
+ * The computer runs the game; the server only passes messages between it and the phones.
+ */
+
+/** Four letters, none that reads like a figure: I and O are left out. */
+export const CODE_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ";
+export const CODE = /^[A-HJ-NP-Z]{4}$/;
+/** A phone's own id, made up by the phone and kept for the game. */
+export const ID = /^[a-z0-9]{8,32}$/;
+export const NAME_LENGTH = 20;
+export const MAX_GUESTS = 24;
+
+export interface Guest {
+  id: string;
+  name: string;
+  /** Whether the phone is connected right now. */
+  online: boolean;
+}
+
+/** One player's round, once the answers are in. */
+export interface Result {
+  /** The answer picked, as shown on the phones; null without an answer. */
+  pick: number | null;
+  right: boolean;
+  /** Sips to drink: for a wrong answer, and again for the last one. */
+  drink: number;
+  first?: true;
+  last?: true;
+}
+
+/** What the phones show: the computer sends it whole whenever it changes. */
+export type View =
+  | { phase: "lobby" }
+  | {
+      phase: "question";
+      /** The round, from 1: an answer names it, so that a late one is not taken for the next. */
+      n: number;
+      total: number;
+      level: number;
+      text: string;
+      choices: readonly string[];
+      /** Milliseconds left when it was sent. */
+      left: number;
+      /** Who answered already. */
+      answered: readonly string[];
+      /** Who plays this round: the ones connected when it started. */
+      playing: readonly string[];
+    }
+  | {
+      phase: "reveal";
+      n: number;
+      total: number;
+      level: number;
+      text: string;
+      choices: readonly string[];
+      right: number;
+      sips: number;
+      results: Readonly<Record<string, Result>>;
+      /** Who hands out the sips: the first right answer. */
+      giver: string | null;
+      /** Once handed out: how many to whom. */
+      given: Readonly<Record<string, number>> | null;
+      /** The names of the ones playing, for the giver to choose from. */
+      names: Readonly<Record<string, string>>;
+    }
+  | {
+      phase: "end";
+      totals: Readonly<Record<string, Totals>>;
+      names: Readonly<Record<string, string>>;
+    };
+
+export interface Totals {
+  drunk: number;
+  given: number;
+}
+
+/** From a phone to the computer. */
+export type Says =
+  | { type: "answer"; n: number; pick: number }
+  | { type: "give"; n: number; to: Readonly<Record<string, number>> };
+
+/** From the server to the computer. */
+export type Event =
+  | { type: "guests"; guests: readonly Guest[] }
+  /** `at`: when the server got it, the one clock every answer is timed by. */
+  | { type: "says"; id: string; at: number; says: Says };

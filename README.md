@@ -34,6 +34,7 @@ The screen fills up with what is at stake, so everyone sees it before reading th
 - 2 to 16 players, who answer in turn.
 - Games of 10, 20, 30 or 50 questions, spread evenly over the levels and the categories. On the home screen, tap a glass to leave its level out, or open Catégories to choose the subjects; the lengths there are not enough questions for are switched off. Categories only sort the quiz and Qui le premier. No question or theme comes up twice in a game, and in a replay each category starts with the ones not asked yet.
 - An adult switch (+18) at the bottom of Catégories, off by default. When on, one round in four is for adults, as long as the games chosen have some: adult trivia in the quiz and Qui le premier (`src/game/questions/adultes.json`, each question with its own category), and adult-film actors in Images and Point commun. A question for adults has `adult: true`; nothing else ever deals it.
+- On a computer, « Grand écran » (`/salle`): the game shows on the big screen and everyone answers from their own phone. The players scan the QR code (or type the four-letter code) and give a name; the computer chooses the games (Quiz, Images, Point commun), the levels, the categories, the length and the time to answer. The first right answer wins the round; wrong answers, and the last one, lose it. Several rooms can play at once.
 - About 10,000 questions with shuffled answers, across geography, history, science, film, food, sport and more.
 - On a phone the liquid follows the tilt of the screen (an iPhone asks for permission when the game starts).
 - The game is played upright: a phone held sideways is asked to turn back.
@@ -135,3 +136,7 @@ The code is under the [PolyForm Noncommercial License 1.0.0](LICENSE): you can r
 If you use it, please credit Antonin Laudon ([aldn.io](https://aldn.io)).
 
 The questions, flags and photos that come from other sources keep the terms listed under Credits, and are not covered by it. All other text, and the name and icon, are all rights reserved.
+
+## Grand écran
+
+The computer runs the game (`src/components/party/Host.tsx`, rules in `src/party/match.ts` and `src/party/sips.ts`); the server only passes messages (`src/app/api/salle`, rooms in `src/party/rooms.ts`). Each screen keeps a server-sent event stream open and posts what it says. Rooms live in the server's memory, so there must be one replica, and a restart ends the games under way. An idle room goes after 30 minutes. Answers are timed by the server when it gets them.
