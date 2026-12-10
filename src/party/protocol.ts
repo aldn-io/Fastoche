@@ -1,4 +1,4 @@
-import type { Credited, Picture } from "@/game/rules";
+import type { Credited, GameId, Picture } from "@/game/rules";
 
 /**
  * « Salle »: a game on a computer screen that every player answers from their own phone.
@@ -88,6 +88,11 @@ export type Mirror =
       phase: "round";
       /** The game's name. */
       game: string;
+      /** Which game, for its icon. */
+      kind: GameId;
+      /** For a game without answers to pick: who plays, and its rule, as the phone announces it. */
+      say: string | null;
+      rule: string | null;
       /** Whose turn it is, when it is someone's. */
       who: string | null;
       level: number;

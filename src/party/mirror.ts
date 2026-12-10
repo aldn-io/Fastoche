@@ -1,11 +1,12 @@
 import { choiceText, COPY, wording } from "@/game/copy";
-import { isChoice, RIGHT } from "@/game/rules";
-import { currentPlayer, currentTurn, stake, type State } from "@/game/state";
+import { isChoice, isShared, RIGHT } from "@/game/rules";
+import { currentPlayer, currentTurn, opener, stake, type State } from "@/game/state";
 import { bare, capitalize, tidy } from "@/lib/text";
 import type { Mirror } from "./protocol";
 
 /** What the phone shows, as the big screen shows it in « Écran » mode. */
-export function mirror(state: State): Mirror {
+/** `past`: a party game's round is past its announcement, its answer out (« Juste chiffre »). */
+export function mirror(state: State, past = false): Mirror {
   if (state.screen === "setup") return { phase: "idle", players: state.names };
   if (state.screen === "end")
     return {
@@ -17,10 +18,22 @@ export function mirror(state: State): Mirror {
   const turn = currentTurn(state);
   const t = COPY[state.lang];
   // An answer shows at once on the phone, before its verdict.
-  const played = state.screen !== "play" || state.picked !== null;
+  const played = state.screen !== "play" || state.picked !== null || past;
+  // A game without answers to pick is announced, as on the phone: who plays, and how.
+  const party = !isChoice(turn) && turn.game !== "first";
+  let say: string | null = null;
+  if (party) {
+    const { name } = currentPlayer(state);
+    say = isShared(turn) ? t.everyone : t.turnOf(name);
+    if (turn.game === "potato") say = t.starts(name);
+    if (turn.game === "bid") say = t.starts(state.players[opener(state, state.turn)].name);
+  }
   const round = {
     phase: "round" as const,
     game: t.games[turn.game].name,
+    kind: turn.game,
+    say,
+    rule: party ? t.games[turn.game].rule : null,
     // A shared round is nobody's until it is over.
     who: turn.game === "figure" || turn.game === "bid" || turn.game === "first" ? null : currentPlayer(state).name,
     level: turn.card.level,
@@ -35,6 +48,9 @@ export function mirror(state: State): Mirror {
   };
   if (!("category" in turn.card)) {
     const theme = turn.card[state.lang];
+    // Against the clock, the theme stays hidden until it runs, as on the phone.
+    const hidden = (turn.game === "seconds" || turn.game === "potato") && !past;
+    if (hidden) return { ...round, text: "" };
     return { ...round, text: tidy(turn.game === "seconds" ? t.name(turn.card.n, theme) : capitalize(theme)) };
   }
   const { card } = turn;

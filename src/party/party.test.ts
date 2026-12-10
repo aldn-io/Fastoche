@@ -105,6 +105,15 @@ test("« Écran » shows the phone's round: whose turn, the answers in its order
   expect(mirror(s)).toMatchObject({ picked: 2, right: 1 });
 });
 
+test("« Écran » announces a party game, keeps a timed theme hidden, and shows a figure once out", async () => {
+  const { reducer, INITIAL } = await import("@/game/state");
+  const { mirror } = await import("./mirror");
+  let s = reducer(reducer(INITIAL, { type: "add", name: "Alice" }), { type: "add", name: "Bob" });
+  s = reducer(s, { type: "start", turns: [{ game: "seconds", card: { level: 2, n: 3, fr: "fromages", en: "cheeses" } }], lang: "fr" } as never);
+  expect(mirror(s)).toMatchObject({ kind: "seconds", say: expect.stringContaining("Alice"), text: "" });
+  expect(mirror(s, true)).toMatchObject({ text: expect.stringContaining("fromages") });
+});
+
 test("a scanned code leads to a room, a big screen, or nowhere", async () => {
   const { destination } = await import("./scan");
   const here = "https://fastoche.aldn.io";
