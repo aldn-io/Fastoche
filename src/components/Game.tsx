@@ -56,11 +56,6 @@ export function Game() {
 
   return (
     <>
-      <svg aria-hidden width="0" height="0" style={{ position: "absolute" }}>
-        <clipPath id="inside">
-          <path d="M6 4 L14 96 H66 L74 4 Z" />
-        </clipPath>
-      </svg>
       {screen === "setup" && (
         <SetupScreen
           onLeave={leave}

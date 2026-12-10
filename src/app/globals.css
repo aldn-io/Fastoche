@@ -272,6 +272,9 @@ a.source{padding:11px 0}
 #end h1.many{font-size:40px}
 #end .lead{font-size:20px}
 #end table{width:100%;border-collapse:collapse;table-layout:fixed;margin-bottom:24px}
+#end col.glass{width:64px}
+#end col.drunk{width:54px}
+#end col.given{width:92px}
 #end th,#end td{padding:0;text-align:right;font-weight:400}
 #end thead{font-size:15px}
 #end tbody td:first-child{height:96px}
@@ -282,7 +285,7 @@ a.source{padding:11px 0}
 #end tbody th small{font-size:14px;color:var(--mute);white-space:nowrap}
 #end tbody .num{font:400 42px/1 var(--display)}
 #end tbody .drunk{color:var(--yellow)}
-#end.solo .given{display:none}
+#end .solo .given{display:none}
 #edit{width:100%;font-weight:700;margin-top:8px}
 
 @media (max-height:830px){

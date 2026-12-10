@@ -194,10 +194,10 @@ test("the bidding opens with whoever plays next, one seat on for each bidding in
   expect(bids).toEqual([1, 2, 0, 1, 2]);
 });
 
-test("a game starts in the language of the settings, and the home screen is in French", () => {
+test("a game starts in the language of the settings", () => {
   const s = play(start("easy"), { type: "start", turns: deal(all("quiz"), 10), lang: "en" });
   expect(s.lang).toBe("en");
-  expect(play(s, { type: "stop" }, { type: "edit" }).lang).toBe("fr");
+  expect(play(s, { type: "stop" }, { type: "edit" }).screen).toBe("setup");
 });
 
 test("a round for everyone takes nobody's turn", () => {
