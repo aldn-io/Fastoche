@@ -53,6 +53,9 @@
 .visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);background:currentColor no-repeat;color:var(--creme);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
 .visual.faces>div{display:flex;gap:12px}
 .visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:14px;border:5px solid var(--creme);background:var(--creme)}
+.visual.faces .flags{align-items:center}
+.visual.faces .flags img{object-fit:fill}
+.visual.faces .flags img.bare{border:0;border-radius:0;background:none}
 /* Four go two by two when the room is too narrow for a row: below 2 × their width over their height. */
 @container (aspect-ratio < 8/5){.visual.n4>div:not(.flags){display:grid;grid-template-columns:auto auto}.visual.n4>div:not(.flags) img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
 @container (aspect-ratio < 3/1){.visual.n4>.flags{display:grid;grid-template-columns:auto auto}.visual.n4>.flags img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}

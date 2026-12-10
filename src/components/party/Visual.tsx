@@ -22,9 +22,15 @@ export function Visual({
       >
         {/* In a row, or two by two when that makes them larger (party.css). */}
         <div className={images[0].kind === "flag" ? "flags" : undefined}>
-          {images.map(({ src }) => (
+          {images.map(({ src, ratio, bare }) => (
             // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
-            <img key={src} src={src} alt="" />
+            <img
+              key={src}
+              src={src}
+              alt=""
+              className={bare ? "bare" : undefined}
+              style={ratio && images[0].kind === "flag" ? ({ "--r": ratio } as React.CSSProperties) : undefined}
+            />
           ))}
         </div>
       </div>
