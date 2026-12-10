@@ -192,12 +192,6 @@ export function Host() {
   if (stage.phase === "lobby")
     return (
       <main className="room lobby">
-        {/* The glasses of the levels are drawn inside this. */}
-        <svg aria-hidden width="0" height="0" style={{ position: "absolute" }}>
-          <clipPath id="inside">
-            <path d="M6 4 L14 96 H66 L74 4 Z" />
-          </clipPath>
-        </svg>
         <section className="join">
           <h1 className="big">
             <Link href="/" className="home">

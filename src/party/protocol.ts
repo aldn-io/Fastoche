@@ -122,7 +122,12 @@ export type Mirror = { lang: Lang } & (
       /** Once played, the answer of a question without choices. */
       answer: string | null;
     }
-  | { phase: "end"; players: readonly { name: string; drunk: number; given: number }[] }
+  | {
+      phase: "end";
+      players: readonly { name: string; drunk: number; given: number; right: number; asked: number }[];
+      /** Whether the game handed sips out: the column shows then, as on the phone. */
+      given: boolean;
+    }
 );
 
 /** From a phone to the computer. */

@@ -1,6 +1,6 @@
 import { bare, choiceText, COPY, wording } from "@/i18n";
 import { isChoice, isShared, RIGHT } from "@/game/rules";
-import { currentPlayer, currentTurn, opener, rivals, stake, type State } from "@/game/state";
+import { currentPlayer, currentTurn, handedOut, opener, rivals, stake, type State } from "@/game/state";
 import { capitalize, tidy } from "@/lib/text";
 import type { Mirror } from "./protocol";
 
@@ -34,9 +34,8 @@ export function mirror(state: State, shared?: Live): Mirror {
     return {
       phase: "end",
       lang,
-      players: [...state.players]
-        .sort((a, b) => b.drunk - a.drunk)
-        .map(({ name, drunk, given }) => ({ name, drunk, given })),
+      players: state.players.map(({ name, drunk, given, right, asked }) => ({ name, drunk, given, right, asked })),
+      given: handedOut(state),
     };
   const turn = currentTurn(state);
   const t = COPY[state.lang];

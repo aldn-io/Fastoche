@@ -5,9 +5,9 @@ import { CREAM, LEVEL, type Level } from "@/game/rules";
 import { COPY } from "@/i18n";
 import type { Mirror } from "@/party/protocol";
 import { mark } from "@/lib/layout";
-import { capitalize } from "@/lib/text";
 import { sea } from "@/lib/sea";
 import { GameIcon } from "../GameIcon";
+import { Ranking } from "../EndScreen";
 import { SeaCanvas } from "../SeaCanvas";
 import { vars, Wet } from "../ui";
 import { Visual } from "./Visual";
@@ -93,26 +93,9 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
     <div className="mirrored">
       <SeaCanvas />
       {mirror.phase === "end" ? (
-        <main ref={screen} className="room end">
-          <h1 className="big">{t.over}</h1>
-          <table className="totals">
-            <thead>
-              <tr>
-                <th />
-                <th>{capitalize(t.drunk)}</th>
-                <th>{capitalize(t.given)}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {mirror.players.map((p) => (
-                <tr key={p.name}>
-                  <th>{p.name}</th>
-                  <td>{p.drunk}</td>
-                  <td>{p.given}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        // As on the phone, laid out across the screen.
+        <main ref={screen} id="end" className="room mirror-end">
+          <Ranking players={mirror.players} given={mirror.given} lang={mirror.lang} />
         </main>
       ) : (
         <main ref={screen} className="room mirror">

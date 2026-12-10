@@ -1,6 +1,6 @@
 "use client";
 
-import { type ComponentProps, type CSSProperties, Fragment, type ReactNode, type Ref, useEffect, useRef } from "react";
+import { type ComponentProps, type CSSProperties, Fragment, type ReactNode, type Ref, useEffect, useId, useRef } from "react";
 import { CREAM, NIGHT, YELLOW, type Picture as Image } from "@/game/rules";
 import { fit, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
@@ -100,6 +100,7 @@ export function Glass({
   height: number;
 }) {
   const depth = (f: number) => `${92 - 80 * f}px`;
+  const inside = useId();
   return (
     <svg
       aria-hidden
@@ -108,7 +109,10 @@ export function Glass({
       height={height}
       style={from === undefined ? undefined : vars({ "--from": depth(from) })}
     >
-      <g clipPath="url(#inside)">
+      <clipPath id={inside}>
+        <path d="M6 4 L14 96 H66 L74 4 Z" />
+      </clipPath>
+      <g clipPath={`url(#${inside})`}>
         <rect
           className="lvl"
           width="80"

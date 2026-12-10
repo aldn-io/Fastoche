@@ -95,6 +95,9 @@ export const INITIAL: State = {
 
 export const currentTurn = (s: State) => s.turns[s.turn];
 export const currentPlayer = (s: State) => s.players[s.player];
+
+/** Whether a game handed sips out: its mode does, or someone did anyway. */
+export const handedOut = (s: Pick<State, "mode" | "players">) => MODES[s.mode].gives || s.players.some((p) => p.given);
 export const stake = (s: State) => MODES[s.mode].sips(currentTurn(s).card.level);
 /**
  * Whether succeeding hands sips out. A bid always does: nobody would raise for nothing. A race too.
@@ -249,7 +252,6 @@ export function reducer(s: State, action: Action): State {
     case "stop":
       return s.screen === "play" && s.picked === null ? finish(s) : s;
     case "edit":
-      // The home screen is in French only.
-      return { ...s, screen: "setup", lang: "fr" };
+      return { ...s, screen: "setup" };
   }
 }
