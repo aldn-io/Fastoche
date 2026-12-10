@@ -23,7 +23,7 @@ test("flags and outlines name three other countries", () => {
   for (const q of questions) expect(new Set([q.fr.answer, ...q.fr.wrong]).size, q.fr.answer).toBe(4);
 });
 
-test("In common: the answer is true of every flag, the wrong ones of none", () => {
+test("In common: the answer is true of every flag, a wrong one false of one at least", () => {
   const questions = inCommon(ALL);
   for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(10);
   const of = (label: string) => Object.keys(ALL.traits).filter((k) => ALL.traits[k].fr.includes(label));
@@ -33,6 +33,14 @@ test("In common: the answer is true of every flag, the wrong ones of none", () =
     expect(shown).toHaveLength(SHOWN[q.level]);
     expect(of(q.fr.answer).some((k) => shown.every((c) => c.traits.includes(k))), q.fr.answer).toBe(true);
     for (const wrong of q.fr.wrong)
-      for (const k of of(wrong)) expect(shown.some((c) => [...c.traits, ...c.also].includes(k)), wrong).toBe(false);
+      for (const k of of(wrong)) expect(shown.every((c) => [...c.traits, ...c.also].includes(k)), wrong).toBe(false);
+  }
+});
+
+test("In common: the four answers come from four families, so none gives the answer away", () => {
+  const family = (label: string) => Object.values(ALL.traits).find((t) => t.fr.includes(label))!.family;
+  for (const q of inCommon(ALL)) {
+    const offered = [q.fr.answer, ...q.fr.wrong];
+    expect(new Set(offered.map(family)).size, offered.join(" / ")).toBe(4);
   }
 });

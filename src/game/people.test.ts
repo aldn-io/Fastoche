@@ -28,7 +28,7 @@ test("who is this: names someone else of the same family and sex, never twice", 
   }
 });
 
-test("In common: the answer is what all of them are, the wrong ones what none of them is", () => {
+test("In common: the answer is what all of them are, a wrong one what one of them at least is not", () => {
   const questions = inCommon(ALL);
   for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(20);
   const traits = Object.entries(ALL.traits);
@@ -39,7 +39,15 @@ test("In common: the answer is what all of them are, the wrong ones what none of
     expect(shown).toHaveLength(SHOWN[q.level]);
     expect(of(q.fr.answer).some((k) => shown.every((p) => p.traits[0] === k)), q.fr.answer).toBe(true);
     for (const wrong of q.fr.wrong)
-      for (const k of of(wrong)) expect(shown.some((p) => [...p.traits, ...p.also].includes(k)), wrong).toBe(false);
+      for (const k of of(wrong)) expect(shown.every((p) => [...p.traits, ...p.also].includes(k)), wrong).toBe(false);
+  }
+});
+
+test("In common: the four answers come from four families, so none gives the answer away", () => {
+  const family = (label: string) => Object.values(ALL.traits).find((t) => t.fr.includes(label))!.family;
+  for (const q of inCommon(ALL).filter((q) => !q.adult)) {
+    const offered = [q.fr.answer, ...q.fr.wrong];
+    expect(new Set(offered.map(family)).size, offered.join(" / ")).toBe(4);
   }
 });
 
