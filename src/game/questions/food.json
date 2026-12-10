@@ -1,15 +1,5 @@
 [
   {
-    "level": 1,
-    "fr": { "text": "De quel fruit fait-on le vin ?", "answer": "le raisin", "wrong": ["la pomme", "la cerise", "la figue"] },
-    "en": { "text": "Which fruit is wine made from?", "answer": "grapes", "wrong": ["apples", "cherries", "figs"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Avec quoi fait-on une omelette ?", "answer": "des œufs", "wrong": ["des pommes", "du riz", "du pain"] },
-    "en": { "text": "What do you make an omelette with?", "answer": "eggs", "wrong": ["apples", "rice", "bread"] }
-  },
-  {
     "level": 2,
     "fr": { "text": "Quelle boisson se fabrique avec du houblon et de l'orge ?", "answer": "la bière", "wrong": ["le vin", "le cidre", "le rhum"] },
     "en": { "text": "Which drink is made with hops and barley?", "answer": "beer", "wrong": ["wine", "cider", "rum"] }

@@ -1,10 +1,5 @@
 [
   {
-    "level": 1,
-    "fr": { "text": "Combien de doigts y a-t-il sur une main ?", "answer": "5", "wrong": ["4", "6", "10"] },
-    "en": { "text": "How many fingers are there on a hand, thumb included?", "answer": "5", "wrong": ["4", "6", "10"] }
-  },
-  {
     "level": 2,
     "fr": { "text": "Quelle est la formule chimique de l'eau ?", "answer": "H₂O", "wrong": ["CO₂", "O₂", "NaCl"] },
     "en": { "text": "What is the chemical formula of water?", "answer": "H₂O", "wrong": ["CO₂", "O₂", "NaCl"] }
@@ -1191,16 +1186,6 @@
   },
   {
     "level": 1, "source": "opentdb",
-    "fr": { "text": "Vrai ou faux : le chien est un mammifère.", "answer": "vrai", "wrong": ["faux"] },
-    "en": { "text": "True or false: Is a dog a mammal?", "answer": "true", "wrong": ["false"] }
-  },
-  {
-    "level": 1, "source": "opentdb",
-    "fr": { "text": "Vrai ou faux : le Soleil se lève au nord.", "answer": "faux", "wrong": ["vrai"] },
-    "en": { "text": "True or false: The Sun rises from the North.", "answer": "false", "wrong": ["true"] }
-  },
-  {
-    "level": 1, "source": "opentdb",
     "fr": { "text": "Vrai ou faux : la Terre tourne autour du Soleil en un an.", "answer": "vrai", "wrong": ["faux"] },
     "en": { "text": "True or false: The Earth revolves around the Sun in one year.", "answer": "true", "wrong": ["false"] }
   },
@@ -1236,11 +1221,6 @@
   },
   {
     "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Comment appelle-t-on l'eau sous sa forme solide ?", "answer": "la glace", "wrong": ["la vapeur", "le liquide", "la rosée"] },
-    "en": { "text": "What do we call water in its solid form?", "answer": "Ice", "wrong": ["Vapor", "Liquid", "Dew"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
     "fr": { "text": "Comment appelle-t-on un bébé grenouille ?", "answer": "un têtard", "wrong": ["un veau", "un porcelet", "un asticot"] },
     "en": { "text": "What would you call a baby frog?", "answer": "a Tadpole", "wrong": ["a Calf", "a Piglet", "a Maggot"] }
   },
@@ -1248,11 +1228,6 @@
     "level": 1, "source": "the-trivia-api",
     "fr": { "text": "Combien de temps la Terre met-elle pour tourner autour du Soleil ?", "answer": "1 an", "wrong": ["1 jour", "28 jours", "1 mois"] },
     "en": { "text": "How long does it take for the Earth to orbit the Sun?", "answer": "1 Year", "wrong": ["1 Day", "28 Days", "1 Month"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Quelle est la forme qui a trois côtés ?", "answer": "un triangle", "wrong": ["un carré", "un parallélogramme", "un trapèze"] },
-    "en": { "text": "What is the name of a shape with three sides?", "answer": "Triangle", "wrong": ["Square", "Parallelogram", "Trapezoid"] }
   },
   {
     "level": 3, "source": "the-trivia-api",
@@ -1273,16 +1248,6 @@
     "level": 2, "source": "the-trivia-api",
     "fr": { "text": "Quel est le plus petit commun multiple de 3, 4 et 5 ?", "answer": "60", "wrong": ["12", "20", "30"] },
     "en": { "text": "What is the lowest common multiple of 3, 4 and 5?", "answer": "60", "wrong": ["12", "20", "30"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Combien de côtés ont la même longueur dans un carré ?", "answer": "4", "wrong": ["2", "1", "0"] },
-    "en": { "text": "How many sides of equal length does a square have?", "answer": "4", "wrong": ["2", "1", "0"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Quelle est l'étoile au centre de notre système solaire ?", "answer": "le Soleil", "wrong": ["Alpha du Centaure", "Bételgeuse", "Proxima du Centaure"] },
-    "en": { "text": "What is the name of the star in the center of our Solar System?", "answer": "the Sun", "wrong": ["Alpha Centauri", "Betelgeuse", "Proxima Centauri"] }
   },
   {
     "level": 3, "source": "the-trivia-api",

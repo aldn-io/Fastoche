@@ -64,7 +64,8 @@ test("levels switch off and on, but one always stays", () => {
 test("any choice of levels gives a full game of only those levels", () => {
   for (let mask = 1; mask < 32; mask++) {
     const levels = LEVELS.filter((l) => mask & (1 << (l - 1)));
-    const pool = choose(QUESTIONS, levels, CATEGORIES);
+    // Without the adult questions, as by default: a game deals only one in four of them.
+    const pool = choose(QUESTIONS.filter((q) => !q.adult), levels, CATEGORIES);
     const count = playableCount(pool.length, 50);
     expect(count).toBeGreaterThanOrEqual(10);
     const asked = deal(quiz(pool), count).map((t) => t.card);
