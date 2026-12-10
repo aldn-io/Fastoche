@@ -36,8 +36,8 @@ export function GiveScreen({
   );
   const left = total - given.reduce((a, b) => a + b, 0);
   // The big screen, if there is one, follows the hand-out.
-  useEffect(() => showGiven(given), [given]);
-  useEffect(() => () => showGiven(null), []);
+  useEffect(() => showGiven(state.turn, given), [state.turn, given]);
+  useEffect(() => () => showGiven(state.turn, null), [state.turn]);
 
   useMeasure(() => {
     if (!left) return sea.drain();

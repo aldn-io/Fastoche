@@ -29,7 +29,7 @@ function clear(node: HTMLElement, y: number) {
       sum += at.offsetTop;
     return sum;
   };
-  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, .title, .say, h1, .rule, .answer, .stake")]
+  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, .title, .say, .racing, h1, .rule, .answer, .boom, .stake")]
     .filter((e) => e.offsetHeight)
     .map((e) => [top(e) - CLEAR, top(e) + e.offsetHeight + CLEAR])
     .sort((a, b) => a[0] - b[0]);
@@ -45,6 +45,13 @@ function clear(node: HTMLElement, y: number) {
   const [from, to] = band;
   return Math.min(node.offsetHeight, Math.max(0, y - from < to - y ? from : to));
 }
+
+/**
+ * How many letters the large answer must hold on one line: its longest word, or all of it while it
+ * is short. A long one goes to the line between words, never inside one.
+ */
+const fitLength = (text: string) =>
+  Math.max(...text.split(/\s+/).map((w) => w.length), Math.min(text.length, 16));
 
 export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }) {
   const screen = useRef<HTMLElement>(null);
@@ -102,7 +109,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
         <main ref={screen} className="salle mirror">
           <section className="ask">
             <p className="meta">
-              {!mirror.say && <Wet dry={CREME} wet={ink}>{`${mirror.game} ·`}</Wet>}{" "}
+              {!mirror.say && <Wet dry={CREME} wet={ink}>{`${mirror.game} · `}</Wet>}
               <b>
                 <Wet dry={bright} wet={ink}>
                   {levelName(level)}
@@ -124,6 +131,24 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                     {mirror.say}
                   </Wet>
                 </p>
+                {mirror.racing && (
+                  <>
+                    <ul className="racing">
+                      {mirror.racing.map((name) => (
+                        <li key={name}>
+                          <Wet dry={bright} wet={ink}>
+                            {name}
+                          </Wet>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="say">
+                      <Wet dry={CREME} wet={ink}>
+                        peut me dire…
+                      </Wet>
+                    </p>
+                  </>
+                )}
               </>
             )}
             {mirror.who && !mirror.say && (
@@ -166,7 +191,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                   C&apos;était
                 </Wet>
                 {/* In large, as the phone shows it. */}
-                <b className="big">
+                <b className="big" style={{ "--len": fitLength(mirror.answer) } as React.CSSProperties}>
                   <Wet dry={bright} wet={ink}>
                     {mirror.answer}
                   </Wet>

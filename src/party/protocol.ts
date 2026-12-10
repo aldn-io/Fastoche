@@ -95,6 +95,8 @@ export type Mirror =
       rule: string | null;
       /** « 7 secondes », « Enchères »: the clock running, seconds left of how many. */
       clock: { left: number; total: number } | null;
+      /** « Qui le premier »: who races. */
+      racing: readonly string[] | null;
       /** « Patate chaude »: it blew up. */
       boom: boolean;
       /** Sips being handed out right now, by whom, how many are left, and to whom. */
