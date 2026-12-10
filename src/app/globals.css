@@ -78,6 +78,7 @@ dialog.closing::backdrop{animation:vanish .15s forwards}
 .cats.off,.games button.off{opacity:.35}
 .games button.off{cursor:default}
 .cats.off button{cursor:default}
+.cats button.off{opacity:.35;cursor:default}
 .why{margin-top:8px;font-size:12px;color:#5C6480}
 /* Comme dans les réglages du téléphone : toute la largeur, l'interrupteur à droite. */
 .toggle{display:flex;width:100%;align-items:center;gap:16px;margin-top:28px;padding:14px 16px;border-radius:18px;background:rgba(14,31,71,.06);color:var(--nuit);text-align:left}
