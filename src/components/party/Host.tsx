@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from "react";
 import { COPY } from "@/game/copy";
 import {
@@ -199,7 +200,11 @@ export function Host() {
           </clipPath>
         </svg>
         <section className="join">
-          <h1 className="big">Fastoche</h1>
+          <h1 className="big">
+            <Link href="/" className="home">
+              Fastoche
+            </Link>
+          </h1>
           <p className="lead">
             {kind === "each"
               ? "Chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit."

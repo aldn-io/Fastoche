@@ -227,3 +227,5 @@
 /* Qui le premier : ceux qui jouent la course, en grand. */
 .mirror .racing{list-style:none;display:flex;flex-wrap:wrap;gap:.2em .6em;margin-top:1vh;font:400 clamp(30px,min(4vw,7.5vh),72px)/1.1 var(--display);color:var(--c)}
 .phone .leave{display:block;margin:auto auto 0;color:var(--mute);font-size:16px}
+/* Le logo ramène à l'accueil. */
+.home{color:inherit;text-decoration:none}
