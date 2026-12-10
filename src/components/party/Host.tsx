@@ -12,6 +12,7 @@ import {
   MODES,
   playableCount,
 } from "@/game/rules";
+import { SCREEN_ID } from "@/party/phone";
 import { allIn, begin, close, hear, LOBBY, type Match, next, view } from "@/party/match";
 import { choices as choiceTexts, levelName, questionText } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
@@ -123,6 +124,12 @@ export function Host() {
   );
   const available = countCards(deck);
   const online = guests.filter((g) => g.online).map((g) => g.id);
+
+  /** Each way has its own phones: the players in one, the phone that runs the game in the other. */
+  function switchTo(next: "each" | "screen") {
+    setKind(next);
+    for (const g of guests) if (g.id.startsWith(SCREEN_ID) !== (next === "screen")) post({ kick: g.id });
+  }
   const { stage } = match;
 
   // The phones show what the screen shows, in order.
@@ -257,11 +264,11 @@ export function Host() {
         <section className="setup">
           <h2 className="lab">Comment on joue</h2>
           <div className="kinds">
-            <button type="button" aria-pressed={kind === "each"} onClick={() => setKind("each")}>
+            <button type="button" aria-pressed={kind === "each"} onClick={() => switchTo("each")}>
               <b>Chacun son téléphone</b>
               <span>Les questions ici, chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit.</span>
             </button>
-            <button type="button" aria-pressed={kind === "screen"} onClick={() => setKind("screen")}>
+            <button type="button" aria-pressed={kind === "screen"} onClick={() => switchTo("screen")}>
               <b>Un téléphone, et l&apos;écran</b>
               <span>Le jeu habituel, sur un téléphone qu&apos;on se passe. L&apos;écran montre les questions à tout le monde.</span>
             </button>
