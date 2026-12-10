@@ -9,6 +9,8 @@
 .lobby{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;max-width:1240px;margin:0 auto;padding:48px 48px 40px}
 .lobby h1{font-size:clamp(56px,6vw,96px);color:var(--pastis);margin-bottom:14px}
 .lobby .scan{display:flex;align-items:center;gap:28px;margin-top:28px;padding:20px 30px 20px 20px;border-radius:28px;background:var(--creme);color:var(--nuit)}
+/* Deux lignes gardées pour le texte : le QR code ne bouge pas d'un mode à l'autre. */
+.lobby .join .lead{min-height:2.7em}
 .qr{flex:none;display:block;width:min(240px,30vh);height:auto}
 .scan p{font-size:18px}
 .scan .url{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px;margin-top:6px;font-size:22px}
