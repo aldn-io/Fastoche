@@ -1,0 +1,126 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { CREME, LEVEL, type Level } from "@/game/rules";
+import { levelName } from "@/party/match";
+import type { Mirror } from "@/party/protocol";
+import { mark } from "@/lib/layout";
+import { sea } from "@/lib/sea";
+import { SeaCanvas } from "../SeaCanvas";
+import { Wet } from "../ui";
+import { Visual } from "./Visual";
+
+/**
+ * « Un téléphone, et l'écran »: what the phone running the game shows, large and laid out like it.
+ * The question on one side, the answers on the other, and the liquid as high as the sips at stake.
+ */
+export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }) {
+  const screen = useRef<HTMLElement>(null);
+  const round = mirror.phase === "round" ? mirror : null;
+  const level = (round?.level ?? 1) as Level;
+  const { color, ink } = LEVEL[level];
+  const sips = round?.sips ?? 0;
+
+  // The surface rises to the stake, as on the phone; the end drains it.
+  useEffect(() => {
+    const node = screen.current!;
+    sea.resize();
+    if (round) sea.pour(color, mark(node, sips));
+    else sea.drain();
+  }, [round, color, sips]);
+  useEffect(() => () => sea.drain(), []);
+  useEffect(() => {
+    const resize = () => {
+      sea.resize();
+      if (screen.current && sips) sea.pour(color, mark(screen.current, sips));
+    };
+    addEventListener("resize", resize);
+    return () => removeEventListener("resize", resize);
+  }, [color, sips]);
+
+  const bright = ink === CREME ? CREME : color;
+  return (
+    <div className="mirrored">
+      <SeaCanvas />
+      {mirror.phase === "end" ? (
+        <main ref={screen} className="salle end">
+          <h1 className="big">C&apos;est fini</h1>
+          <table className="totals">
+            <thead>
+              <tr>
+                <th />
+                <th>Bues</th>
+                <th>Distribuées</th>
+              </tr>
+            </thead>
+            <tbody>
+              {mirror.players.map((p) => (
+                <tr key={p.name}>
+                  <th>{p.name}</th>
+                  <td>{p.drunk}</td>
+                  <td>{p.given}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </main>
+      ) : (
+        <main ref={screen} className="salle mirror">
+          <section className="ask">
+            <p className="meta">
+              <Wet dry={CREME} wet={ink}>{`${mirror.game} ·`}</Wet>{" "}
+              <b>
+                <Wet dry={bright} wet={ink}>
+                  {levelName(level)}
+                </Wet>
+              </b>
+              {mirror.category && <Wet dry={CREME} wet={ink}>{`, ${mirror.category.toLowerCase()}`}</Wet>}
+            </p>
+            {mirror.who && (
+              <p className="who big">
+                <Wet dry={bright} wet={ink}>
+                  {mirror.who}
+                </Wet>
+              </p>
+            )}
+            <h1 className={mirror.text.length > 90 ? "long" : undefined}>
+              <Wet dry={CREME} wet={ink}>
+                {mirror.text}
+              </Wet>
+            </h1>
+            <Visual image={mirror.image} images={mirror.images} ink={ink} />
+            {mirror.answer && (
+              <p className="answer">
+                <Wet dry={CREME} wet={ink}>{`C'était ${mirror.answer}`}</Wet>
+              </p>
+            )}
+          </section>
+          <section className="reply">
+            {mirror.choices && (
+              <ol className={mirror.image || mirror.images ? "answers two" : "answers"}>
+                {mirror.choices.map((text, i) => (
+                  <li
+                    key={text}
+                    className={mirror.right === null ? undefined : i === mirror.right ? "good" : i === mirror.picked ? "bad" : "out"}
+                  >
+                    {text}
+                  </li>
+                ))}
+              </ol>
+            )}
+            <p className="stake">
+              <b className="big">
+                <Wet dry={bright} wet={ink}>
+                  {String(mirror.sips)}
+                </Wet>
+              </b>
+              <Wet dry={CREME} wet={ink}>
+                {mirror.sips > 1 ? "gorgées" : "gorgée"}
+              </Wet>
+            </p>
+          </section>
+        </main>
+      )}
+    </div>
+  );
+}
