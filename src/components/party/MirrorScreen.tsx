@@ -145,9 +145,6 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                   {String(mirror.sips)}
                 </Wet>
               </b>
-              <Wet dry={CREME} wet={ink}>
-                {mirror.sips > 1 ? "gorgées" : "gorgée"}
-              </Wet>
             </p>
           </section>
         </main>

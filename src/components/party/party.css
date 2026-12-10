@@ -152,9 +152,10 @@
 .mirror .answers{list-style:none;display:grid;gap:1.6vh}
 .mirror .answers.two{grid-template-columns:1fr 1fr;gap:1.6vh 1vw}
 .mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
+/* La bonne et la choisie, cerclées de crème : lisibles sur la nuit comme sur un liquide de leur couleur. */
+.mirror .answers li.good,.mirror .answers li.bad{box-shadow:0 0 0 6px var(--creme)}
 .mirror .answers li.good{background:var(--b)}
-/* Une mauvaise réponse choisie : la nuit, pour se voir sur n'importe quel liquide. */
-.mirror .answers li.bad{background:var(--nuit);color:var(--creme)}
+.mirror .answers li.bad{background:var(--a);color:var(--nuit)}
 .mirror .answers li.out{opacity:.3}
 .mirror .stake{margin-top:3vh;text-align:right;font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .mirror .stake b{display:block;font-size:clamp(80px,11vw,180px);line-height:.85;color:var(--c)}
@@ -169,7 +170,6 @@
 /* Le liquide du téléphone, derrière l'écran recopié. */
 .mirrored{position:relative;min-height:100vh;min-height:100dvh}
 .mirrored>main{position:relative;z-index:1;background:none}
-.mirror .stake .wet:last-child{display:block}
 
 /* Une image : la question en haut sur toute la largeur, puis l'image et les réponses côte à côte,
    chacune au milieu de sa moitié. Fenêtre étroite : l'image au-dessus des réponses. */
