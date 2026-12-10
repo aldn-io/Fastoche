@@ -226,30 +226,49 @@ function Screen({
   const mine = view.results[id];
   if (!mine) return <p className="lead">Tu joues à la prochaine question.</p>;
   const giving = view.giver === id && !view.given;
+  const received = view.given?.[id] ?? 0;
+  const total = mine.drink + received;
+  const title = mine.right ? "Bien joué" : mine.pick === null ? "Pas répondu" : "Raté";
+  const answer = (
+    <>
+      C&apos;était <b>{view.choices[view.right]}</b>
+      {mine.pick !== null && !mine.right && <>, pas {view.choices[mine.pick]}</>}.
+    </>
+  );
+  // Something to drink: the whole screen in the level's colour, the number large, as on the
+  // phone passed around.
+  if (total > 0 && !giving) {
+    const why = [
+      mine.drink > 0 &&
+        (mine.last ? (mine.right ? "Le dernier à répondre." : "Faux et le dernier : double.") : "Faux."),
+      received > 0 && `${mine.drink > 0 ? "Plus " : ""}${received} de la part de ${view.names[view.giver!]}.`,
+    ].filter(Boolean);
+    return (
+      <div className="result soaked" style={style}>
+        <div className="col">
+          <h1 className="big">{title}</h1>
+          <p className="sub">
+            {answer}
+            {why.map((w) => (
+              <span key={String(w)}>{w}</span>
+            ))}
+          </p>
+          <p className="mid">
+            <span className="big n">{total}</span>
+            <span className="big w">{total > 1 ? "gorgées" : "gorgée"}</span>
+          </p>
+          {mine.first && view.given && <p className="sub">C&apos;est distribué.</p>}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="result" style={style}>
-      <h1 className="big">{mine.right ? "Bien joué" : mine.pick === null ? "Pas répondu" : "Raté"}</h1>
-      <p className="lead">
-        C&apos;était <b>{view.choices[view.right]}</b>.
-      </p>
-      {mine.drink > 0 && (
-        <p className="drink">
-          <b className="big">{mine.drink}</b>
-          <small>
-            {mine.drink > 1 ? "gorgées à boire" : "gorgée à boire"},{" "}
-            {mine.last ? (mine.right ? "le dernier à répondre" : "faux et le dernier, double") : "faux"}
-          </small>
-        </p>
-      )}
-      {view.given?.[id] && (
-        <p className="drink">
-          <b className="big">{mine.drink > 0 ? `+${view.given[id]}` : view.given[id]}</b>
-          <small>de la part de {view.names[view.giver!]}</small>
-        </p>
-      )}
+      <h1 className="big">{title}</h1>
+      <p className="lead">{answer}</p>
       {mine.first && view.given && <p className="lead">C&apos;est distribué.</p>}
       {giving && <Give view={view} id={id} send={send} />}
-      {!giving && !mine.first && mine.drink === 0 && !view.given?.[id] && <p className="lead">Tu ne bois rien.</p>}
+      {!giving && !mine.first && <p className="lead">Tu ne bois rien.</p>}
     </div>
   );
 }
