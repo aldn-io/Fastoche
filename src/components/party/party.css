@@ -41,10 +41,15 @@
 .play .stakes{padding:2px 14px;border-radius:99px;background:var(--c);color:var(--nuit);font-weight:700}
 .play .q{font:400 clamp(30px,3.4vw,58px)/1.12 var(--display);text-wrap:balance}
 .play .q.long{font-size:clamp(24px,2.6vw,44px)}
-.visual{flex:1 1 0;min-height:0;display:flex;justify-content:center;gap:1.2vw}
-.visual img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px}
-.visual .outline{display:block;height:100%;aspect-ratio:1;mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
-.visual.faces img{height:100%;aspect-ratio:.8;object-fit:cover;border:3px solid var(--creme)}
+/* Les images tiennent dans la place qui reste, quelle que soit la fenêtre. */
+.visual{flex:1 1 0;min-height:0;container-type:size;display:flex;justify-content:center;align-items:center;gap:12px}
+.visual>img{display:block;width:100%;height:100%;object-fit:contain}
+.visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
+.visual.faces>div{display:flex;gap:12px}
+.visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:12px;border:3px solid var(--creme)}
+/* Four go two by two when the room is too narrow for a row: below 2 × their width over their height. */
+@container (aspect-ratio < 8/5){.visual.n4>div:not(.flags){display:grid;grid-template-columns:auto auto}.visual.n4>div:not(.flags) img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
+@container (aspect-ratio < 3/1){.visual.n4>.flags{display:grid;grid-template-columns:auto auto}.visual.n4>.flags img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
 .choices{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.4vh 1.2vw}
 /* Sans image, les réponses prennent la place. */
 .play .q+.choices{flex:1;grid-auto-rows:1fr}
@@ -91,9 +96,11 @@
 .answering .top b{color:var(--c)}
 .answering .top .big{font-size:44px}
 .answering .wait{margin:auto 0;text-align:center}
-.phone .choices{flex:1;grid-template-columns:1fr;grid-auto-rows:1fr;gap:12px}
-.phone .choices li{min-height:0;padding:0;font-size:22px}
-.phone .choices button{display:flex;align-items:center;gap:16px;width:100%;height:100%;min-height:72px;padding:12px 18px;text-align:left;color:inherit;font-weight:inherit}
+/* Comme sur l'écran : A B en haut, C D en bas, pour taper au bon endroit sans lire. */
+.phone .choices{flex:1;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px}
+.phone .choices li{min-height:0;padding:0;font-size:17px;line-height:1.2}
+.phone .choices button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;width:100%;height:100%;min-height:140px;padding:12px;text-align:center;color:inherit;font-weight:inherit;overflow-wrap:break-word;hyphens:auto}
+.phone .choices button b{width:2.4em;height:2.4em;font-size:.9em}
 .result{display:flex;flex-direction:column;gap:16px}
 .result .drink{font-size:40px;color:var(--c)}
 .result .drink small{display:block;margin-top:6px;font:700 16px/1.3 var(--body);color:var(--mute)}
@@ -121,8 +128,24 @@
 .kinds button[aria-pressed="true"]{background:var(--pastis);border-color:var(--pastis);color:var(--nuit)}
 .kinds button[aria-pressed="true"] span{color:var(--nuit)}
 .scan .code-title{font-size:clamp(26px,2.4vw,36px);margin-bottom:10px}
-/* « Écran » : le téléphone du jeu, en grand. */
-.play .who{font-size:clamp(36px,4vw,64px);color:var(--c)}
-.choices li.bad.picked{opacity:.6;box-shadow:0 0 0 5px var(--a)}
-.play .answer{font-size:clamp(28px,3vw,48px)}
-.play .answer b{color:var(--c)}
+/* « Écran » : le jeu du téléphone, en grand et dans sa disposition. */
+.mirror{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:5vw;height:100vh;height:100dvh;padding:6vh 5vw;overflow:hidden}
+.mirror section{display:flex;flex-direction:column;min-height:0}
+.mirror .meta{font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
+.mirror .meta b{color:var(--c)}
+.mirror .who{margin-top:3vh;font-size:clamp(40px,5vw,84px);color:var(--c)}
+.mirror h1{margin:2.5vh 0;font-size:clamp(26px,2.9vw,50px);font-weight:700;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.mirror h1.long{font-size:clamp(22px,2.3vw,40px)}
+.mirror .visual{justify-content:flex-start}
+.mirror .answer{margin-top:2vh;font-size:clamp(24px,2.6vw,44px)}
+.mirror .answer b{color:var(--c)}
+.mirror .reply{justify-content:flex-end}
+.mirror .answers{list-style:none;display:grid;gap:1.6vh}
+.mirror .answers.two{grid-template-columns:1fr 1fr;gap:1.6vh 1vw}
+.mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
+.mirror .answers li.good{background:var(--b)}
+.mirror .answers li.bad{background:var(--a)}
+.mirror .answers li.out{opacity:.3}
+.mirror .stake{margin-top:3vh;text-align:right;font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
+.mirror .stake b{display:block;font-size:clamp(80px,11vw,180px);line-height:.85;color:var(--c)}
+@media (max-aspect-ratio:1/1){.mirror{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:3vh}.mirror .stake{display:none}}
