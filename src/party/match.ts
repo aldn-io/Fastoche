@@ -108,6 +108,12 @@ export function hear(match: Match, id: string, says: Says, at: number, now: numb
 }
 
 /** The answers as they read on the buttons. */
+/** The answers as a sentence says them, as on the phone passed around: « le violon », not « Le violon ». */
+export function said({ card, choices }: Round): string[] {
+  const words = wording(card, "fr");
+  return choices.map((c) => tidy(choiceText(words, c)));
+}
+
 export function choices({ card, choices }: Round): string[] {
   const words = wording(card, "fr");
   // A country's article goes, and « des » before a trait, as in the game on one phone.
@@ -153,5 +159,7 @@ export function view(match: Match, names: Readonly<Record<string, string>>, now:
     giver: stage.giver,
     given: stage.given,
     names: Object.fromEntries(stage.playing.map((id) => [id, names[id] ?? "?"])),
+    credit: (({ study, source, image, images }) => ({ study, source, image, images }))(stage.turn.card),
+    said: said(stage.turn),
   };
 }

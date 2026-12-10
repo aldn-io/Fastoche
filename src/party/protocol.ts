@@ -1,4 +1,4 @@
-import type { Picture } from "@/game/rules";
+import type { Credited, Picture } from "@/game/rules";
 
 /**
  * « Salle »: a game on a computer screen that every player answers from their own phone.
@@ -65,6 +65,10 @@ export type View =
       given: Readonly<Record<string, number>> | null;
       /** The names of the ones playing, for the giver to choose from. */
       names: Readonly<Record<string, string>>;
+      /** Where the question comes from, shown under the answer. */
+      credit: Credited;
+      /** The choices, as a sentence says them. */
+      said: readonly string[];
     }
   | {
       phase: "end";

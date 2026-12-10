@@ -1,5 +1,5 @@
 import { COPY, type Lang } from "@/game/copy";
-import { type Question, SOURCES } from "@/game/rules";
+import { type Credited, SOURCES } from "@/game/rules";
 import { Wet } from "./ui";
 
 /** Under the answer: the study the figure comes from, the quiz site the question does, or who to credit for its picture. */
@@ -9,7 +9,7 @@ export function Source({
   dry,
   wet,
 }: {
-  question: Question;
+  question: Credited;
   lang: Lang;
   /** The text's colours out of the liquid and in it. */
   dry: string;

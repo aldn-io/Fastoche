@@ -9,6 +9,8 @@
 .lobby{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;max-width:1240px;margin:0 auto;padding:48px 48px 40px}
 .lobby h1{font-size:clamp(56px,6vw,96px);color:var(--pastis);margin-bottom:14px}
 .lobby .scan{display:flex;align-items:center;gap:28px;margin-top:28px;padding:20px 30px 20px 20px;border-radius:28px;background:var(--creme);color:var(--nuit)}
+/* Deux lignes gardées pour le texte : le QR code ne bouge pas d'un mode à l'autre. */
+.lobby .join .lead{min-height:2.7em}
 .qr{flex:none;display:block;width:min(240px,30vh);height:auto}
 .scan p{font-size:18px}
 .scan .url{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px;margin-top:6px;font-size:22px}
@@ -106,8 +108,18 @@
 .phone .choices button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;width:100%;height:100%;min-height:140px;padding:12px;text-align:center;color:inherit;font-weight:inherit;overflow-wrap:break-word;hyphens:auto}
 .phone .choices button b{width:2.4em;height:2.4em;font-size:.9em}
 .result{display:flex;flex-direction:column;gap:16px}
-.result .drink{font-size:40px;color:var(--c)}
-.result .drink small{display:block;margin-top:6px;font:700 16px/1.3 var(--body);color:var(--mute)}
+/* Des gorgées à boire : tout l'écran dans la couleur du niveau, le chiffre en grand, comme sur le
+   téléphone qui passe de main en main. */
+.result.soaked{position:fixed;inset:0;z-index:2;overflow-y:auto;background:var(--c);color:var(--ink);animation:appear .2s}
+.result.soaked .col{display:flex;flex-direction:column;min-height:100%;max-width:480px;margin:0 auto;padding:40px 20px calc(24px + env(safe-area-inset-bottom));animation:thud .5s ease-out}
+.result.soaked h1{font-size:min(64px,16vw);color:inherit;margin-bottom:10px}
+.result.soaked .sub{font-size:20px;line-height:1.35}
+.result.soaked .reason{display:block;margin-top:8px;font-size:17px}
+.result .source{font-size:15px}
+.result.soaked .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
+.result.soaked .n{font-size:min(360px,42vh,88vw);line-height:.8;margin-left:-.03em;transform-origin:30% 100%;animation:slam .5s ease-in backwards}
+.result.soaked .w{font-size:50px;margin-top:24px;animation:appear .2s .3s backwards}
+@media (prefers-reduced-motion:reduce){.result.soaked,.result.soaked *{animation:none}}
 .give{display:flex;flex-direction:column;gap:14px;margin-top:8px;padding:18px;border-radius:20px;background:var(--panel)}
 .give ul{list-style:none;display:flex;flex-direction:column;gap:6px}
 .give li{display:grid;grid-template-columns:1fr 44px 2.2em 44px;align-items:center;gap:6px;font-size:20px;font-weight:700}
@@ -150,9 +162,10 @@
 .mirror .answers{list-style:none;display:grid;gap:1.6vh}
 .mirror .answers.two{grid-template-columns:1fr 1fr;gap:1.6vh 1vw}
 .mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
+/* La bonne et la choisie, cerclées de crème : lisibles sur la nuit comme sur un liquide de leur couleur. */
+.mirror .answers li.good,.mirror .answers li.bad{box-shadow:0 0 0 6px var(--creme)}
 .mirror .answers li.good{background:var(--b)}
-/* Une mauvaise réponse choisie : la nuit, pour se voir sur n'importe quel liquide. */
-.mirror .answers li.bad{background:var(--nuit);color:var(--creme)}
+.mirror .answers li.bad{background:var(--a);color:var(--nuit)}
 .mirror .answers li.out{opacity:.3}
 .mirror .stake{margin-top:3vh;text-align:right;font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .mirror .stake b{display:block;font-size:clamp(80px,11vw,180px);line-height:.85;color:var(--c)}
@@ -167,7 +180,6 @@
 /* Le liquide du téléphone, derrière l'écran recopié. */
 .mirrored{position:relative;min-height:100vh;min-height:100dvh}
 .mirrored>main{position:relative;z-index:1;background:none}
-.mirror .stake .wet:last-child{display:block}
 
 /* Une image : la question en haut sur toute la largeur, puis l'image et les réponses côte à côte,
    chacune au milieu de sa moitié. Fenêtre étroite : l'image au-dessus des réponses. */

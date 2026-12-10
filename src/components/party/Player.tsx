@@ -1,11 +1,12 @@
 "use client";
 
 import { type FormEvent, useEffect, useState } from "react";
-import { LEVEL, type Level } from "@/game/rules";
+import { CREME, LEVEL, type Level } from "@/game/rules";
 import { levelName } from "@/party/match";
 import { phoneId, store } from "@/party/phone";
 import { NAME_LENGTH, type Says, type View } from "@/party/protocol";
 import { plural } from "@/lib/text";
+import { Source } from "../Source";
 import { LETTERS } from "./Host";
 import "./party.css";
 
@@ -226,22 +227,55 @@ function Screen({
   const mine = view.results[id];
   if (!mine) return <p className="lead">Tu joues à la prochaine question.</p>;
   const giving = view.giver === id && !view.given;
+  const received = view.given?.[id] ?? 0;
+  const total = mine.drink + received;
+  const title = mine.right ? "Bien joué" : mine.pick === null ? "Pas répondu" : "Raté";
+  const answer = (
+    <>
+      C&apos;était {mine.right && "bien "}<b>{view.said[view.right]}</b>
+      {mine.pick !== null && !mine.right ? `, pas ${view.said[mine.pick]}.` : "."}
+    </>
+  );
+  // Something to drink: the whole screen in the level's colour, the number large, as on the
+  // phone passed around.
+  if (total > 0 && !giving) {
+    const why = [
+      mine.drink > 0 &&
+        (mine.last ? (mine.right ? "Le dernier à répondre." : "Faux et le dernier : double.") : "Faux."),
+      received > 0 && `${mine.drink > 0 ? "Plus " : ""}${received} de la part de ${view.names[view.giver!]}.`,
+    ].filter(Boolean);
+    return (
+      <div className="result soaked" style={style}>
+        <div className="col">
+          <h1 className="big">{title}</h1>
+          <p className="sub">
+            {answer}
+            {why.map((w) => (
+              <span key={String(w)} className="reason">
+                {w}
+              </span>
+            ))}
+            <Source question={view.credit} lang="fr" dry={LEVEL[level].ink} wet={LEVEL[level].ink} />
+          </p>
+          <p className="mid">
+            <span className="big n">{total}</span>
+            <span className="big w">{total > 1 ? "gorgées" : "gorgée"}</span>
+          </p>
+          {mine.first && view.given && <p className="sub">C&apos;est distribué.</p>}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="result" style={style}>
-      <h1 className="big">{mine.right ? "Bien joué" : mine.pick === null ? "Pas répondu" : "Raté"}</h1>
+      <h1 className="big">{title}</h1>
       <p className="lead">
-        C&apos;était <b>{view.choices[view.right]}</b>.
+        {answer}
+        <Source question={view.credit} lang="fr" dry={CREME} wet={CREME} />
       </p>
-      {mine.drink > 0 && (
-        <p className="drink big">
-          Tu bois {mine.drink}
-          <small>{mine.last ? (mine.right ? "le dernier à répondre" : "faux et le dernier, double") : "faux"}</small>
-        </p>
-      )}
-      {view.given?.[id] && <p className="drink big">Et {view.given[id]} de la part de {view.names[view.giver!]}</p>}
       {mine.first && view.given && <p className="lead">C&apos;est distribué.</p>}
       {giving && <Give view={view} id={id} send={send} />}
-      {!giving && !mine.first && mine.drink === 0 && !view.given?.[id] && <p className="lead">Tu ne bois rien.</p>}
+      {!giving && !mine.first && <p className="lead">Tu ne bois rien.</p>}
     </div>
   );
 }

@@ -14,6 +14,37 @@ import { Visual } from "./Visual";
  * « Un téléphone, et l'écran »: what the phone running the game shows, large and laid out like it.
  * The question on one side, the answers on the other, and the liquid as high as the sips at stake.
  */
+/** Room around a text that the surface, waves included, stays out of. */
+const CLEAR = 18;
+
+/**
+ * Where the surface goes for `y`: on a big screen it passes between the texts, never through one
+ * (the answers are cards, they can be crossed). Out of a text, to its nearer edge.
+ */
+function clear(node: HTMLElement, y: number) {
+  const top = (e: HTMLElement) => {
+    let sum = 0;
+    for (let at: Element | null = e; at instanceof HTMLElement && at !== node; at = at.offsetParent)
+      sum += at.offsetTop;
+    return sum;
+  };
+  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, h1, .answer, .stake")]
+    .filter((e) => e.offsetHeight)
+    .map((e) => [top(e) - CLEAR, top(e) + e.offsetHeight + CLEAR])
+    .sort((a, b) => a[0] - b[0]);
+  // Texts close together make one band: the surface goes above or below all of it.
+  const bands: number[][] = [];
+  for (const [from, to] of texts) {
+    const last = bands.at(-1);
+    if (last && from <= last[1]) last[1] = Math.max(last[1], to);
+    else bands.push([from, to]);
+  }
+  const band = bands.find(([from, to]) => y > from && y < to);
+  if (!band) return y;
+  const [from, to] = band;
+  return Math.min(node.offsetHeight, Math.max(0, y - from < to - y ? from : to));
+}
+
 export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }) {
   const screen = useRef<HTMLElement>(null);
   const round = mirror.phase === "round" ? mirror : null;
@@ -25,14 +56,14 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   useEffect(() => {
     const node = screen.current!;
     sea.resize();
-    if (round) sea.pour(color, mark(node, sips));
+    if (round) sea.pour(color, clear(node, mark(node, sips)));
     else sea.drain();
   }, [round, color, sips]);
   useEffect(() => () => sea.drain(), []);
   useEffect(() => {
     const resize = () => {
       sea.resize();
-      if (screen.current && sips) sea.pour(color, mark(screen.current, sips));
+      if (screen.current && sips) sea.pour(color, clear(screen.current, mark(screen.current, sips)));
     };
     addEventListener("resize", resize);
     return () => removeEventListener("resize", resize);
@@ -114,9 +145,6 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                   {String(mirror.sips)}
                 </Wet>
               </b>
-              <Wet dry={CREME} wet={ink}>
-                {mirror.sips > 1 ? "gorgées" : "gorgée"}
-              </Wet>
             </p>
           </section>
         </main>
