@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { State } from "@/game/state";
 import { mirror } from "./mirror";
 import { CODE } from "./protocol";
@@ -58,31 +58,36 @@ const post = (code: string, body: object) =>
  * up), and the sips being handed out, as they are.
  */
 export interface Live {
+  /** The round it is about: what is left from another is not shown. */
+  turn: number;
   step: string;
   given: readonly number[] | null;
   /** A clock running (« 7 secondes », « Enchères »): seconds left, of how many. */
   clock?: { left: number; total: number } | null;
 }
-let live: Live = { step: "ready", given: null, clock: null };
+let live: Live = { turn: -1, step: "ready", given: null, clock: null };
 const watchers = new Set<() => void>();
 function tell(next: Partial<Live>) {
   live = { ...live, ...next };
   for (const w of watchers) w();
 }
-export function showStep(step: string) {
-  if (step !== live.step) tell({ step });
+/** Where round `turn` is at. Another round starting clears what was left from the last one. */
+export function showStep(turn: number, step: string) {
+  if (turn !== live.turn) tell({ turn, step, given: null, clock: null });
+  else if (step !== live.step) tell({ step });
 }
-export function showGiven(given: readonly number[] | null) {
-  tell({ given });
+export function showGiven(turn: number, given: readonly number[] | null) {
+  tell(turn === live.turn ? { given } : { turn, step: "ready", given, clock: null });
 }
-export function showClock(clock: Live["clock"]) {
-  if (clock?.left !== live.clock?.left || clock?.total !== live.clock?.total) tell({ clock });
+export function showClock(turn: number, clock: Live["clock"]) {
+  if (turn !== live.turn) tell({ turn, step: "ready", given: null, clock });
+  else if (clock?.left !== live.clock?.left || clock?.total !== live.clock?.total) tell({ clock });
 }
 const watch = (w: () => void) => {
   watchers.add(w);
   return () => watchers.delete(w);
 };
-const NOTHING: Live = { step: "ready", given: null, clock: null };
+const NOTHING: Live = { turn: -1, step: "ready", given: null, clock: null };
 
 export function useMirror(state: State) {
   const now = useSyncExternalStore(
@@ -105,9 +110,12 @@ export function useMirror(state: State) {
     })();
   }, []);
   const shown = room ? JSON.stringify(mirror(state, now)) : "";
+  // One after the other: sent together, a stale one could arrive last and stay on the screen.
+  const sending = useRef(Promise.resolve());
   useEffect(() => {
     if (!room) return;
-    post(room.code, { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } }).catch(() => {});
+    const body = { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } };
+    sending.current = sending.current.then(() => post(room.code, body).then(() => {}, () => {}));
   }, [room, shown]);
   return room !== null;
 }

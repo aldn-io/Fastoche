@@ -7,6 +7,7 @@ import { type Action, rivals, stake, type State } from "@/game/state";
 import { between, mark, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 import { capitalize, tidy } from "@/lib/text";
+import { showStep } from "@/party/phone";
 import { GameIcon } from "./GameIcon";
 import { TopBar } from "./TopBar";
 import { FitName, FitTitle, Screen, Ticks, vars, Wet } from "./ui";
@@ -25,6 +26,9 @@ interface Props {
  */
 export function RaceScreen(props: Props) {
   const [asking, setAsking] = useState(false);
+  // The big screen, if there is one, shows the question once the reader goes on to it.
+  useEffect(() => showStep(props.state.turn, asking ? "run" : "ready"), [props.state.turn, asking]);
+  useEffect(() => () => showStep(props.state.turn, "ready"), [props.state.turn]);
   return asking ? <Question {...props} /> : <Call {...props} onGo={() => setAsking(true)} />;
 }
 

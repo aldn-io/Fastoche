@@ -48,8 +48,8 @@ export function PartyScreen({ state, turn, dispatch }: Props) {
   const [step, setStep] = useState<"ready" | "run" | "pick">("ready");
   const { game } = turn;
   // The big screen, if there is one, follows the step.
-  useEffect(() => showStep(step), [step]);
-  useEffect(() => () => showStep("ready"), []);
+  useEffect(() => showStep(state.turn, step), [state.turn, step]);
+  useEffect(() => () => showStep(state.turn, "ready"), [state.turn]);
 
   if (step === "pick" && game !== "seconds")
     return (
@@ -173,8 +173,11 @@ function Dare({
   const theme = card[state.lang];
   useAwake(true);
   // The big screen, if there is one, shows the clock too.
-  useEffect(() => showClock(started && !answered ? { left, total } : null), [left, total, started, answered]);
-  useEffect(() => () => showClock(null), []);
+  useEffect(
+    () => showClock(state.turn, started && !answered ? { left, total } : null),
+    [state.turn, left, total, started, answered],
+  );
+  useEffect(() => () => showClock(state.turn, null), [state.turn]);
 
   useMeasure(() => {
     if (answered) return;
