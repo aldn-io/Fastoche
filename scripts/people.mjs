@@ -108,8 +108,10 @@ const FAMILIES = {
   faith: ["Q250867"],
   crime: ["Q484188", "Q16266334", "Q2159907", "Q12039"],
 };
-/** Known for adult films: never shown. */
+/** Known for adult films: only shown in the adult rounds, ranked apart. */
 const NEVER_JOBS = ["Q488111"];
+/** How many of them to keep, the best known. */
+const ADULTS = 400;
 /** Before that, a cleric's picture is a painting of a saint: only those photographed are kept. */
 const PHOTOGRAPHED = 1830;
 /**
@@ -196,6 +198,7 @@ const TRAITS = {
   fencing: ["sport", ["Q13381863"], "des escrimeurs", "des escrimeuses", "fencers"],
   volley: ["sport", ["Q15117302"], "des volleyeurs", "des volleyeuses", "volleyball players"],
   kin: ["online", [], "des proches de célébrités", "des proches de célébrités", "relatives of famous people"],
+  porn: ["adult", NEVER_JOBS, "des acteurs X", "des actrices X", "adult film actors"],
   criminal: ["crime", ["Q484188", "Q2159907"], "des criminels", "des criminelles", "criminals"],
   coach: ["sport", ["Q41583", "Q628099"], "des entraîneurs", "des entraîneuses", "coaches"],
   royal: ["power", [], "des membres de familles royales", "des membres de familles royales", "royals"],
@@ -231,6 +234,7 @@ const SAID = {
   spouse: /premi(ère|er) dame|deuxième dame|premier gentleman|épouse d(u|e l')(président|chef)|épouse d'Emmanuel Macron/,
   miss: /\bmiss\b|concours de beauté/,
   celebrity: /personnalité (médiatique|mondaine|publique|de la télévision)|mondaine|socialite|people\b/,
+  porn: /pornograph|(acteur|actrice|réalisat(eur|rice)|star|vedette) (de films? )?(X|porno)(?!\p{L})|films? (pour adultes|X)(?!\p{L})/,
   criminal: /criminel|faussaire|brigand|condamnée? |escroqu|tueu(r|se) en série|trafiquant|gangster|mafieu|braqueu|terroriste|meurtri|assassin|escroc/,
   coach: /entraîneu/,
   religious: /\bpape\b|carmélite|religieu|(?<![\p{L}-])sainte?(?![\p{L}-])|prélat|ecclésiastique|gourou|mystique|pasteur|prêtre|évêque|cardinal|imam|rabbin|moine|religieuse|théologien|dalaï-lama|\bsainte? (catholique|chrétien|patron)/,
@@ -287,7 +291,7 @@ const FAMILY_OF = Object.fromEntries(
 function family({ title, jobs }) {
   if (FAMILY_OF[title]) return FAMILY_OF[title];
   const under = new Set(jobs.flatMap((j) => families[j] ?? []));
-  if (NEVER_JOBS.some((r) => under.has(r))) return null;
+  if (NEVER_JOBS.some((r) => under.has(r))) return "adult";
   return Object.keys(FAMILIES).find((f) => FAMILIES[f].some((r) => under.has(r))) ?? null;
 }
 
@@ -355,7 +359,8 @@ const extra = await kept("extra2.json", async () => {
 humans.push(...extra);
 const candidates = humans.filter(
   (h) =>
-    (tops.has(h.title.replaceAll(" ", "_")) || h.links >= 60) &&
+    // The adult ones are read in fewer languages: they are ranked apart.
+    (tops.has(h.title.replaceAll(" ", "_")) || h.links >= (family(h) === "adult" ? 25 : 60)) &&
     !NEVER.includes(h.title) &&
     !(h.born > YOUNGEST) &&
     family(h) &&
@@ -366,7 +371,12 @@ const candidates = humans.filter(
  * famous of the past, by how many Wikipedias have an article on them.
  */
 const fame = (h) => tops.get(h.title.replaceAll(" ", "_")) ?? h.links / 1000;
-const ranked = candidates.sort((a, b) => fame(b) - fame(a)).slice(0, MOST);
+const sorted = candidates.sort((a, b) => fame(b) - fame(a));
+// The adult ones apart: they take no one else's place.
+const ranked = [
+  ...sorted.filter((h) => family(h) !== "adult").slice(0, MOST),
+  ...sorted.filter((h) => family(h) === "adult").slice(0, ADULTS),
+];
 
 // The photos: their size, and who to credit.
 // Kept across runs: only the photos not looked up yet are asked for.
@@ -463,15 +473,33 @@ const who = (author) => author?.replace(/\s+(at|from|on|via)\s+\S*(https?:|www\.
 const shared = new Set(
   ranked.map((h) => h.image).filter((image, i, all) => all.indexOf(image) !== i),
 );
+/** Known for adult films, by their description: an occupation on Wikidata can be one film (George Floyd). */
+const adult = (h) => knownFor(h).includes("porn");
+/** Their photo on Commons shows more than a portrait: left out, by the name shown. Seen one by one. */
+const UNDRESSED_PHOTOS = ["Lolo Ferrari", "Tori Black", "Jenna Haze", "Billy Herrington", "Jill Kelly", "Brent Everett", "Savanna Samson", "François Sagat", "Hannah Harper", "Sunrise Adams", "Afro Candy", "Buck Angel"];
+/** Their photos are portraits on Commons; a file named like this could show more. */
+const UNDRESSED = /nud|naked|nackt|topless|nsfw|sex|porn|xxx|boob|breast|lingerie|bikini|bath|shower|bed\b|erotic/i;
 const people = ranked.filter((h) => {
   const f = files[h.id];
   if (shared.has(h.image)) return false;
+  // Listed as such on Wikidata but known for something else: left out, as before.
+  if (family(h) === "adult" && !adult(h)) return false;
+  if (adult(h) && UNDRESSED_PHOTOS.includes(name(h.title))) return false;
+  if (adult(h) && (UNDRESSED.test(h.image) || UNDRESSED.test(decodeURIComponent(f?.url ?? "")))) return false;
   return f && /^image\/(jpeg|png|webp)$/.test(f.mime) && f.ratio > 0.4 && f.ratio < 1.6;
 });
 const LEVELS = [200, 600, 1500, 3500];
-const level = (rank) => 1 + LEVELS.filter((n) => rank >= n).length;
+/** The adult ones are fewer: their levels are their own. */
+const ADULT_LEVELS = [15, 40, 75, 110];
+const plain = people.filter((h) => !adult(h));
+const grown = people.filter(adult);
+const level = (h) => {
+  const [list, steps] = adult(h) ? [grown, ADULT_LEVELS] : [plain, LEVELS];
+  const rank = list.indexOf(h);
+  return 1 + steps.filter((n) => rank >= n).length;
+};
 
-const lines = people.map((h, rank) => {
+const lines = [...plain, ...grown].map((h) => {
   const f = files[h.id];
   // Shown under the answer even when the licence does not ask for it: the photo is someone's.
   const credit = { licence: free(f.licence) ? "domaine public" : f.licence, url: f.url, ...(unknown(who(f.author)) ? {} : { author: who(f.author) }) };
@@ -480,25 +508,32 @@ const lines = people.map((h, rank) => {
   const person = {
     name: fr,
     ...(en ? { en } : {}),
-    level: level(rank),
-    family: familyOf(h),
+    level: level(h),
+    family: adult(h) ? "adult" : familyOf(h),
+    ...(adult(h) ? { adult: true } : {}),
     ...(h.sex === "Q6581072" ? { woman: true } : h.sex === "Q6581097" ? {} : { sex: "other" }),
     ...(h.born ? { born: h.born } : {}),
-    traits: knownFor(h),
+    // Known for adult films first, whatever else they did.
+    traits: adult(h) ? ["porn", ...knownFor(h).filter((k) => k !== "porn")] : knownFor(h),
     // Some other thing they did: never a wrong answer for them either.
-    also: traitsOf(h).filter((k) => !knownFor(h).includes(k)),
+    also: traitsOf(h).filter((k) => !knownFor(h).includes(k) && !(adult(h) && k === "porn")),
     photo: { src: f.src.replace(/\?.*$/, ""), ratio: f.ratio, credit },
   };
   return JSON.stringify(person);
 });
 const traitsOut = Object.fromEntries(
-  Object.entries(TRAITS).map(([k, [familyOf, , men, women, en]]) => [k, { family: familyOf, fr: [men, women], en }]),
+  Object.entries(TRAITS).map(([k, [familyOf, , men, women, en]]) => [
+    k,
+    { family: familyOf, fr: [men, women], en, ...(familyOf === "adult" ? { adult: true } : {}) },
+  ]),
 );
 writeFileSync(
   root + "src/game/questions/people.json",
   `{\n"traits": ${JSON.stringify(traitsOut)},\n"people": [\n${lines.join(",\n")}\n]}\n`,
 );
-const by = [1, 2, 3, 4, 5].map((l) => people.filter((_, rank) => level(rank) === l).length);
+const by = [1, 2, 3, 4, 5].map((l) => plain.filter((h) => level(h) === l).length);
+const adultBy = [1, 2, 3, 4, 5].map((l) => grown.filter((h) => level(h) === l).length);
+console.log(`${grown.length} adult, by level: ${adultBy}.`);
 const counts = Object.keys(TRAITS).map((k) => `${k} ${people.filter((h) => knownFor(h).includes(k)).length}`);
 console.log(`${people.filter((h) => !knownFor(h).length).length} without a trait.`);
 console.log(counts.join(", "));

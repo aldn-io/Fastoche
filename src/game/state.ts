@@ -37,6 +37,8 @@ export interface State {
   /** The levels played: at least one. */
   levels: readonly Level[];
   categories: readonly Category[];
+  /** Adult rounds: one in four when on. Off at first. */
+  adult: boolean;
   count: number;
   players: readonly Player[];
   turns: readonly Turn[];
@@ -57,6 +59,7 @@ export type Action =
   | { type: "game"; game: GameId }
   | { type: "level"; level: Level }
   | { type: "categories"; categories: readonly Category[] }
+  | { type: "adult"; adult: boolean }
   | { type: "count"; count: number }
   /** In the language chosen in the settings, when one is given. */
   | { type: "start"; turns: readonly Turn[]; lang?: Lang }
@@ -80,6 +83,7 @@ export const INITIAL: State = {
   games: ["quiz"],
   levels: LEVELS,
   categories: EVERY,
+  adult: false,
   count: 20,
   players: [],
   turns: [],
@@ -174,6 +178,8 @@ export function reducer(s: State, action: Action): State {
     }
     case "categories":
       return { ...s, categories: action.categories };
+    case "adult":
+      return { ...s, adult: action.adult };
     case "count":
       return { ...s, count: action.count };
     case "start":

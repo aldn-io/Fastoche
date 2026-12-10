@@ -20,7 +20,7 @@ import { MissScreen, WinScreen } from "./VerdictScreens";
 
 export function Game() {
   const [state, dispatch] = useReducer(reducer, INITIAL);
-  const { screen, names, games, levels, categories } = state;
+  const { screen, names, games, levels, categories, adult } = state;
   const questions = useQuestions();
 
   useEffect(() => {
@@ -32,8 +32,8 @@ export function Game() {
 
   // Thousands of questions to go through: only when a choice changes, not at every round.
   const chosen = useMemo(
-    () => decks(games, questions ?? [], THEMES, levels, categories, names.length),
-    [games, questions, levels, categories, names.length],
+    () => decks(games, questions ?? [], THEMES, levels, categories, names.length, adult),
+    [games, questions, levels, categories, names.length, adult],
   );
   const available = useMemo(() => countCards(chosen), [chosen]);
   const loading = !questions && games.some((g) => ASKING.includes(g));
@@ -67,6 +67,7 @@ export function Game() {
           levels={state.levels}
           count={count}
           categories={state.categories}
+          adult={adult}
           available={available}
           loading={loading}
           focus={state.players.length > 0}

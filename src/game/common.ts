@@ -3,6 +3,8 @@ import { type Category, type Level, LEVELS, type Picture, type Question, shuffle
 /** What « Point commun » asks: what a group with it is called, men or mixed then women only, and its family. */
 export interface Trait {
   family: string;
+  /** Only shown, and only offered, in an adult round. */
+  adult?: boolean;
   fr: readonly [string, string];
   en: string;
 }
@@ -14,6 +16,7 @@ export interface Member {
   also: readonly string[];
   picture: Picture;
   woman?: boolean;
+  adult?: boolean;
 }
 
 /** At most that many groups per trait and level: or the commonest traits would make up most of them. */
@@ -48,7 +51,8 @@ export function groups<M extends Member>(
   for (const [key, trait] of Object.entries(traits))
     for (const level of LEVELS) {
       const n = shown[level];
-      const all = shuffle(members.filter((m) => pool(m, level) && has(m, key)));
+      // The adult ones only for an adult trait, and only them.
+      const all = shuffle(members.filter((m) => !!m.adult === !!trait.adult && pool(m, level) && has(m, key)));
       for (let i = 0; i + n <= all.length && i < GROUPS * n; i += n) {
         const group = all.slice(i, i + n);
         const id = group.map((m) => m.picture.src).sort().join();
@@ -56,7 +60,7 @@ export function groups<M extends Member>(
         seen.add(id);
         const held = new Set(group.flatMap((m) => [...m.traits, ...m.also]));
         const kin = (k: string) => Number(traits[k].family === trait.family);
-        const wrong = shuffle(keys.filter((k) => !held.has(k)))
+        const wrong = shuffle(keys.filter((k) => !held.has(k) && !traits[k].adult))
           .sort((a, b) => kin(b) - kin(a))
           .slice(0, 3);
         if (wrong.length < 3) continue;
@@ -67,6 +71,7 @@ export function groups<M extends Member>(
           level,
           category,
           images: group.map((m) => m.picture),
+          ...(trait.adult ? { adult: true } : {}),
           fr: { text: "Quel est leur point commun ?", answer: fr(key), wrong: wrong.map(fr) as [string, ...string[]] },
           en: { text: "What do they have in common?", answer: en(key), wrong: wrong.map(en) as [string, ...string[]] },
         });
