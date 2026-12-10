@@ -14,6 +14,7 @@ export function GamesDialog({
   games,
   decks,
   players,
+  only = GAMES,
   dispatch,
 }: {
   ref: RefObject<HTMLDialogElement | null>;
@@ -21,6 +22,8 @@ export function GamesDialog({
   decks: readonly Deck[];
   /** How many there are: the games that need more stay in sight, greyed. None yet, none greyed. */
   players: number;
+  /** The games that can be chosen here. */
+  only?: readonly GameId[];
   dispatch: Dispatch<Action>;
 }) {
   const few = (game: GameId) => players > 0 && players < NEEDS[game];
@@ -30,7 +33,7 @@ export function GamesDialog({
   return (
     <Sheet ref={ref} id="games" title="Jeux">
       <div className="games">
-        {GAMES.map((game) => {
+        {only.map((game) => {
           const { name, rule } = COPY.fr.games[game];
           const on = games.includes(game);
           const alone = few(game);
@@ -57,7 +60,7 @@ export function GamesDialog({
           );
         })}
       </div>
-      {GAMES.some(few) && <p className="why">Les jeux grisés demandent plus de joueurs.</p>}
+      {only.some(few) && <p className="why">Les jeux grisés demandent plus de joueurs.</p>}
       {empty.length > 0 && <p>Rien à jouer avec ces choix&nbsp;: {empty.join(", ")}.</p>}
     </Sheet>
   );

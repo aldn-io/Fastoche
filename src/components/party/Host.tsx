@@ -1,36 +1,32 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from "react";
 import { COPY } from "@/game/copy";
 import {
-  type Category,
-  COUNTS,
   countCards,
-  CREME,
   deal,
   decks,
   isChoice,
   LEVEL,
-  type Level,
-  LEVELS,
   MAX_PLAYERS,
-  type ModeId,
-  MODE_IDS,
   MODES,
   playableCount,
-  sorting,
 } from "@/game/rules";
+import { SCREEN_ID } from "@/party/phone";
 import { allIn, begin, close, hear, LOBBY, type Match, next, view } from "@/party/match";
 import { choices as choiceTexts, levelName, questionText } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
 import { useQuestions } from "@/lib/questions";
 import { plural } from "@/lib/text";
+import { INITIAL, reducer } from "@/game/state";
+import { GameSettings } from "../GameSettings";
+import { MirrorScreen } from "./MirrorScreen";
 import { Qr } from "./Qr";
-import type { Picture } from "@/game/rules";
+import { Visual } from "./Visual";
 import "./party.css";
 
+/** The games played this way: one question, answers to pick. */
 const GAMES = ["quiz", "picture", "common"] as const;
-type Game = (typeof GAMES)[number];
 const SECONDS = [10, 20, 30] as const;
 /** Each answer's letter, on the screen and on the phones. */
 export const LETTERS = ["A", "B", "C", "D"];
@@ -93,9 +89,6 @@ function useRoom(onEvent: (event: Event) => void) {
   return { room, lost };
 }
 
-const toggle = <T,>(list: readonly T[], item: T, order: readonly T[]) =>
-  list.includes(item) ? list.filter((x) => x !== item) : order.filter((x) => x === item || list.includes(x));
-
 /** « Salle »: the game on the big screen, the answers on every player's phone. */
 export function Host() {
   const questions = useQuestions();
@@ -121,23 +114,22 @@ export function Host() {
       });
   });
 
-  const [games, setGames] = useState<readonly Game[]>(["quiz"]);
-  const [levels, setLevels] = useState<readonly Level[]>(LEVELS);
-  const [off, setOff] = useState<readonly Category[]>([]);
-  const [count, setCount] = useState(20);
-  const [mode, setMode] = useState<ModeId>("fastoche");
+  // The choices, kept as on the phone, by the same reducer: only its settings are used here.
+  const [settings, dispatch] = useReducer(reducer, INITIAL);
+  const { games, levels, categories, count, mode, adult } = settings;
   const [seconds, setSeconds] = useState<number>(20);
-  const [adult, setAdult] = useState(false);
-
-  const shown = sorting([...games]);
-  const categories = shown.filter((c) => !off.includes(c));
   const deck = useMemo(
-    () => decks([...games], questions ?? [], [], levels, categories, MAX_PLAYERS, adult),
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- categories is made from these
-    [games, questions, levels, off, adult],
+    () => decks(games, questions ?? [], [], levels, categories, MAX_PLAYERS, adult),
+    [games, questions, levels, categories, adult],
   );
   const available = countCards(deck);
   const online = guests.filter((g) => g.online).map((g) => g.id);
+
+  /** Each way has its own phones: the players in one, the phone that runs the game in the other. */
+  function switchTo(next: "each" | "screen") {
+    setKind(next);
+    for (const g of guests) if (g.id.startsWith(SCREEN_ID) !== (next === "screen")) post({ kick: g.id });
+  }
   const { stage } = match;
 
   // The phones show what the screen shows, in order.
@@ -198,6 +190,12 @@ export function Host() {
   if (stage.phase === "lobby")
     return (
       <main className="salle lobby">
+        {/* The glasses of the levels are drawn inside this. */}
+        <svg aria-hidden width="0" height="0" style={{ position: "absolute" }}>
+          <clipPath id="inside">
+            <path d="M6 4 L14 96 H66 L74 4 Z" />
+          </clipPath>
+        </svg>
         <section className="join">
           <h1 className="big">Fastoche</h1>
           <p className="lead">
@@ -266,96 +264,45 @@ export function Host() {
         <section className="setup">
           <h2 className="lab">Comment on joue</h2>
           <div className="kinds">
-            <button type="button" aria-pressed={kind === "each"} onClick={() => setKind("each")}>
+            <button type="button" aria-pressed={kind === "each"} onClick={() => switchTo("each")}>
               <b>Chacun son téléphone</b>
               <span>Les questions ici, chacun répond sur son téléphone. Le plus rapide distribue, le dernier boit.</span>
             </button>
-            <button type="button" aria-pressed={kind === "screen"} onClick={() => setKind("screen")}>
+            <button type="button" aria-pressed={kind === "screen"} onClick={() => switchTo("screen")}>
               <b>Un téléphone, et l&apos;écran</b>
               <span>Le jeu habituel, sur un téléphone qu&apos;on se passe. L&apos;écran montre les questions à tout le monde.</span>
             </button>
           </div>
           {kind === "each" && (
             <>
-          <h2 className="lab">Jeux</h2>
-          <div className="chips">
-            {GAMES.map((g) => (
-              <button
-                key={g}
-                type="button"
-                aria-pressed={games.includes(g)}
-                onClick={() => games.length > 1 || !games.includes(g) ? setGames(toggle(games, g, GAMES)) : undefined}
-              >
-                {COPY.fr.games[g].name}
-              </button>
-            ))}
-          </div>
-          <h2 className="lab">Niveaux</h2>
-          <div className="chips">
-            {LEVELS.map((l) => (
-              <button
-                key={l}
-                type="button"
-                className="level"
-                style={{ "--c": LEVEL[l].color } as React.CSSProperties}
-                aria-pressed={levels.includes(l)}
-                onClick={() => levels.length > 1 || !levels.includes(l) ? setLevels(toggle(levels, l, LEVELS)) : undefined}
-              >
-                {COPY.fr.levels[l]}
-              </button>
-            ))}
-          </div>
-          <h2 className="lab">Catégories</h2>
-          <div className="chips small">
-            {shown.map((c) => (
-              <button key={c} type="button" aria-pressed={!off.includes(c)} onClick={() => setOff(toggle(off, c, shown))}>
-                {c}
-              </button>
-            ))}
-          </div>
-          <div className="row">
-            <div>
-              <h2 className="lab">Questions</h2>
-              <div className="chips">
-                {COUNTS.map((c) => (
-                  <button key={c} type="button" aria-pressed={count === c} disabled={c > available} onClick={() => setCount(c)}>
-                    {c}
+          <div className="settings">
+            <GameSettings
+              mode={mode}
+              games={games}
+              decks={deck}
+              levels={levels}
+              count={count}
+              categories={categories}
+              adult={adult}
+              available={available}
+              loading={!questions}
+              players={0}
+              only={GAMES}
+              dispatch={dispatch}
+            >
+              <span className="lab" id="timeLab">
+                Combien de temps pour répondre ?
+              </span>
+              <div className="seg three" role="group" aria-labelledby="timeLab">
+                {SECONDS.map((t) => (
+                  <button key={t} type="button" aria-pressed={seconds === t} onClick={() => setSeconds(t)}>
+                    {t}&nbsp;s
                   </button>
                 ))}
               </div>
-            </div>
-            <div>
-              <h2 className="lab">Temps</h2>
-              <div className="chips">
-                {SECONDS.map((s) => (
-                  <button key={s} type="button" aria-pressed={seconds === s} onClick={() => setSeconds(s)}>
-                    {s}&nbsp;s
-                  </button>
-                ))}
-              </div>
-            </div>
+              <p className="why">Le premier à trouver distribue les gorgées, ceux qui ratent les boivent, le dernier aussi.</p>
+            </GameSettings>
           </div>
-          <h2 className="lab">Gorgées</h2>
-          <div className="chips">
-            {MODE_IDS.map((m) => (
-              <button key={m} type="button" aria-pressed={mode === m} onClick={() => setMode(m)}>
-                {MODES[m].name}
-              </button>
-            ))}
-          </div>
-          <p className="why">
-            {mode === "fastoche"
-              ? "De 5 gorgées pour une question de bébé à 1 pour une impossible."
-              : "De 1 gorgée pour une question de bébé à 5 pour une impossible."}{" "}
-            Le premier à trouver les distribue, ceux qui ratent les boivent, le dernier aussi.
-          </p>
-          <button type="button" role="switch" className="toggle" aria-checked={adult} onClick={() => setAdult(!adult)}>
-            <span>
-              <b>Questions +18</b>
-              <small>Un tour sur quatre.</small>
-            </span>
-            <i aria-hidden />
-          </button>
           <button
             type="button"
             className="cta"
@@ -488,100 +435,6 @@ export function Host() {
           </button>
         </footer>
       )}
-    </main>
-  );
-}
-
-/** The flag, the outline, the photo or the faces of a picture question. */
-function Visual({ image, images }: { image?: Picture | null; images?: readonly Picture[] | null }) {
-  if (images)
-    return (
-      <div
-        className={`visual faces n${images.length}`}
-        style={{ "--n": images.length, "--r": images[0].kind === "flag" ? 1.5 : 0.8 } as React.CSSProperties}
-      >
-        {/* In a row, or two by two when that makes them larger (party.css). */}
-        <div className={images[0].kind === "flag" ? "flags" : undefined}>
-          {images.map(({ src }) => (
-            // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
-            <img key={src} src={src} alt="" />
-          ))}
-        </div>
-      </div>
-    );
-  if (!image) return null;
-  const { src, kind } = image;
-  return (
-    <div className="visual">
-      {kind === "shape" ? (
-        <span className="outline" style={{ maskImage: `url("${src}")`, WebkitMaskImage: `url("${src}")`, background: CREME }} />
-      ) : (
-        // eslint-disable-next-line @next/next/no-img-element -- an SVG or a Commons thumbnail
-        <img src={src} alt="" />
-      )}
-    </div>
-  );
-}
-
-/** « Écran »: what the phone running the game shows, large. */
-function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }) {
-  if (mirror.phase === "end")
-    return (
-      <main className="salle end">
-        <h1 className="big">C&apos;est fini</h1>
-        <table className="totals">
-          <thead>
-            <tr>
-              <th />
-              <th>Bues</th>
-              <th>Distribuées</th>
-            </tr>
-          </thead>
-          <tbody>
-            {mirror.players.map((p) => (
-              <tr key={p.name}>
-                <th>{p.name}</th>
-                <td>{p.drunk}</td>
-                <td>{p.given}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </main>
-    );
-  const level = mirror.level as Level;
-  const answered = mirror.right !== null;
-  return (
-    <main className="salle mirror" style={{ "--c": LEVEL[level].color } as React.CSSProperties}>
-      {/* As on the phone: the question on one side, the answers on the other, in the same order. */}
-      <section className="ask">
-        <p className="meta">
-          {mirror.game} · <b>{levelName(level)}</b>
-          {mirror.category && `, ${mirror.category.toLowerCase()}`}
-        </p>
-        {mirror.who && <p className="who big">{mirror.who}</p>}
-        <h1 className={mirror.text.length > 90 ? "long" : undefined}>{mirror.text}</h1>
-        <Visual image={mirror.image} images={mirror.images} />
-        {mirror.answer && (
-          <p className="answer">
-            C&apos;était <b>{mirror.answer}</b>
-          </p>
-        )}
-      </section>
-      <section className="reply">
-        {mirror.choices && (
-          <ol className={mirror.image || mirror.images ? "answers two" : "answers"}>
-            {mirror.choices.map((text, i) => (
-              <li key={text} className={!answered ? undefined : i === mirror.right ? "good" : i === mirror.picked ? "bad" : "out"}>
-                {text}
-              </li>
-            ))}
-          </ol>
-        )}
-        <p className="stake">
-          <b className="big">{mirror.sips}</b> {mirror.sips > 1 ? "gorgées" : "gorgée"}
-        </p>
-      </section>
     </main>
   );
 }

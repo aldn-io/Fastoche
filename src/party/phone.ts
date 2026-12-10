@@ -22,12 +22,21 @@ export const store = {
   },
 };
 
-/** This phone's id: the same for every game, so that a reload finds its place again. */
-export function phoneId() {
-  let id = store.get(ID_KEY);
-  if (!id || !/^[a-z0-9]{8,32}$/.test(id)) {
+/** Ids of phones that run the game for the big screen, not players: « Téléphone », never asked a name. */
+export const SCREEN_ID = "ecran";
+
+/**
+ * This phone's id: the same for every game, so that a reload finds its place again. The phone that
+ * runs the game for the big screen has another one, so that scanning in to play still asks its name.
+ */
+export function phoneId(screen = false) {
+  const key = screen ? `${ID_KEY}.ecran` : ID_KEY;
+  let id = store.get(key);
+  if (!id || !/^[a-z0-9]{8,32}$/.test(id) || id.startsWith(SCREEN_ID) !== screen) {
     id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => (b % 36).toString(36)).join("");
-    store.set(ID_KEY, id);
+    if (screen) id = SCREEN_ID + id;
+    else if (id.startsWith(SCREEN_ID)) id = "a" + id.slice(1);
+    store.set(key, id);
   }
   return id;
 }
@@ -48,7 +57,7 @@ export function useMirror(state: State) {
   useEffect(() => {
     const code = new URLSearchParams(location.search).get("ecran")?.toUpperCase();
     if (!code || !CODE.test(code)) return;
-    const id = phoneId();
+    const id = phoneId(true);
     (async () => {
       // Another phone may have the name already.
       for (const name of ["Téléphone", "Téléphone 2", "Téléphone 3"]) {

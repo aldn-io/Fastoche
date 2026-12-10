@@ -16,6 +16,8 @@
 .guests{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .guests li{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 16px;border-radius:99px;background:var(--panel);font-weight:700;font-size:18px;animation:pop .35s cubic-bezier(.3,1.6,.6,1)}
 .guests li.away{opacity:.45}
+/* Sans croix (le téléphone qui recopie), le prénom au milieu. */
+.guests li:not(:has(button)){padding:8px 18px}
 .guests button{width:28px;height:28px;border-radius:50%;color:var(--mute);font-size:20px;line-height:1}
 .guests button:hover{background:rgba(255,255,255,.1);color:var(--creme)}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
@@ -43,10 +45,12 @@
 .play .q.long{font-size:clamp(24px,2.6vw,44px)}
 /* Les images tiennent dans la place qui reste, quelle que soit la fenêtre. */
 .visual{flex:1 1 0;min-height:0;container-type:size;display:flex;justify-content:center;align-items:center;gap:12px}
-.visual>img{display:block;width:100%;height:100%;object-fit:contain}
-.visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
+/* Un cadre crème arrondi, comme sur le téléphone, à la taille de l'image. */
+.visual>img{display:block;box-sizing:content-box;width:min(calc(100cqw - 16px),calc((100cqh - 16px) * var(--r)));height:auto;aspect-ratio:var(--r);border:8px solid var(--creme);border-radius:20px;background:var(--creme)}
+.visual>img.bare{width:min(100cqw,100cqh * var(--r));border:0;border-radius:0;background:none}
+.visual .outline{display:block;width:min(100cqw,100cqh);height:min(100cqw,100cqh);background:currentColor no-repeat;color:var(--creme);mask-size:contain;mask-repeat:no-repeat;mask-position:center;-webkit-mask-size:contain;-webkit-mask-repeat:no-repeat;-webkit-mask-position:center}
 .visual.faces>div{display:flex;gap:12px}
-.visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:12px;border:3px solid var(--creme)}
+.visual.faces img{width:auto;height:min(100cqh,calc((100cqw - (var(--n) - 1) * 12px) / var(--n) / var(--r)));aspect-ratio:var(--r);object-fit:cover;border-radius:14px;border:5px solid var(--creme);background:var(--creme)}
 /* Four go two by two when the room is too narrow for a row: below 2 × their width over their height. */
 @container (aspect-ratio < 8/5){.visual.n4>div:not(.flags){display:grid;grid-template-columns:auto auto}.visual.n4>div:not(.flags) img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
 @container (aspect-ratio < 3/1){.visual.n4>.flags{display:grid;grid-template-columns:auto auto}.visual.n4>.flags img{height:min(calc((100cqh - 12px) / 2),calc((100cqw - 12px) / 2 / var(--r)))}}
@@ -129,23 +133,54 @@
 .kinds button[aria-pressed="true"] span{color:var(--nuit)}
 .scan .code-title{font-size:clamp(26px,2.4vw,36px);margin-bottom:10px}
 /* « Écran » : le jeu du téléphone, en grand et dans sa disposition. */
-.mirror{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:5vw;height:100vh;height:100dvh;padding:6vh 5vw;overflow:hidden}
-.mirror section{display:flex;flex-direction:column;min-height:0}
+.mirror{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;height:100vh;height:100dvh;padding:6vh 5vw;overflow:hidden}
+/* Visible : la bonne réponse sautille et la mauvaise tremble sans être coupées. */
+.mirror section{display:flex;flex-direction:column;min-height:0;overflow:visible}
 .mirror .meta{font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .mirror .meta b{color:var(--c)}
 .mirror .who{margin-top:3vh;font-size:clamp(40px,5vw,84px);color:var(--c)}
 .mirror h1{margin:2.5vh 0;font-size:clamp(26px,2.9vw,50px);font-weight:700;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
 .mirror h1.long{font-size:clamp(22px,2.3vw,40px)}
-.mirror .visual{justify-content:flex-start}
+.mirror .visual{justify-content:center}
 .mirror .answer{margin-top:2vh;font-size:clamp(24px,2.6vw,44px)}
 .mirror .answer b{color:var(--c)}
 .mirror .reply{justify-content:flex-end}
+/* Les réponses au milieu de leur moitié, les gorgées en bas. */
+.mirror .answers{margin-block:auto}
 .mirror .answers{list-style:none;display:grid;gap:1.6vh}
 .mirror .answers.two{grid-template-columns:1fr 1fr;gap:1.6vh 1vw}
 .mirror .answers li{display:flex;align-items:center;min-height:9vh;padding:1.2vh 1.6vw;border-radius:22px;background:var(--creme);color:var(--nuit);font-weight:700;font-size:clamp(18px,2vw,34px);line-height:1.2;transition:opacity .3s,background .3s}
 .mirror .answers li.good{background:var(--b)}
-.mirror .answers li.bad{background:var(--a)}
+/* Une mauvaise réponse choisie : la nuit, pour se voir sur n'importe quel liquide. */
+.mirror .answers li.bad{background:var(--nuit);color:var(--creme)}
 .mirror .answers li.out{opacity:.3}
 .mirror .stake{margin-top:3vh;text-align:right;font-size:clamp(16px,1.4vw,22px);color:var(--mute)}
 .mirror .stake b{display:block;font-size:clamp(80px,11vw,180px);line-height:.85;color:var(--c)}
-@media (max-aspect-ratio:1/1){.mirror{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:3vh}.mirror .stake{display:none}}
+@media (max-aspect-ratio:6/5){.mirror{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:3vh}.mirror .stake{display:none}}
+
+/* Les réglages, comme sur le téléphone. */
+.lobby .settings{display:flex;flex-direction:column;gap:22px;margin-top:22px}
+.lobby .settings .lab{margin:0;font-size:inherit}
+.lobby .seg.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lobby .setup .cta{margin-top:26px}
+
+/* Le liquide du téléphone, derrière l'écran recopié. */
+.mirrored{position:relative;min-height:100vh;min-height:100dvh}
+.mirrored>main{position:relative;z-index:1;background:none}
+.mirror .stake .wet:last-child{display:block}
+
+/* Une image : la question en haut sur toute la largeur, puis l'image et les réponses côte à côte,
+   chacune au milieu de sa moitié. Fenêtre étroite : l'image au-dessus des réponses. */
+.mirror:has(.visual){grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr) auto;grid-template-areas:"meta meta" "who who" "q q" "pic ans" "said stake";row-gap:0}
+.mirror:has(.visual) section{display:contents}
+.mirror:has(.visual) .meta{grid-area:meta}
+.mirror:has(.visual) .who{grid-area:who}
+.mirror:has(.visual) h1{grid-area:q}
+.mirror:has(.visual) .visual{grid-area:pic}
+.mirror:has(.visual) .answer{grid-area:said}
+.mirror:has(.visual) .answers{grid-area:ans;align-self:center;margin:0;padding:0}
+.mirror:has(.visual) .stake{grid-area:stake;align-self:end}
+@media (max-aspect-ratio:6/5){
+  .mirror:has(.visual){grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr) auto auto;grid-template-areas:"meta" "who" "q" "pic" "ans" "said";row-gap:0}
+  .mirror:has(.visual) .answers{margin-top:3vh}
+}
