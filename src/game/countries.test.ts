@@ -1,7 +1,7 @@
 import { existsSync } from "node:fs";
 import { expect, test } from "vitest";
 import data from "./questions/countries.json";
-import { type Countries, inCommon, pictures, SHOWN } from "./countries";
+import { type Countries, type Country, inCommon, most, pictures, SHOWN } from "./countries";
 import { LEVELS } from "./rules";
 
 const ALL = data as unknown as Countries;
@@ -52,4 +52,18 @@ test("In common names each country under its flag, without its article", () => {
       expect(name?.en).toMatch(/^[A-Z]/);
       expect(name?.en).not.toMatch(/^The /);
     }
+});
+
+test("Which has the most: four countries of the level, the answer well ahead of the next", () => {
+  const questions = most(ALL);
+  for (const level of LEVELS) expect(questions.filter((q) => q.level === level).length, `level ${level}`).toBeGreaterThanOrEqual(30);
+  const by = new Map(ALL.countries.map((c) => [c.fr, c]));
+  const people = (c: Country) => c.population!;
+  for (const q of questions.filter((q) => q.fr.text.includes("habitants"))) {
+    const [answer, ...wrong] = [q.fr.answer, ...q.fr.wrong].map((name) => by.get(name)!);
+    expect(wrong).toHaveLength(3);
+    for (const w of wrong) expect(people(answer), `${answer.code} ${w.code}`).toBeGreaterThanOrEqual(people(w) * 1.3);
+    for (const c of [answer, ...wrong]) expect([q.level, q.level - 1]).toContain(c.level);
+  }
+  for (const q of questions) expect(q.en?.text).toMatch(/of these countries/);
 });

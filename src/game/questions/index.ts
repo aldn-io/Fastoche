@@ -1,4 +1,4 @@
-import { type Countries, inCommon as countriesInCommon, pictures } from "../countries";
+import { type Countries, inCommon as countriesInCommon, most, pictures } from "../countries";
 import { inCommon, type People, whoIs } from "../people";
 import type { Category, Question, Topic } from "../rules";
 
@@ -24,7 +24,7 @@ export async function loadQuestions(): Promise<readonly Question[]> {
   // Flags and countries: made into questions here.
   const countries = import("./countries.json").then((file) => {
     const all = file.default as unknown as Countries;
-    return [...pictures(all), ...countriesInCommon(all)];
+    return [...pictures(all), ...countriesInCommon(all), ...most(all)];
   });
   // People: made into questions here, with other wrong names each time.
   const people = import("./people.json").then((file) => {

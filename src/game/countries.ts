@@ -1,7 +1,7 @@
-import { COPY, bare } from "@/i18n";
+import { COPY, bare, type Most } from "@/i18n";
 import { groups, type Trait } from "./common";
 import { capitalize } from "@/lib/text";
-import { type Level, type Picture, type Question, shuffle } from "./rules";
+import { type Level, LEVELS, type Picture, type Question, shuffle } from "./rules";
 
 /** A country, as scripts/pictures.mjs writes them. */
 export interface Country {
@@ -24,6 +24,11 @@ export interface Country {
   population?: number;
   area?: number;
   gdp?: number;
+  /** World Bank: forest, in % of the land; life expectancy at birth; mean temperature (°C) and rain (mm a year), 1991-2020. */
+  forest?: number;
+  life?: number;
+  temperature?: number;
+  rain?: number;
   capital?: string;
 }
 
@@ -82,3 +87,48 @@ export const inCommon = ({ traits, countries }: Countries): Question[] =>
       has: (c, trait) => c.traits.includes(trait),
     },
   );
+
+/**
+ * What a country can have the most of, and by how much it must beat the next one for the question to
+ * be fair: times as much, or points more.
+ */
+const MOST: Record<Most, { of: (c: Country) => number | undefined; times?: number; more?: number }> = {
+  population: { of: (c) => c.population, times: 1.3 },
+  area: { of: (c) => c.area, times: 1.3 },
+  gdp: { of: (c) => c.gdp, times: 1.4 },
+  gdpPerHead: { of: (c) => c.gdp && c.population && c.gdp / c.population, times: 1.4 },
+  density: { of: (c) => c.population && c.area && c.population / c.area, times: 1.4 },
+  forest: { of: (c) => c.forest, more: 10 },
+  hot: { of: (c) => c.temperature, more: 3 },
+  cold: { of: (c) => c.temperature === undefined ? undefined : -c.temperature, more: 3 },
+  rain: { of: (c) => c.rain, times: 1.4 },
+  life: { of: (c) => c.life, more: 3 },
+};
+/** How many four of each a level gets: the figures stay a part of geography, not all of it. */
+const MOSTS = 5;
+
+/** "Which of these countries has the most people?": four of a level, the first well ahead. */
+export function most({ countries }: Countries): Question[] {
+  const out: Question[] = [];
+  for (const [key, { of, times, more }] of Object.entries(MOST) as [Most, (typeof MOST)[Most]][])
+    for (const level of LEVELS) {
+      const pool = countries.filter((c) => c.level <= level && c.level >= level - 1 && of(c) !== undefined);
+      const seen = new Set<string>();
+      for (let tries = 0; tries < 200 && seen.size < MOSTS && pool.length >= 4; tries++) {
+        const four = shuffle(pool).slice(0, 4).sort((a, b) => of(b)! - of(a)!);
+        const [first, second] = four.map((c) => of(c)!);
+        const ahead = times ? first >= second * times : first >= second + more!;
+        const id = four.map((c) => c.code).sort().join();
+        if (!ahead || seen.has(id)) continue;
+        seen.add(id);
+        const [answer, ...wrong] = four;
+        out.push({
+          level,
+          category: "geography",
+          fr: { text: COPY.fr.asks.most[key], answer: answer.fr, wrong: wrong.map((c) => c.fr) as [string, ...string[]] },
+          en: { text: COPY.en.asks.most[key], answer: answer.en, wrong: wrong.map((c) => c.en) as [string, ...string[]] },
+        });
+      }
+    }
+  return out;
+}

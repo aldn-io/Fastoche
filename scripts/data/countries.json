@@ -54,7 +54,19 @@
       "mediterranean": "des pays méditerranéens",
       "crowded": "des pays de plus de 100 millions d'habitants",
       "tiny": "des pays de moins d'un million d'habitants",
-      "huge": "des pays de plus de 2 millions de km²"
+      "huge": "des pays de plus de 2 millions de km²",
+      "dense": "des pays de plus de 300 habitants au km²",
+      "trillion": "des pays au PIB de plus de 1 000 milliards de dollars",
+      "wealthy": "des pays où le PIB par habitant dépasse 50 000 dollars",
+      "poor": "des pays où le PIB par habitant est sous 2 000 dollars",
+      "wooded": "des pays couverts de forêt à plus de 50 %",
+      "treeless": "des pays avec moins de 5 % de forêt",
+      "hot": "des pays où il fait plus de 25 °C en moyenne",
+      "cold": "des pays où il fait moins de 8 °C en moyenne",
+      "rainy": "des pays où il tombe plus de 2 mètres de pluie par an",
+      "dry": "des pays où il tombe moins de 25 cm de pluie par an",
+      "longlived": "des pays où l'on vit plus de 80 ans en moyenne",
+      "shortlived": "des pays où l'on vit moins de 65 ans en moyenne"
     }
   },
   "en": {
@@ -109,7 +121,19 @@
       "mediterranean": "Mediterranean countries",
       "crowded": "over 100 million people",
       "tiny": "under a million people",
-      "huge": "over 2 million km²"
+      "huge": "over 2 million km²",
+      "dense": "over 300 people per km²",
+      "trillion": "GDP over $1 trillion",
+      "wealthy": "GDP per person over $50,000",
+      "poor": "GDP per person under $2,000",
+      "wooded": "over half covered in forest",
+      "treeless": "under 5% forest",
+      "hot": "averaging over 25 °C",
+      "cold": "averaging under 8 °C",
+      "rainy": "over 2 metres of rain a year",
+      "dry": "under 25 cm of rain a year",
+      "longlived": "life expectancy over 80",
+      "shortlived": "life expectancy under 65"
     }
   }
 }
