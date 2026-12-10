@@ -19,6 +19,7 @@
     "k8s:follow": "node scripts/k8s.mjs follow"
   },
   "dependencies": {
+    "jsqr": "1.4.0",
     "next": "16.5.0",
     "qrcode-generator": "2.0.4",
     "react": "19.3.1",
