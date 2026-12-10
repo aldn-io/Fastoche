@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import type { State } from "@/game/state";
 import { mirror } from "./mirror";
 import { CODE } from "./protocol";
@@ -52,7 +52,28 @@ const post = (code: string, body: object) =>
  * « Écran »: opened from the big screen's QR code (/?ecran=CODE), the game on this phone shows
  * there too. The phone plays as ever; every change goes to the big screen.
  */
+/**
+ * The step a round of a party game is at, which only its screen knows: once past « ready », a
+ * « Juste chiffre » shows its answer. The big screen shows it too.
+ */
+let step = "ready";
+const watchers = new Set<() => void>();
+export function showStep(next: string) {
+  if (next === step) return;
+  step = next;
+  for (const w of watchers) w();
+}
+const watch = (w: () => void) => {
+  watchers.add(w);
+  return () => watchers.delete(w);
+};
+
 export function useMirror(state: State) {
+  const past = useSyncExternalStore(
+    watch,
+    () => step !== "ready",
+    () => false,
+  );
   const [room, setRoom] = useState<{ code: string; id: string } | null>(null);
   useEffect(() => {
     const code = new URLSearchParams(location.search).get("ecran")?.toUpperCase();
@@ -67,7 +88,7 @@ export function useMirror(state: State) {
       }
     })();
   }, []);
-  const shown = room ? JSON.stringify(mirror(state)) : "";
+  const shown = room ? JSON.stringify(mirror(state, past)) : "";
   useEffect(() => {
     if (!room) return;
     post(room.code, { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } }).catch(() => {});

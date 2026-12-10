@@ -10,6 +10,7 @@ import { later } from "@/lib/motion";
 import { sea } from "@/lib/sea";
 import { allowSound, boom, tick } from "@/lib/sound";
 import { capitalize, tidy } from "@/lib/text";
+import { showStep } from "@/party/phone";
 import { giveAnswer } from "./answer";
 import { GameIcon } from "./GameIcon";
 import { PickScreen } from "./PickScreen";
@@ -46,6 +47,9 @@ interface Props {
 export function PartyScreen({ state, turn, dispatch }: Props) {
   const [step, setStep] = useState<"ready" | "run" | "pick">("ready");
   const { game } = turn;
+  // The big screen, if there is one, follows the step.
+  useEffect(() => showStep(step), [step]);
+  useEffect(() => () => showStep("ready"), []);
 
   if (step === "pick" && game !== "seconds")
     return (

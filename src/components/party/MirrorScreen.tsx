@@ -6,6 +6,7 @@ import { levelName } from "@/party/match";
 import type { Mirror } from "@/party/protocol";
 import { mark } from "@/lib/layout";
 import { sea } from "@/lib/sea";
+import { GameIcon } from "../GameIcon";
 import { SeaCanvas } from "../SeaCanvas";
 import { Wet } from "../ui";
 import { Visual } from "./Visual";
@@ -28,7 +29,7 @@ function clear(node: HTMLElement, y: number) {
       sum += at.offsetTop;
     return sum;
   };
-  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, h1, .answer, .stake")]
+  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, .title, .say, h1, .rule, .answer, .stake")]
     .filter((e) => e.offsetHeight)
     .map((e) => [top(e) - CLEAR, top(e) + e.offsetHeight + CLEAR])
     .sort((a, b) => a[0] - b[0]);
@@ -99,7 +100,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
         <main ref={screen} className="salle mirror">
           <section className="ask">
             <p className="meta">
-              <Wet dry={CREME} wet={ink}>{`${mirror.game} ·`}</Wet>{" "}
+              {!mirror.say && <Wet dry={CREME} wet={ink}>{`${mirror.game} ·`}</Wet>}{" "}
               <b>
                 <Wet dry={bright} wet={ink}>
                   {levelName(level)}
@@ -107,22 +108,55 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
               </b>
               {mirror.category && <Wet dry={CREME} wet={ink}>{`, ${mirror.category.toLowerCase()}`}</Wet>}
             </p>
-            {mirror.who && (
+            {/* A game without answers to pick is announced in large, with its icon, as on the phone. */}
+            {mirror.say && (
+              <>
+                <p className="title big">
+                  <GameIcon game={mirror.kind} dry={bright} wet={ink} />
+                  <Wet dry={bright} wet={ink}>
+                    {mirror.game}
+                  </Wet>
+                </p>
+                <p className="say">
+                  <Wet dry={CREME} wet={ink}>
+                    {mirror.say}
+                  </Wet>
+                </p>
+              </>
+            )}
+            {mirror.who && !mirror.say && (
               <p className="who big">
                 <Wet dry={bright} wet={ink}>
                   {mirror.who}
                 </Wet>
               </p>
             )}
-            <h1 className={mirror.text.length > 90 ? "long" : undefined}>
-              <Wet dry={CREME} wet={ink}>
-                {mirror.text}
-              </Wet>
-            </h1>
+            {mirror.text && (
+              <h1 className={mirror.text.length > 90 ? "long" : undefined}>
+                <Wet dry={CREME} wet={ink}>
+                  {mirror.text}
+                </Wet>
+              </h1>
+            )}
+            {mirror.rule && (
+              <p className="rule">
+                <Wet dry={CREME} wet={ink}>
+                  {mirror.rule}
+                </Wet>
+              </p>
+            )}
             <Visual image={mirror.image} images={mirror.images} ink={ink} />
             {mirror.answer && (
               <p className="answer">
-                <Wet dry={CREME} wet={ink}>{`C'était ${mirror.answer}`}</Wet>
+                <Wet dry={CREME} wet={ink}>
+                  C&apos;était
+                </Wet>
+                {/* In large, as the phone shows it. */}
+                <b className="big">
+                  <Wet dry={bright} wet={ink}>
+                    {mirror.answer}
+                  </Wet>
+                </b>
               </p>
             )}
           </section>
