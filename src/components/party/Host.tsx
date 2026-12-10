@@ -496,11 +496,17 @@ export function Host() {
 function Visual({ image, images }: { image?: Picture | null; images?: readonly Picture[] | null }) {
   if (images)
     return (
-      <div className={`visual faces n${images.length}`}>
-        {images.map(({ src }) => (
-          // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
-          <img key={src} src={src} alt="" />
-        ))}
+      <div
+        className={`visual faces n${images.length}`}
+        style={{ "--n": images.length, "--r": images[0].kind === "flag" ? 1.5 : 0.8 } as React.CSSProperties}
+      >
+        {/* In a row, or two by two when that makes them larger (party.css). */}
+        <div className={images[0].kind === "flag" ? "flags" : undefined}>
+          {images.map(({ src }) => (
+            // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
+            <img key={src} src={src} alt="" />
+          ))}
+        </div>
       </div>
     );
   if (!image) return null;
@@ -546,36 +552,36 @@ function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idle" }> }
   const level = mirror.level as Level;
   const answered = mirror.right !== null;
   return (
-    <main className="salle play" style={{ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink } as React.CSSProperties}>
-      <header>
-        <span>{mirror.game}</span>
-        <span>
-          <b>{levelName(level)}</b>
+    <main className="salle mirror" style={{ "--c": LEVEL[level].color } as React.CSSProperties}>
+      {/* As on the phone: the question on one side, the answers on the other, in the same order. */}
+      <section className="ask">
+        <p className="meta">
+          {mirror.game} · <b>{levelName(level)}</b>
           {mirror.category && `, ${mirror.category.toLowerCase()}`}
-        </span>
-        <span className="stakes">{plural(mirror.sips, "gorgée")}</span>
-      </header>
-      {mirror.who && <p className="who big">{mirror.who}</p>}
-      <h1 className={mirror.text.length > 80 ? "q long" : "q"}>{mirror.text}</h1>
-      <Visual image={mirror.image} images={mirror.images} />
-      {mirror.choices && (
-        <ol className="choices">
-          {mirror.choices.map((text, i) => (
-            <li
-              key={text}
-              className={!answered ? undefined : i === mirror.right ? "good" : i === mirror.picked ? "bad picked" : "bad"}
-            >
-              <b>{LETTERS[i]}</b>
-              <span>{text}</span>
-            </li>
-          ))}
-        </ol>
-      )}
-      {mirror.answer && (
-        <p className="answer">
-          C&apos;était <b>{mirror.answer}</b>
         </p>
-      )}
+        {mirror.who && <p className="who big">{mirror.who}</p>}
+        <h1 className={mirror.text.length > 90 ? "long" : undefined}>{mirror.text}</h1>
+        <Visual image={mirror.image} images={mirror.images} />
+        {mirror.answer && (
+          <p className="answer">
+            C&apos;était <b>{mirror.answer}</b>
+          </p>
+        )}
+      </section>
+      <section className="reply">
+        {mirror.choices && (
+          <ol className={mirror.image || mirror.images ? "answers two" : "answers"}>
+            {mirror.choices.map((text, i) => (
+              <li key={text} className={!answered ? undefined : i === mirror.right ? "good" : i === mirror.picked ? "bad" : "out"}>
+                {text}
+              </li>
+            ))}
+          </ol>
+        )}
+        <p className="stake">
+          <b className="big">{mirror.sips}</b> {mirror.sips > 1 ? "gorgées" : "gorgée"}
+        </p>
+      </section>
     </main>
   );
 }
