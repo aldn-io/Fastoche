@@ -46,7 +46,7 @@ export const en: Copy = {
   games: {
     quiz: { name: "Quiz", rule: "A question, and answers to choose from." },
     picture: { name: "Pictures", rule: "A flag, a country, a face, a beast: tell what it is." },
-    common: { name: "In common", rule: "Faces or flags, without their names: tell what they share." },
+    common: { name: "In common", rule: "Faces or countries: tell what they share." },
     seconds: { name: `7${NBSP}seconds`, rule: `A theme shows up. You have 7${NBSP}seconds to name what it asks for.` },
     potato: { name: "Hot potato", rule: "Name something that fits, pass the phone. If it blows up in your hands, you drink." },
     figure: { name: "Best guess", rule: "Everyone calls out a number. The furthest off drinks." },
@@ -164,6 +164,8 @@ export const en: Copy = {
   gamesSheet: {
     greyed: "The greyed games need more players.",
     nothing: (games) => `Nothing to play with these choices: ${games}.`,
+    removeAll: "Remove all",
+    restoreAll: "Put all back",
   },
   categoriesSheet: {
     removeAll: "Remove all",

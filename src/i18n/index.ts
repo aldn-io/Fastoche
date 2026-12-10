@@ -158,6 +158,9 @@ export interface Copy {
   gamesSheet: {
     greyed: string;
     nothing: (games: string) => string;
+    /** Every game but the first goes: one stays on. */
+    removeAll: string;
+    restoreAll: string;
   };
   categoriesSheet: {
     removeAll: string;

@@ -29,11 +29,27 @@ export function GamesDialog({
 }) {
   const t = COPY[useLang()];
   const few = (game: GameId) => players > 0 && players < NEEDS[game];
+  // The greyed ones are kept as they are; when all go, the first stays on, as the last one does.
+  const open = only.filter((g) => !few(g));
+  const all = open.every((g) => games.includes(g));
+  const every = (on: boolean) =>
+    GAMES.filter((g) => (open.includes(g) ? on || g === open[0] : games.includes(g)));
   const empty = decks
     .filter((d) => !d.cards.length && !few(d.game))
     .map((d) => t.games[d.game].name);
   return (
-    <Sheet ref={ref} id="games" title={t.setup.gamesTitle}>
+    <Sheet
+      ref={ref}
+      id="games"
+      title={t.setup.gamesTitle}
+      action={
+        open.length > 1 && (
+          <button className="link" type="button" onClick={() => dispatch({ type: "games", games: every(!all) })}>
+            {all ? t.gamesSheet.removeAll : t.gamesSheet.restoreAll}
+          </button>
+        )
+      }
+    >
       <div className="games">
         {only.map((game) => {
           const { name, rule } = t.games[game];

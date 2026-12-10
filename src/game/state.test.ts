@@ -300,3 +300,9 @@ test("adult cards are never dealt unless asked, and then one round in four", () 
   // Without adult cards in the games chosen, nothing changes.
   expect(deal(decks(["potato"], QUESTIONS, THEMES, LEVELS, EVERY, MAX_PLAYERS, true), 10)).toHaveLength(10);
 });
+
+test("games can be set all at once, never to none", () => {
+  const s = play(start("easy"), { type: "games", games: ["bid", "quiz"] });
+  expect(s.games).toEqual(["quiz", "bid"]);
+  expect(play(s, { type: "games", games: [] }).games).toEqual(["quiz", "bid"]);
+});

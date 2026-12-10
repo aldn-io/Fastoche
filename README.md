@@ -20,7 +20,7 @@ A game is a quiz by default. Under Jeux on the home screen, seven other games ca
 | Game | How it goes |
 | --- | --- |
 | Images | A flag, a country's outline, a famous face or an animal, and four answers to choose from. |
-| Point commun | Two to four famous faces or flags, without their names: tell what they share (footballers, royals, NATO members, Spanish-speaking countries…). |
+| Point commun | Two to four famous faces, or countries named under their flags: tell what they share (footballers, royals, NATO members, Spanish-speaking countries…). |
 | 7 secondes | Name a few things that fit a theme before the clock runs out. The others judge. |
 | Patate chaude | Name something that fits the theme and pass the phone, which blows up after 15 to 40 seconds. Whoever holds it loses the round. |
 | Juste chiffre | Everyone calls out a number or a year. The furthest off loses the round. |
