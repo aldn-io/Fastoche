@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { type FormEvent, useEffect, useState } from "react";
 import { CREME, LEVEL, type Level } from "@/game/rules";
@@ -96,14 +97,22 @@ export function Player({ code }: { code: string }) {
   if (stage === "gone")
     return (
       <main className="phone">
-        <h1 className="big">Fastoche</h1>
+        <h1 className="big">
+          <Link href="/" className="home">
+            Fastoche
+          </Link>
+        </h1>
         <p className="lead">La partie {code} n&apos;existe plus. Scanne le QR code affiché sur l&apos;écran.</p>
       </main>
     );
   if (stage === "name")
     return (
       <main className="phone">
-        <h1 className="big">Fastoche</h1>
+        <h1 className="big">
+          <Link href="/" className="home">
+            Fastoche
+          </Link>
+        </h1>
         <p className="lead">Partie {code}. Ton prénom, et regarde le grand écran.</p>
         <form onSubmit={submit} className="name">
           <input
