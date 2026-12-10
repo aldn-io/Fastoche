@@ -13,7 +13,7 @@ import {
   MODES,
   playableCount,
 } from "@/game/rules";
-import { SCREEN_ID } from "@/party/phone";
+import { post as send, SCREEN_ID } from "@/party/phone";
 import { allIn, begin, close, hear, LOBBY, type Match, next, view } from "@/party/match";
 import { choices as choiceTexts, levelName, questionText } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
@@ -140,16 +140,12 @@ export function Host() {
   const post = useCallback(
     (body: object) => {
       if (!room) return;
-      posting.current = posting.current.then(() =>
-        fetch(`/api/salle/${room.code}`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ key: room.key, ...body }),
-        }).then(
+      posting.current = posting.current
+        .then(() => send(room.code, { key: room.key, ...body }))
+        .then(
           () => {},
           () => {},
-        ),
-      );
+        );
     },
     [room],
   );

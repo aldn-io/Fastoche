@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { State } from "@/game/state";
-import { mirror } from "./mirror";
+import { type Live, mirror, NOTHING } from "./mirror";
 import { CODE } from "./protocol";
 
 const ID_KEY = "fastoche.salle.id";
@@ -41,54 +41,40 @@ export function phoneId(screen = false) {
   return id;
 }
 
-const post = (code: string, body: object) =>
+export const post = (code: string, body: object) =>
   fetch(`/api/salle/${code}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
 
-/**
- * « Écran »: opened from the big screen's QR code (/?ecran=CODE), the game on this phone shows
- * there too. The phone plays as ever; every change goes to the big screen.
- */
-/**
- * What only the phone's screens know, which the big screen shows too: the step a party game's round
- * is at (once past « ready », a « Juste chiffre » shows its answer; « pick » after the potato blew
- * up), and the sips being handed out, as they are.
- */
-export interface Live {
-  /** The round it is about: what is left from another is not shown. */
-  turn: number;
-  step: string;
-  given: readonly number[] | null;
-  /** A clock running (« 7 secondes », « Enchères »): seconds left, of how many. */
-  clock?: { left: number; total: number } | null;
-}
-let live: Live = { turn: -1, step: "ready", given: null, clock: null };
+let live = NOTHING;
 const watchers = new Set<() => void>();
 function tell(next: Partial<Live>) {
   live = { ...live, ...next };
   for (const w of watchers) w();
 }
-/** Where round `turn` is at. Another round starting clears what was left from the last one. */
+/** What round `turn` shows now. Another round starting clears what was left from the last one. */
+function at(turn: number, next: Partial<Live>) {
+  tell(turn === live.turn ? next : { ...NOTHING, turn, ...next });
+}
 export function showStep(turn: number, step: string) {
-  if (turn !== live.turn) tell({ turn, step, given: null, clock: null });
-  else if (step !== live.step) tell({ step });
+  if (turn !== live.turn || step !== live.step) at(turn, { step });
 }
 export function showGiven(turn: number, given: readonly number[] | null) {
-  tell(turn === live.turn ? { given } : { turn, step: "ready", given, clock: null });
+  at(turn, { given });
 }
 export function showClock(turn: number, clock: Live["clock"]) {
-  if (turn !== live.turn) tell({ turn, step: "ready", given: null, clock });
-  else if (clock?.left !== live.clock?.left || clock?.total !== live.clock?.total) tell({ clock });
+  if (turn !== live.turn || clock?.left !== live.clock?.left || clock?.total !== live.clock?.total) at(turn, { clock });
 }
 const watch = (w: () => void) => {
   watchers.add(w);
   return () => watchers.delete(w);
 };
-const NOTHING: Live = { turn: -1, step: "ready", given: null, clock: null };
-
+/**
+ * « Écran »: opened from the big screen's QR code (/?ecran=CODE), the game on this phone shows
+ * there too. The phone plays as ever; every change goes to the big screen. Returns how to leave it.
+ */
 export function useMirror(state: State) {
   const now = useSyncExternalStore(
     watch,

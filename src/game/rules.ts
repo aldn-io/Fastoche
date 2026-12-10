@@ -24,7 +24,7 @@ export type Category = Topic | Album;
 export const EVERY: readonly Category[] = [...CATEGORIES, ...ALBUMS];
 
 /** The albums « Point commun » shows: faces and flags. */
-export const GROUPED: readonly Album[] = ["Drapeaux", "Personnalités"];
+const GROUPED: readonly Album[] = ["Drapeaux", "Personnalités"];
 
 /** The categories that sort these games: the questions', and the albums of Images or Point commun. */
 export const sorting = (games: readonly GameId[]): readonly Category[] => [
@@ -361,7 +361,7 @@ function* toTurns(deck: Deck, seen: ReadonlySet<Card>, used: ReadonlySet<Card>, 
 }
 
 /** How many rounds in all for one adult, when they are switched on. */
-export const ADULT_EVERY = 4;
+const ADULT_EVERY = 4;
 export const isAdult = (card: Card) => "adult" in card && card.adult === true;
 
 /**

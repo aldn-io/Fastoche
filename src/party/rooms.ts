@@ -15,8 +15,8 @@ interface Room {
 }
 
 /** A room nobody is connected to goes after this long. */
-export const IDLE = 30 * 60_000;
-export const MAX_ROOMS = 2000;
+const IDLE = 30 * 60_000;
+const MAX_ROOMS = 2000;
 
 /**
  * All the rooms, in this process only: there is one replica. On globalThis, so that every route
@@ -87,7 +87,7 @@ export function openGuest(code: string, id: string, send: Send) {
   };
 }
 
-export type Joined = "ok" | "missing" | "full" | "taken" | "empty";
+type Joined = "ok" | "missing" | "full" | "taken" | "empty";
 
 /** A phone gives its name, or changes it. */
 export function join(code: string, id: string, raw: string): Joined {

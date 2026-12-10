@@ -2,14 +2,30 @@ import { choiceText, COPY, wording } from "@/game/copy";
 import { isChoice, isShared, RIGHT } from "@/game/rules";
 import { currentPlayer, currentTurn, opener, rivals, stake, type State } from "@/game/state";
 import { bare, capitalize, tidy } from "@/lib/text";
-import type { Live } from "./phone";
 import type { Mirror } from "./protocol";
 
-/** What the phone shows, as the big screen shows it in « Écran » mode. */
-/** `live`: what only the phone's screens know (phone.ts). */
+/**
+ * What only the phone's screens know, which the big screen shows too: the step a party game's round
+ * is at (once past « ready », a « Juste chiffre » shows its answer; « pick » after the potato blew
+ * up), and the sips being handed out, as they are.
+ */
+export interface Live {
+  /** The round it is about: what is left from another is not shown. */
+  turn: number;
+  step: string;
+  given: readonly number[] | null;
+  /** A clock running (« 7 secondes », « Enchères »): seconds left, of how many. */
+  clock: { left: number; total: number } | null;
+}
+export const NOTHING: Live = { turn: -1, step: "ready", given: null, clock: null };
+
+/**
+ * What the phone shows, as the big screen shows it in « Écran » mode. `shared`: what only the
+ * phone's screens know (phone.ts).
+ */
 export function mirror(state: State, shared?: Live): Mirror {
   // Only what is about this round: the rest is left from another.
-  const live: Live = shared?.turn === state.turn ? shared : { turn: state.turn, step: "ready", given: null, clock: null };
+  const live: Live = shared?.turn === state.turn ? shared : { ...NOTHING, turn: state.turn };
   // A party game's round past its announcement: its answer is out (« Juste chiffre »).
   const past = live.step !== "ready";
   if (state.screen === "setup") return { phase: "idle", players: state.names };
@@ -22,9 +38,9 @@ export function mirror(state: State, shared?: Live): Mirror {
     };
   const turn = currentTurn(state);
   const t = COPY[state.lang];
-  // An answer shows at once on the phone, before its verdict.
   const race = turn.game === "first";
-  // Past its announcement, a party game's answer is out; a race's only once someone won it.
+  // An answer shows at once on the phone, before its verdict. Past its announcement, a party game's
+  // answer is out; a race's only once someone won it.
   const played = state.screen !== "play" || state.picked !== null || (past && !isChoice(turn) && !race);
   // A game without answers to pick is announced, as on the phone: who plays, and how.
   const party = !isChoice(turn) && !race;
@@ -46,7 +62,7 @@ export function mirror(state: State, shared?: Live): Mirror {
     // « Qui le premier »: who races, as the phone calls them.
     racing: calling ? rivals(state, state.turn).map((i) => state.players[i].name) : null,
     // The clock of a dare, as it runs down.
-    clock: party && state.screen === "play" ? (live.clock ?? null) : null,
+    clock: party && state.screen === "play" ? live.clock : null,
     // The potato blew up: whoever held it drinks.
     boom: turn.game === "potato" && live.step === "pick",
     // The sips being handed out, as the phone's buttons go.
