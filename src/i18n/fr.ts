@@ -59,7 +59,7 @@ export const fr: Copy = {
     first: { name: "Qui le premier", rule: `Un joueur lit la question. Le premier qui trouve distribue. Dès 3${NBSP}joueurs.` },
   },
   go: { seconds: "Vas-y", potato: "Allume la mèche", figure: "Voir la réponse", bid: "Adjugé" },
-  asks: { flag: "Quel est ce drapeau ?", country: "Quel est ce pays ?", who: "Qui est-ce ?", common: "Quel est leur point commun ?" },
+  asks: { flag: `Quel est ce drapeau${NBSP}?`, country: `Quel est ce pays${NBSP}?`, who: "Qui est-ce ?", common: "Quel est leur point commun ?" },
 
   among: "entre",
   canTell: "peut me dire…",
