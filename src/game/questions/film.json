@@ -1,10 +1,5 @@
 [
   {
-    "level": 1,
-    "fr": { "text": "Dans « Le Roi lion », quel animal est Simba ?", "answer": "un lion", "wrong": ["un tigre", "une hyène", "un phacochère"] },
-    "en": { "text": "In “The Lion King”, what animal is Simba?", "answer": "a lion", "wrong": ["a tiger", "a hyena", "a warthog"] }
-  },
-  {
     "level": 2,
     "fr": { "text": "Dans « Toy Story », comment s'appelle le cow-boy ?", "answer": "Woody", "wrong": ["Buzz l'Éclair", "Rex", "Jessie"] },
     "en": { "text": "In “Toy Story”, what is the cowboy called?", "answer": "Woody", "wrong": ["Buzz Lightyear", "Rex", "Jessie"] }

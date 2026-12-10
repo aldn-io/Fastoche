@@ -1,10 +1,5 @@
 [
   {
-    "level": 1,
-    "fr": { "text": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?", "answer": "le vert", "wrong": ["le violet", "l'orange", "le marron"] },
-    "en": { "text": "What colour do you get by mixing blue and yellow?", "answer": "green", "wrong": ["purple", "orange", "brown"] }
-  },
-  {
     "level": 2,
     "fr": { "text": "Qui a peint la Joconde ?", "answer": "Léonard de Vinci", "wrong": ["Michel-Ange", "Raphaël", "Botticelli"] },
     "en": { "text": "Who painted the Mona Lisa?", "answer": "Leonardo da Vinci", "wrong": ["Michelangelo", "Raphael", "Botticelli"] }

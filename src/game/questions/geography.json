@@ -1,20 +1,5 @@
 [
   {
-    "level": 1,
-    "fr": { "text": "Quel fleuve traverse Paris ?", "answer": "la Seine", "wrong": ["la Loire", "le Rhône", "la Garonne"] },
-    "en": { "text": "Which river runs through Paris?", "answer": "the Seine", "wrong": ["the Loire", "the Rhône", "the Garonne"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Quelle est la capitale de la France ?", "answer": "Paris", "wrong": ["Lyon", "Marseille", "Bordeaux"] },
-    "en": { "text": "What is the capital of France?", "answer": "Paris", "wrong": ["Lyon", "Marseille", "Bordeaux"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Quel pays a la forme d'une botte ?", "answer": "l'Italie", "wrong": ["l'Espagne", "la Grèce", "le Portugal"] },
-    "en": { "text": "Which country is shaped like a boot?", "answer": "Italy", "wrong": ["Spain", "Greece", "Portugal"] }
-  },
-  {
     "level": 2,
     "fr": { "text": "Quelle est la capitale de l'Espagne ?", "answer": "Madrid", "wrong": ["Barcelone", "Séville", "Lisbonne"] },
     "en": { "text": "What is the capital of Spain?", "answer": "Madrid", "wrong": ["Barcelona", "Seville", "Lisbon"] }
@@ -118,11 +103,6 @@
     "level": 5,
     "fr": { "text": "Quelle est la monnaie de la Mongolie ?", "answer": "le tugrik", "wrong": ["le tenge", "le som", "le yuan"] },
     "en": { "text": "What is the currency of Mongolia?", "answer": "the tugrik", "wrong": ["the tenge", "the som", "the yuan"] }
-  },
-  {
-    "level": 1, "source": "quizapi",
-    "fr": {"text": "Dans quel pays se trouve la tour Eiffel ?", "answer": "la France", "wrong": ["la Belgique", "la Suisse", "l'Italie"]},
-    "en": {"text": "In which country is the Eiffel Tower?", "answer": "France", "wrong": ["Belgium", "Switzerland", "Italy"]}
   },
   {
     "level": 2, "source": "quizapi",
@@ -975,11 +955,6 @@
     "en": {"text": "In the Netherlands, which sea do the Maas and Schelde rivers flow into?", "answer": "the North Sea", "wrong": ["the Baltic Sea", "the Mediterranean Sea", "the Atlantic Ocean"]}
   },
   {
-    "level": 1, "source": "quizapi",
-    "fr": { "text": "Dans quelle ville se trouve la tour Eiffel ?", "answer": "Paris", "wrong": ["Marseille", "Lyon", "Bordeaux"] },
-    "en": { "text": "In which city is the Eiffel Tower located?", "answer": "Paris", "wrong": ["Marseille", "Lyon", "Bordeaux"] }
-  },
-  {
     "level": 2, "source": "opentdb",
     "fr": { "text": "Vrai ou faux : la capitale de l'Indonésie est Bali.", "answer": "faux", "wrong": ["vrai"] },
     "en": { "text": "True or false: The capital of Indonesia is Bali.", "answer": "false", "wrong": ["true"] }
@@ -993,11 +968,6 @@
     "level": 2, "source": "the-trivia-api",
     "fr": { "text": "Quel est le plus grand continent de la Terre ?", "answer": "l'Asie", "wrong": ["l'Europe", "l'Afrique", "l'Amérique du Nord"] },
     "en": { "text": "Which is the Earth's largest continent?", "answer": "Asia", "wrong": ["Europe", "Africa", "North America"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Quelle direction est à l'opposé de l'est ?", "answer": "l'ouest", "wrong": ["le nord", "le sud", "l'est"] },
-    "en": { "text": "What direction is the opposite of East?", "answer": "West", "wrong": ["North", "South", "East"] }
   },
   {
     "level": 1, "source": "the-trivia-api",

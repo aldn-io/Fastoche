@@ -1,40 +1,5 @@
 [
   {
-    "level": 1,
-    "fr": { "text": "De quelle couleur est le cheval blanc d'Henri IV ?", "answer": "blanc", "wrong": ["noir", "roux", "marron"] },
-    "en": { "text": "What colour is Henry IV's white horse?", "answer": "white", "wrong": ["black", "chestnut", "brown"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Quel animal fait « miaou » ?", "answer": "le chat", "wrong": ["le chien", "la vache", "le canard"] },
-    "en": { "text": "Which animal says “meow”?", "answer": "the cat", "wrong": ["the dog", "the cow", "the duck"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Quel animal fait « meuh » ?", "answer": "la vache", "wrong": ["le mouton", "le cochon", "la poule"] },
-    "en": { "text": "Which animal says “moo”?", "answer": "the cow", "wrong": ["the sheep", "the pig", "the hen"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Combien font 2 + 2 ?", "answer": "4", "wrong": ["3", "5", "22"] },
-    "en": { "text": "What is 2 + 2?", "answer": "4", "wrong": ["3", "5", "22"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Combien y a-t-il de jours dans une semaine ?", "answer": "7", "wrong": ["5", "6", "8"] },
-    "en": { "text": "How many days are there in a week?", "answer": "7", "wrong": ["5", "6", "8"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "Quel mois vient juste après janvier ?", "answer": "février", "wrong": ["mars", "avril", "décembre"] },
-    "en": { "text": "Which month comes right after January?", "answer": "February", "wrong": ["March", "April", "December"] }
-  },
-  {
-    "level": 1,
-    "fr": { "text": "De quelle couleur sont les Schtroumpfs ?", "answer": "bleu", "wrong": ["vert", "rouge", "jaune"] },
-    "en": { "text": "What colour are the Smurfs?", "answer": "blue", "wrong": ["green", "red", "yellow"] }
-  },
-  {
     "level": 2,
     "fr": { "text": "Quelle monnaie utilise-t-on au Japon ?", "answer": "le yen", "wrong": ["le won", "le yuan", "le baht"] },
     "en": { "text": "Which currency is used in Japan?", "answer": "the yen", "wrong": ["the won", "the yuan", "the baht"] }
@@ -985,16 +950,6 @@
     "en": {"text": "Which of these Latin phrases means 'Bravely and faithfully'?", "answer": "Fortiter et fideliter", "wrong": ["Melita, domi adsum!", "Adversus solem ne loquitor", "Memento vivere"]}
   },
   {
-    "level": 1, "source": "opentdb",
-    "fr": { "text": "Combien de roues possède un monocycle ?", "answer": "1", "wrong": ["4", "3", "6"] },
-    "en": { "text": "How many wheels does a unicycle have?", "answer": "1", "wrong": ["4", "3", "6"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "En quel mois fête-t-on Noël ?", "answer": "décembre", "wrong": ["septembre", "avril", "novembre"] },
-    "en": { "text": "In what month is Christmas observed?", "answer": "December", "wrong": ["September", "April", "November"] }
-  },
-  {
     "level": 1, "source": "the-trivia-api",
     "fr": { "text": "Dans la Bible, qui était la femme d'Adam ?", "answer": "Ève", "wrong": ["Rachel", "Miriam", "Sarah"] },
     "en": { "text": "In the Bible, who was Adam's wife?", "answer": "Eve", "wrong": ["Rachel", "Miriam", "Sarah"] }
@@ -1016,21 +971,6 @@
   },
   {
     "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Combien d'yeux a un cyclope ?", "answer": "un", "wrong": ["deux", "trois", "zéro"] },
-    "en": { "text": "How many eyes does a cyclops have?", "answer": "1", "wrong": ["2", "3", "0"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Quel est le mot français pour « huit » ?", "answer": "huit", "wrong": ["otto", "acht", "six"] },
-    "en": { "text": "What is the French word for 'eight'?", "answer": "Huit", "wrong": ["Otto", "Acht", "Six"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Comment dit-on « cinq » en français ?", "answer": "cinq", "wrong": ["fünf", "cinco", "bleu"] },
-    "en": { "text": "What is the French word for 'five'?", "answer": "Cinq", "wrong": ["Fünf", "Cinco", "Bleu"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
     "fr": { "text": "Quelle couleur trouve-t-on sur le drapeau du Japon ?", "answer": "le rouge", "wrong": ["l'or", "le jaune", "le bleu"] },
     "en": { "text": "Which of these colors would you find on the flag of Japan?", "answer": "Red", "wrong": ["Gold", "Yellow", "Blue"] }
   },
@@ -1038,11 +978,6 @@
     "level": 1, "source": "the-trivia-api",
     "fr": { "text": "Quelle est la traduction anglaise du mot français « poisson » ?", "answer": "Fish", "wrong": ["Meat", "Vegetables", "Fruit"] },
     "en": { "text": "What is the English translation of the French word \"poisson\"?", "answer": "Fish", "wrong": ["Meat", "Vegetables", "Fruit"] }
-  },
-  {
-    "level": 1, "source": "the-trivia-api",
-    "fr": { "text": "Lequel de ces mots est un nom propre ?", "answer": "Paris", "wrong": ["Route", "Porte", "Voyage"] },
-    "en": { "text": "Which of these is a proper noun?", "answer": "Paris", "wrong": ["Road", "Door", "Trip"] }
   },
   {
     "level": 2, "source": "quizapi",
