@@ -44,3 +44,12 @@ test("In common: the four answers come from four families, so none gives the ans
     expect(new Set(offered.map(family)).size, offered.join(" / ")).toBe(4);
   }
 });
+
+test("In common names each country under its flag, without its article", () => {
+  for (const q of inCommon(ALL))
+    for (const { name } of q.images!) {
+      expect(name?.fr).toMatch(/^\p{Lu}/u);
+      expect(name?.en).toMatch(/^[A-Z]/);
+      expect(name?.en).not.toMatch(/^The /);
+    }
+});

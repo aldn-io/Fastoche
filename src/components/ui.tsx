@@ -2,6 +2,7 @@
 
 import { type ComponentProps, type CSSProperties, Fragment, type ReactNode, type Ref, useEffect, useId, useRef } from "react";
 import { CREAM, NIGHT, YELLOW, type Picture as Image } from "@/game/rules";
+import type { Lang } from "@/i18n";
 import { fit, useMeasure } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 
@@ -150,19 +151,31 @@ export function Ticks({ dry, wet, without }: { dry: string; wet: string; without
 }
 
 /** In common: the faces or the flags side by side, cropped alike, as large as the room left. */
-export function Faces({ images }: { images: readonly Image[] }) {
+export function Faces({ images, lang }: { images: readonly Image[]; lang: Lang }) {
   // Four go two by two, or in a row when the room is low and wide (globals.css).
   return (
     <div className={images[0].kind === "flag" ? "pic faces flags" : "pic faces"} id="pic">
-      <div className={`n${images.length}`} style={vars({ "--n": images.length })}>
-        {images.map(({ src, ratio, bare }) => (
+      <div className={`n${images.length}${named(images)}`} style={vars({ "--n": images.length })}>
+        {images.map(({ src, ratio, bare, name }) => {
           // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
-          <img key={src} src={src} alt="" className={bare ? "bare" : undefined} style={vars({ "--r": ratio ?? 1.5 })} />
-        ))}
+          const img = <img src={src} alt="" className={bare ? "bare" : undefined} style={vars({ "--r": ratio ?? 1.5 })} />;
+          return name ? (
+            <figure key={src}>
+              {img}
+              <figcaption>{name[lang]}</figcaption>
+            </figure>
+          ) : (
+            <Fragment key={src}>{img}</Fragment>
+          );
+        })}
       </div>
     </div>
   );
 }
+
+/** The class of pictures with their names under them: room for one line, or two for a long one. */
+export const named = (images: readonly Image[]) =>
+  !images[0].name ? "" : images.some((i) => i.name!.fr.length > 16 || i.name!.en.length > 16) ? " named long" : " named";
 
 /**
  * What pictures asks to name, as large as the room left. Not described: that would give the

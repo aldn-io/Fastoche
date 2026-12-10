@@ -1,5 +1,7 @@
+import { Fragment } from "react";
 import { CREAM, type Picture } from "@/game/rules";
-import { vars } from "../ui";
+import type { Lang } from "@/i18n";
+import { named, vars } from "../ui";
 
 /**
  * The flag, the outline, the photo or the faces of a picture question, as large as the room left,
@@ -9,11 +11,14 @@ export function Visual({
   image,
   images,
   ink = CREAM,
+  lang,
 }: {
   image?: Picture | null;
   images?: readonly Picture[] | null;
   /** The text's colour in the liquid. */
   ink?: string;
+  /** Of the names under the flags. */
+  lang: Lang;
 }) {
   if (images)
     return (
@@ -22,17 +27,26 @@ export function Visual({
         style={vars({ "--n": images.length, "--r": images[0].kind === "flag" ? 1.5 : 0.8 })}
       >
         {/* In a row, or two by two when that makes them larger (party.css). */}
-        <div className={images[0].kind === "flag" ? "flags" : undefined}>
-          {images.map(({ src, ratio, bare }) => (
-            // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
-            <img
-              key={src}
-              src={src}
-              alt=""
-              className={bare ? "bare" : undefined}
-              style={ratio && images[0].kind === "flag" ? vars({ "--r": ratio }) : undefined}
-            />
-          ))}
+        <div className={images[0].kind === "flag" ? `flags${named(images)}` : undefined}>
+          {images.map(({ src, ratio, bare, name }) => {
+            const img = (
+              // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
+              <img
+                src={src}
+                alt=""
+                className={bare ? "bare" : undefined}
+                style={ratio && images[0].kind === "flag" ? vars({ "--r": ratio }) : undefined}
+              />
+            );
+            return name ? (
+              <figure key={src}>
+                {img}
+                <figcaption>{name[lang]}</figcaption>
+              </figure>
+            ) : (
+              <Fragment key={src}>{img}</Fragment>
+            );
+          })}
         </div>
       </div>
     );

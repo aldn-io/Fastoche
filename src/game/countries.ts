@@ -1,5 +1,6 @@
-import { COPY } from "@/i18n";
+import { COPY, bare } from "@/i18n";
 import { groups, type Trait } from "./common";
+import { capitalize } from "@/lib/text";
 import { type Level, type Picture, type Question, shuffle } from "./rules";
 
 /** A country, as scripts/pictures.mjs writes them. */
@@ -71,7 +72,8 @@ export const SHOWN: Record<Level, number> = { 1: 4, 2: 4, 3: 4, 4: 3, 5: 3 };
 /** In common: flags that share a continent, a language, a money, a club. The well known go with the harder. */
 export const inCommon = ({ traits, countries }: Countries): Question[] =>
   groups(
-    countries.flatMap((c) => (c.flag ? [{ ...c, picture: c.flag }] : [])),
+    // Named: what they share is asked, not whose flags they are.
+    countries.flatMap((c) => (c.flag ? [{ ...c, picture: { ...c.flag, name: { fr: capitalize(bare(c.fr)), en: capitalize(bare(c.en)) } } }] : [])),
     traits,
     {
       category: "flags",

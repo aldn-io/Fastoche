@@ -188,7 +188,7 @@ dialog::backdrop{display:none}
 .pic img{box-sizing:content-box;height:auto;width:min(calc(100cqw - 12px),calc((var(--h) - 12px) * var(--r)));aspect-ratio:var(--r);border:6px solid var(--cream);border-radius:16px;background:var(--cream)}
 /* Nepal: its border is in the picture (scripts/flags.mjs). */
 .pic img.bare{width:min(100cqw,var(--h) * var(--r));border:0;border-radius:0;background:none}
-.faces>div{--c:var(--n);--rows:1;--a:.8;display:grid;gap:8px;grid-template-columns:repeat(var(--c),minmax(0,1fr));height:auto;width:min(100cqw,calc((var(--h) - (var(--rows) - 1) * 8px) * var(--a) * var(--c) / var(--rows) + (var(--c) - 1) * 8px))}
+.faces>div{--c:var(--n);--rows:1;--a:.8;display:grid;gap:8px;grid-template-columns:repeat(var(--c),minmax(0,1fr));height:auto;width:min(100cqw,calc((var(--h) - (var(--rows) - 1) * 8px - var(--rows) * var(--cap,0px)) * var(--a) * var(--c) / var(--rows) + (var(--c) - 1) * 8px))}
 .faces img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:var(--a);object-fit:cover;object-position:50% 20%;border:4px solid var(--cream);border-radius:12px;background:var(--cream)}
 .flags>div{--a:1.5}
 /* Each flag in its frame, at its own ratio: nothing is cropped. */
@@ -199,6 +199,11 @@ dialog::backdrop{display:none}
 @container (min-aspect-ratio:8/5){.faces>.n4{--c:4;--rows:1}}
 /* Flags are wide: two by two unless the room is very low. */
 @container (max-aspect-ratio:3/1){.flags>.n4{--c:2;--rows:2}}
+/* In common's countries, named under their flags: --cap is the room a name takes, one line or two. */
+.faces>.named{--cap:25px}
+.faces>.named.long{--cap:42px}
+.faces figure{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+.faces figcaption{max-width:100%;padding:2px 8px;border-radius:99px;background:var(--cream);color:var(--night);font:700 13px/1.15 var(--body);text-align:center;text-wrap:balance}
 /* Without no-repeat, the gradients of soak.ts repeat to the left and cut the shape. */
 .pic .outline{aspect-ratio:1;background:currentColor no-repeat;mask:no-repeat center/contain;-webkit-mask:no-repeat center/contain}
 #play.s4 .answers{margin-top:0}
