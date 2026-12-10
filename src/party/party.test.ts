@@ -104,3 +104,16 @@ test("« Écran » shows the phone's round: whose turn, the answers in its order
   s = reducer(s, { type: "answer", choice: 3 });
   expect(mirror(s)).toMatchObject({ picked: 2, right: 1 });
 });
+
+test("a scanned code leads to a room, a big screen, or nowhere", async () => {
+  const { destination } = await import("./scan");
+  const here = "https://fastoche.aldn.io";
+  expect(destination("https://fastoche.aldn.io/j/ABCD", here)).toBe("/j/ABCD");
+  expect(destination("http://127.0.0.1:3994/j/abcd", "http://127.0.0.1:3994")).toBe("/j/ABCD");
+  expect(destination("https://fastoche.aldn.io/?ecran=WXYZ", "http://localhost:3000")).toBe("/?ecran=WXYZ");
+  expect(destination(" abcd ", here)).toBe("/j/ABCD");
+  expect(destination("https://example.com/j/ABCD", here)).toBeNull();
+  expect(destination("https://fastoche.aldn.io/", here)).toBeNull();
+  expect(destination("https://fastoche.aldn.io/j/ABIO", here)).toBeNull(); // no I or O in a code
+  expect(destination("hello", here)).toBeNull();
+});
