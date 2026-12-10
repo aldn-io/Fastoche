@@ -33,17 +33,18 @@ export function CategoriesDialog({
   const every = (on: boolean) => EVERY.filter((c) => (shown.includes(c) ? on : categories.includes(c)));
   const toggle = (c: Category) =>
     dispatch({ type: "categories", categories: EVERY.filter((x) => categories.includes(x) !== (x === c)) });
-  /** A section of the games switched off stays in sight, greyed, with why. */
+  /** What the games switched off use stays in sight, greyed, with why. */
   const section = (list: readonly Category[], why: string) => {
-    const off = !shown.includes(list[0]);
+    const off = list.filter((c) => !shown.includes(c));
     return (
       <>
-        <div className={off ? "cats off" : "cats"}>
+        <div className={off.length === list.length ? "cats off" : "cats"}>
           {list.map((c) => (
             <button
               key={c}
               type="button"
-              disabled={off}
+              className={off.includes(c) && off.length < list.length ? "off" : undefined}
+              disabled={off.includes(c)}
               aria-pressed={categories.includes(c)}
               onClick={() => toggle(c)}
             >
@@ -51,7 +52,9 @@ export function CategoriesDialog({
             </button>
           ))}
         </div>
-        {off && <p className="why">{why}</p>}
+        {off.length > 0 && (
+          <p className="why">{off.length < list.length ? `${off.join(" et ")}\u00a0: ${why[0].toLowerCase()}${why.slice(1)}` : why}</p>
+        )}
       </>
     );
   };
@@ -102,7 +105,12 @@ export function CategoriesDialog({
     >
       {section(CATEGORIES, `Pour ${COPY.fr.games.quiz.name} et ${COPY.fr.games.first.name}, coupés dans Jeux.`)}
       <p className="lab album">Images</p>
-      {section(ALBUMS, `Pour ${COPY.fr.games.picture.name}, coupé dans Jeux.`)}
+      {section(
+        ALBUMS,
+        shown.includes(ALBUMS[0])
+          ? `Pour ${COPY.fr.games.picture.name}, coupé dans Jeux.`
+          : `Pour ${COPY.fr.games.picture.name} et ${COPY.fr.games.common.name}, coupés dans Jeux.`,
+      )}
       {/* A switch, as in the phone's settings: it is not a subject like the others. */}
       <button
         type="button"

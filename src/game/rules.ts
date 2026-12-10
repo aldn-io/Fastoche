@@ -23,10 +23,13 @@ export type Category = Topic | Album;
 /** Every category, the questions' first. */
 export const EVERY: readonly Category[] = [...CATEGORIES, ...ALBUMS];
 
-/** The categories that sort these games: the questions', and the albums when Images is on. */
+/** The albums « Point commun » shows: faces and flags. */
+export const GROUPED: readonly Album[] = ["Drapeaux", "Personnalités"];
+
+/** The categories that sort these games: the questions', and the albums of Images or Point commun. */
 export const sorting = (games: readonly GameId[]): readonly Category[] => [
   ...(games.some((g) => g === "quiz" || g === "first") ? CATEGORIES : []),
-  ...(games.includes("picture") ? ALBUMS : []),
+  ...(games.includes("picture") ? ALBUMS : games.includes("common") ? GROUPED : []),
 ];
 
 /** Quiz APIs some questions come from, with the credit each one's licence asks for. `short` goes under the answer. */
@@ -252,7 +255,7 @@ export const isChoice = (turn: Turn): turn is Extract<Turn, { game: "quiz" | "pi
   turn.game === "quiz" || turn.game === "picture" || turn.game === "common";
 
 /** The games the categories sort. */
-export const SORTED: readonly GameId[] = ["quiz", "picture", "first"];
+export const SORTED: readonly GameId[] = ["quiz", "picture", "common", "first"];
 
 /** What each game switched on is played with, if there are players enough. The adult cards only when asked. */
 export const decks = (
@@ -272,7 +275,7 @@ export const decks = (
     if (players < NEEDS[game]) return { game, cards: [] };
     if (game === "quiz") return { game, cards: choose(plain, levels, categories) };
     if (game === "picture") return { game, cards: choose(pictures, levels, categories) };
-    if (game === "common") return { game, cards: choose(groups, levels, EVERY) };
+    if (game === "common") return { game, cards: choose(groups, levels, categories) };
     if (game === "first")
       return { game, cards: choose(plain, levels, categories).filter(isOpen) };
     if (game === "figure")
