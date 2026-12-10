@@ -1,51 +1,32 @@
 /**
- * Writes the questions about Eurostat's figures into src/game/questions/societe.json, in place of
+ * Writes the questions about Eurostat's figures into src/game/questions/society.json, in place of
  * the ones already there: `node scripts/eurostat.mjs`. Run it again for newer figures, then read the diff.
- * The subjects are in eurostat-subjects.mjs.
+ *
+ * data/eurostat.json holds the words: how a figure reads in each language, the countries' names,
+ * and the subjects. Only the sentences are written there: figures, countries and years come from
+ * Eurostat. `{y}` is the year.
+ * - `figure`: the answer is France's figure, the wrong ones are other countries'.
+ * - `most`, `least`: the answer is a country, the wrong ones are clearly behind it.
+ * Each is [level, French, English].
+ * `top` is how many of the leading countries may be the answer, 5 if it is not there.
+ * `gap` is the smallest difference between the right answer and the others, in the unit's terms.
  */
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
-import { SUBJECTS } from "./eurostat-subjects.mjs";
 
-const FILE = new URL("../src/game/questions/societe.json", import.meta.url);
+const FILE = new URL("../src/game/questions/society.json", import.meta.url);
+const DATA = JSON.parse(readFileSync(new URL("data/eurostat.json", import.meta.url), "utf8"));
+const { countries: COUNTRIES, subjects: SUBJECTS } = DATA;
 const API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/";
 
-const COUNTRIES = {
-  FR: ["la France", "France"],
-  DE: ["l'Allemagne", "Germany"],
-  IT: ["l'Italie", "Italy"],
-  ES: ["l'Espagne", "Spain"],
-  PT: ["le Portugal", "Portugal"],
-  BE: ["la Belgique", "Belgium"],
-  NL: ["les Pays-Bas", "the Netherlands"],
-  IE: ["l'Irlande", "Ireland"],
-  AT: ["l'Autriche", "Austria"],
-  DK: ["le Danemark", "Denmark"],
-  SE: ["la Suède", "Sweden"],
-  FI: ["la Finlande", "Finland"],
-  NO: ["la Norvège", "Norway"],
-  PL: ["la Pologne", "Poland"],
-  HU: ["la Hongrie", "Hungary"],
-  RO: ["la Roumanie", "Romania"],
-  BG: ["la Bulgarie", "Bulgaria"],
-  HR: ["la Croatie", "Croatia"],
-  EL: ["la Grèce", "Greece"],
-};
-
-const french = (n, digits) => n.toFixed(digits).replace(".", ",");
-const clock = (n) => [Math.floor(n / 60), String(n % 60).padStart(2, "0")];
-/** Per unit: the smallest gap between answers, and how a figure reads in French and in English. */
-const UNITS = {
-  percent: { gap: 8, write: (n) => [`${french(n, 0)} %`, `${n.toFixed(0)}%`] },
-  age: { write: (n) => [`${french(n, 0)} ans`, n.toFixed(0)] },
-  years: { write: (n) => [`${french(n, 0)} ans`, `${n.toFixed(0)} years`] },
-  children: { write: (n) => [french(n, 2), n.toFixed(2)] },
-  rating: { write: (n) => [french(n, 1), n.toFixed(1)] },
-  hours: { write: (n) => [`${french(n, 1)} heures`, `${n.toFixed(1)} hours`] },
-  time: { write: (n) => [clock(n).join(" h "), `${clock(n)[0]}h ${clock(n)[1]}m`] },
-  count: { gap: 10, write: (n) => [french(n, 0), n.toFixed(0)] },
-  kilos: { write: (n) => [`${french(n, 0)} kilos`, `${n.toFixed(0)} kilos`] },
-};
+const LANGS = ["fr", "en"];
+const clock = (n) => ({ h: Math.floor(n / 60), m: String(n % 60).padStart(2, "0") });
+/** How a figure reads in each language, as its unit says. */
+const write = ({ digits, ...unit }) => (n) =>
+  LANGS.map((lang) => {
+    const parts = digits === undefined ? clock(n) : { n: n.toFixed(digits).replace(".", DATA.decimal[lang]) };
+    return unit[lang].replace(/\{(\w)\}/g, (_, k) => parts[k]);
+  });
 
 /** The latest year with enough countries, France being one if its figure is asked for. */
 async function load({ data, figure }) {
@@ -117,14 +98,14 @@ function countries(values, gap, sign, seed, top = 5) {
 const made = [];
 for (const subject of SUBJECTS) {
   const { year, code, label, values } = await load(subject);
-  const { write, gap: usual } = UNITS[subject.unit];
-  const gap = subject.gap ?? usual;
+  const unit = DATA.units[subject.unit];
+  const gap = subject.gap ?? unit.gap;
   for (const kind of ["figure", "most", "least"]) {
     if (!subject[kind]) continue;
     const [level, ...texts] = subject[kind];
     let answers;
     if (kind === "figure")
-      answers = figures(values, gap, texts[0])?.map(write).toSpliced(0, 0, write(values.FR));
+      answers = figures(values, gap, texts[0])?.map(write(unit)).toSpliced(0, 0, write(unit)(values.FR));
     else {
       const picked = countries(values, gap, kind === "most" ? 1 : -1, texts[0], subject.top);
       answers = picked?.map((c) => COUNTRIES[c]);

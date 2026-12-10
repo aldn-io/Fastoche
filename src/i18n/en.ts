@@ -39,7 +39,8 @@ export const en: Copy = {
     easy: { name: "Easy", lead: "Miss it, drink.\nMostly the baby questions." },
     hard: { name: "Hard", lead: "Miss it, drink.\nGet it, hand it out." },
   },
-  licences: { "non-commercial": "non-commercial use" },
+  licences: { "non-commercial": "non-commercial use", "public-domain": "public domain" },
+  semicolon: "; ",
   progress: (n, total) => `Question ${n} of ${total}`,
   round: (n, total) => `Round ${n} of ${total}`,
   games: {

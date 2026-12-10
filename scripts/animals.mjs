@@ -1,18 +1,22 @@
 /**
- * Builds the album « Animaux » of Images: a photo, and which animal it is.
+ * Builds the animals album of the picture game: a photo, and which animal it is.
  *   node scripts/animals.mjs
  * Which: species (and subspecies, for the dog or the cat) with a photo on Wikidata and an article on
  * French Wikipedia under a French name, ranked by how much that article was read over the last year;
  * the most read are the easiest. The wrong answers are animals of the same class: a bird for a bird.
  * Photos are shown straight from Wikimedia Commons, with their author and licence. Writes
  * src/game/questions/animals.json. What it fetches is kept in node_modules/.cache/animals/, so a
- * second run is fast: delete that folder to start afresh.
+ * second run is fast: delete that folder to start afresh. The words, and the French Wikipedia titles
+ * looked up by hand, are in data/animals.json.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url).pathname;
 const cache = root + "node_modules/.cache/animals/";
 mkdirSync(cache, { recursive: true });
+const read = (path) => JSON.parse(readFileSync(root + path, "utf8"));
+const WORDS = read("scripts/data/animals.json");
+const COMMONS = read("scripts/data/commons.json");
 const HEADERS = { "User-Agent": "FastocheBuilder/1.0 (https://github.com/aldn-io/Fastoche)" };
 
 /** How many to keep: the most read. */
@@ -29,18 +33,18 @@ const LEVELS = [100, 250, 500, 900];
  * the same. The first that applies wins, so the sharks are not counted with the other fish.
  */
 const CLASSES = {
-  Q7377: "mammifère",
-  Q5113: "oiseau",
+  Q7377: "mammal",
+  Q5113: "bird",
   Q10811: "reptile",
-  Q10908: "amphibien",
-  Q25371: "requin ou raie",
-  Q127282: "poisson",
-  Q1390: "insecte",
-  Q1358: "arachnide",
-  Q25364: "crustacé",
-  Q25326: "mollusque",
-  Q25441: "cnidaire",
-  Q44631: "échinoderme",
+  Q10908: "amphibian",
+  Q25371: "shark or ray",
+  Q127282: "fish",
+  Q1390: "insect",
+  Q1358: "arachnid",
+  Q25364: "crustacean",
+  Q25326: "mollusc",
+  Q25441: "cnidarian",
+  Q44631: "echinoderm",
 };
 
 async function get(url) {
@@ -124,18 +128,7 @@ for (const c of Object.keys(CLASSES))
  * Known by a name Wikidata gives to no species, a family or an order, or the domestic form: looked up
  * by the title of their French article, with their class.
  */
-const EXTRA = {
-  Chien: "Q7377", Vache: "Q7377", Baleine: "Q7377", "Chauve-souris": "Q7377",
-  Poule: "Q5113", Pingouin: "Q5113",
-  Serpent: "Q10811", Tortue: "Q10811",
-  Grenouille: "Q10908",
-  "Grand requin blanc": "Q25371", Requin: "Q25371",
-  Fourmi: "Q1390", Papillon: "Q1390", Moustique: "Q1390", Libellule: "Q1390", Sauterelle: "Q1390",
-  Araignée: "Q1358", Scorpion: "Q1358",
-  Crabe: "Q25364", Homard: "Q25364",
-  Méduse: "Q25441",
-  "Étoile de mer": "Q44631", Oursin: "Q44631",
-};
+const EXTRA = WORDS.extra;
 const extra = await kept("extra.json", async () => {
   const titles = Object.keys(EXTRA);
   const r = await get(
@@ -157,13 +150,13 @@ const extra = await kept("extra.json", async () => {
 });
 for (const e of extra) if (!taxa.some((t) => t.id === e.id)) taxa.push(e);
 
-/** « Lion », not « Lion (animal) ». */
+/** "Lion", not "Lion (animal)". */
 const plain = (title) => title?.replace(/\s*\(.*\)$/, "");
 const kind = (t) => CLASSES[Object.keys(CLASSES).find((c) => t.classes.includes(c))];
 const capital = (s) => s[0].toUpperCase() + s.slice(1);
 
-// Many articles are under the Latin name, « Canis lupus »: then the label, « loup », or the common
-// name Wikidata gives, « hippopotame ».
+// Many articles are under the Latin name, "Canis lupus": then the French label, or the common name
+// Wikidata gives.
 const common = await kept("common2.json", async () => {
   const out = {};
   const ids = taxa.map((t) => t.id);
@@ -187,8 +180,9 @@ const latin = (t, s) =>
   !s || (t.latin && s.toLowerCase() === t.latin.toLowerCase()) || /^[A-Z][a-z]+ [a-z]+$/.test(s) && /[a-z]us$|[a-z]um$|[a-z]is$/.test(s);
 const french = (t) => [t.title, t.fr, common[t.id]?.fr].map(plain).find((s) => !latin(t, s));
 // Our own kind, Neanderthal and the others, are not animals to name in a party game.
+const HUMAN = new RegExp(WORDS.human);
 const named = taxa.filter(
-  (t) => french(t) && kind(t) && !/^(Homo|Australopithecus|Paranthropus|Ardipithecus)\b/.test(t.latin ?? "") && !/^Homme\b/.test(french(t)),
+  (t) => french(t) && kind(t) && !/^(Homo|Australopithecus|Paranthropus|Ardipithecus)\b/.test(t.latin ?? "") && !HUMAN.test(french(t)),
 );
 
 // How much each article was read: saved as it goes, as the API slows down whoever asks too fast.
@@ -262,7 +256,7 @@ function text(html = "") {
 
 // The questions
 const free = (licence) => /public domain|^PD|CC0|no restrictions/i.test(licence);
-/** « Karon Liu at https://www.flickr.com/… » → « Karon Liu ». */
+/** "Karon Liu at https://www.flickr.com/..." becomes "Karon Liu". */
 const who = (author) =>
   author
     ?.replace(/\s+(at|from|on|via)\s+\S*(https?:|www\.|flickr)\S*.*$/i, "")
@@ -270,11 +264,11 @@ const who = (author) =>
     .replace(/\s+\d\d:\d\d, .*\(UTC\)$/, "")
     .replace(/\.$/, "")
     .trim();
-const unknown = (author) =>
-  !author || author.length > 60 || /^(unknown|see |inconnu|anonym)|https?:|www\.|@/i.test(author);
+const UNKNOWN = new RegExp(COMMONS.unknownAuthor, "i");
+const unknown = (author) => !author || author.length > 60 || UNKNOWN.test(author);
 
 /** What the file is named when it shows bones, a stuffed animal or a drawing: no photo of a living one. */
-const NOT_ALIVE = /skelet|squelet|fossil|skull|crâne|cr[aâ]ne|holotype|specimen|spécimen|museum|muséum|mount|taxiderm|naturalis|illustration|drawing|dessin|plate|planche|painting|lithograph|engraving|gravure|reconstruction|restoration|model|replica|statue|display|exhibit|journal\.p|cast\b/i;
+const NOT_ALIVE = new RegExp(COMMONS.notAlive, "i");
 
 // A photo of a living animal, not a drawing nor bones, and each once: two names may lead to one file.
 const shown = new Set();
@@ -297,18 +291,7 @@ function wrongs(t, rank) {
     .map(([o]) => o);
 }
 /** Where Wikidata only has the Latin name in English, mostly for genera. */
-const ENGLISH = {
-  Chimpanzé: "Chimpanzee", Cigogne: "Stork", "Poisson-pierre": "Stonefish", "Coccinelle asiatique": "Asian lady beetle",
-  Ormeau: "Abalone", Nautile: "Nautilus", Allosaure: "Allosaurus", "Cuboméduse d'Australie": "Australian box jellyfish",
-  "Argiope frelon": "Wasp spider", Hydre: "Hydra", Bouvreuil: "Bullfinch", Drosophile: "Fruit fly",
-  Anophèle: "Anopheles mosquito", "Fer de lance commun": "Fer-de-lance", Gigantopithèque: "Gigantopithecus",
-  "Lion des cavernes eurasiatique": "Eurasian cave lion", "Pie-grièche": "Shrike", Poulpe: "Octopus",
-  "Escargot de bourgogne": "Roman snail", Sarcopte: "Scabies mite", Potamochère: "Red river hog",
-  Spermophile: "Ground squirrel", Æpyornis: "Elephant bird", Marabout: "Marabou stork",
-  "Squille multicolore": "Peacock mantis shrimp", Alose: "Shad", Tadorne: "Shelduck", "Bousier sacré": "Sacred scarab",
-  Rollier: "Roller", Thon: "Tuna", "Vipère de Schlegel": "Eyelash viper", Cœlophysis: "Coelophysis",
-  Babouk: "King baboon spider", "Mante orchidée": "Orchid mantis", "Pieuvre mimétique": "Mimic octopus",
-};
+const ENGLISH = WORDS.english;
 const english = (t) =>
   ENGLISH[capital(french(t))] ??
   capital([t.enwiki, common[t.id]?.en, t.en, common[t.id]?.label].map(plain).find((s) => !latin(t, s)) ?? french(t));
@@ -321,16 +304,16 @@ animals.forEach((t, rank) => {
   // Shown under the answer even when the licence does not ask for it: the photo is someone's.
   const author = who(f.author);
   const credit = {
-    licence: free(f.licence) ? "domaine public" : f.licence,
+    licence: free(f.licence) ? COMMONS.publicDomain : f.licence,
     url: f.url,
     ...(unknown(author) ? {} : { author }),
   };
   questions.push({
     level: level(rank),
-    category: "Animaux",
+    category: "animals",
     image: { src: f.src, kind: "photo", ratio: f.ratio, credit },
-    fr: { text: "Quel est cet animal\u00a0?", answer: capital(french(t)), wrong: wrong.map((o) => capital(french(o))) },
-    en: { text: "What animal is this?", answer: english(t), wrong: wrong.map(english) },
+    fr: { text: WORDS.ask.fr, answer: capital(french(t)), wrong: wrong.map((o) => capital(french(o))) },
+    en: { text: WORDS.ask.en, answer: english(t), wrong: wrong.map(english) },
   });
 });
 writeFileSync(root + "src/game/questions/animals.json", JSON.stringify(questions, null, 1) + "\n");

@@ -15,18 +15,20 @@ export function Source({
   dry: string;
   wet: string;
 }) {
+  const t = COPY[lang];
+  const licence = (l: string) => t.licences[l] ?? l;
   // In common: each face or flag that asks for it, and its own link.
   const credited = images?.filter((i) => i.credit);
   if (credited?.length)
     return (
       <span className="source">
         <Wet dry={dry} wet={wet}>
-          {COPY[lang].source}
+          {t.source}
         </Wet>
         {credited.map(({ credit }, i) => (
           <a key={i} href={credit!.url} target="_blank" rel="noopener noreferrer">
             <Wet dry={dry} wet={wet}>
-              {`${credit!.author ?? "Wikimedia Commons"}, ${credit!.licence}${i < credited.length - 1 ? " ; " : ""}`}
+              {`${credit!.author ?? "Wikimedia Commons"}, ${licence(credit!.licence)}${i < credited.length - 1 ? t.semicolon : ""}`}
             </Wet>
           </a>
         ))}
@@ -36,13 +38,13 @@ export function Source({
   const name = study
     ? `${study.by}, ${study.year}`
     : credit
-      ? `${credit.author ?? "Wikimedia Commons"}, ${credit.licence}`
+      ? `${credit.author ?? "Wikimedia Commons"}, ${licence(credit.licence)}`
       : source && SOURCES[source].short;
   if (!name) return null;
   const url = study?.url ?? credit?.url;
   const text = (
     <Wet dry={dry} wet={wet}>
-      {COPY[lang].source + name}
+      {t.source + name}
     </Wet>
   );
   // In a new tab, so that the game is kept.

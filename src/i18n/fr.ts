@@ -45,7 +45,8 @@ export const fr: Copy = {
     easy: { name: "Fastoche", lead: "Tu rates, tu bois.\nSurtout les questions de bébé." },
     hard: { name: "Balèze", lead: "Tu rates, tu bois.\nTu réussis, tu distribues." },
   },
-  licences: { "non-commercial": "usage non commercial" },
+  licences: { "non-commercial": "usage non commercial", "public-domain": "domaine public" },
+  semicolon: " ; ",
   progress: (n, total) => `Question ${n} sur ${total}`,
   round: (n, total) => `Tour ${n} sur ${total}`,
   games: {

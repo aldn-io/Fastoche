@@ -1,0 +1,428 @@
+{
+  "never": ["Jésus de Nazareth", "Mahomet", "Siddhartha Gautama", "Moïse", "Marie (mère de Jésus)"],
+  "crime": ["Xavier Dupont de Ligonnès", "Marc Dutroux", "Michel Fourniret", "Nordahl Lelandais", "Guy Georges", "Mohammed Merah", "Jacques Mesrine", "Albert Spaggiari", "Rédoine Faïd", "Dominique Pelicot", "Joël Le Scouarnec", "Émile Louis", "Francis Heaulme", "Patrice Alègre", "Thierry Paulin", "Jonathann Daval", "Cédric Jubillar", "Jean-Claude Romand"],
+  "readAs": {
+    "Xavier Dupont de Ligonnès": "Affaire_Dupont_de_Ligonnès",
+    "Marc Dutroux": "Affaire_Dutroux",
+    "Jonathann Daval": "Affaire_Daval",
+    "Cédric Jubillar": "Affaire_Delphine_Jubillar",
+    "Joël Le Scouarnec": "Affaire_Joël_Le_Scouarnec",
+    "Jean-Claude Romand": "Affaire_Romand",
+    "Dominique Pelicot": "Affaire_des_viols_de_Mazan"
+  },
+  "undressedPhotos": ["Lolo Ferrari", "Tori Black", "Jenna Haze", "Billy Herrington", "Jill Kelly", "Brent Everett", "Savanna Samson", "François Sagat", "Hannah Harper", "Sunrise Adams", "Afro Candy", "Buck Angel"],
+  "traits": {
+    "football": {
+      "fr": ["des footballeurs", "des footballeuses"],
+      "en": "footballers"
+    },
+    "tennis": {
+      "fr": ["des joueurs de tennis", "des joueuses de tennis"],
+      "en": "tennis players"
+    },
+    "basket": {
+      "fr": ["des basketteurs", "des basketteuses"],
+      "en": "basketball players"
+    },
+    "rugby": {
+      "fr": ["des joueurs de rugby", "des joueuses de rugby"],
+      "en": "rugby players"
+    },
+    "cycling": {
+      "fr": ["des cyclistes", "des cyclistes"],
+      "en": "cyclists"
+    },
+    "racing": {
+      "fr": ["des pilotes de course", "des pilotes de course"],
+      "en": "racing drivers"
+    },
+    "boxing": {
+      "fr": ["des boxeurs", "des boxeuses"],
+      "en": "boxers"
+    },
+    "swimming": {
+      "fr": ["des nageurs", "des nageuses"],
+      "en": "swimmers"
+    },
+    "athletics": {
+      "fr": ["des champions d'athlétisme", "des championnes d'athlétisme"],
+      "en": "track and field athletes"
+    },
+    "judo": {
+      "fr": ["des judokas", "des judokas"],
+      "en": "judokas"
+    },
+    "handball": {
+      "fr": ["des handballeurs", "des handballeuses"],
+      "en": "handball players"
+    },
+    "golf": {
+      "fr": ["des golfeurs", "des golfeuses"],
+      "en": "golfers"
+    },
+    "skiing": {
+      "fr": ["des skieurs", "des skieuses"],
+      "en": "alpine skiers"
+    },
+    "hockey": {
+      "fr": ["des joueurs de hockey", "des joueuses de hockey"],
+      "en": "ice hockey players"
+    },
+    "mma": {
+      "fr": ["des combattants de MMA", "des combattantes de MMA"],
+      "en": "MMA fighters"
+    },
+    "wrestling": {
+      "fr": ["des catcheurs", "des catcheuses"],
+      "en": "pro wrestlers"
+    },
+    "chess": {
+      "fr": ["des joueurs d'échecs", "des joueuses d'échecs"],
+      "en": "chess players"
+    },
+    "singer": {
+      "fr": ["des chanteurs", "des chanteuses"],
+      "en": "singers"
+    },
+    "rapper": {
+      "fr": ["des rappeurs", "des rappeuses"],
+      "en": "rappers"
+    },
+    "dj": {
+      "fr": ["des DJ", "des DJ"],
+      "en": "DJs"
+    },
+    "pianist": {
+      "fr": ["des pianistes", "des pianistes"],
+      "en": "pianists"
+    },
+    "composer": {
+      "fr": ["des compositeurs", "des compositrices"],
+      "en": "composers"
+    },
+    "guitarist": {
+      "fr": ["des guitaristes", "des guitaristes"],
+      "en": "guitarists"
+    },
+    "conductor": {
+      "fr": ["des chefs d'orchestre", "des cheffes d'orchestre"],
+      "en": "conductors"
+    },
+    "actor": {
+      "fr": ["des acteurs", "des actrices"],
+      "en": "actors"
+    },
+    "director": {
+      "fr": ["des réalisateurs", "des réalisatrices"],
+      "en": "film directors"
+    },
+    "comedian": {
+      "fr": ["des humoristes", "des humoristes"],
+      "en": "comedians"
+    },
+    "host": {
+      "fr": ["des animateurs télé", "des animatrices télé"],
+      "en": "TV presenters"
+    },
+    "model": {
+      "fr": ["des mannequins", "des mannequins"],
+      "en": "models"
+    },
+    "youtuber": {
+      "fr": ["des youtubeurs", "des youtubeuses"],
+      "en": "YouTubers"
+    },
+    "streamer": {
+      "fr": ["des streamers", "des streameuses"],
+      "en": "streamers"
+    },
+    "politician": {
+      "fr": ["des hommes politiques", "des femmes politiques"],
+      "en": "politicians"
+    },
+    "soldier": {
+      "fr": ["des militaires", "des militaires"],
+      "en": "soldiers"
+    },
+    "astronaut": {
+      "fr": ["des astronautes", "des astronautes"],
+      "en": "astronauts"
+    },
+    "physicist": {
+      "fr": ["des physiciens", "des physiciennes"],
+      "en": "physicists"
+    },
+    "mathematician": {
+      "fr": ["des mathématiciens", "des mathématiciennes"],
+      "en": "mathematicians"
+    },
+    "chemist": {
+      "fr": ["des chimistes", "des chimistes"],
+      "en": "chemists"
+    },
+    "physician": {
+      "fr": ["des médecins", "des médecins"],
+      "en": "doctors"
+    },
+    "philosopher": {
+      "fr": ["des philosophes", "des philosophes"],
+      "en": "philosophers"
+    },
+    "economist": {
+      "fr": ["des économistes", "des économistes"],
+      "en": "economists"
+    },
+    "inventor": {
+      "fr": ["des inventeurs", "des inventrices"],
+      "en": "inventors"
+    },
+    "writer": {
+      "fr": ["des écrivains", "des écrivaines"],
+      "en": "writers"
+    },
+    "poet": {
+      "fr": ["des poètes", "des poétesses"],
+      "en": "poets"
+    },
+    "journalist": {
+      "fr": ["des journalistes", "des journalistes"],
+      "en": "journalists"
+    },
+    "cartoonist": {
+      "fr": ["des dessinateurs de BD", "des dessinatrices de BD"],
+      "en": "cartoonists"
+    },
+    "painter": {
+      "fr": ["des peintres", "des peintres"],
+      "en": "painters"
+    },
+    "sculptor": {
+      "fr": ["des sculpteurs", "des sculptrices"],
+      "en": "sculptors"
+    },
+    "photographer": {
+      "fr": ["des photographes", "des photographes"],
+      "en": "photographers"
+    },
+    "architect": {
+      "fr": ["des architectes", "des architectes"],
+      "en": "architects"
+    },
+    "fashion": {
+      "fr": ["des créateurs de mode", "des créatrices de mode"],
+      "en": "fashion designers"
+    },
+    "cook": {
+      "fr": ["des chefs cuisiniers", "des cheffes cuisinières"],
+      "en": "chefs"
+    },
+    "business": {
+      "fr": ["des hommes d'affaires", "des femmes d'affaires"],
+      "en": "businesspeople"
+    },
+    "musician": {
+      "fr": ["des musiciens", "des musiciennes"],
+      "en": "musicians"
+    },
+    "dancer": {
+      "fr": ["des danseurs", "des danseuses"],
+      "en": "dancers"
+    },
+    "skater": {
+      "fr": ["des patineurs", "des patineuses"],
+      "en": "figure skaters"
+    },
+    "gymnast": {
+      "fr": ["des gymnastes", "des gymnastes"],
+      "en": "gymnasts"
+    },
+    "pingpong": {
+      "fr": ["des pongistes", "des pongistes"],
+      "en": "table tennis players"
+    },
+    "sailor": {
+      "fr": ["des navigateurs", "des navigatrices"],
+      "en": "sailors"
+    },
+    "referee": {
+      "fr": ["des arbitres", "des arbitres"],
+      "en": "referees"
+    },
+    "aviator": {
+      "fr": ["des aviateurs", "des aviatrices"],
+      "en": "aviators"
+    },
+    "scientist": {
+      "fr": ["des scientifiques", "des scientifiques"],
+      "en": "scientists"
+    },
+    "engineer": {
+      "fr": ["des ingénieurs", "des ingénieures"],
+      "en": "engineers"
+    },
+    "historian": {
+      "fr": ["des historiens", "des historiennes"],
+      "en": "historians"
+    },
+    "lawyer": {
+      "fr": ["des avocats", "des avocates"],
+      "en": "lawyers"
+    },
+    "diplomat": {
+      "fr": ["des diplomates", "des diplomates"],
+      "en": "diplomats"
+    },
+    "aristocrat": {
+      "fr": ["des aristocrates", "des aristocrates"],
+      "en": "aristocrats"
+    },
+    "spouse": {
+      "fr": ["des conjoints de chefs d'État", "des premières dames"],
+      "en": "spouses of heads of state"
+    },
+    "miss": {
+      "fr": ["des Miss", "des Miss"],
+      "en": "beauty queens"
+    },
+    "celebrity": {
+      "fr": ["des personnalités médiatiques", "des personnalités médiatiques"],
+      "en": "media personalities"
+    },
+    "nfl": {
+      "fr": ["des joueurs de football américain", "des joueuses de football américain"],
+      "en": "American football players"
+    },
+    "fencing": {
+      "fr": ["des escrimeurs", "des escrimeuses"],
+      "en": "fencers"
+    },
+    "volley": {
+      "fr": ["des volleyeurs", "des volleyeuses"],
+      "en": "volleyball players"
+    },
+    "kin": {
+      "fr": ["des proches de célébrités", "des proches de célébrités"],
+      "en": "relatives of famous people"
+    },
+    "porn": {
+      "fr": ["des acteurs X", "des actrices X"],
+      "en": "adult film actors"
+    },
+    "criminal": {
+      "fr": ["des criminels", "des criminelles"],
+      "en": "criminals"
+    },
+    "coach": {
+      "fr": ["des entraîneurs", "des entraîneuses"],
+      "en": "coaches"
+    },
+    "royal": {
+      "fr": ["des membres de familles royales", "des membres de familles royales"],
+      "en": "royals"
+    },
+    "religious": {
+      "fr": ["des religieux", "des religieuses"],
+      "en": "religious figures"
+    },
+    "explorer": {
+      "fr": ["des explorateurs", "des exploratrices"],
+      "en": "explorers"
+    },
+    "activist": {
+      "fr": ["des militants", "des militantes"],
+      "en": "activists"
+    },
+    "reality": {
+      "fr": ["des candidats de téléréalité", "des candidates de téléréalité"],
+      "en": "reality TV stars"
+    },
+    "influencer": {
+      "fr": ["des influenceurs", "des influenceuses"],
+      "en": "influencers"
+    }
+  },
+  "said": {
+    "nfl": "football américain|quarterback",
+    "fencing": "escrime",
+    "volley": "volley",
+    "football": "soccer|footballeu|\\bfootball\\b(?! américain)",
+    "tennis": "tennis(?! de table)",
+    "basket": "basket",
+    "rugby": "rugby",
+    "cycling": "cycliste",
+    "racing": "formule 1|pilote (automobile|de (vitesse|moto|rallye|course))|pilote moto|motocycliste",
+    "boxing": "boxeu",
+    "swimming": "nageu",
+    "athletics": "athlète|trail|coureu(r|se) à pied|sprinte|perchiste|sauteu(r|se) en|lanceu(r|se) de|décathlon|heptathl|marathon|coureu(r|se) de (demi-)?fond|de haies",
+    "judo": "judoka",
+    "handball": "handball",
+    "golf": "golfeu",
+    "skiing": "skieu",
+    "hockey": "hockey",
+    "mma": "arts? martiaux mixtes|\\bMMA\\b",
+    "skater": "patineu|danseu(r|se) sur glace",
+    "gymnast": "gymnaste",
+    "pingpong": "pongiste|tennis de table",
+    "sailor": "skipper|régatier|navigatrice|navigateur(?! et explorat)",
+    "referee": "arbitre",
+    "wrestling": "catcheu",
+    "chess": "joueu(r|se) d'échecs|échéphile|grand maître",
+    "singer": "chanteu|chansonni|artiste de variétés|cantatrice|ténor|soprano|baryton",
+    "musician": "musicien|violoncelliste|violoniste|batteu|bassiste|saxophoniste|trompettiste|producteur de musique|claviériste",
+    "dancer": "danseu(r|se)(?! sur glace)|chorégraphe|ballerine",
+    "rapper": "rappeu",
+    "dj": "\\bDJ\\b|disc[- ]jockey",
+    "pianist": "pianiste",
+    "composer": "compositeu|compositrice",
+    "guitarist": "guitariste",
+    "conductor": "chef(fe)? d'orchestre",
+    "actor": "acteur|actrice|comédien|personnalité (\\S+ )?du (milieu du )?cinéma",
+    "director": "réalisat(eur|rice)|cinéaste",
+    "comedian": "humoriste",
+    "host": "animat(eur|rice)|présentat(eur|rice)",
+    "model": "mannequin",
+    "youtuber": "youtubeu|vidéaste|créat(eur|rice) de contenu",
+    "streamer": "streame",
+    "politician": "(homme|femme|personnalité|leader|dirigeant(e)?) politique|politicien|dictat|dirigeant suprême|président(e)? (des|du|de la|de l')|ministre|secrétaire d'[ÉE]tat|député|sénat|(homme|femme|chef) d'[ÉE]tat|chancelier|chef du gouvernement",
+    "royal": "(?<!\\p{L})(roi|reine|empereur|impératrice|monarque|souverain|souveraine|pharaon|tsar|tsarine|sultan|chah|shah|émir|prince|princesse|infante?|archiduc|archiduchesse)(?!\\p{L})|famille (royale?|impériale|princière)|héritier du trône",
+    "aristocrat": "aristocrate|(?<!\\p{L})noble(?!\\p{L})|noblesse|favorite|courtisane|(?<!\\p{L})(duc|duchesse|comte|comtesse|marquis|marquise|baron|baronne)(?!\\p{L})",
+    "spouse": "premi(ère|er) dame|deuxième dame|premier gentleman|épouse d(u|e l')(président|chef)|épouse d'Emmanuel Macron",
+    "miss": "\\bmiss\\b|concours de beauté",
+    "celebrity": "personnalité (médiatique|mondaine|publique|de la télévision)|mondaine|socialite|people\\b",
+    "porn": "pornograph|(acteur|actrice|réalisat(eur|rice)|star|vedette) (de films? )?(X|porno)(?!\\p{L})|films? (pour adultes|X)(?!\\p{L})",
+    "criminal": "criminel|faussaire|brigand|condamnée? |escroqu|tueu(r|se) en série|trafiquant|gangster|mafieu|braqueu|terroriste|meurtri|assassin|escroc",
+    "coach": "entraîneu",
+    "religious": "\\bpape\\b|carmélite|religieu|(?<![\\p{L}-])sainte?(?![\\p{L}-])|prélat|ecclésiastique|gourou|mystique|pasteur|prêtre|évêque|cardinal|imam|rabbin|moine|religieuse|théologien|dalaï-lama|\\bsainte? (catholique|chrétien|patron)",
+    "explorer": "explorat|aventuri",
+    "aviator": "aviat(eur|rice)|pilote (d'avion|de chasse|d'essai)",
+    "scientist": "scientifique|biolog|généticien|astronome|astrophysicien|biochimiste|climatolog|sociolog|anthropolog|psychanalyste|psycholog|linguiste|géographe|ethnolog|criminolog|politolog|naturaliste|botaniste|zoolog|géolog",
+    "engineer": "ingénieu",
+    "historian": "historien",
+    "lawyer": "avocat|juriste|magistrat|\\bjuge\\b",
+    "diplomat": "diplomate|ambassad",
+    "activist": "militant|syndicaliste|activiste|résistant|révolutionnaire",
+    "reality": "téléréalité|télé-réalité",
+    "influencer": "influenceu|médias sociaux|réseaux sociaux|instagrameu|tiktokeu",
+    "soldier": "militaire|homme de guerre|tireur d'élite|(?<!(directeur|secrétaire|procureur|consul|gouverneur|président-directeur) )\\bgénéral\\b|officier|soldat|maréchal|amiral",
+    "astronaut": "astronaute|cosmonaute|spationaute",
+    "physicist": "physicien",
+    "mathematician": "mathématicien",
+    "chemist": "chimiste",
+    "physician": "médecin|neurolog|infectiolog|endocrinolog|psychiatre|chirurgien|cardiolog|virolog|cancérolog|pédiatre",
+    "philosopher": "philosophe",
+    "economist": "économiste",
+    "inventor": "invent(eur|rice)",
+    "writer": "écrivain|romanci|(homme|femme) de lettres|diariste|(?<!-)aut(eur|rice)(?!-compositeur| de bande)|dramaturge|essayiste",
+    "poet": "poète|poétesse",
+    "journalist": "journaliste|éditorialiste|chroniqueu|reporter",
+    "cartoonist": "dessinat|bande dessinée|bédéiste|mangaka",
+    "painter": "peintre",
+    "sculptor": "sculpt",
+    "photographer": "photographe",
+    "architect": "architecte",
+    "fashion": "couturi|styliste|créat(eur|rice)( \\S+)? de mode",
+    "cook": "cuisini|chef(fe)? étoilé",
+    "business": "(homme|femme) d'affaires?|monde des affaires|dirigeante? d'entreprises?|financi(er|ère)|banqui|co-?fondat|entrepreneu|chef d'entreprise|milliardaire|\\bPDG\\b|industriel|trader|oligarque|homme de presse",
+    "kin": "(?<!\\p{L})(première |deuxième |seconde |ex-)?(fils|fille|mère|père|femme|épouse|veuve|mari|frère|sœur|petite?-fille|petit-fils|nièce|neveu|enfant)( aînée?| cadette?)? d(e |')(?![ÉE]tat|lettres|ménage|science|théâtre|loi|guerre|affaires|chambre|compagnie)"
+  }
+}
