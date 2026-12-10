@@ -216,3 +216,5 @@
 .mirror .giving li.on{opacity:1;box-shadow:0 0 0 6px var(--creme)}
 .mirror .giving li b{font-size:1.6em;line-height:1}
 @media (prefers-reduced-motion:reduce){.mirror .boom b{animation:none}}
+/* Le chrono du 7 secondes ou des enchères, en très grand. */
+.mirror .stake.clock b{font-size:clamp(140px,22vw,380px)}

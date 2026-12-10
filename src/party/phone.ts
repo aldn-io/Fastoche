@@ -60,8 +60,10 @@ const post = (code: string, body: object) =>
 export interface Live {
   step: string;
   given: readonly number[] | null;
+  /** A clock running (« 7 secondes », « Enchères »): seconds left, of how many. */
+  clock?: { left: number; total: number } | null;
 }
-let live: Live = { step: "ready", given: null };
+let live: Live = { step: "ready", given: null, clock: null };
 const watchers = new Set<() => void>();
 function tell(next: Partial<Live>) {
   live = { ...live, ...next };
@@ -73,11 +75,14 @@ export function showStep(step: string) {
 export function showGiven(given: readonly number[] | null) {
   tell({ given });
 }
+export function showClock(clock: Live["clock"]) {
+  if (clock?.left !== live.clock?.left || clock?.total !== live.clock?.total) tell({ clock });
+}
 const watch = (w: () => void) => {
   watchers.add(w);
   return () => watchers.delete(w);
 };
-const NOTHING: Live = { step: "ready", given: null };
+const NOTHING: Live = { step: "ready", given: null, clock: null };
 
 export function useMirror(state: State) {
   const now = useSyncExternalStore(

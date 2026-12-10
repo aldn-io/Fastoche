@@ -52,23 +52,25 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   const level = (round?.level ?? 1) as Level;
   const { color, ink } = LEVEL[level];
   const sips = round?.sips ?? 0;
+  // A clock running: the liquid goes down with it, as on the phone.
+  const height = round?.clock ? (5 * round.clock.left) / round.clock.total : sips;
 
   // The surface rises to the stake, as on the phone; the end drains it.
   useEffect(() => {
     const node = screen.current!;
     sea.resize();
-    if (round) sea.pour(color, clear(node, mark(node, sips)));
+    if (round) sea.pour(color, clear(node, mark(node, height)));
     else sea.drain();
-  }, [round, color, sips]);
+  }, [round, color, height]);
   useEffect(() => () => sea.drain(), []);
   useEffect(() => {
     const resize = () => {
       sea.resize();
-      if (screen.current && sips) sea.pour(color, clear(screen.current, mark(screen.current, sips)));
+      if (screen.current && height) sea.pour(color, clear(screen.current, mark(screen.current, height)));
     };
     addEventListener("resize", resize);
     return () => removeEventListener("resize", resize);
-  }, [color, sips]);
+  }, [color, height]);
 
   const bright = ink === CREME ? CREME : color;
   return (
@@ -205,10 +207,11 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 ))}
               </ol>
             )}
-            <p className="stake">
+            {/* A clock running shows in place of the stake, very large, as on the phone. */}
+            <p className={mirror.clock ? "stake clock" : "stake"} role={mirror.clock ? "timer" : undefined}>
               <b className="big">
                 <Wet dry={bright} wet={ink}>
-                  {String(mirror.sips)}
+                  {String(mirror.clock ? mirror.clock.left : mirror.sips)}
                 </Wet>
               </b>
             </p>

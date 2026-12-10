@@ -37,6 +37,8 @@ export function mirror(state: State, live: Live = { step: "ready", given: null }
     kind: turn.game,
     say,
     rule: party ? t.games[turn.game].rule : null,
+    // The clock of a dare, as it runs down.
+    clock: party && state.screen === "play" ? (live.clock ?? null) : null,
     // The potato blew up: whoever held it drinks.
     boom: turn.game === "potato" && live.step === "pick",
     // The sips being handed out, as the phone's buttons go.

@@ -93,6 +93,8 @@ export type Mirror =
       /** For a game without answers to pick: who plays, and its rule, as the phone announces it. */
       say: string | null;
       rule: string | null;
+      /** « 7 secondes », « Enchères »: the clock running, seconds left of how many. */
+      clock: { left: number; total: number } | null;
       /** « Patate chaude »: it blew up. */
       boom: boolean;
       /** Sips being handed out right now, by whom, how many are left, and to whom. */
