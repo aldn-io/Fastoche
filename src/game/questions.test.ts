@@ -41,7 +41,9 @@ test("every picture is there, and one of the right kind", () => {
 test("no question is there twice", () => {
   // Every flag asks the same: its picture tells them apart.
   // In common asks the same of every group: its faces tell them apart.
-  const key = (q: (typeof QUESTIONS)[number]) => q.fr.text + q.image?.src + q.images?.map((i) => i.src).join();
+  // "Which has the most" asks the same of every four countries: they tell them apart.
+  const key = (q: (typeof QUESTIONS)[number]) =>
+    q.fr.text + q.image?.src + q.images?.map((i) => i.src).join() + [q.fr.answer, ...q.fr.wrong].sort().join();
   expect(new Set(QUESTIONS.map(key)).size).toBe(QUESTIONS.length);
 });
 

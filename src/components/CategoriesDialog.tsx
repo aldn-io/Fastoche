@@ -106,7 +106,12 @@ export function CategoriesDialog({
               </a>{" "}
               ({s.publicDomain}).
             </>
-          )}
+          )}{" "}
+          {s.creditFigures}{" "}
+          <a href="https://data.worldbank.org/" target="_blank" rel="noreferrer">
+            {s.bank}
+          </a>{" "}
+          (CC BY 4.0).
         </p>
       }
     >

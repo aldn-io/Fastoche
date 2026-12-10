@@ -4,8 +4,10 @@
  *   node scripts/pictures.mjs
  * Writes public/pictures/shapes/<code>.svg and src/game/questions/countries.json, one country a line:
  * the game makes the questions out of them (src/game/countries.ts). Outlines come from world-atlas
- * (Natural Earth, public domain), figures from Wikidata. Flags are fetched beforehand by flags.mjs.
- * What Wikidata gives is kept in node_modules/.cache/countries/: delete it to fetch afresh.
+ * (Natural Earth, public domain), figures from Wikidata, and forest, life expectancy, temperature and
+ * rain from the World Bank (CC BY 4.0). Flags are fetched beforehand by flags.mjs.
+ * What Wikidata and the World Bank give is kept in node_modules/.cache/countries/: delete it to fetch
+ * afresh.
  * The names in each language, and what a group of countries is called, are in data/countries.json.
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -193,6 +195,38 @@ for (const line of (await facts()).trim().split("\n").slice(1)) {
   const c = (said[iso.toLowerCase()] ??= { pop: [], area: [], gdp: [], capital: [], lang: [], cont: [], is: [], member: [] });
   c[prop].push({ v: prop === "capital" ? v : prop === "pop" || prop === "area" || prop === "gdp" ? Number(v) : v, best: /Preferred/.test(rank), date });
 }
+/**
+ * What the World Bank says of each, by ISO code: its latest forest cover and life expectancy, and the
+ * mean temperature and rain of 1991-2020 (Climate Change Knowledge Portal, CRU data).
+ */
+async function worldBank() {
+  const file = cache + "worldbank.json";
+  if (existsSync(file)) return JSON.parse(readFileSync(file, "utf8"));
+  const json = async (url) => {
+    const res = await fetch(url, { headers: { "User-Agent": "FastocheBuilder/1.0 (https://github.com/aldn-io/Fastoche)" } });
+    if (!res.ok) throw new Error(`${res.status} ${url}`);
+    return res.json();
+  };
+  const api = "https://api.worldbank.org/v2/";
+  const [, list] = await json(`${api}country?format=json&per_page=400`);
+  const iso2 = Object.fromEntries(list.map((c) => [c.id, c.iso2Code.toLowerCase()]));
+  const out = {};
+  const put = (iso3, key, v) => iso2[iso3] && v !== null && ((out[iso2[iso3]] ??= {})[key] = Math.round(v * 10) / 10);
+  for (const [key, id] of [["forest", "AG.LND.FRST.ZS"], ["life", "SP.DYN.LE00.IN"]]) {
+    // The latest year each country has a figure for.
+    const [, rows] = await json(`${api}country/all/indicator/${id}?format=json&mrnev=1&per_page=400`);
+    for (const r of rows) put(r.countryiso3code, key, r.value);
+  }
+  const cckp = "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_climatology_";
+  for (const [key, v] of [["temperature", "tas"], ["rain", "pr"]]) {
+    const { data } = await json(`${cckp}${v}_climatology_annual_1991-2020_mean_historical_cru_ts4.08_mean/all_countries?_format=json`);
+    for (const [iso3, years] of Object.entries(data)) put(iso3, key, Object.values(years)[0]);
+  }
+  writeFileSync(file, JSON.stringify(out));
+  return out;
+}
+const bank = await worldBank();
+
 /** The figure Wikidata prefers, or the latest. */
 const figure = (list = []) => {
   const best = list.filter((x) => x.best);
@@ -212,7 +246,11 @@ const FAMILY = {
   member: "eu nato g7 g20 opec brics arab commonwealth nuclear",
   regime: "monarchy",
   geo: "island landlocked mediterranean",
-  size: "crowded tiny huge",
+  size: "crowded tiny huge dense",
+  economy: "trillion wealthy poor",
+  nature: "wooded treeless",
+  climate: "hot cold rainy dry",
+  health: "longlived shortlived",
 };
 const TRAITS = Object.fromEntries(
   Object.entries(FAMILY).flatMap(([family, keys]) =>
@@ -246,9 +284,47 @@ const WIKIDATA = {
   south: ["cont", "Q18"], oceania: ["cont", "Q55643", "Q538"], english: ["lang", "Q1860"], french: ["lang", "Q150"],
   arabic: ["lang", "Q13955"], spanish: ["lang", "Q1321"], portuguese: ["lang", "Q5146"], german: ["lang", "Q188"],
 };
-/** A figure this far from the line could be either side of it: left out of that trait both ways. */
-const MARGIN = 0.15;
-const SIZES = { crowded: ["pop", 100e6, 1], tiny: ["pop", 1e6, -1], huge: ["area", 2e6, 1] };
+/**
+ * Traits read off a figure: the figure, the line, which side has it, and how far from the line a figure
+ * could be either side (estimates, years apart): left out of that trait both ways.
+ */
+const STATS = {
+  crowded: ["population", 100e6, 1, 0.15],
+  tiny: ["population", 1e6, -1, 0.15],
+  huge: ["area", 2e6, 1, 0.15],
+  dense: ["density", 300, 1, 0.15],
+  trillion: ["gdp", 1e12, 1, 0.15],
+  wealthy: ["gdpPerHead", 50000, 1, 0.15],
+  poor: ["gdpPerHead", 2000, -1, 0.15],
+  wooded: ["forest", 50, 1, 0.1],
+  treeless: ["forest", 5, -1, 0.3],
+  hot: ["temperature", 25, 1, 0.06],
+  cold: ["temperature", 8, -1, 0.15],
+  rainy: ["rain", 2000, 1, 0.1],
+  dry: ["rain", 250, -1, 0.15],
+  longlived: ["life", 80, 1, 0.02],
+  shortlived: ["life", 65, -1, 0.03],
+};
+/** What can be told of a country in figures, rounded as the game shows them. */
+function figuresOf(code, c) {
+  const population = figure(c.pop);
+  const area = figure(c.area);
+  const gdp = figure(c.gdp);
+  return {
+    ...(population ? { population: Math.round(population) } : {}),
+    ...(area ? { area: Math.round(area) } : {}),
+    ...(gdp ? { gdp: Math.round(gdp) } : {}),
+    ...bank[code],
+  };
+}
+/** The figures the traits are read off, those worked out of others included. */
+function measures(f) {
+  return {
+    ...f,
+    ...(f.population && f.area ? { density: f.population / f.area } : {}),
+    ...(f.population && f.gdp ? { gdpPerHead: f.gdp / f.population } : {}),
+  };
+}
 function traitsOf(code) {
   const c = said[code] ?? { pop: [], area: [], gdp: [], capital: [], lang: [], cont: [], is: [], member: [] };
   const traits = [];
@@ -260,10 +336,10 @@ function traitsOf(code) {
     } else if (WIKIDATA[k]) {
       const [prop, ...ids] = WIKIDATA[k];
       if (c[prop].some((x) => ids.includes(x.v))) traits.push(k);
-    } else if (SIZES[k]) {
-      const [prop, line, side] = SIZES[k];
-      const v = figure(c[prop]);
-      if (v === undefined || Math.abs(v - line) / line < MARGIN) also.push(k);
+    } else if (STATS[k]) {
+      const [key, line, side, margin] = STATS[k];
+      const v = measures(figuresOf(code, c))[key];
+      if (v === undefined || Math.abs(v - line) / line < margin) also.push(k);
       else if ((v - line) * side > 0) traits.push(k);
     }
   }
@@ -287,9 +363,7 @@ for (const code of COUNTRIES) {
     near: nearest(code, COUNTRIES).slice(0, 8),
     traits,
     also,
-    ...(figure(figures.pop) ? { population: Math.round(figure(figures.pop)) } : {}),
-    ...(figure(figures.area) ? { area: Math.round(figure(figures.area)) } : {}),
-    ...(figure(figures.gdp) ? { gdp: Math.round(figure(figures.gdp)) } : {}),
+    ...figuresOf(code, figures),
     ...(figures.capital.length ? { capital: figures.capital[0].v } : {}),
   };
   lines.push(JSON.stringify(country));

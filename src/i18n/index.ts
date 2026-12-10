@@ -3,6 +3,18 @@ import { en } from "./en";
 import { fr } from "./fr";
 
 /** A game is played in French; the flag on a question switches it to English and back. */
+/** What a country can have the most of, among four (src/game/countries.ts). */
+export type Most =
+  | "population"
+  | "area"
+  | "gdp"
+  | "gdpPerHead"
+  | "density"
+  | "forest"
+  | "hot"
+  | "cold"
+  | "rain"
+  | "life";
 export type Lang = "fr" | "en";
 
 /** The games played on PartyScreen. */
@@ -43,7 +55,7 @@ export interface Copy {
   /** The button that starts each game. */
   go: Record<PartyId, string>;
   /** The question each generated round asks. */
-  asks: { flag: string; country: string; who: string; common: string };
+  asks: { flag: string; country: string; who: string; common: string; most: Record<Most, string> };
 
   /** Who's first: who races, up to the question, then the question as the end of that sentence. */
   among: string;
@@ -157,6 +169,9 @@ export interface Copy {
     creditEach: string;
     creditMaps: string;
     publicDomain: string;
+    /** Where the countries' figures come from, before the link to the World Bank. */
+    creditFigures: string;
+    bank: string;
     adult: string;
     adultAbout: string;
     loading: string;
