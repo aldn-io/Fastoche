@@ -8,7 +8,7 @@ import { mark } from "@/lib/layout";
 import { sea } from "@/lib/sea";
 import { GameIcon } from "../GameIcon";
 import { SeaCanvas } from "../SeaCanvas";
-import { Wet } from "../ui";
+import { vars, Wet } from "../ui";
 import { Visual } from "./Visual";
 
 /**
@@ -200,7 +200,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                   C&apos;était
                 </Wet>
                 {/* In large, as the phone shows it. */}
-                <b className="big" style={{ "--len": fitLength(mirror.answer) } as React.CSSProperties}>
+                <b className="big" style={vars({ "--len": fitLength(mirror.answer) })}>
                   <Wet dry={bright} wet={ink}>
                     {mirror.answer}
                   </Wet>

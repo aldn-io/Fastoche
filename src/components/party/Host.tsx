@@ -25,6 +25,7 @@ import { MirrorScreen } from "./MirrorScreen";
 import { Qr } from "./Qr";
 import { Visual } from "./Visual";
 import "./party.css";
+import { vars } from "../ui";
 
 /** The games played this way: one question, answers to pick. */
 const GAMES = ["quiz", "picture", "common"] as const;
@@ -367,7 +368,7 @@ export function Host() {
   const left = stage.phase === "question" ? Math.max(0, Math.ceil((stage.deadline - now) / 1000)) : 0;
   const right = turn.choices.findIndex((c) => c === 0);
   return (
-    <main className="salle play" style={{ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink } as React.CSSProperties}>
+    <main className="salle play" style={vars({ "--c": LEVEL[level].color, "--ink": LEVEL[level].ink })}>
       <header>
         <span>
           Question {n} sur {match.turns.length}

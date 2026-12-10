@@ -144,3 +144,10 @@ test("« Écran » shows the sips being handed out, live", async () => {
     giving: { who: "Alice", left: 0, to: [{ name: "Bob", n: 1 }] },
   });
 });
+
+test("« Au tour » elides before a vowel", async () => {
+  const { COPY } = await import("@/game/copy");
+  expect(COPY.fr.turnOf("Alice")).toBe("Au tour d'Alice");
+  expect(COPY.fr.turnOf("Émile")).toBe("Au tour d'Émile");
+  expect(COPY.fr.turnOf("Bob")).toBe("Au tour de Bob");
+});

@@ -59,13 +59,10 @@ export function mirror(state: State, shared?: Live): Mirror {
     kind: turn.game,
     say,
     rule: party || race ? t.games[turn.game].rule : null,
-    // « Qui le premier »: who races, as the phone calls them.
     racing: calling ? rivals(state, state.turn).map((i) => state.players[i].name) : null,
-    // The clock of a dare, as it runs down.
     clock: party && state.screen === "play" ? live.clock : null,
     // The potato blew up: whoever held it drinks.
     boom: turn.game === "potato" && live.step === "pick",
-    // The sips being handed out, as the phone's buttons go.
     giving:
       state.screen === "give" && live.given
         ? {

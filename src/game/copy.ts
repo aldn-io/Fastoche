@@ -125,7 +125,7 @@ export const COPY: Record<Lang, Copy> = {
     itWasIndeed: "C'était bien ",
     source: "Source\u00a0: ",
     spared: (name) => `${name} ne boit pas.`,
-    turnOf: (name) => `Au tour de ${name}`,
+    turnOf: (name) => `Au tour ${/^[aeiouyàâäéèêëîïôöûü]/i.test(name) ? "d'" : "de "}${name}`,
     everyone: "Tout le monde",
     everyonesTurn: "Au tour de tous",
     starts: (name) => `${name} commence`,
