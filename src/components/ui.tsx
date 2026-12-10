@@ -151,9 +151,9 @@ export function Faces({ images }: { images: readonly Image[] }) {
   return (
     <div className={images[0].kind === "flag" ? "pic faces flags" : "pic faces"} id="pic">
       <div className={`n${images.length}`} style={vars({ "--n": images.length })}>
-        {images.map(({ src }) => (
+        {images.map(({ src, ratio, bare }) => (
           // eslint-disable-next-line @next/next/no-img-element -- straight from Commons, already its size
-          <img key={src} src={src} alt="" />
+          <img key={src} src={src} alt="" className={bare ? "bare" : undefined} style={vars({ "--r": ratio ?? 1.5 })} />
         ))}
       </div>
     </div>

@@ -191,7 +191,10 @@ dialog::backdrop{display:none}
 .faces>div{--c:var(--n);--rows:1;--a:.8;display:grid;gap:8px;grid-template-columns:repeat(var(--c),minmax(0,1fr));height:auto;width:min(100cqw,calc((var(--h) - (var(--rows) - 1) * 8px) * var(--a) * var(--c) / var(--rows) + (var(--c) - 1) * 8px))}
 .faces img{display:block;box-sizing:border-box;width:100%;height:auto;aspect-ratio:var(--a);object-fit:cover;object-position:50% 20%;border:4px solid var(--creme);border-radius:12px;background:var(--creme)}
 .flags>div{--a:1.5}
-.flags img{object-fit:contain;border:0;border-radius:4px;background:none}
+/* Chaque drapeau dans son cadre, à ses proportions : rien n'est rogné. */
+.flags>div{align-items:center;justify-items:center}
+.flags img{aspect-ratio:var(--r,1.5);object-fit:fill;border-radius:10px}
+.flags img.bare{border:0;border-radius:0;background:none}
 .faces>.n4{--c:2;--rows:2}
 @container (min-aspect-ratio:8/5){.faces>.n4{--c:4;--rows:1}}
 /* Flags are wide: two by two unless the room is very low. */
