@@ -28,7 +28,9 @@ export function mirror(state: State, shared?: Live): Mirror {
   const played = state.screen !== "play" || state.picked !== null || (past && !isChoice(turn) && !race);
   // A game without answers to pick is announced, as on the phone: who plays, and how.
   const party = !isChoice(turn) && !race;
-  let say: string | null = race ? t.among : null;
+  // « Qui le premier entre A, B… »: called out until the reader goes on; then the question has the room.
+  const calling = race && !past && state.screen === "play";
+  let say: string | null = calling ? t.among : race ? "" : null;
   if (party) {
     const { name } = currentPlayer(state);
     say = isShared(turn) ? t.everyone : t.turnOf(name);
@@ -42,7 +44,7 @@ export function mirror(state: State, shared?: Live): Mirror {
     say,
     rule: party || race ? t.games[turn.game].rule : null,
     // « Qui le premier »: who races, as the phone calls them.
-    racing: race ? rivals(state, state.turn).map((i) => state.players[i].name) : null,
+    racing: calling ? rivals(state, state.turn).map((i) => state.players[i].name) : null,
     // The clock of a dare, as it runs down.
     clock: party && state.screen === "play" ? (live.clock ?? null) : null,
     // The potato blew up: whoever held it drinks.
@@ -81,7 +83,7 @@ export function mirror(state: State, shared?: Live): Mirror {
     ...round,
     category: capitalize(t.category(card.category)),
     // A race's question shows once the reader goes on to it, as on the phone.
-    text: race && !past && state.screen === "play" ? "" : tidy(words.text),
+    text: calling ? "" : tidy(words.text),
     image: card.image ?? null,
     images: card.images ?? null,
   };

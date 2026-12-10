@@ -60,23 +60,28 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   const { color, ink } = LEVEL[level];
   const sips = round?.sips ?? 0;
   // A clock running: the liquid goes down with it, as on the phone.
-  const height = round?.clock ? (5 * round.clock.left) / round.clock.total : sips;
+  const timed = !!round?.clock;
+  const height = timed ? (5 * round!.clock!.left) / round!.clock!.total : sips;
+  // A clock is the exception: its liquid goes down steadily, across the texts if it must.
+  const surface = (node: HTMLElement) => (timed ? mark(node, height) : clear(node, mark(node, height)));
 
   // The surface rises to the stake, as on the phone; the end drains it.
   useEffect(() => {
     const node = screen.current!;
     sea.resize();
-    if (round) sea.pour(color, clear(node, mark(node, height)));
+    if (round) sea.pour(color, surface(node));
     else sea.drain();
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- surface follows round and height
   }, [round, color, height]);
   useEffect(() => () => sea.drain(), []);
   useEffect(() => {
     const resize = () => {
       sea.resize();
-      if (screen.current && height) sea.pour(color, clear(screen.current, mark(screen.current, height)));
+      if (screen.current && height) sea.pour(color, surface(screen.current));
     };
     addEventListener("resize", resize);
     return () => removeEventListener("resize", resize);
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- surface follows round and height
   }, [color, height]);
 
   const bright = ink === CREME ? CREME : color;
@@ -109,7 +114,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
         <main ref={screen} className="salle mirror">
           <section className="ask">
             <p className="meta">
-              {!mirror.say && <Wet dry={CREME} wet={ink}>{`${mirror.game} · `}</Wet>}
+              {mirror.say === null && <Wet dry={CREME} wet={ink}>{`${mirror.game} · `}</Wet>}
               <b>
                 <Wet dry={bright} wet={ink}>
                   {levelName(level)}
@@ -118,7 +123,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
               {mirror.category && <Wet dry={CREME} wet={ink}>{`, ${mirror.category.toLowerCase()}`}</Wet>}
             </p>
             {/* A game without answers to pick is announced in large, with its icon, as on the phone. */}
-            {mirror.say && (
+            {mirror.say !== null && (
               <>
                 <p className="title big">
                   <GameIcon game={mirror.kind} dry={bright} wet={ink} />
@@ -126,11 +131,13 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                     {mirror.game}
                   </Wet>
                 </p>
-                <p className="say">
-                  <Wet dry={CREME} wet={ink}>
-                    {mirror.say}
-                  </Wet>
-                </p>
+                {mirror.say && (
+                  <p className="say">
+                    <Wet dry={CREME} wet={ink}>
+                      {mirror.say}
+                    </Wet>
+                  </p>
+                )}
                 {mirror.racing && (
                   <>
                     <ul className="racing">
@@ -151,7 +158,7 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                 )}
               </>
             )}
-            {mirror.who && !mirror.say && (
+            {mirror.who && mirror.say === null && (
               <p className="who big">
                 <Wet dry={bright} wet={ink}>
                   {mirror.who}
