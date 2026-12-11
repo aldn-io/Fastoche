@@ -262,6 +262,10 @@ export interface Copy {
     from: (n: number, name: string, more: boolean) => string;
     handedOut: string;
     nothing: string;
+    /** Seen the answer: on to the next question once everyone has. */
+    next: string;
+    /** How many tapped next, of how many. */
+    waitingOthers: (ready: number, of: number) => string;
     give: (sips: number, left: number) => string;
     giveGo: string;
   };

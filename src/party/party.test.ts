@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { type Question, RIGHT } from "@/game/rules";
-import { allIn, begin, close, hear, next, type Round, view } from "./match";
+import { allIn, allReady, begin, close, hear, next, type Round, view } from "./match";
 import type { Event } from "./protocol";
 import { create, join, openGuest, openHost, reset, say, show } from "./rooms";
 import { type Answer, isFair, settle } from "./sips";
@@ -70,6 +70,25 @@ test("a game: answers in time count once, the giver hands out, the totals add up
   m = close(m, 2);
   expect(m.stage).toMatchObject({ phase: "reveal", giver: null });
   expect(next(m, ["a", "b"], 0).stage.phase).toBe("end");
+});
+
+test("the next question comes once everyone still here has tapped next", () => {
+  let m = begin([question(1), question(1)], "easy", 20, ["a", "b", "c"], 0);
+  expect(allReady(m, ["a", "b", "c"])).toBe(false); // still asking
+  m = hear(m, "a", { type: "next", n: 1 }, 1, 1); // not yet the answer
+  m = close(m, 1);
+  m = hear(m, "a", { type: "next", n: 1 }, 2, 2);
+  m = hear(m, "a", { type: "next", n: 1 }, 3, 3); // once only
+  m = hear(m, "z", { type: "next", n: 1 }, 4, 4); // not playing
+  m = hear(m, "b", { type: "next", n: 0 }, 5, 5); // another round
+  expect(view(m, {}, 0, "fr")).toMatchObject({ ready: ["a"] });
+  expect(allReady(m, ["a", "b", "c"])).toBe(false);
+  m = hear(m, "b", { type: "next", n: 1 }, 6, 6);
+  expect(allReady(m, ["a", "b", "c"])).toBe(false);
+  expect(allReady(m, ["a", "b"])).toBe(true); // c is gone: nobody waits for them
+  expect(allReady(m, [])).toBe(false); // nobody here: the screen's button
+  m = next(m, ["a", "b"], 10);
+  expect(m.stage).toMatchObject({ phase: "question", n: 2 });
 });
 
 test("the server passes the views to the phones and their answers to the computer, timed", () => {

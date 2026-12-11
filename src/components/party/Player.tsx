@@ -264,6 +264,8 @@ function Screen({
       {mine.pick !== null && !mine.right ? t.not(view.said[mine.pick]) : "."}
     </>
   );
+  // Seen it: on to the next question once everyone has. The one handing out, once they have.
+  const onward = !giving && <Onward view={view} id={id} send={send} t={t} />;
   // Something to drink: the whole screen in the level's colour, the number large, as on the
   // phone passed around.
   if (total > 0 && !giving) {
@@ -290,6 +292,7 @@ function Screen({
             <span className="big w">{t.sips(total)}</span>
           </p>
           {mine.first && view.given && <p className="sub">{t.player.handedOut}</p>}
+          {onward}
         </div>
       </div>
     );
@@ -304,7 +307,43 @@ function Screen({
       {mine.first && view.given && <p className="lead">{t.player.handedOut}</p>}
       {giving && <Give view={view} id={id} send={send} t={t} />}
       {!giving && !mine.first && <p className="lead">{t.player.nothing}</p>}
+      {onward}
     </div>
+  );
+}
+
+/** "Next", then how many the others are who have not tapped it yet. */
+function Onward({
+  view,
+  id,
+  send,
+  t,
+}: {
+  view: Extract<View, { phase: "reveal" }>;
+  id: string;
+  send: (says: Says) => void;
+  t: Copy;
+}) {
+  // Tapped, before the computer says so: no second tap.
+  const [tapped, setTapped] = useState(false);
+  const playing = Object.keys(view.results).length;
+  if (tapped || view.ready.includes(id))
+    return (
+      <p className="lead onward" aria-live="polite">
+        {t.player.waitingOthers(Math.max(view.ready.length, 1), playing)}
+      </p>
+    );
+  return (
+    <button
+      type="button"
+      className="cta onward"
+      onClick={() => {
+        setTapped(true);
+        send({ type: "next", n: view.n });
+      }}
+    >
+      {t.player.next}
+    </button>
   );
 }
 

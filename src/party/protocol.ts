@@ -70,6 +70,8 @@ export type View = { lang: Lang } & (
       credit: Credited;
       /** The choices, as a sentence says them. */
       said: readonly string[];
+      /** Who tapped next: once everyone playing has, the next question comes. */
+      ready: readonly string[];
     }
   | {
       phase: "end";
@@ -134,6 +136,8 @@ export type Mirror = { lang: Lang } & (
 export type Says =
   | { type: "answer"; n: number; pick: number }
   | { type: "give"; n: number; to: Readonly<Record<string, number>> }
+  /** Seen the answer: on to the next question once everyone has. */
+  | { type: "next"; n: number }
   | { type: "mirror"; mirror: Mirror };
 
 /** From the server to the computer. */

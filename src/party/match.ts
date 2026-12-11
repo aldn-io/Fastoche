@@ -27,6 +27,7 @@ export type Stage =
       results: Readonly<Record<string, Result>>;
       giver: string | null;
       given: Readonly<Record<string, number>> | null;
+      ready: ReadonlySet<string>;
     } & Playing)
   | { phase: "end" };
 
@@ -78,7 +79,17 @@ export function close(match: Match, n: number): Match {
   const { results, giver } = settle(stage.playing, stage.answers, sips);
   let totals = match.totals;
   for (const [id, r] of Object.entries(results)) totals = add(totals, id, r.drink, 0);
-  return { ...match, totals, stage: { ...stage, phase: "reveal", sips, results, giver, given: null } };
+  return { ...match, totals, stage: { ...stage, phase: "reveal", sips, results, giver, given: null, ready: new Set() } };
+}
+
+/**
+ * Whether everyone playing and still connected has tapped next: the next question can come. The ones
+ * gone hold nobody back.
+ */
+export function allReady({ stage }: Match, online: readonly string[]) {
+  if (stage.phase !== "reveal") return false;
+  const here = stage.playing.filter((id) => online.includes(id));
+  return here.length > 0 && here.every((id) => stage.ready.has(id));
 }
 
 /** Whether everyone playing has answered. */
@@ -103,6 +114,10 @@ export function hear(match: Match, id: string, says: Says, at: number, now: numb
     let totals = add(match.totals, id, 0, stage.sips);
     for (const [to, sips] of Object.entries(says.to)) totals = add(totals, to, sips, 0);
     return { ...match, totals, stage: { ...stage, given: says.to } };
+  }
+  if (says.type === "next") {
+    if (stage.phase !== "reveal" || says.n !== stage.n || !stage.playing.includes(id) || stage.ready.has(id)) return match;
+    return { ...match, stage: { ...stage, ready: new Set(stage.ready).add(id) } };
   }
   return match;
 }
@@ -161,5 +176,6 @@ export function view(match: Match, names: Readonly<Record<string, string>>, now:
     names: Object.fromEntries(stage.playing.map((id) => [id, names[id] ?? "?"])),
     credit: (({ study, source, image, images }) => ({ study, source, image, images }))(stage.turn.card),
     said: said(stage.turn, lang),
+    ready: [...stage.ready],
   };
 }

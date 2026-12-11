@@ -276,6 +276,8 @@ export const en: Copy = {
     from: (n, name, more) => `${more ? "Plus " : ""}${n} from ${name}.`,
     handedOut: "Handed out.",
     nothing: "You drink nothing.",
+    next: "Next",
+    waitingOthers: (ready, of) => `Waiting for the others… ${ready}/${of}`,
     give: (sips, left) => `You hand out ${plural(sips, "sip")}. ${left > 0 ? `${left} left.` : "All set?"}`,
     giveGo: "Hand out",
   },
