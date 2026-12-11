@@ -100,6 +100,9 @@ export function Player({ code }: { code: string }) {
           </Link>
         </h1>
         <p className="lead">{t.player.gone(code)}</p>
+        <Link href="/" className="link leave" id="leave">
+          {t.player.leave}
+        </Link>
       </main>
     );
   if (stage === "name")
@@ -182,7 +185,7 @@ function Screen({
       <>
         <h1 className="big">{name || t.player.ok}</h1>
         <p className="lead">{t.player.waiting}</p>
-        {/* Only while waiting: once it has started, a player stays to the end. */}
+        {/* While waiting and at the end: in between, a player stays. */}
         <button type="button" className="link leave" id="leave" onClick={onLeave}>
           {t.player.leave}
         </button>
@@ -202,6 +205,9 @@ function Screen({
             </li>
           ))}
         </ol>
+        <button type="button" className="link leave" id="leave" onClick={onLeave}>
+          {t.player.leave}
+        </button>
       </>
     );
   }
