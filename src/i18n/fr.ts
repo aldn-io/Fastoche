@@ -175,7 +175,6 @@ export const fr: Copy = {
   events: {
     title: "Événements",
     rule: `Entre deux tours, parfois, une règle s'ajoute pour un moment${NBSP}: deux joueurs liés, un mot interdit…`,
-    count: (n) => `${n}${NBSP}${n > 1 ? "événements" : "événement"}`,
     ended: "Fin d'événement",
     slip: "Un oubli, une gorgée.",
     kinds: {

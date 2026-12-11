@@ -33,7 +33,7 @@ export const EVENT_COLOR: Record<EventKind, string> = {
 };
 
 /** The chance that an event starts between two questions. */
-export const EVENT_CHANCE = 0.15;
+export const EVENT_CHANCE = 0.25;
 /** How many rounds one lasts, at least and at most. None starts with fewer left to play. */
 export const EVENT_ROUNDS = [4, 10] as const;
 /** Random numbers drawn for each round: see `spawn`. */

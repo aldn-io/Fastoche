@@ -83,11 +83,10 @@ export function GameSettings({
   const all = on === shown.length;
   /** Events are one of the games to choose from, though they make no rounds. */
   const playing = games.length + (events?.on ? 1 : 0);
-  /** What the categories sheet is set to: it holds the adult rounds and the events too. */
+  /** What the categories sheet is set to, on one line. The events are told in the games. */
   const chosen: string[] = [];
   if (shown.length) chosen.push(all ? t.setup.all : t.of(on, shown.length));
   if (shown.length && adult) chosen.push("+18");
-  if (events?.on) chosen.push(t.events.count(events.kinds.length));
 
   /** A tap on a glass takes its level out of the game, or back in. The last one only shakes. */
   function toggle(e: MouseEvent<HTMLButtonElement>, level: Level) {
