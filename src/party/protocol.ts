@@ -141,3 +141,6 @@ export type Event =
   | { type: "guests"; guests: readonly Guest[] }
   /** `at`: when the server got it, the one clock every answer is timed by. */
   | { type: "says"; id: string; at: number; says: Says };
+
+/** How often the server says it is there on an open stream: a phone that hears nothing for long reconnects. */
+export const BEAT = 15_000;

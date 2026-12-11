@@ -13,7 +13,7 @@ import {
   MODES,
   playableCount,
 } from "@/game/rules";
-import { post as send, SCREEN_ID } from "@/party/phone";
+import { deliver, latest, SCREEN_ID, watchdog } from "@/party/phone";
 import { allIn, begin, choices as choiceTexts, close, hear, LOBBY, type Match, next, questionText, view } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
 import { useQuestions } from "@/lib/questions";
@@ -57,6 +57,7 @@ function useRoom(onEvent: (event: Event) => void) {
   });
   useEffect(() => {
     let source: EventSource | null = null;
+    let unwatch = () => {};
     let stop = false;
     const connect = async (fresh: boolean) => {
       let r = fresh ? null : saved();
@@ -72,6 +73,14 @@ function useRoom(onEvent: (event: Event) => void) {
       setRoom(r);
       source = new EventSource(`/api/room/${r.code}?key=${r.key}`);
       source.onmessage = (e) => handler.current(JSON.parse(e.data));
+      // Quiet for too long: dropped without being closed. A new stream; the room keeps who is there.
+      unwatch();
+      unwatch = watchdog(source, () => {
+        unwatch();
+        source?.close();
+        setLost(true);
+        if (!stop) void connect(false);
+      });
       source.onopen = () => setLost(false);
       source.onerror = () => {
         // Closed for good: the room is gone (a new version of the site, say). Otherwise it reconnects.
@@ -85,6 +94,7 @@ function useRoom(onEvent: (event: Event) => void) {
     void connect(false);
     return () => {
       stop = true;
+      unwatch();
       source?.close();
     };
   }, []);
@@ -138,25 +148,17 @@ export function Host() {
   }
   const { stage } = match;
 
-  // The phones show what the screen shows, in order.
-  const posting = useRef(Promise.resolve());
-  const post = useCallback(
-    (body: object) => {
-      if (!room) return;
-      posting.current = posting.current
-        .then(() => send(room.code, { key: room.key, ...body }))
-        .then(
-          () => {},
-          () => {},
-        );
-    },
-    [room],
-  );
+  /** Leaves someone out, tried again if the network loses it. */
+  const post = useCallback((body: object) => room && void deliver(room.code, { key: room.key, ...body }), [room]);
+  // The phones show what the screen shows: the latest view, tried again until it goes through, with
+  // the time left as it is when it goes.
+  const show = useMemo(() => room && latest(room.code), [room]);
   const shownNow = JSON.stringify(view(match, names, 0, lang));
   useEffect(() => {
-    post({ view: view(match, names, Date.now(), lang) });
+    if (!room || !show) return;
+    show(() => ({ key: room.key, view: view(match, names, Date.now(), lang) }));
     // eslint-disable-next-line react-hooks/exhaustive-deps -- sent again only when it changes
-  }, [shownNow, post]);
+  }, [shownNow, show]);
 
   // The clock, and the end of a question: time is up, or everyone answered.
   useEffect(() => {

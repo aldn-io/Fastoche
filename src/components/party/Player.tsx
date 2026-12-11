@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { type FormEvent, useEffect, useState } from "react";
 import { CREAM, LEVEL, type Level } from "@/game/rules";
-import { phoneId, post, store } from "@/party/phone";
+import { deliver, phoneId, post, store, watchdog } from "@/party/phone";
 import { NAME_LENGTH, type Says, type View } from "@/party/protocol";
 import { type Copy, COPY } from "@/i18n";
 import { useLang } from "@/lib/settings";
@@ -63,10 +63,19 @@ export function Player({ code }: { code: string }) {
         .then((r: { joined: boolean }) => (r.joined ? setTries((t) => t + 1) : setStage("name")))
         .catch(() => setStage("gone"));
     };
-    return () => source.close();
+    // Quiet for too long: dropped without being closed. A new stream gets the view of now.
+    const unwatch = watchdog(source, () => {
+      setLost(true);
+      setTries((t) => t + 1);
+    });
+    return () => {
+      unwatch();
+      source.close();
+    };
   }, [stage, code, id, tries]);
 
-  const send = (says: Says) => post(code, { id, says }).catch(() => {});
+  /** An answer, or sips handed out: tried again if the network loses it; the computer takes the first. */
+  const send = (says: Says) => void deliver(code, { id, says });
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
