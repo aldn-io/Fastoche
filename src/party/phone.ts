@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { State } from "@/game/state";
 import { COPY } from "@/i18n";
 import { settingsStore } from "@/lib/settings";
 import { type Live, mirror, NOTHING } from "./mirror";
-import { CODE } from "./protocol";
+import { BEAT, CODE } from "./protocol";
 
 const ID_KEY = "fastoche.room.id";
 
@@ -43,12 +43,85 @@ export function phoneId(screen = false) {
   return id;
 }
 
-export const post = (code: string, body: object) =>
-  fetch(`/api/room/${code}`, {
+/** A request on a bad network can hang for minutes: given up after this long. */
+const WAIT = 5000;
+/** How long before a request that failed is tried again. */
+const AGAIN = 500;
+
+export const post = (code: string, body: object) => {
+  const stop = new AbortController();
+  const timer = setTimeout(() => stop.abort(), WAIT);
+  return fetch(`/api/room/${code}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
-  });
+    signal: stop.signal,
+  }).finally(() => clearTimeout(timer));
+};
+
+/** Whether a request is done with: it went through, or the server turned it down for good. */
+const done = (res: Response) => res.ok || (res.status >= 400 && res.status < 500 && res.status !== 408 && res.status !== 429);
+const pause = () => new Promise((wake) => setTimeout(wake, AGAIN));
+
+/** Sends something once, tried again a few times if the network loses it. Saying it twice does no harm. */
+export async function deliver(code: string, body: object, tries = 5) {
+  for (let i = 0; i < tries; i++) {
+    if (await post(code, body).then(done, () => false)) return true;
+    await pause();
+  }
+  return false;
+}
+
+/**
+ * Sends what the screen shows, the latest only: one request at a time, and the last one tried again
+ * until it goes through. A view lost on a bad network would leave every phone on the one before.
+ * `make` is called at each try, so that the time left in it is the time left then.
+ */
+export function latest(code: string) {
+  let next: (() => object) | null = null;
+  let busy = false;
+  const flush = async () => {
+    if (busy) return;
+    busy = true;
+    while (next) {
+      const make = next;
+      if (await post(code, make()).then(done, () => false)) {
+        if (next === make) next = null;
+      } else await pause();
+    }
+    busy = false;
+  };
+  return (make: () => object) => {
+    next = make;
+    void flush();
+  };
+}
+
+/** A stream that has not heard the server's beat (protocol.ts) for this long is dead. */
+const SILENT = BEAT * 2 + 5000;
+
+/**
+ * Calls `dead` when a stream has heard nothing, not even the server's beat, for too long: a phone that
+ * slept, or a network that dropped it without closing it. Returns how to stop watching.
+ */
+export function watchdog(source: EventSource, dead: () => void) {
+  let heard = Date.now();
+  const hear = () => (heard = Date.now());
+  source.addEventListener("message", hear);
+  source.addEventListener("beat", hear);
+  source.addEventListener("open", hear);
+  const check = () => {
+    if (Date.now() - heard > SILENT) dead();
+  };
+  const timer = setInterval(check, 5000);
+  // Back from sleep: check at once.
+  const wake = () => document.visibilityState === "visible" && check();
+  document.addEventListener("visibilitychange", wake);
+  return () => {
+    clearInterval(timer);
+    document.removeEventListener("visibilitychange", wake);
+  };
+}
 
 let live = NOTHING;
 const watchers = new Set<() => void>();
@@ -99,22 +172,20 @@ export function useMirror(state: State) {
     })();
   }, []);
   const shown = room ? JSON.stringify(mirror(state, now)) : "";
-  // One after the other: sent together, a stale one could arrive last and stay on the screen.
-  const sending = useRef(Promise.resolve());
+  // The latest only, tried again until it goes through: a stale one never arrives last.
+  const send = useMemo(() => room && latest(room.code), [room]);
   useEffect(() => {
-    if (!room) return;
+    if (!room || !send) return;
     const body = { id: room.id, says: { type: "mirror", mirror: JSON.parse(shown) } };
-    // A request that hangs must not hold back the ones after it.
-    const send = () => Promise.race([post(room.code, body), new Promise((done) => setTimeout(done, 4000))]);
-    sending.current = sending.current.then(send).then(() => {}, () => {});
-  }, [room, shown]);
+    send(() => body);
+  }, [room, send, shown]);
   /** Leaves the big screen: the game goes on, on this phone alone. */
   const leave = room
     ? () => {
         const { code, id } = room;
         setRoom(null);
         history.replaceState(null, "", location.pathname);
-        sending.current = sending.current.then(() => post(code, { id, leave: true })).then(() => {}, () => {});
+        void deliver(code, { id, leave: true });
       }
     : null;
   return leave;

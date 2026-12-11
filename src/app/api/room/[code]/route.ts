@@ -1,11 +1,9 @@
 import type { NextRequest } from "next/server";
-import { CODE, ID } from "@/party/protocol";
+import { BEAT, CODE, ID } from "@/party/protocol";
 import { exists, isGuest, isHost, join, kick, openGuest, openHost, say, type Send, show } from "@/party/rooms";
 
 /** A message is small: a view is a question and its answers. */
 const MAX_BODY = 16_000;
-/** Something every so often, or a proxy closes a stream that stays quiet. */
-const BEAT = 20_000;
 
 const encoder = new TextEncoder();
 const no = (status: number, error: string) => Response.json({ error }, { status });
@@ -23,7 +21,8 @@ function events(request: NextRequest, open: (send: Send) => () => void) {
         }
       };
       const leave = open((data) => push(`data: ${data}\n\n`));
-      const beat = setInterval(() => push(": \n\n"), BEAT);
+      // Every so often, or a proxy closes a stream that stays quiet; the phones listen for it too.
+      const beat = setInterval(() => push("event: beat\ndata: \n\n"), BEAT);
       let closed = false;
       close = () => {
         if (closed) return;
