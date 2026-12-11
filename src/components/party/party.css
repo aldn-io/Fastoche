@@ -127,6 +127,10 @@
 .result.soaked .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:20px 0}
 .result.soaked .n{font-size:min(360px,42vh,88vw);line-height:.8;margin-left:-.03em;transform-origin:30% 100%;animation:slam .5s ease-in backwards}
 .result.soaked .w{font-size:50px;margin-top:24px;animation:appear .2s .3s backwards}
+/* Seen the answer: on to the next one. On the liquid, in its ink. */
+.result .onward{margin-top:8px}
+.result.soaked .cta.onward{background:var(--ink);color:var(--c)}
+.result.soaked p.onward{font-size:18px}
 @media (prefers-reduced-motion:reduce){.result.soaked,.result.soaked *{animation:none}}
 .give{display:flex;flex-direction:column;gap:14px;margin-top:8px;padding:18px;border-radius:20px;background:var(--panel)}
 .give ul{list-style:none;display:flex;flex-direction:column;gap:6px}

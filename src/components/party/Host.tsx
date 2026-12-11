@@ -14,7 +14,7 @@ import {
   playableCount,
 } from "@/game/rules";
 import { deliver, latest, SCREEN_ID, watchdog } from "@/party/phone";
-import { allIn, begin, choices as choiceTexts, close, hear, LOBBY, type Match, next, questionText, view } from "@/party/match";
+import { allIn, allReady, begin, choices as choiceTexts, close, hear, LOBBY, type Match, next, questionText, view } from "@/party/match";
 import type { Event, Guest, Mirror } from "@/party/protocol";
 import { useQuestions } from "@/lib/questions";
 import { useLang } from "@/lib/settings";
@@ -115,9 +115,16 @@ export function Host() {
   // Every name seen, so that someone gone still has one in the totals.
   const [names, setNames] = useState<Readonly<Record<string, string>>>({});
 
+  /** Who is connected, as the last message said: read when a phone taps next. */
+  const here = useRef<readonly string[]>([]);
+  /** Everyone still here has seen the answer and tapped next on their phone: the next question. */
+  const whenReady = (m: Match) => (allReady(m, here.current) ? next(m, here.current, Date.now()) : m);
   const { room, lost } = useRoom((event) => {
     if (event.type === "guests") {
       setGuests(event.guests);
+      here.current = event.guests.filter((g) => g.online).map((g) => g.id);
+      // The one still waited for left.
+      setMatch(whenReady);
       // The phone running the game left: the screen goes back to its code.
       if (!event.guests.some((g) => g.id.startsWith(SCREEN_ID))) setMirrored(null);
       setNames((old) => ({ ...old, ...Object.fromEntries(event.guests.map((g) => [g.id, g.name])) }));
@@ -126,7 +133,7 @@ export function Host() {
       setMatch((m) => {
         const heard = hear(m, event.id, event.says, event.at, Date.now());
         // Everyone answered: no need to wait for the clock.
-        return heard.stage.phase === "question" && allIn(heard) ? close(heard, heard.stage.n) : heard;
+        return heard.stage.phase === "question" && allIn(heard) ? close(heard, heard.stage.n) : whenReady(heard);
       });
   });
 

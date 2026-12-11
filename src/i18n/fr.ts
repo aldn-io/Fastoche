@@ -282,6 +282,8 @@ export const fr: Copy = {
     from: (n, name, more) => `${more ? "Plus " : ""}${n} de la part ${of(name)}.`,
     handedOut: "C'est distribué.",
     nothing: "Tu ne bois rien.",
+    next: "Suivant",
+    waitingOthers: (ready, of) => `On attend les autres… ${ready}/${of}`,
     give: (sips, left) => `Tu distribues ${plural(sips, "gorgée")}. ${left > 0 ? `Encore ${left}.` : "C'est bon ?"}`,
     giveGo: "Distribuer",
   },
