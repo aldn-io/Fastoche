@@ -169,7 +169,6 @@ export const en: Copy = {
   events: {
     title: "Events",
     rule: "Now and then between two rounds, a rule is added for a while: two players linked, a banned word…",
-    count: (n) => `${n} ${n > 1 ? "events" : "event"}`,
     ended: "Event over",
     slip: "A slip, a sip.",
     kinds: {

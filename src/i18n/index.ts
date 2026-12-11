@@ -158,10 +158,9 @@ export interface Copy {
   };
   /** Passive events, between two rounds (src/game/events.ts). */
   events: {
-    /** As one of the games, and how many kinds are chosen. */
+    /** As one of the games. */
     title: string;
     rule: string;
-    count: (n: number) => string;
     /** The announcement's title when events only end; one that starts has its own name. */
     ended: string;
     /** What forgetting one costs. */
