@@ -254,3 +254,13 @@
 #end.mirror-end tbody th b.long{font-size:.8em}
 #end.mirror-end tbody th small{font-size:.64em}
 #end.mirror-end tbody .num{font-size:1.9em}
+
+/* The events, between two rounds: across the whole screen, the names largest. */
+.mirror.event:has(.title){grid-template-columns:1fr}
+.mirror.event section{justify-content:center}
+.mirror.event .racing{margin-top:4vh;font-size:clamp(44px,min(8vw,14vh),140px)}
+.mirror.event .racing~.racing{margin-top:3vh}
+.mirror.event:has(.racing~.racing) .racing{font-size:clamp(32px,min(5vw,8vh),84px)}
+.mirror.event .rule{margin-top:2vh;font-size:clamp(18px,1.8vw,30px)}
+/* The sips that links moved, under the round. */
+.mirror .moves{list-style:none;margin-top:3vh;font-size:clamp(16px,1.8vw,30px);font-weight:700;line-height:1.3}

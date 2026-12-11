@@ -19,6 +19,7 @@ import {
   sorting,
   SORTED,
 } from "@/game/rules";
+import type { EventSettings } from "@/game/events";
 import type { Action } from "@/game/state";
 import { shake } from "@/lib/motion";
 import { CategoriesDialog } from "./CategoriesDialog";
@@ -38,6 +39,7 @@ export function GameSettings({
   count,
   categories,
   adult,
+  events,
   available,
   loading,
   players,
@@ -54,6 +56,8 @@ export function GameSettings({
   count: number;
   categories: readonly Category[];
   adult: boolean;
+  /** The passive events that can start between rounds; left out where there are none (the rooms). */
+  events?: EventSettings;
   /** Rounds there can be with the choices made. */
   available: number;
   /** The questions are still on their way. */
@@ -77,6 +81,13 @@ export function GameSettings({
   const shown = sorting(games);
   const on = shown.filter((c) => categories.includes(c)).length;
   const all = on === shown.length;
+  /** Events are one of the games to choose from, though they make no rounds. */
+  const playing = games.length + (events?.on ? 1 : 0);
+  /** What the categories sheet is set to: it holds the adult rounds and the events too. */
+  const chosen: string[] = [];
+  if (shown.length) chosen.push(all ? t.setup.all : t.of(on, shown.length));
+  if (shown.length && adult) chosen.push("+18");
+  if (events?.on) chosen.push(t.events.count(events.kinds.length));
 
   /** A tap on a glass takes its level out of the game, or back in. The last one only shakes. */
   function toggle(e: MouseEvent<HTMLButtonElement>, level: Level) {
@@ -146,9 +157,9 @@ export function GameSettings({
             onClick={() => openSheet(gamesDialog.current!)}
           >
             {t.setup.gamesTitle}
-            <span>{games.length > 1 ? t.of(games.length, only.length) : t.games[games[0]].name.toLowerCase()}</span>
+            <span>{playing > 1 ? t.of(playing, only.length + (events ? 1 : 0)) : t.games[games[0]].name.toLowerCase()}</span>
           </button>
-          {(sorted.length > 0 || games.includes("common")) && (
+          {(sorted.length > 0 || games.includes("common") || events?.on) && (
             <button
               className="open"
               id="openCats"
@@ -158,8 +169,7 @@ export function GameSettings({
             >
               {t.setup.categoriesTitle}
               <span>
-                {!shown.length ? t.setup.none : all ? t.setup.all : t.of(on, shown.length)}
-                {adult && ", +18"}
+                {chosen.join(", ") || t.setup.none}
               </span>
             </button>
           )}
@@ -175,6 +185,7 @@ export function GameSettings({
         categories={categories}
         adult={adult}
         adultGames={games.some((g) => g === "quiz" || g === "first" || g === "picture" || g === "common")}
+        events={events}
         shown={shown}
         available={loading ? null : countCards(sorted)}
         dispatch={dispatch}
@@ -183,6 +194,7 @@ export function GameSettings({
         ref={gamesDialog}
         games={games}
         only={only}
+        events={events}
         decks={loading ? [] : decks}
         players={players}
         dispatch={dispatch}

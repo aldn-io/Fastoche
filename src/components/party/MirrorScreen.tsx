@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useRef } from "react";
-import { CREAM, LEVEL, type Level } from "@/game/rules";
+import { Fragment, useEffect, useRef } from "react";
+import { EVENT_COLOR } from "@/game/events";
+import { CREAM, LEVEL, type Level, NIGHT } from "@/game/rules";
 import { COPY } from "@/i18n";
 import type { Mirror } from "@/party/protocol";
 import { mark } from "@/lib/layout";
@@ -30,7 +31,7 @@ function clear(node: HTMLElement, y: number) {
       sum += at.offsetTop;
     return sum;
   };
-  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, .title, .say, .racing, h1, .rule, .answer, .boom, .stake")]
+  const texts = [...node.querySelectorAll<HTMLElement>(".meta, .who, .title, .say, .racing, h1, .rule, .answer, .boom, .stake, .moves")]
     .filter((e) => e.offsetHeight)
     .map((e) => [top(e) - CLEAR, top(e) + e.offsetHeight + CLEAR])
     .sort((a, b) => a[0] - b[0]);
@@ -63,8 +64,10 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   const screen = useRef<HTMLElement>(null);
   const round = mirror.phase === "round" ? mirror : null;
   const level = (round?.level ?? 1) as Level;
-  const { color, ink } = LEVEL[level];
-  const sips = round?.sips ?? 0;
+  const event = mirror.phase === "event" ? mirror : null;
+  const { color, ink } = event ? { color: EVENT_COLOR[event.kind], ink: NIGHT } : LEVEL[level];
+  // Full or emptied, as on the phone.
+  const sips = event ? (event.full ? 5 : 1) : (round?.sips ?? 0);
   // A clock running: the liquid goes down with it, as on the phone.
   const clock = round?.clock;
   const height = clock ? (5 * clock.left) / clock.total : sips;
@@ -75,9 +78,9 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
   useEffect(() => {
     const node = screen.current!;
     sea.resize();
-    if (round) sea.pour(color, surface(node, height, timed));
+    if (mirror.phase !== "end") sea.pour(color, surface(node, height, timed));
     else sea.drain();
-  }, [round, color, height, timed]);
+  }, [mirror, color, height, timed]);
   useEffect(() => () => sea.drain(), []);
   useEffect(() => {
     const resize = () => {
@@ -96,6 +99,45 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
         // As on the phone, laid out across the screen.
         <main ref={screen} id="end" className="room mirror-end">
           <Ranking players={mirror.players} given={mirror.given} lang={mirror.lang} />
+        </main>
+      ) : mirror.phase === "event" ? (
+        <main ref={screen} className="room mirror event">
+          <section>
+            <p className="title big">
+              <GameIcon game={mirror.kind} dry={bright} wet={ink} />
+              <Wet dry={bright} wet={ink}>
+                {mirror.title}
+              </Wet>
+            </p>
+            {mirror.about.map(({ names, text }, i) => (
+              <Fragment key={i}>
+                <ul className="racing">
+                  {names.map((name) => (
+                    <li key={name}>
+                      <Wet dry={CREAM} wet={ink}>
+                        {name}
+                      </Wet>
+                    </li>
+                  ))}
+                </ul>
+                <p className="say">
+                  <Wet dry={CREAM} wet={ink}>
+                    {text}
+                  </Wet>
+                </p>
+              </Fragment>
+            ))}
+            {[mirror.note, ...mirror.also].map(
+              (line) =>
+                line && (
+                  <p key={line} className="rule">
+                    <Wet dry={CREAM} wet={ink}>
+                      {line}
+                    </Wet>
+                  </p>
+                ),
+            )}
+          </section>
         </main>
       ) : (
         <main ref={screen} className="room mirror">
@@ -191,6 +233,17 @@ export function MirrorScreen({ mirror }: { mirror: Exclude<Mirror, { phase: "idl
                   </Wet>
                 </b>
               </p>
+            )}
+            {mirror.moves.length > 0 && (
+              <ul className="moves">
+                {mirror.moves.map((line) => (
+                  <li key={line}>
+                    <Wet dry={bright} wet={ink}>
+                      {line}
+                    </Wet>
+                  </li>
+                ))}
+              </ul>
             )}
           </section>
           <section className="reply">

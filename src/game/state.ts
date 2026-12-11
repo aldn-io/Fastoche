@@ -1,4 +1,5 @@
 import type { Lang } from "@/i18n";
+import { EVENT_KINDS, type EventSettings, type GameEvent, spawn, spread, type Transfer } from "./events";
 import {
   type Card,
   type Category,
@@ -25,7 +26,11 @@ export interface Player {
   asked: number;
 }
 
-export type Screen = "setup" | "play" | "miss" | "win" | "give" | "end";
+/**
+ * "event": between two rounds, the events that start and end. "linked": after a round that shows no
+ * verdict, the sips that events moved.
+ */
+export type Screen = "setup" | "event" | "play" | "miss" | "win" | "give" | "linked" | "end";
 
 export interface State {
   screen: Screen;
@@ -39,6 +44,8 @@ export interface State {
   categories: readonly Category[];
   /** Adult rounds: one in four when on. Off at first. */
   adult: boolean;
+  /** The passive events that can start between rounds, now and then. Off at first. */
+  events: EventSettings;
   count: number;
   players: readonly Player[];
   turns: readonly Turn[];
@@ -49,6 +56,15 @@ export interface State {
   picked: Choice | null;
   /** Played in earlier games since the page was opened. */
   seen: ReadonlySet<Card>;
+  /** Random numbers for each round, to decide which event starts before it (events.ts). */
+  dice: readonly (readonly number[])[];
+  /** The events going on, this round included. */
+  active: readonly GameEvent[];
+  /** The ones that started just before this round, and the ones that just ended: told on the event screen. */
+  news: readonly GameEvent[];
+  over: readonly GameEvent[];
+  /** The sips that events moved in this round, from one player to another. */
+  transfers: readonly Transfer[];
 }
 
 export type Action =
@@ -61,9 +77,12 @@ export type Action =
   | { type: "level"; level: Level }
   | { type: "categories"; categories: readonly Category[] }
   | { type: "adult"; adult: boolean }
+  | { type: "events"; events: Partial<EventSettings> }
+  /** Past the announcement of events: on to the round. */
+  | { type: "go" }
   | { type: "count"; count: number }
   /** In the language chosen in the settings, when one is given. */
-  | { type: "start"; turns: readonly Turn[]; lang?: Lang }
+  | { type: "start"; turns: readonly Turn[]; lang?: Lang; dice?: readonly (readonly number[])[] }
   | { type: "answer"; choice: Choice }
   | { type: "bidder"; player: number }
   | { type: "losers"; players: readonly number[] }
@@ -85,6 +104,7 @@ export const INITIAL: State = {
   levels: LEVELS,
   categories: EVERY,
   adult: false,
+  events: { on: false, kinds: EVENT_KINDS },
   count: 20,
   players: [],
   turns: [],
@@ -92,6 +112,11 @@ export const INITIAL: State = {
   player: 0,
   picked: null,
   seen: new Set(),
+  dice: [],
+  active: [],
+  news: [],
+  over: [],
+  transfers: [],
 };
 
 export const currentTurn = (s: State) => s.turns[s.turn];
@@ -155,11 +180,50 @@ function finish(s: State): State {
   return { ...s, screen: "end", seen: new Set([...s.seen, ...asked]) };
 }
 
+/**
+ * Sips drunk on their own, by seat, once the events have done their part: those that link players
+ * make others drink too, or instead.
+ */
+function drink(s: State, own: readonly number[]): State {
+  const { drinks, transfers } = spread(s.active, own);
+  return {
+    ...s,
+    players: s.players.map((p, i) => ({ ...p, drunk: p.drunk + drinks[i] })),
+    transfers,
+  };
+}
+
+/** The next round; before it, the events that end and the one that may start, told on their own screen. */
 function advance(s: State): State {
   if (s.turn + 1 >= s.turns.length) return finish(s);
   const turn = s.turn + 1;
-  return { ...s, screen: "play", turn, player: playerAt(s, turn), picked: null };
+  const ticked = s.active.map((e) => ({ ...e, left: e.left - 1 }));
+  const over = ticked.filter((e) => e.left <= 0);
+  const kept = ticked.filter((e) => e.left > 0);
+  const born = spawn({
+    dice: s.dice[turn],
+    settings: s.events,
+    // Not one that just ended either: its end and its start would contradict each other.
+    active: ticked,
+    drunk: s.players.map((p) => p.drunk),
+    rounds: s.turns.length - turn,
+  });
+  const news = born ? [born] : [];
+  return {
+    ...s,
+    screen: news.length || over.length ? "event" : "play",
+    turn,
+    player: playerAt(s, turn),
+    picked: null,
+    active: [...kept, ...news],
+    news,
+    over,
+    transfers: [],
+  };
 }
+
+/** On from a round that shows no verdict: first, the sips that events moved, if any. */
+const moveOn = (s: State): State => (s.transfers.length ? { ...s, screen: "linked" } : advance(s));
 
 /** The whole game. An action that does not fit the current screen (a double tap) changes nothing. */
 export function reducer(s: State, action: Action): State {
@@ -188,6 +252,10 @@ export function reducer(s: State, action: Action): State {
       return { ...s, categories: action.categories };
     case "adult":
       return { ...s, adult: action.adult };
+    case "events":
+      return { ...s, events: { ...s.events, ...action.events } };
+    case "go":
+      return s.screen === "event" ? { ...s, screen: "play" } : s;
     case "count":
       return { ...s, count: action.count };
     case "start":
@@ -201,21 +269,20 @@ export function reducer(s: State, action: Action): State {
         turn: 0,
         player: 0,
         picked: null,
+        dice: action.dice ?? [],
+        active: [],
+        news: [],
+        over: [],
+        transfers: [],
       };
     case "answer": {
       if (s.screen !== "play" || s.picked !== null) return s;
       const right = action.choice === RIGHT;
       const players = s.players.map((p, i) =>
-        i !== s.player
-          ? p
-          : {
-              ...p,
-              asked: p.asked + 1,
-              right: p.right + (right ? 1 : 0),
-              drunk: p.drunk + (right ? 0 : stake(s)),
-            },
+        i !== s.player ? p : { ...p, asked: p.asked + 1, right: p.right + (right ? 1 : 0) },
       );
-      return { ...s, players, picked: action.choice };
+      const own = s.players.map((_, i) => (i === s.player && !right ? stake(s) : 0));
+      return { ...drink({ ...s, players }, own), picked: action.choice };
     }
     case "bidder":
       if (s.screen !== "play" || s.picked !== null || currentTurn(s).game !== "bid") return s;
@@ -224,10 +291,7 @@ export function reducer(s: State, action: Action): State {
       const { game } = currentTurn(s) ?? {};
       if (s.screen !== "play" || !action.players.length) return s;
       if (game !== "potato" && game !== "figure") return s;
-      const players = s.players.map((p, i) =>
-        action.players.includes(i) ? { ...p, drunk: p.drunk + stake(s) } : p,
-      );
-      return advance({ ...s, players });
+      return moveOn(drink(s, s.players.map((_, i) => (action.players.includes(i) ? stake(s) : 0))));
     }
     case "first": {
       const { player } = action;
@@ -242,20 +306,21 @@ export function reducer(s: State, action: Action): State {
       if (!isRight(s)) return { ...s, screen: "miss" };
       return { ...s, screen: gives(s) ? "give" : "win" };
     case "next":
-      return s.screen === "miss" || s.screen === "win" ? advance(s) : s;
+      return ["miss", "win", "linked"].includes(s.screen) ? advance(s) : s;
     case "give": {
       const total = action.given.reduce((a, b) => a + b, 0);
       const me = s.player;
       if (s.screen !== "give" || total !== stake(s) || action.given[me]) return s;
-      const players = s.players.map((p, i) => ({
-        ...p,
-        drunk: p.drunk + action.given[i],
-        given: p.given + (i === me ? total : 0),
-      }));
-      return advance({ ...s, players });
+      const handed = drink(s, action.given);
+      return moveOn({
+        ...handed,
+        players: handed.players.map((p, i) => ({ ...p, given: p.given + (i === me ? total : 0) })),
+      });
     }
     case "stop":
-      return s.screen === "play" && s.picked === null ? finish(s) : s;
+      return s.screen === "event" || s.screen === "linked" || (s.screen === "play" && s.picked === null)
+        ? finish(s)
+        : s;
     case "edit":
       return { ...s, screen: "setup" };
   }

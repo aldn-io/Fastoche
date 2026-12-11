@@ -29,6 +29,8 @@ A game is a quiz by default. Under Jeux on the home screen, seven other games ca
 
 They use the same levels and stakes.
 
+Événements is switched on with the games but makes no rounds of its own; it needs two players, and Catégories sorts which events there can be. Between two rounds, 15 times in 100, one starts and lasts 4 to 10 rounds: two players linked (when one drinks, so does the other), a word someone can no longer say, a head that must not move… The game says when each starts and ends, and counts the sips the links move (`src/game/events.ts`). Rooms where everyone answers on their own phone have none.
+
 The screen fills up with what is at stake, so everyone sees it before reading the question.
 
 - 2 to 16 players, who answer in turn.

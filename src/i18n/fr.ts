@@ -5,6 +5,11 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n}${NBSP}${n > 1
 /** « d'Alice », « de Bob ». */
 const of = (name: string) => (/^[aeiouyàâäéèêëîïôöûü]/i.test(name) ? `d'${name}` : `de ${name}`);
 
+/** The words an event can ask for (events.ts): any whole number picks one. */
+const END_WORDS = ["voilà", "ma chère", "quoi", "sans déconner", "tu vois", "bref"];
+const FORBIDDEN = ["oui", "non", "je", "mais"];
+const TITLES = ["Maître", "Votre Altesse", "Chef", "Monseigneur"];
+
 export const fr: Copy = {
   self: "Français",
   switchTo: "Passer en français",
@@ -166,6 +171,68 @@ export const fr: Copy = {
     none: "aucune",
     all: "toutes",
     only: (what) => `Seulement ${what} avec ces choix.`,
+  },
+  events: {
+    title: "Événements",
+    rule: `Entre deux tours, parfois, une règle s'ajoute pour un moment${NBSP}: deux joueurs liés, un mot interdit…`,
+    count: (n) => `${n}${NBSP}${n > 1 ? "événements" : "événement"}`,
+    ended: "Fin d'événement",
+    slip: "Un oubli, une gorgée.",
+    kinds: {
+      twins: {
+        name: "Jumeaux",
+        rule: (a, b) => `${a} et ${b} sont liés${NBSP}: quand l'un boit, l'autre boit aussi.`,
+        end: (a, b) => `${a} et ${b} ne sont plus liés.`,
+      },
+      shield: {
+        name: "Bouclier",
+        rule: (a, b) => `${a} boit à la place ${of(b)}.`,
+        end: (a, b) => `${a} ne boit plus à la place ${of(b)}.`,
+      },
+      mirror: {
+        name: "Miroir",
+        rule: (a, b) => `${a} boit chaque fois que ${b} boit.`,
+        end: (a, b) => `${a} ne copie plus ${b}.`,
+      },
+      endWord: {
+        name: "Fin de phrase",
+        rule: (a, _, v) => `${a}, tu dois finir toutes tes phrases par «${NBSP}${END_WORDS[v % END_WORDS.length]}${NBSP}».`,
+        end: (a, _, v) => `${a} n'a plus à finir ses phrases par «${NBSP}${END_WORDS[v % END_WORDS.length]}${NBSP}».`,
+      },
+      forbidden: {
+        name: "Mot interdit",
+        rule: (a, _, v) => `${a} ne peut plus dire «${NBSP}${FORBIDDEN[v % FORBIDDEN.length]}${NBSP}».`,
+        end: (a, _, v) => `${a} peut de nouveau dire «${NBSP}${FORBIDDEN[v % FORBIDDEN.length]}${NBSP}».`,
+      },
+      vous: {
+        name: "Vouvoiement",
+        rule: (a) => `Tout le monde vouvoie ${a}.`,
+        end: (a) => `On peut de nouveau tutoyer ${a}.`,
+      },
+      title: {
+        name: "Titre",
+        rule: (a, _, v) => `${a} doit commencer chaque phrase par «${NBSP}${TITLES[v % TITLES.length]}${NBSP}».`,
+        end: (a) => `${a} peut de nouveau parler sans titre.`,
+      },
+      statue: {
+        name: "Statue",
+        rule: (a) => `${a} ne peut plus bouger la tête.`,
+        end: (a) => `${a} peut de nouveau bouger la tête.`,
+      },
+      toast: {
+        name: "Trinquer",
+        rule: (a) => `Chaque fois que ${a} porte le verre à la bouche, ${a} doit d'abord trinquer avec quelqu'un.`,
+        end: (a) => `${a} peut de nouveau boire sans trinquer.`,
+      },
+    },
+    linked: "Et aussi",
+    moved: {
+      twins: (to, from, n) => `${to} boit aussi ${plural(n, "gorgée")}, comme ${from}.`,
+      mirror: (to, from, n) => `${to} boit aussi ${plural(n, "gorgée")}, comme ${from}.`,
+      shield: (to, from, n) => `${to} boit ${plural(n, "gorgée")} à la place ${of(from)}.`,
+    },
+    instead: (name) => `pour ${name}`,
+    lasts: (n) => `Pendant ${plural(n, "tour")}.`,
   },
   gamesSheet: {
     greyed: "Les jeux grisés demandent plus de joueurs.",

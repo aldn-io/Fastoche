@@ -1,4 +1,5 @@
 import { bare, choiceText, COPY, wording } from "@/i18n";
+import { announcement } from "@/game/announce";
 import { isChoice, isShared, RIGHT } from "@/game/rules";
 import { currentPlayer, currentTurn, handedOut, opener, rivals, stake, type State } from "@/game/state";
 import { capitalize, tidy } from "@/lib/text";
@@ -37,6 +38,8 @@ export function mirror(state: State, shared?: Live): Mirror {
       players: state.players.map(({ name, drunk, given, right, asked }) => ({ name, drunk, given, right, asked })),
       given: handedOut(state),
     };
+  // Outside the rounds, only the events: the next question stays hidden.
+  if (state.screen === "event" || state.screen === "linked") return { phase: "event", lang, ...announcement(state) };
   const turn = currentTurn(state);
   const t = COPY[state.lang];
   const race = turn.game === "first";
@@ -84,6 +87,9 @@ export function mirror(state: State, shared?: Live): Mirror {
     images: null,
     choices: null,
     category: null,
+    moves: state.transfers.map(({ kind, from, to, n }) =>
+      t.events.moved[kind](state.players[to].name, state.players[from].name, n),
+    ),
   };
   if (!("category" in turn.card)) {
     const theme = turn.card[state.lang];

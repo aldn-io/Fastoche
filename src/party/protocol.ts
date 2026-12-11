@@ -1,3 +1,4 @@
+import type { Announcement } from "@/game/announce";
 import type { Credited, GameId, Picture } from "@/game/rules";
 import type { Lang } from "@/i18n";
 
@@ -123,7 +124,11 @@ export type Mirror = { lang: Lang } & (
       right: number | null;
       /** Once played, the answer of a question without choices. */
       answer: string | null;
+      /** The sips that events moved in this round. */
+      moves: readonly string[];
     }
+  /** Outside the rounds: what the phone announces of the events. */
+  | ({ phase: "event" } & Announcement)
   | {
       phase: "end";
       players: readonly { name: string; drunk: number; given: number; right: number; asked: number }[];
