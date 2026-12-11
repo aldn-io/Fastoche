@@ -10,6 +10,7 @@ import {
   MIN_PLAYERS,
   type ModeId,
 } from "@/game/rules";
+import type { EventSettings } from "@/game/events";
 import { type Action, canAdd } from "@/game/state";
 import { COPY } from "@/i18n";
 import { useLang } from "@/lib/settings";
@@ -29,6 +30,7 @@ export function SetupScreen({
   count,
   categories,
   adult,
+  events,
   available,
   loading,
   focus,
@@ -46,6 +48,7 @@ export function SetupScreen({
   count: number;
   categories: readonly Category[];
   adult: boolean;
+  events: EventSettings;
   /** Rounds there can be with the choices made. */
   available: number;
   /** The questions are still on their way. */
@@ -96,6 +99,7 @@ export function SetupScreen({
             count={count}
             categories={categories}
             adult={adult}
+            events={events}
             available={available}
             loading={loading}
             players={names.length}

@@ -3,6 +3,11 @@ import type { Copy } from ".";
 const NBSP = " ";
 const plural = (n: number, one: string, many = `${one}s`) => `${n}${NBSP}${n > 1 ? many : one}`;
 
+/** The words an event can ask for (events.ts): any whole number picks one. */
+const END_WORDS = ["you know", "my dear", "right", "no kidding", "anyway", "mate"];
+const FORBIDDEN = ["yes", "no", "I", "but"];
+const TITLES = ["Master", "Your Highness", "Boss", "My Lord"];
+
 export const en: Copy = {
   self: "English",
   switchTo: "Switch to English",
@@ -160,6 +165,68 @@ export const en: Copy = {
     none: "none",
     all: "all",
     only: (what) => `Only ${what} with these choices.`,
+  },
+  events: {
+    title: "Events",
+    rule: "Now and then between two rounds, a rule is added for a while: two players linked, a banned word…",
+    count: (n) => `${n} ${n > 1 ? "events" : "event"}`,
+    ended: "Event over",
+    slip: "A slip, a sip.",
+    kinds: {
+      twins: {
+        name: "Twins",
+        rule: (a, b) => `${a} and ${b} are linked: when one drinks, so does the other.`,
+        end: (a, b) => `${a} and ${b} are no longer linked.`,
+      },
+      shield: {
+        name: "Shield",
+        rule: (a, b) => `${a} drinks in place of ${b}.`,
+        end: (a, b) => `${a} no longer drinks in place of ${b}.`,
+      },
+      mirror: {
+        name: "Mirror",
+        rule: (a, b) => `${a} drinks whenever ${b} does.`,
+        end: (a, b) => `${a} no longer copies ${b}.`,
+      },
+      endWord: {
+        name: "Last word",
+        rule: (a, _, v) => `${a}, you must end every sentence with "${END_WORDS[v % END_WORDS.length]}".`,
+        end: (a, _, v) => `${a} no longer has to end sentences with "${END_WORDS[v % END_WORDS.length]}".`,
+      },
+      forbidden: {
+        name: "Banned word",
+        rule: (a, _, v) => `${a} can no longer say "${FORBIDDEN[v % FORBIDDEN.length]}".`,
+        end: (a, _, v) => `${a} can say "${FORBIDDEN[v % FORBIDDEN.length]}" again.`,
+      },
+      vous: {
+        name: "Formal",
+        rule: (a) => `Everyone addresses ${a} as "Sir or Madam", never by first name.`,
+        end: (a) => `${a} can be called by name again.`,
+      },
+      title: {
+        name: "Title",
+        rule: (a, _, v) => `${a} must start every sentence with "${TITLES[v % TITLES.length]}".`,
+        end: (a) => `${a} can speak without a title again.`,
+      },
+      statue: {
+        name: "Statue",
+        rule: (a) => `${a} can no longer move their head.`,
+        end: (a) => `${a} can move their head again.`,
+      },
+      toast: {
+        name: "Cheers",
+        rule: (a) => `Whenever ${a} brings the glass to their mouth, ${a} must first clink glasses with someone.`,
+        end: (a) => `${a} can drink without clinking again.`,
+      },
+    },
+    linked: "Also",
+    moved: {
+      twins: (to, from, n) => `${to} also drinks ${plural(n, "sip")}, like ${from}.`,
+      mirror: (to, from, n) => `${to} also drinks ${plural(n, "sip")}, like ${from}.`,
+      shield: (to, from, n) => `${to} drinks ${plural(n, "sip")} in place of ${from}.`,
+    },
+    instead: (name) => `for ${name}`,
+    lasts: (n) => `For ${plural(n, "round")}.`,
   },
   gamesSheet: {
     greyed: "The greyed games need more players.",

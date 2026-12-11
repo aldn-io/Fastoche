@@ -1,4 +1,5 @@
 import type { Category, Choice, GameId, Level, ModeId, Question, Wording } from "@/game/rules";
+import type { EventKind, LinkKind } from "@/game/events";
 import { en } from "./en";
 import { fr } from "./fr";
 
@@ -154,6 +155,34 @@ export interface Copy {
     none: string;
     all: string;
     only: (what: string) => string;
+  };
+  /** Passive events, between two rounds (src/game/events.ts). */
+  events: {
+    /** As one of the games, and how many kinds are chosen. */
+    title: string;
+    rule: string;
+    count: (n: number) => string;
+    /** The announcement's title when events only end; one that starts has its own name. */
+    ended: string;
+    /** What forgetting one costs. */
+    slip: string;
+    kinds: Record<
+      EventKind,
+      {
+        name: string;
+        /** `a` is who it is about, `b` the second of a pair; `variant` picks the word or the title. */
+        rule: (a: string, b: string, variant: number) => string;
+        end: (a: string, b: string, variant: number) => string;
+      }
+    >;
+    /** The title over the sips that links moved, when the round has no verdict to show them under. */
+    linked: string;
+    /** Whose sips a link moved. */
+    moved: Record<LinkKind, (to: string, from: string, n: number) => string>;
+    /** After the sips of a miss: who drinks them, instead of whoever missed. */
+    instead: (name: string) => string;
+    /** How long one lasts, once it starts. */
+    lasts: (n: number) => string;
   };
   gamesSheet: {
     greyed: string;

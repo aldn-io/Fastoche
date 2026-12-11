@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useReducer } from "react";
 import { COPY } from "@/i18n";
 import { ASKING, countCards, deal, decks, isChoice, NIGHT, playableCount } from "@/game/rules";
+import { rollDice } from "@/game/events";
 import { currentTurn, INITIAL, reducer } from "@/game/state";
 import { THEMES } from "@/game/themes";
 import { loadNames, saveNames } from "@/lib/names";
@@ -11,6 +12,7 @@ import { settings } from "@/lib/settings";
 import { followTilt } from "@/lib/tilt";
 import { useMirror } from "@/party/phone";
 import { EndScreen } from "./EndScreen";
+import { EventScreen } from "./EventScreen";
 import { GiveScreen } from "./GiveScreen";
 import { PartyScreen } from "./PartyScreen";
 import { QuestionScreen } from "./QuestionScreen";
@@ -48,7 +50,7 @@ export function Game() {
     // Fetched now, so that none is still loading when its question shows.
     for (const { card } of turns)
       if ("category" in card) for (const image of card.images ?? (card.image ? [card.image] : [])) new Image().src = image.src;
-    dispatch({ type: "start", turns, lang: settings().lang });
+    dispatch({ type: "start", turns, lang: settings().lang, dice: rollDice(turns.length) });
   };
   const next = () => dispatch({ type: "next" });
 
@@ -67,12 +69,16 @@ export function Game() {
           count={count}
           categories={state.categories}
           adult={adult}
+          events={state.events}
           available={available}
           loading={loading}
           focus={state.players.length > 0}
           dispatch={dispatch}
           onStart={start}
         />
+      )}
+      {(screen === "event" || screen === "linked") && (
+        <EventScreen key={screen} state={state} dispatch={dispatch} />
       )}
       {turn && isChoice(turn) && <QuestionScreen state={state} turn={turn} dispatch={dispatch} />}
       {turn?.game === "first" && (

@@ -9,9 +9,9 @@ import { outcome } from "./outcome";
 import { Source } from "./Source";
 import { Cta, FitTitle, Glass, Logo, Screen } from "./ui";
 
-function nextLabel(state: State) {
+/** Whose round it is, or which, on the button that leads to it; past the last, the results. */
+export function roundLabel(state: State, next: number) {
   const t = COPY[state.lang];
-  const next = state.turn + 1;
   if (next >= state.turns.length) return t.results;
   if (state.turns[next].game === "first") return t.games.first.name;
   if (isShared(state.turns[next])) return t.everyonesTurn;
@@ -32,6 +32,9 @@ export function MissScreen({ state, onNext }: Props) {
   const t = COPY[lang];
   const { color, ink } = LEVEL[card.level];
   const sips = stake(state);
+  // Someone's shield drinks the sips shown; the other links add theirs.
+  const instead = state.transfers.find((m) => m.kind === "shield" && m.from === state.player);
+  const others = state.transfers.filter((m) => m !== instead);
   // The liquid that drowned the question goes back behind the text.
   useLayoutEffect(() => sea.settle(), []);
   return (
@@ -51,13 +54,27 @@ export function MissScreen({ state, onNext }: Props) {
           <span className="big" id="missW">
             {t.sips(sips)}
           </span>
+          {instead && (
+            <p id="missFor">
+              {t.events.instead(state.players[instead.to].name)}
+            </p>
+          )}
+          {others.length > 0 && (
+            <ul id="missToo">
+              {others.map(({ kind, from, to, n }) => (
+                <li key={`${kind} ${from} ${to}`}>
+                  {t.events.moved[kind](state.players[to].name, state.players[from].name, n)}
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
         <Cta
           id="missGo"
           style={{ background: ink, color: ink === NIGHT ? CREAM : NIGHT }}
           onClick={onNext}
         >
-          {nextLabel(state)}
+          {roundLabel(state, state.turn + 1)}
         </Cta>
       </div>
     </Screen>
@@ -87,7 +104,7 @@ export function WinScreen({ state, onNext }: Props) {
           <Glass full={0.02} from={stake(state) / 5} color={LEVEL[card.level].color} height={312} />
         </div>
         <Cta id="winGo" onClick={onNext}>
-          {nextLabel(state)}
+          {roundLabel(state, state.turn + 1)}
         </Cta>
       </div>
     </Screen>

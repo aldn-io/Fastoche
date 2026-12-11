@@ -2,6 +2,7 @@
 
 import { type Dispatch, Fragment, type RefObject } from "react";
 import { COPY } from "@/i18n";
+import { EVENT_KINDS, type EventKind, type EventSettings } from "@/game/events";
 import { ALBUMS, CATEGORIES, type Category, EVERY, type GameId, SOURCES } from "@/game/rules";
 import type { Action } from "@/game/state";
 import { useLang } from "@/lib/settings";
@@ -14,6 +15,7 @@ export function CategoriesDialog({
   categories,
   adult,
   adultGames,
+  events,
   shown,
   available,
   dispatch,
@@ -23,6 +25,8 @@ export function CategoriesDialog({
   adult: boolean;
   /** Whether a game switched on has adult cards: the quiz, who's first, pictures or in common. */
   adultGames: boolean;
+  /** The passive events that can start between rounds; left out, none are offered (the rooms). */
+  events?: EventSettings;
   /** The ones the games switched on use: the questions', the albums of pictures, or both. */
   shown: readonly Category[];
   /** Questions left with the levels and categories chosen; null until they are loaded. */
@@ -65,6 +69,10 @@ export function CategoriesDialog({
       </>
     );
   };
+
+  const toggleEvent = ({ kinds }: EventSettings, kind: EventKind) =>
+    dispatch({ type: "events", events: { kinds: EVENT_KINDS.filter((k) => kinds.includes(k) !== (k === kind)) } });
+  const allEvents = events?.kinds.length === EVENT_KINDS.length;
 
   return (
     <Sheet
@@ -136,6 +144,36 @@ export function CategoriesDialog({
       </button>
       {!adultGames && (
         <p className="why">{cut("quiz", "first", "picture", "common")}</p>
+      )}
+      {events && (
+        <>
+          <div className="lab album events-head">
+            {t.events.title}
+            {events.on && (
+              <button
+                className="link"
+                type="button"
+                onClick={() => dispatch({ type: "events", events: { kinds: allEvents ? [] : EVENT_KINDS } })}
+              >
+                {allEvents ? s.removeAll : s.restoreAll}
+              </button>
+            )}
+          </div>
+          <div className={events.on ? "cats" : "cats off"} id="eventKinds">
+            {EVENT_KINDS.map((kind) => (
+              <button
+                key={kind}
+                type="button"
+                disabled={!events.on}
+                aria-pressed={events.kinds.includes(kind)}
+                onClick={() => toggleEvent(events, kind)}
+              >
+                {t.events.kinds[kind].name}
+              </button>
+            ))}
+          </div>
+          {!events.on && <p className="why">{s.cut([t.events.title])}</p>}
+        </>
       )}
       <p id="catCount" aria-live="polite">
         {available === null ? s.loading : s.available(available)}
